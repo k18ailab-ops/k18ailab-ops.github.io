@@ -1,12 +1,12 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.04 14:32 JST",
+  "generated_at": "2026.12.04 14:43 JST",
   "summary": {
     "total_races": 32,
-    "settled_races": 30,
-    "pending_races": 2,
+    "settled_races": 31,
+    "pending_races": 1,
     "hits": 21,
     "plus_races": 6,
-    "hit_rate": 70.0,
+    "hit_rate": 67.7,
     "invest": 18000,
     "return": 26260,
     "profit": 8260,
@@ -24,7 +24,7 @@ window.K18_DATA = {
       "roi": 0.0
     },
     "NAR": {
-      "races": 30,
+      "races": 31,
       "hits": 21,
       "invest": 18000,
       "return": 26260,
@@ -212,6 +212,12 @@ window.K18_DATA = {
       "cum_roi": 145.9,
       "cum_profit": 8260,
       "tooltip": "#30 2026.12.04 (金) 笠松8R｜累積回収率 145.9%（収支 +8,260円）"
+    },
+    {
+      "label": "笠松9R",
+      "cum_roi": 145.9,
+      "cum_profit": 8260,
+      "tooltip": "#31 2026.12.04 (金) 笠松9R｜累積回収率 145.9%（収支 +8,260円）"
     }
   ],
   "daily_series": [
@@ -229,14 +235,14 @@ window.K18_DATA = {
       "day_roi": 302.2,
       "cum_roi": 145.9,
       "cum_profit": 8260,
-      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/10R的中）"
+      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/11R的中）"
     }
   ],
   "track_stats": [
     {
       "name": "笠松",
       "category": "NAR",
-      "races": 15,
+      "races": 16,
       "hits": 12,
       "invest": 9000,
       "return": 19800,
@@ -14673,8 +14679,12 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "06",
+        "03",
+        "09"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
