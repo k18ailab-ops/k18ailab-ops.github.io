@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026.12.04 16:15 JST",
+  "generated_at": "2026.12.04 16:28 JST",
   "summary": {
     "total_races": 38,
-    "settled_races": 36,
-    "pending_races": 2,
+    "settled_races": 37,
+    "pending_races": 1,
     "hits": 21,
     "plus_races": 6,
-    "hit_rate": 58.3,
-    "invest": 18000,
+    "hit_rate": 56.8,
+    "invest": 19000,
     "return": 26260,
-    "profit": 8260,
-    "roi": 145.9,
-    "tansho_roi": 108.7,
+    "profit": 7260,
+    "roi": 138.2,
+    "tansho_roi": 104.4,
     "tansho_hits": 13
   },
   "category_stats": {
@@ -24,12 +24,12 @@
       "roi": 0.0
     },
     "NAR": {
-      "races": 36,
+      "races": 37,
       "hits": 21,
-      "invest": 18000,
+      "invest": 19000,
       "return": 26260,
-      "profit": 8260,
-      "roi": 145.9
+      "profit": 7260,
+      "roi": 138.2
     }
   },
   "race_series": [
@@ -248,6 +248,12 @@
       "cum_roi": 145.9,
       "cum_profit": 8260,
       "tooltip": "#36 2026.12.04 (金) 園田11R｜累積回収率 145.9%（収支 +8,260円）"
+    },
+    {
+      "label": "笠松12R",
+      "cum_roi": 138.2,
+      "cum_profit": 7260,
+      "tooltip": "#37 2026.12.04 (金) 笠松12R｜累積回収率 138.2%（収支 +7,260円）"
     }
   ],
   "daily_series": [
@@ -262,21 +268,21 @@
     {
       "ymd": "20261204",
       "label": "12/04",
-      "day_roi": 302.2,
-      "cum_roi": 145.9,
-      "cum_profit": 8260,
-      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/16R的中）"
+      "day_roi": 259.0,
+      "cum_roi": 138.2,
+      "cum_profit": 7260,
+      "tooltip": "12/04｜単日 259.0% / 累積 138.2%（6/17R的中）"
     }
   ],
   "track_stats": [
     {
       "name": "笠松",
       "category": "NAR",
-      "races": 18,
+      "races": 19,
       "hits": 12,
-      "invest": 9000,
+      "invest": 10000,
       "return": 19800,
-      "roi": 220.0
+      "roi": 198.0
     },
     {
       "name": "園田",
@@ -292,16 +298,16 @@
     {
       "name": "単勝",
       "hits": 13,
-      "invest": 2400,
+      "invest": 2500,
       "return": 2610,
-      "roi": 108.7
+      "roi": 104.4
     },
     {
       "name": "馬連",
       "hits": 12,
-      "invest": 6600,
+      "invest": 6800,
       "return": 8950,
-      "roi": 135.6
+      "roi": 131.6
     },
     {
       "name": "ワイド",
@@ -19256,9 +19262,13 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
-      "invest": 0,
+      "settled": true,
+      "top3": [
+        "07",
+        "08",
+        "01"
+      ],
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": []
