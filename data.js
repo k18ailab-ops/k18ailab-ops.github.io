@@ -1,12 +1,12 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.04 15:53 JST",
+  "generated_at": "2026.12.04 16:03 JST",
   "summary": {
     "total_races": 36,
-    "settled_races": 35,
-    "pending_races": 1,
+    "settled_races": 36,
+    "pending_races": 0,
     "hits": 21,
     "plus_races": 6,
-    "hit_rate": 60.0,
+    "hit_rate": 58.3,
     "invest": 18000,
     "return": 26260,
     "profit": 8260,
@@ -24,7 +24,7 @@ window.K18_DATA = {
       "roi": 0.0
     },
     "NAR": {
-      "races": 35,
+      "races": 36,
       "hits": 21,
       "invest": 18000,
       "return": 26260,
@@ -242,6 +242,12 @@ window.K18_DATA = {
       "cum_roi": 145.9,
       "cum_profit": 8260,
       "tooltip": "#35 2026.12.04 (金) 笠松11R｜累積回収率 145.9%（収支 +8,260円）"
+    },
+    {
+      "label": "園田11R",
+      "cum_roi": 145.9,
+      "cum_profit": 8260,
+      "tooltip": "#36 2026.12.04 (金) 園田11R｜累積回収率 145.9%（収支 +8,260円）"
     }
   ],
   "daily_series": [
@@ -259,7 +265,7 @@ window.K18_DATA = {
       "day_roi": 302.2,
       "cum_roi": 145.9,
       "cum_profit": 8260,
-      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/15R的中）"
+      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/16R的中）"
     }
   ],
   "track_stats": [
@@ -275,7 +281,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 17,
+      "races": 18,
       "hits": 9,
       "invest": 9000,
       "return": 6460,
@@ -18516,8 +18522,12 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "11",
+        "07",
+        "10"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
