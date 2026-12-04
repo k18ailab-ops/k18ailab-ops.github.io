@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026.12.04 14:43 JST",
+  "generated_at": "2026.12.04 14:53 JST",
   "summary": {
     "total_races": 32,
-    "settled_races": 31,
-    "pending_races": 1,
+    "settled_races": 32,
+    "pending_races": 0,
     "hits": 21,
     "plus_races": 6,
-    "hit_rate": 67.7,
+    "hit_rate": 65.6,
     "invest": 18000,
     "return": 26260,
     "profit": 8260,
@@ -24,7 +24,7 @@
       "roi": 0.0
     },
     "NAR": {
-      "races": 31,
+      "races": 32,
       "hits": 21,
       "invest": 18000,
       "return": 26260,
@@ -218,6 +218,12 @@
       "cum_roi": 145.9,
       "cum_profit": 8260,
       "tooltip": "#31 2026.12.04 (金) 笠松9R｜累積回収率 145.9%（収支 +8,260円）"
+    },
+    {
+      "label": "園田9R",
+      "cum_roi": 145.9,
+      "cum_profit": 8260,
+      "tooltip": "#32 2026.12.04 (金) 園田9R｜累積回収率 145.9%（収支 +8,260円）"
     }
   ],
   "daily_series": [
@@ -235,7 +241,7 @@
       "day_roi": 302.2,
       "cum_roi": 145.9,
       "cum_profit": 8260,
-      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/11R的中）"
+      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/12R的中）"
     }
   ],
   "track_stats": [
@@ -251,7 +257,7 @@
     {
       "name": "園田",
       "category": "NAR",
-      "races": 15,
+      "races": 16,
       "hits": 9,
       "invest": 9000,
       "return": 6460,
@@ -15336,8 +15342,12 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "02",
+        "09",
+        "04"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
