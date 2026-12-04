@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026.12.04 15:05 JST",
+  "generated_at": "2026.12.04 15:23 JST",
   "summary": {
     "total_races": 34,
-    "settled_races": 32,
-    "pending_races": 2,
+    "settled_races": 33,
+    "pending_races": 1,
     "hits": 21,
     "plus_races": 6,
-    "hit_rate": 65.6,
+    "hit_rate": 63.6,
     "invest": 18000,
     "return": 26260,
     "profit": 8260,
@@ -24,7 +24,7 @@
       "roi": 0.0
     },
     "NAR": {
-      "races": 32,
+      "races": 33,
       "hits": 21,
       "invest": 18000,
       "return": 26260,
@@ -224,6 +224,12 @@
       "cum_roi": 145.9,
       "cum_profit": 8260,
       "tooltip": "#32 2026.12.04 (金) 園田9R｜累積回収率 145.9%（収支 +8,260円）"
+    },
+    {
+      "label": "笠松10R",
+      "cum_roi": 145.9,
+      "cum_profit": 8260,
+      "tooltip": "#33 2026.12.04 (金) 笠松10R｜累積回収率 145.9%（収支 +8,260円）"
     }
   ],
   "daily_series": [
@@ -241,14 +247,14 @@
       "day_roi": 302.2,
       "cum_roi": 145.9,
       "cum_profit": 8260,
-      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/12R的中）"
+      "tooltip": "12/04｜単日 302.2% / 累積 145.9%（6/13R的中）"
     }
   ],
   "track_stats": [
     {
       "name": "笠松",
       "category": "NAR",
-      "races": 16,
+      "races": 17,
       "hits": 12,
       "invest": 9000,
       "return": 19800,
@@ -16065,8 +16071,12 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "04",
+        "08",
+        "06"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
