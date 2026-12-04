@@ -1,0 +1,1208 @@
+:root {
+  --navy: #0f1d36;
+  --navy-2: #16294a;
+  --bg: #f2f5f9;
+  --white: #ffffff;
+  --border: #dce3ee;
+  --border-light: #e9eef5;
+  --text: #142033;
+  --text-sub: #5b6b82;
+  --red: #d92d4a;
+  --red-soft: #fdecef;
+  --blue: #1a66d1;
+  --blue-soft: #e8f1fd;
+  --green: #0f9d58;
+  --green-soft: #e6f6ee;
+  --amber: #c77700;
+  --amber-soft: #fff4e0;
+  --gold: #c69214;
+  --gold-soft: #fdf7e3;
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(15, 29, 54, 0.06);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: min(1220px, 94vw);
+  margin: 0 auto;
+}
+
+/* Header (SPAIA風ネイビーバー) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--navy);
+  color: #fff;
+  box-shadow: 0 3px 14px rgba(8, 16, 32, 0.25);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  padding: 6px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #e63956, #b81d38);
+  color: #fff;
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-copy strong {
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+.brand-copy span {
+  font-size: 10px;
+  color: #9fb3d1;
+}
+
+.global-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 7px;
+  transition: background 0.16s, color 0.16s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.updated-pill {
+  font-size: 11px;
+  color: #a9bbd6;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.sns-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.sns-note {
+  background: #2cb696;
+  color: #fff;
+}
+
+.sns-ig {
+  background: var(--red);
+  color: #fff;
+}
+
+.sns-x {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+/* HP作成中バナー */
+.wip-banner {
+  background: #fff8e1;
+  border-bottom: 1px solid #f5d67b;
+  color: #7c4a03;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.wip-inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.wip-pill {
+  background: #f59e0b;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Summary Strip */
+.summary-strip {
+  background: linear-gradient(180deg, var(--navy-2) 0%, #1c345c 100%);
+  color: #fff;
+  padding: 18px 0 22px;
+  border-bottom: 3px solid var(--red);
+}
+
+.strip-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.strip-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.badge-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(15, 157, 88, 0.22);
+  border: 1px solid rgba(52, 211, 153, 0.5);
+  color: #6ee7b7;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.badge-live .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34d399;
+}
+
+.badge-scope {
+  font-size: 12px;
+  color: #dbe6f7;
+  font-weight: 500;
+}
+
+.badge-roadmap {
+  font-size: 11px;
+  color: #fde68a;
+  background: rgba(253, 230, 138, 0.12);
+  border: 1px solid rgba(253, 230, 138, 0.35);
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.kpi-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.kpi-box.accent {
+  background: rgba(255, 255, 255, 0.13);
+  border-color: rgba(253, 230, 138, 0.45);
+}
+
+.kpi-label {
+  font-size: 11px;
+  color: #b8c9e2;
+  font-weight: 600;
+}
+
+.kpi-val {
+  font-size: clamp(22px, 2.5vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 2px 0;
+}
+
+.kpi-val.pos { color: #6ee7b7; }
+.kpi-val.neg { color: #fda4af; }
+.kpi-val.gold { color: #fde68a; }
+
+.kpi-sub {
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+/* Sections & Cards */
+.section {
+  padding: 22px 0 8px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.section-eyebrow {
+  display: block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--red);
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+/* Selector Panel (SPAIA風 開催日・競馬場・1R〜12Rバー) */
+.selector-panel {
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.selector-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.cat-tabs {
+  display: inline-flex;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.cat-tab {
+  border: none;
+  background: transparent;
+  color: var(--text-sub);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cat-tab.active {
+  background: var(--navy);
+  color: #fff;
+}
+
+.date-select-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-sub);
+}
+
+.date-select-wrap select {
+  padding: 6px 12px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  font-family: inherit;
+}
+
+.track-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.track-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.track-pill:hover {
+  border-color: var(--navy);
+}
+
+.track-pill.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.track-pill .cat-mini {
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(15, 29, 54, 0.08);
+  color: var(--text-sub);
+}
+
+.track-pill.active .cat-mini {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
+
+.race-num-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 12px;
+}
+
+.rnum-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 66px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.rnum-btn:hover {
+  border-color: var(--red);
+}
+
+.rnum-btn.active {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.rnum-btn .rn-top {
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.rnum-btn .rn-sub {
+  font-size: 10px;
+  color: var(--text-sub);
+  margin-top: 2px;
+}
+
+.rnum-btn.active .rn-sub {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.rnum-btn.is-plus {
+  border-bottom: 3px solid var(--green);
+}
+
+.rnum-btn.is-hit {
+  border-bottom: 3px solid var(--amber);
+}
+
+/* Race Detail & Umabashira Card */
+.race-detail-card {
+  overflow: hidden;
+}
+
+.race-head {
+  padding: 18px 20px 14px;
+  background: linear-gradient(180deg, #fafbfd 0%, #ffffff 100%);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.race-head-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.tag-cat {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #fff;
+  background: var(--navy);
+}
+
+.tag-cat.nar {
+  background: var(--blue);
+}
+
+.tag-rnum {
+  font-size: 13px;
+  font-weight: 900;
+  color: var(--red);
+}
+
+.tag-date {
+  font-size: 12px;
+  color: var(--text-sub);
+  font-weight: 600;
+}
+
+.race-main-title {
+  margin: 0;
+  font-size: clamp(18px, 2.3vw, 24px);
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.race-course-info {
+  font-size: 12px;
+  color: var(--text-sub);
+  margin-top: 4px;
+}
+
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.chip-plus { background: var(--green-soft); color: var(--green); border: 1px solid #a7e3c5; }
+.chip-torigami { background: var(--amber-soft); color: var(--amber); border: 1px solid #f7d594; }
+.chip-miss { background: var(--red-soft); color: var(--red); border: 1px solid #f6b8c3; }
+.chip-pending { background: var(--blue-soft); color: var(--blue); border: 1px solid #b3d2fa; }
+
+/* View Tabs inside Race Card */
+.view-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  background: #f8fafc;
+  padding: 0 16px;
+  gap: 4px;
+}
+
+.view-tab {
+  border: none;
+  background: transparent;
+  padding: 11px 18px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  font-family: inherit;
+}
+
+.view-tab.active {
+  color: var(--red);
+  border-bottom-color: var(--red);
+  background: var(--white);
+}
+
+.tab-pane {
+  padding: 16px 20px 20px;
+}
+
+.partial-note {
+  font-size: 12px;
+  color: var(--blue);
+  background: var(--blue-soft);
+  border: 1px solid #c7dffc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+}
+
+/* 本格馬柱テーブル */
+.umabashira-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.umabashira {
+  width: 100%;
+  min-width: 920px;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.umabashira thead th {
+  background: #edf2f8;
+  color: #334155;
+  font-weight: 800;
+  text-align: center;
+  padding: 9px 6px;
+  border-bottom: 2px solid #cbd5e1;
+  border-right: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.umabashira tbody td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--border-light);
+  border-right: 1px solid var(--border-light);
+  vertical-align: middle;
+}
+
+.umabashira tbody tr:hover {
+  background: #f8fbff;
+}
+
+.umabashira tbody tr.row-honmei {
+  background: #fffdf4;
+}
+
+.umabashira tbody tr.row-winner {
+  background: #f2fbf6;
+}
+
+/* JRA/NAR公式 8色枠番 */
+.waku-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.waku-1 { background: #ffffff; color: #111; border: 1.5px solid #94a3b8; }
+.waku-2 { background: #1e293b; color: #fff; }
+.waku-3 { background: #d93025; color: #fff; }
+.waku-4 { background: #1a73e8; color: #fff; }
+.waku-5 { background: #f5c518; color: #111; }
+.waku-6 { background: #1e8e3e; color: #fff; }
+.waku-7 { background: #f28b20; color: #fff; }
+.waku-8 { background: #e86ca8; color: #fff; }
+
+.umaban-cell {
+  text-align: center;
+  font-weight: 900;
+  font-size: 14px;
+}
+
+.mark-cell {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.mark-◎ { color: var(--red); }
+.mark-○ { color: var(--blue); }
+.mark-▲ { color: var(--green); }
+.mark-△ { color: var(--amber); }
+
+.ai-cell {
+  min-width: 86px;
+  text-align: center;
+}
+
+.ai-num {
+  font-size: 15px;
+  font-weight: 900;
+  color: var(--navy);
+}
+
+.ai-num.top1 { color: var(--red); }
+
+.ai-bar {
+  height: 5px;
+  background: #e2e8f0;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 3px;
+}
+
+.ai-bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #1a66d1, #d92d4a);
+}
+
+.horse-cell {
+  min-width: 175px;
+}
+
+.horse-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+  display: block;
+}
+
+.horse-sub {
+  font-size: 11px;
+  color: var(--text-sub);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.horse-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.htag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.htag-jra { background: #ede9fe; color: #6d28d9; }
+.htag-pace { background: #dcfce7; color: #15803d; }
+.htag-close { background: #e0f2fe; color: #0369a1; }
+
+.odds-cell {
+  text-align: right;
+  white-space: nowrap;
+  padding-right: 10px !important;
+}
+
+.odds-val {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--red);
+}
+
+.pop-val {
+  display: block;
+  font-size: 10px;
+  color: var(--text-sub);
+}
+
+/* 馬柱 過去走セル */
+.past-cell {
+  min-width: 112px;
+  vertical-align: top !important;
+  background: #fbfcfe;
+}
+
+.past-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.past-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.past-rank {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 4px;
+  font-weight: 900;
+  font-size: 12px;
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.past-rank.r1 { background: #f5c518; color: #111; }
+.past-rank.r2 { background: #94a3b8; color: #fff; }
+.past-rank.r3 { background: #cd7f32; color: #fff; }
+
+.past-meta {
+  font-size: 10px;
+  color: var(--text-sub);
+  white-space: nowrap;
+}
+
+.past-detail {
+  font-size: 10px;
+  color: #475569;
+}
+
+.past-empty {
+  color: #cbd5e1;
+  text-align: center;
+  font-size: 11px;
+}
+
+.res-badge {
+  display: inline-grid;
+  place-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 11px;
+}
+
+.res-1 { background: #f5c518; color: #111; }
+.res-2 { background: #cbd5e1; color: #111; }
+.res-3 { background: #d99b66; color: #fff; }
+
+/* タブ2：予想・買い目・結果 */
+.picks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.pick-card {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--navy);
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #fafbfd;
+}
+
+.pick-card.honmei {
+  border-left-color: var(--red);
+  background: #fff9fa;
+}
+
+.pick-card-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.pick-card-mark {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.pick-card-num {
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--navy);
+  color: #fff;
+  padding: 1px 7px;
+  border-radius: 4px;
+}
+
+.pick-card-name {
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.pick-card-note {
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.bet-result-split {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 14px;
+}
+
+.info-panel {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: var(--white);
+}
+
+.info-panel h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--text-sub);
+}
+
+.bet-text {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.result-summary-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.hit-list {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+/* Charts & Analytics */
+.chart-mode-tabs {
+  display: inline-flex;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 3px;
+}
+
+.mode-btn {
+  border: none;
+  background: transparent;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-sub);
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.mode-btn.active {
+  background: var(--navy);
+  color: #fff;
+}
+
+.chart-card {
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+
+.chart-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.lg-red, .lg-green {
+  display: inline-block;
+  width: 12px;
+  height: 3px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.lg-red { background: var(--red); }
+.lg-green { background: var(--green); }
+
+.chart-wrap {
+  overflow-x: auto;
+}
+
+.chart-svg {
+  width: 100%;
+  min-width: 520px;
+  height: 220px;
+  display: block;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.analytics-grid .card {
+  padding: 18px 20px;
+}
+
+.sub-title {
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.bar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bar-row-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.bar-row-top strong.pos { color: var(--green); }
+
+.bar-track {
+  height: 8px;
+  background: var(--bg);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 99px;
+}
+
+/* Ledger Table */
+.table-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.table-filters select,
+.table-filters input {
+  padding: 7px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.table-card {
+  overflow: hidden;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.ledger-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.ledger-table th {
+  background: #edf2f8;
+  color: #334155;
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: 800;
+  border-bottom: 2px solid var(--border);
+  white-space: nowrap;
+}
+
+.ledger-table th.num,
+.ledger-table td.num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ledger-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.ledger-table tbody tr {
+  cursor: pointer;
+  transition: background 0.14s;
+}
+
+.ledger-table tbody tr:hover {
+  background: #f0f6ff;
+}
+
+.ledger-table tbody tr.selected-row {
+  background: #fdecef;
+}
+
+.pos-txt { color: var(--green); font-weight: 800; }
+.neg-txt { color: var(--red); font-weight: 800; }
+
+/* Policy & Footer */
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.policy-box {
+  padding: 18px 20px;
+}
+
+.policy-box h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 900;
+  color: var(--navy);
+}
+
+.policy-box ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--text-sub);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.policy-warn {
+  border-top: 3px solid var(--amber);
+}
+
+.site-footer {
+  margin-top: 36px;
+  background: var(--navy);
+  color: #cbd5e1;
+  padding: 26px 0 34px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-inner strong {
+  color: #fff;
+  font-size: 15px;
+}
+
+.footer-inner p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.footer-links {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.empty-box {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--text-sub);
+  font-size: 14px;
+}
+
+@media (max-width: 960px) {
+  .global-nav { display: none; }
+  .kpi-row { grid-template-columns: repeat(2, 1fr); }
+  .analytics-grid { grid-template-columns: 1fr; }
+  .policy-grid { grid-template-columns: 1fr; }
+  .picks-grid { grid-template-columns: 1fr; }
+  .bet-result-split { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .updated-pill { display: none; }
+  .kpi-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .kpi-box { padding: 10px 12px; }
+}

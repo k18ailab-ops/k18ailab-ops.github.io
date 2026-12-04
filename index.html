@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>競馬AIラボ｜AI競馬予想・出馬表（馬柱）・回収率ダッシュボード</title>
+  <meta name="description" content="JRA中央競馬全10場・地方競馬（オッズパーク平地9場）のAI指数・出馬表（馬柱）・買い目予想と全レース回収率を正直公開するデータサイト。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- SPAIA競馬風：引き締まったネイビーヘッダー -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-logo">K18</span>
+        <div class="brand-copy">
+          <strong>競馬AIラボ</strong>
+          <span>AI競馬予想・馬柱・回収率</span>
+        </div>
+      </a>
+
+      <nav class="global-nav" aria-label="メインナビゲーション">
+        <a href="#race-viewer" class="nav-link active" data-cat-jump="all">レース・馬柱</a>
+        <a href="#race-viewer" class="nav-link" data-cat-jump="JRA">中央競馬 (JRA)</a>
+        <a href="#race-viewer" class="nav-link" data-cat-jump="NAR">地方競馬 (オッズパーク)</a>
+        <a href="#performance" class="nav-link">回収率・分析</a>
+        <a href="#policy" class="nav-link">運営方針・免責</a>
+      </nav>
+
+      <div class="header-right">
+        <span class="updated-pill" id="lastUpdatedBadge">更新: ---</span>
+        <a href="https://note.com/k18ailab" target="_blank" rel="noopener noreferrer" class="sns-btn sns-note">note</a>
+        <a href="https://www.instagram.com/k18ailab/" target="_blank" rel="noopener noreferrer" class="sns-btn sns-ig">Instagram</a>
+        <a href="https://x.com/K18AILab" target="_blank" rel="noopener noreferrer" class="sns-btn sns-x">X</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HP作成中お知らせバー -->
+    <div class="wip-banner" role="status">
+      <div class="container wip-inner">
+        <span class="wip-pill">🚧 HP作成中（ベータ版）</span>
+        <span>現在、公式サイトの機能拡充・AI予想モデルの精度向上を進めています。デザインや掲載項目は予告なくアップデートされます。</span>
+      </div>
+    </div>
+
+    <!-- サブバナー：対象範囲とKPIサマリー -->
+    <section class="summary-strip">
+      <div class="container">
+        <div class="strip-top">
+          <div class="strip-badges">
+            <span class="badge-live"><i class="dot"></i>全レース正直集計中</span>
+            <span class="badge-scope">対象：JRA中央全10場 ＋ 地方オッズパーク平地9場（南関東・門別・ばんえい除外）</span>
+          </div>
+          <span class="badge-roadmap">無料検証フェーズ（回収率100%超え実証後に限定プラン予定）</span>
+        </div>
+
+        <div class="kpi-row" id="kpiGrid">
+          <!-- JS描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- メイン：SPAIA競馬風 レースセレクター＆馬柱ビューアー -->
+    <section class="section" id="race-viewer">
+      <div class="container">
+        <div class="selector-panel card">
+          <div class="selector-top">
+            <div class="cat-tabs" role="tablist" aria-label="中央・地方切替">
+              <button type="button" class="cat-tab active" data-cat="all">すべて</button>
+              <button type="button" class="cat-tab" data-cat="JRA">中央競馬（JRA）</button>
+              <button type="button" class="cat-tab" data-cat="NAR">地方競馬（オッズパーク平地）</button>
+            </div>
+            <div class="date-select-wrap">
+              <label for="dateSelect">開催日</label>
+              <select id="dateSelect"></select>
+            </div>
+          </div>
+
+          <div class="track-tabs" id="trackTabs" aria-label="競馬場選択">
+            <!-- JS描画 -->
+          </div>
+
+          <div class="race-num-bar" id="raceNumBar" aria-label="レース番号選択">
+            <!-- JS描画 -->
+          </div>
+        </div>
+
+        <!-- 選択中レースの詳細・馬柱カード -->
+        <div class="race-detail-card card" id="raceDetailCard">
+          <!-- JS描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 回収率・分析ダッシュボード -->
+    <section class="section" id="performance">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">PERFORMANCE ANALYTICS</span>
+            <h2>回収率・的中率ダッシュボード</h2>
+          </div>
+          <div class="chart-mode-tabs">
+            <button type="button" class="mode-btn active" data-chart-mode="race">レース別推移</button>
+            <button type="button" class="mode-btn" data-chart-mode="daily">日別推移</button>
+          </div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="chart-meta">
+            <strong id="chartTitle">累積回収率の推移（%）</strong>
+            <div class="chart-legend">
+              <span><i class="lg-red"></i>累積回収率</span>
+              <span><i class="lg-green"></i>損益分岐（100%）</span>
+            </div>
+          </div>
+          <div class="chart-wrap" id="roiChartWrap"></div>
+        </div>
+
+        <div class="analytics-grid">
+          <div class="card">
+            <h3 class="sub-title">競馬場別 成績</h3>
+            <div id="trackStats" class="bar-list"></div>
+          </div>
+          <div class="card">
+            <h3 class="sub-title">券種別 成績（1点100円換算）</h3>
+            <div id="betTypeStats" class="bar-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 全レース成績テーブル -->
+    <section class="section" id="history-table">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">ALL RACE LEDGER</span>
+            <h2>全レース成績一覧（クリックで馬柱を表示）</h2>
+          </div>
+          <div class="table-filters">
+            <select id="ledgerStatusFilter">
+              <option value="all">すべて</option>
+              <option value="plus">プラス収支のみ</option>
+              <option value="hit">的中（トリガミ含む）</option>
+              <option value="miss">不的中のみ</option>
+              <option value="pending">発走待ち</option>
+            </select>
+            <input type="search" id="ledgerSearch" placeholder="レース名・馬名で絞り込み" />
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <div class="table-scroll">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th>日付</th>
+                  <th>場 / R</th>
+                  <th>レース名</th>
+                  <th>本命（◎）</th>
+                  <th>確定着順</th>
+                  <th>ステータス</th>
+                  <th class="num">投資</th>
+                  <th class="num">払戻</th>
+                  <th class="num">収支</th>
+                </tr>
+              </thead>
+              <tbody id="ledgerTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 運営方針・免責事項 -->
+    <section class="section" id="policy">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">POLICY &amp; DISCLAIMER</span>
+            <h2>対象競馬場・正直公開ポリシー・免責事項</h2>
+          </div>
+        </div>
+
+        <div class="policy-grid">
+          <div class="card policy-box">
+            <h3>対象競馬場（平地競走）</h3>
+            <ul>
+              <li><strong>中央競馬（JRA）全10場</strong>：札幌・函館・福島・新潟・東京・中山・中京・京都・阪神・小倉</li>
+              <li><strong>地方競馬（オッズパーク平地9場）</strong>：盛岡・水沢・金沢・笠松・名古屋・園田・姫路・高知・佐賀</li>
+              <li><strong>除外対象</strong>：南関東4場（浦和・船橋・大井・川崎）・門別・帯広（ばんえい）</li>
+            </ul>
+          </div>
+          <div class="card policy-box">
+            <h3>正直公開・自動集計ルール</h3>
+            <ul>
+              <li>全レース発走前に予想と買い目を記録し、確定後に公式払戻金から自動精算します。</li>
+              <li>1レースあたり均等6点（600円換算）を基準に回収率を算出しています。</li>
+              <li>不的中・トリガミレースの削除や改ざんは一切行いません。</li>
+            </ul>
+          </div>
+          <div class="card policy-box policy-warn">
+            <h3>免責事項</h3>
+            <ul>
+              <li>当サイトおよびSNSの情報はデータ分析に基づく参考情報であり、<strong>的中や利益を保証するものではありません</strong>。</li>
+              <li>勝馬投票券の購入は必ずご自身の判断と責任で行ってください。</li>
+              <li><strong>20歳未満の勝馬投票券の購入は法律で禁止されています</strong>。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>競馬AIラボ（@k18ailab）</strong>
+        <p>JRA中央競馬 ＋ オッズパーク地方平地9場 AIデータ予想＆全成績透明公開</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://note.com/k18ailab" target="_blank" rel="noopener noreferrer">note</a>
+        <a href="https://www.instagram.com/k18ailab/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://x.com/K18AILab" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
