@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026.12.05 11:18 JST",
+  "generated_at": "2026.12.05 11:28 JST",
   "summary": {
     "total_races": 50,
-    "settled_races": 48,
-    "pending_races": 2,
-    "hits": 25,
+    "settled_races": 49,
+    "pending_races": 1,
+    "hits": 26,
     "plus_races": 7,
-    "hit_rate": 52.1,
-    "invest": 25000,
-    "return": 30470,
-    "profit": 5470,
-    "roi": 121.9,
+    "hit_rate": 53.1,
+    "invest": 25600,
+    "return": 30770,
+    "profit": 5170,
+    "roi": 120.2,
     "tansho_roi": 104.4,
     "tansho_hits": 13
   },
   "category_stats": {
     "JRA": {
-      "races": 10,
-      "hits": 4,
-      "invest": 6000,
-      "return": 4210,
-      "profit": -1790,
-      "roi": 70.2
+      "races": 11,
+      "hits": 5,
+      "invest": 6600,
+      "return": 4510,
+      "profit": -2090,
+      "roi": 68.3
     },
     "NAR": {
       "races": 38,
@@ -320,6 +320,12 @@
       "cum_roi": 121.9,
       "cum_profit": 5470,
       "tooltip": "#48 2026.12.05 (土) 中京4R｜累積回収率 121.9%（収支 +5,470円）"
+    },
+    {
+      "label": "阪神4R",
+      "cum_roi": 120.2,
+      "cum_profit": 5170,
+      "tooltip": "#49 2026.12.05 (土) 阪神4R｜累積回収率 120.2%（収支 +5,170円）"
     }
   ],
   "daily_series": [
@@ -342,10 +348,10 @@
     {
       "ymd": "20261205",
       "label": "12/05",
-      "day_roi": 70.2,
-      "cum_roi": 121.9,
-      "cum_profit": 5470,
-      "tooltip": "12/05｜単日 70.2% / 累積 121.9%（4/10R的中）"
+      "day_roi": 68.3,
+      "cum_roi": 120.2,
+      "cum_profit": 5170,
+      "tooltip": "12/05｜単日 68.3% / 累積 120.2%（5/11R的中）"
     }
   ],
   "track_stats": [
@@ -379,11 +385,11 @@
     {
       "name": "阪神",
       "category": "JRA",
-      "races": 3,
-      "hits": 2,
-      "invest": 1800,
-      "return": 730,
-      "roi": 40.6
+      "races": 4,
+      "hits": 3,
+      "invest": 2400,
+      "return": 1030,
+      "roi": 42.9
     },
     {
       "name": "中京",
@@ -405,24 +411,24 @@
     },
     {
       "name": "馬連",
-      "hits": 16,
-      "invest": 9800,
-      "return": 11530,
-      "roi": 117.7
+      "hits": 17,
+      "invest": 10100,
+      "return": 11830,
+      "roi": 117.1
     },
     {
       "name": "ワイド",
       "hits": 2,
-      "invest": 3200,
+      "invest": 3300,
       "return": 480,
-      "roi": 15.0
+      "roi": 14.5
     },
     {
       "name": "3連複",
       "hits": 9,
-      "invest": 8800,
+      "invest": 9000,
       "return": 15850,
-      "roi": 180.1
+      "roi": 176.1
     }
   ],
   "races": [
@@ -28962,12 +28968,18 @@
           ]
         ]
       },
-      "settled": false,
-      "top3": [],
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
+      "settled": true,
+      "top3": [
+        "01",
+        "02",
+        "04"
+      ],
+      "invest": 600,
+      "return": 300,
+      "hit": true,
+      "hits": [
+        "馬連 01-02（300円）"
+      ]
     },
     {
       "race_id": "202606050104",
