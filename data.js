@@ -1,27 +1,27 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.05 15:10 JST",
+  "generated_at": "2026.12.05 15:13 JST",
   "summary": {
     "total_races": 73,
-    "settled_races": 69,
-    "pending_races": 4,
-    "hits": 30,
-    "plus_races": 10,
-    "hit_rate": 43.5,
-    "invest": 36400,
-    "return": 41010,
-    "profit": 4610,
-    "roi": 112.7,
+    "settled_races": 70,
+    "pending_races": 3,
+    "hits": 31,
+    "plus_races": 11,
+    "hit_rate": 44.3,
+    "invest": 37000,
+    "return": 41760,
+    "profit": 4760,
+    "roi": 112.9,
     "tansho_roi": 104.4,
     "tansho_hits": 13
   },
   "category_stats": {
     "JRA": {
-      "races": 29,
-      "hits": 9,
-      "invest": 17400,
-      "return": 14750,
-      "profit": -2650,
-      "roi": 84.8
+      "races": 30,
+      "hits": 10,
+      "invest": 18000,
+      "return": 15500,
+      "profit": -2500,
+      "roi": 86.1
     },
     "NAR": {
       "races": 40,
@@ -446,6 +446,12 @@ window.K18_DATA = {
       "cum_roi": 112.7,
       "cum_profit": 4610,
       "tooltip": "#69 2026.12.05 (土) 阪神10R｜累積回収率 112.7%（収支 +4,610円）"
+    },
+    {
+      "label": "中山10R",
+      "cum_roi": 112.9,
+      "cum_profit": 4760,
+      "tooltip": "#70 2026.12.05 (土) 中山10R｜累積回収率 112.9%（収支 +4,760円）"
     }
   ],
   "daily_series": [
@@ -468,21 +474,21 @@ window.K18_DATA = {
     {
       "ymd": "20261205",
       "label": "12/05",
-      "day_roi": 84.8,
-      "cum_roi": 112.7,
-      "cum_profit": 4610,
-      "tooltip": "12/05｜単日 84.8% / 累積 112.7%（9/31R的中）"
+      "day_roi": 86.1,
+      "cum_roi": 112.9,
+      "cum_profit": 4760,
+      "tooltip": "12/05｜単日 86.1% / 累積 112.9%（10/32R的中）"
     }
   ],
   "track_stats": [
     {
       "name": "中山",
       "category": "JRA",
-      "races": 9,
-      "hits": 4,
-      "invest": 5400,
-      "return": 12130,
-      "roi": 224.6
+      "races": 10,
+      "hits": 5,
+      "invest": 6000,
+      "return": 12880,
+      "roi": 214.7
     },
     {
       "name": "笠松",
@@ -549,24 +555,24 @@ window.K18_DATA = {
     },
     {
       "name": "馬連",
-      "hits": 19,
-      "invest": 15500,
-      "return": 13630,
-      "roi": 87.9
+      "hits": 20,
+      "invest": 15800,
+      "return": 13780,
+      "roi": 87.2
     },
     {
       "name": "ワイド",
       "hits": 4,
-      "invest": 5100,
+      "invest": 5200,
       "return": 1990,
-      "roi": 39.0
+      "roi": 38.3
     },
     {
       "name": "3連複",
-      "hits": 11,
-      "invest": 12600,
-      "return": 22780,
-      "roi": 180.8
+      "hits": 12,
+      "invest": 12800,
+      "return": 23380,
+      "roi": 182.7
     }
   ],
   "races": [
@@ -47391,12 +47397,19 @@ window.K18_DATA = {
           ]
         ]
       },
-      "settled": false,
-      "top3": [],
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
+      "settled": true,
+      "top3": [
+        "04",
+        "01",
+        "11"
+      ],
+      "invest": 600,
+      "return": 750,
+      "hit": true,
+      "hits": [
+        "馬連 01-04（150円）",
+        "3連複 01-04-11（600円）"
+      ]
     },
     {
       "race_id": "202607040111",
