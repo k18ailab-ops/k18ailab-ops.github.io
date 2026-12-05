@@ -2,26 +2,26 @@
   "generated_at": "2026.12.05 14:30 JST",
   "summary": {
     "total_races": 67,
-    "settled_races": 63,
-    "pending_races": 4,
+    "settled_races": 64,
+    "pending_races": 3,
     "hits": 29,
     "plus_races": 9,
-    "hit_rate": 46.0,
-    "invest": 34000,
+    "hit_rate": 45.3,
+    "invest": 34600,
     "return": 33530,
-    "profit": -470,
-    "roi": 98.6,
+    "profit": -1070,
+    "roi": 96.9,
     "tansho_roi": 104.4,
     "tansho_hits": 13
   },
   "category_stats": {
     "JRA": {
-      "races": 25,
+      "races": 26,
       "hits": 8,
-      "invest": 15000,
+      "invest": 15600,
       "return": 7270,
-      "profit": -7730,
-      "roi": 48.5
+      "profit": -8330,
+      "roi": 46.6
     },
     "NAR": {
       "races": 38,
@@ -410,6 +410,12 @@
       "cum_roi": 98.6,
       "cum_profit": -470,
       "tooltip": "#63 2026.12.05 (土) 中京9R｜累積回収率 98.6%（収支 -470円）"
+    },
+    {
+      "label": "阪神9R",
+      "cum_roi": 96.9,
+      "cum_profit": -1070,
+      "tooltip": "#64 2026.12.05 (土) 阪神9R｜累積回収率 96.9%（収支 -1,070円）"
     }
   ],
   "daily_series": [
@@ -432,10 +438,10 @@
     {
       "ymd": "20261205",
       "label": "12/05",
-      "day_roi": 48.5,
-      "cum_roi": 98.6,
-      "cum_profit": -470,
-      "tooltip": "12/05｜単日 48.5% / 累積 98.6%（8/25R的中）"
+      "day_roi": 46.6,
+      "cum_roi": 96.9,
+      "cum_profit": -1070,
+      "tooltip": "12/05｜単日 46.6% / 累積 96.9%（8/26R的中）"
     }
   ],
   "track_stats": [
@@ -469,11 +475,11 @@
     {
       "name": "阪神",
       "category": "JRA",
-      "races": 8,
+      "races": 9,
       "hits": 5,
-      "invest": 4800,
+      "invest": 5400,
       "return": 2620,
-      "roi": 54.6
+      "roi": 48.5
     },
     {
       "name": "中京",
@@ -496,23 +502,23 @@
     {
       "name": "馬連",
       "hits": 19,
-      "invest": 14300,
+      "invest": 14600,
       "return": 13630,
-      "roi": 95.3
+      "roi": 93.4
     },
     {
       "name": "ワイド",
       "hits": 3,
-      "invest": 4700,
+      "invest": 4800,
       "return": 900,
-      "roi": 19.1
+      "roi": 18.8
     },
     {
       "name": "3連複",
       "hits": 10,
-      "invest": 11800,
+      "invest": 12000,
       "return": 16390,
-      "roi": 138.9
+      "roi": 136.6
     }
   ],
   "races": [
@@ -41703,9 +41709,13 @@
           ]
         ]
       },
-      "settled": false,
-      "top3": [],
-      "invest": 0,
+      "settled": true,
+      "top3": [
+        "01",
+        "04",
+        "12"
+      ],
+      "invest": 600,
       "return": 0,
       "hit": false,
       "hits": []
