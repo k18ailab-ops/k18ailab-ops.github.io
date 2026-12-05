@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026.12.05 14:50 JST",
+  "generated_at": "2026.12.05 14:53 JST",
   "summary": {
     "total_races": 70,
-    "settled_races": 66,
-    "pending_races": 4,
+    "settled_races": 67,
+    "pending_races": 3,
     "hits": 30,
     "plus_races": 10,
-    "hit_rate": 45.5,
+    "hit_rate": 44.8,
     "invest": 35800,
     "return": 41010,
     "profit": 5210,
@@ -24,7 +24,7 @@
       "roi": 87.8
     },
     "NAR": {
-      "races": 38,
+      "races": 39,
       "hits": 21,
       "invest": 19000,
       "return": 26260,
@@ -428,6 +428,12 @@
       "cum_roi": 114.6,
       "cum_profit": 5210,
       "tooltip": "#66 2026.12.05 (土) 中京10R｜累積回収率 114.6%（収支 +5,210円）"
+    },
+    {
+      "label": "佐賀1R",
+      "cum_roi": 114.6,
+      "cum_profit": 5210,
+      "tooltip": "#67 2026.12.05 (土) 佐賀1R｜累積回収率 114.6%（収支 +5,210円）"
     }
   ],
   "daily_series": [
@@ -453,7 +459,7 @@
       "day_roi": 87.8,
       "cum_roi": 114.6,
       "cum_profit": 5210,
-      "tooltip": "12/05｜単日 87.8% / 累積 114.6%（9/28R的中）"
+      "tooltip": "12/05｜単日 87.8% / 累積 114.6%（9/29R的中）"
     }
   ],
   "track_stats": [
@@ -499,6 +505,15 @@
       "races": 10,
       "hits": 0,
       "invest": 6000,
+      "return": 0,
+      "roi": 0.0
+    },
+    {
+      "name": "佐賀",
+      "category": "NAR",
+      "races": 1,
+      "hits": 0,
+      "invest": 0,
       "return": 0,
       "roi": 0.0
     }
@@ -23442,8 +23457,12 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "08",
+        "11",
+        "04"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
