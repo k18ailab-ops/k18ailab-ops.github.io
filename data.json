@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026.12.05 19:56 JST",
+  "generated_at": "2026.12.05 19:58 JST",
   "summary": {
     "total_races": 95,
-    "settled_races": 93,
-    "pending_races": 2,
+    "settled_races": 94,
+    "pending_races": 1,
     "hits": 31,
     "plus_races": 11,
-    "hit_rate": 33.3,
+    "hit_rate": 33.0,
     "invest": 42600,
     "return": 41760,
     "profit": -840,
@@ -24,7 +24,7 @@
       "roi": 71.8
     },
     "NAR": {
-      "races": 57,
+      "races": 58,
       "hits": 21,
       "invest": 21000,
       "return": 26260,
@@ -590,6 +590,12 @@
       "cum_roi": 98.0,
       "cum_profit": -840,
       "tooltip": "#93 2026.12.05 (土) 佐賀10R｜累積回収率 98.0%（収支 -840円）"
+    },
+    {
+      "label": "高知10R",
+      "cum_roi": 98.0,
+      "cum_profit": -840,
+      "tooltip": "#94 2026.12.05 (土) 高知10R｜累積回収率 98.0%（収支 -840円）"
     }
   ],
   "daily_series": [
@@ -615,7 +621,7 @@
       "day_roi": 65.7,
       "cum_roi": 98.0,
       "cum_profit": -840,
-      "tooltip": "12/05｜単日 65.7% / 累積 98.0%（10/55R的中）"
+      "tooltip": "12/05｜単日 65.7% / 累積 98.0%（10/56R的中）"
     }
   ],
   "track_stats": [
@@ -676,7 +682,7 @@
     {
       "name": "高知",
       "category": "NAR",
-      "races": 9,
+      "races": 10,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -59532,8 +59538,12 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "06",
+        "01",
+        "05"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
