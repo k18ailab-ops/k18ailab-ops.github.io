@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026.12.05 10:03 JST",
+  "generated_at": "2026.12.05 10:04 JST",
   "summary": {
-    "total_races": 42,
+    "total_races": 43,
     "settled_races": 40,
-    "pending_races": 2,
+    "pending_races": 3,
     "hits": 22,
     "plus_races": 6,
     "hit_rate": 55.0,
@@ -23498,6 +23498,787 @@
             "04",
             "11",
             "12"
+          ]
+        ]
+      },
+      "settled": false,
+      "top3": [],
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": []
+    },
+    {
+      "race_id": "202609050102",
+      "ymd": "20261205",
+      "date": "2026.12.05 (土)",
+      "category": "JRA",
+      "track": "阪神",
+      "race_num": "2R",
+      "race_num_int": 2,
+      "race_name": "2歳未勝利",
+      "course": "10:20発走 / 芝1600m 右 外 A / 予報 良 / 直線：無風",
+      "post_time": "10:20",
+      "is_main": false,
+      "picks": [
+        {
+          "mark": "◎",
+          "num": "02",
+          "horse": "マーゴットマシェリ",
+          "note": "近走4-2-2・単勝オッズ確認中・前走接戦｜総合データ指数1位（Ｃデムーロ）"
+        },
+        {
+          "mark": "○",
+          "num": "03",
+          "horse": "レーヴドヒロイン",
+          "note": "近走2-4・単勝オッズ確認中・先行力◎｜対抗筆頭の安定株（川田）"
+        },
+        {
+          "mark": "▲",
+          "num": "12",
+          "horse": "ハニーベル",
+          "note": "近走4-3・単勝オッズ確認中・前走接戦｜単穴・先行粘り込み警戒（西村淳）"
+        },
+        {
+          "mark": "△",
+          "num": "14",
+          "horse": "シャトンダンス",
+          "note": "近走3-4・単勝オッズ確認中・前走接戦｜高配当を狙う激走穴枠（坂井）"
+        }
+      ],
+      "runners": [
+        {
+          "waku": 1,
+          "num": "01",
+          "name": "ジョリーエピキュア",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "松山",
+          "horse_weight": "408 (-2)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 14.4,
+          "ai_index": 39.7,
+          "ai_rank": 12,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "9",
+            "2"
+          ],
+          "pasts": [
+            {
+              "date": "10.10",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "9",
+              "diff": 1.6,
+              "passing": "5-4",
+              "jra": true
+            },
+            {
+              "date": "09.20",
+              "track": "阪神",
+              "dist": "芝1600",
+              "rank": "2",
+              "diff": 0.2,
+              "passing": "8-10",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 1,
+          "num": "01",
+          "name": "ジョリーエピキュア",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "松山",
+          "horse_weight": "408 (-2)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 0.0,
+          "ai_index": 35.0,
+          "ai_rank": 12,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [],
+          "pasts": []
+        },
+        {
+          "waku": 2,
+          "num": "02",
+          "name": "マーゴットマシェリ",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "Ｃデムーロ",
+          "horse_weight": "466 (+4)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "◎",
+          "ai_score": 47.9,
+          "ai_index": 97.0,
+          "ai_rank": 13,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": true,
+          "ranks": [
+            "4",
+            "2",
+            "2"
+          ],
+          "pasts": [
+            {
+              "date": "09.26",
+              "track": "阪神",
+              "dist": "芝1400",
+              "rank": "4",
+              "diff": 0.6,
+              "passing": "8-8",
+              "jra": true
+            },
+            {
+              "date": "08.22",
+              "track": "中京",
+              "dist": "芝1600",
+              "rank": "2",
+              "diff": 0.5,
+              "passing": "2-2-2",
+              "jra": true
+            },
+            {
+              "date": "06.21",
+              "track": "阪神",
+              "dist": "芝1600",
+              "rank": "2",
+              "diff": 0.2,
+              "passing": "3-3",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 2,
+          "num": "02",
+          "name": "マーゴットマシェリ",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "Ｃデムーロ",
+          "horse_weight": "466 (+4)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "◎",
+          "ai_score": 0.0,
+          "ai_index": 35.0,
+          "ai_rank": 13,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [],
+          "pasts": []
+        },
+        {
+          "waku": 3,
+          "num": "03",
+          "name": "レーヴドヒロイン",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "川田",
+          "horse_weight": "416 (0)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "○",
+          "ai_score": 33.9,
+          "ai_index": 73.0,
+          "ai_rank": 14,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": true,
+          "ranks": [
+            "2",
+            "4"
+          ],
+          "pasts": [
+            {
+              "date": "11.07",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "2",
+              "diff": 0.1,
+              "passing": "3-3",
+              "jra": true
+            },
+            {
+              "date": "09.05",
+              "track": "阪神",
+              "dist": "芝1400",
+              "rank": "4",
+              "diff": 0.6,
+              "passing": "9-9",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 3,
+          "num": "03",
+          "name": "レーヴドヒロイン",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "川田",
+          "horse_weight": "416 (0)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "○",
+          "ai_score": 0.0,
+          "ai_index": 35.0,
+          "ai_rank": 14,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [],
+          "pasts": []
+        },
+        {
+          "waku": 3,
+          "num": "04",
+          "name": "ミリオンカラー",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "国分優",
+          "horse_weight": "472 (-10)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 1.76,
+          "ai_index": 35.0,
+          "ai_rank": 9,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "16",
+            "11",
+            "6"
+          ],
+          "pasts": [
+            {
+              "date": "11.15",
+              "track": "福島",
+              "dist": "芝1800",
+              "rank": "16",
+              "diff": 3.1,
+              "passing": "10-10-9-12",
+              "jra": true
+            },
+            {
+              "date": "08.29",
+              "track": "中京",
+              "dist": "ダ1800",
+              "rank": "11",
+              "diff": 6.7,
+              "passing": "9-8-11-11",
+              "jra": true
+            },
+            {
+              "date": "08.09",
+              "track": "中京",
+              "dist": "芝1600",
+              "rank": "6",
+              "diff": 1.0,
+              "passing": "3-3-3",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 4,
+          "num": "05",
+          "name": "ヴァシロピタ",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "飛田愛",
+          "horse_weight": "452 (0)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": -1.8,
+          "ai_index": 35.0,
+          "ai_rank": 16,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "14"
+          ],
+          "pasts": [
+            {
+              "date": "11.15",
+              "track": "京都",
+              "dist": "ダ1400",
+              "rank": "14",
+              "diff": 3.0,
+              "passing": "10-10",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 4,
+          "num": "06",
+          "name": "トロフィーズ",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "松若",
+          "horse_weight": "458 (-4)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 7.8,
+          "ai_index": 35.0,
+          "ai_rank": 7,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "12",
+            "5"
+          ],
+          "pasts": [
+            {
+              "date": "10.18",
+              "track": "新潟",
+              "dist": "芝1800",
+              "rank": "12",
+              "diff": 2.2,
+              "passing": "3-6",
+              "jra": true
+            },
+            {
+              "date": "10.03",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "5",
+              "diff": 0.8,
+              "passing": "4-2",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 5,
+          "num": "07",
+          "name": "ディスクレタメンテ",
+          "sex_age": "牝2",
+          "kinryo": "54.0",
+          "jockey": "☆田山",
+          "horse_weight": "480 (-2)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 2.61,
+          "ai_index": 35.0,
+          "ai_rank": 8,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "7",
+            "9"
+          ],
+          "pasts": [
+            {
+              "date": "11.15",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "7",
+              "diff": 1.0,
+              "passing": "7-8",
+              "jra": true
+            },
+            {
+              "date": "10.24",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "9",
+              "diff": 0.9,
+              "passing": "7-5",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 5,
+          "num": "08",
+          "name": "ワンダールカ",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "川又",
+          "horse_weight": "426 (-4)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 0.45,
+          "ai_index": 35.0,
+          "ai_rank": 10,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "9"
+          ],
+          "pasts": [
+            {
+              "date": "10.04",
+              "track": "京都",
+              "dist": "芝1400",
+              "rank": "9",
+              "diff": 1.1,
+              "passing": "5-5",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 6,
+          "num": "09",
+          "name": "ミネットドール",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "幸",
+          "horse_weight": "422 (-2)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 0.0,
+          "ai_index": 35.0,
+          "ai_rank": 11,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "6"
+          ],
+          "pasts": [
+            {
+              "date": "10.25",
+              "track": "新潟",
+              "dist": "芝1400",
+              "rank": "6",
+              "diff": 2.2,
+              "passing": "11-10",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 6,
+          "num": "10",
+          "name": "ノンヴェドローラ",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "吉村",
+          "horse_weight": "426 (-8)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": -0.99,
+          "ai_index": 35.0,
+          "ai_rank": 15,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "10",
+            "8"
+          ],
+          "pasts": [
+            {
+              "date": "11.07",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "10",
+              "diff": 1.2,
+              "passing": "15-15",
+              "jra": true
+            },
+            {
+              "date": "08.09",
+              "track": "中京",
+              "dist": "芝1600",
+              "rank": "8",
+              "diff": 1.7,
+              "passing": "8-7-7",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 7,
+          "num": "11",
+          "name": "テーオーハピネス",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "池添",
+          "horse_weight": "444 (0)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": -1.8,
+          "ai_index": 35.0,
+          "ai_rank": 17,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "11"
+          ],
+          "pasts": [
+            {
+              "date": "11.15",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "11",
+              "diff": 1.8,
+              "passing": "8-10",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 7,
+          "num": "12",
+          "name": "ハニーベル",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "西村淳",
+          "horse_weight": "442 (0)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "▲",
+          "ai_score": 27.3,
+          "ai_index": 61.7,
+          "ai_rank": 3,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": true,
+          "ranks": [
+            "4",
+            "3"
+          ],
+          "pasts": [
+            {
+              "date": "11.07",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "4",
+              "diff": 0.4,
+              "passing": "5-6",
+              "jra": true
+            },
+            {
+              "date": "10.10",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "3",
+              "diff": 0.3,
+              "passing": "3-2",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 8,
+          "num": "13",
+          "name": "サウンドシェリー",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "武豊",
+          "horse_weight": "454 (-8)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "",
+          "ai_score": 16.05,
+          "ai_index": 42.5,
+          "ai_rank": 5,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": false,
+          "ranks": [
+            "8",
+            "5"
+          ],
+          "pasts": [
+            {
+              "date": "08.29",
+              "track": "新潟",
+              "dist": "芝1600",
+              "rank": "8",
+              "diff": 2.6,
+              "passing": "3-3",
+              "jra": true
+            },
+            {
+              "date": "08.16",
+              "track": "中京",
+              "dist": "芝1600",
+              "rank": "5",
+              "diff": 0.4,
+              "passing": "3-3-3",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 8,
+          "num": "14",
+          "name": "シャトンダンス",
+          "sex_age": "牝2",
+          "kinryo": "55.0",
+          "jockey": "坂井",
+          "horse_weight": "420 (0)",
+          "odds": 99.9,
+          "pop_rank": 15,
+          "mark": "△",
+          "ai_score": 24.15,
+          "ai_index": 56.3,
+          "ai_rank": 4,
+          "pred_win_prob": null,
+          "pred_top3_prob": null,
+          "ev_win": null,
+          "ev_abil": null,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": true,
+          "ranks": [
+            "3",
+            "4"
+          ],
+          "pasts": [
+            {
+              "date": "11.15",
+              "track": "京都",
+              "dist": "芝1600",
+              "rank": "3",
+              "diff": 0.6,
+              "passing": "10-10",
+              "jra": true
+            },
+            {
+              "date": "08.30",
+              "track": "中京",
+              "dist": "芝1600",
+              "rank": "4",
+              "diff": 0.2,
+              "passing": "6-4-4",
+              "jra": true
+            }
+          ]
+        }
+      ],
+      "has_full_runners": true,
+      "bet_plan": "【混戦型】馬連BOX 02-03-12 ／ ワイド 02-14 ／ 3連複 02-03-12,14（計6点）",
+      "bet_plan_fallback": "馬連 02-03,02-12,03-12 ／ ワイド 02-14 ／ 3連複 02-03-12,02-03-14",
+      "bets": {
+        "tansho": [],
+        "umaren": [
+          [
+            "02",
+            "03"
+          ],
+          [
+            "02",
+            "12"
+          ],
+          [
+            "03",
+            "12"
+          ]
+        ],
+        "wide": [
+          [
+            "02",
+            "14"
+          ]
+        ],
+        "sanrenpuku": [
+          [
+            "02",
+            "03",
+            "12"
+          ],
+          [
+            "02",
+            "03",
+            "14"
           ]
         ]
       },
