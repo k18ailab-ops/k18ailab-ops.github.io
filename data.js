@@ -2,11 +2,11 @@ window.K18_DATA = {
   "generated_at": "2026.12.05 14:59 JST",
   "summary": {
     "total_races": 71,
-    "settled_races": 67,
-    "pending_races": 4,
+    "settled_races": 68,
+    "pending_races": 3,
     "hits": 30,
     "plus_races": 10,
-    "hit_rate": 44.8,
+    "hit_rate": 44.1,
     "invest": 35800,
     "return": 41010,
     "profit": 5210,
@@ -24,7 +24,7 @@ window.K18_DATA = {
       "roi": 87.8
     },
     "NAR": {
-      "races": 39,
+      "races": 40,
       "hits": 21,
       "invest": 19000,
       "return": 26260,
@@ -434,6 +434,12 @@ window.K18_DATA = {
       "cum_roi": 114.6,
       "cum_profit": 5210,
       "tooltip": "#67 2026.12.05 (土) 佐賀1R｜累積回収率 114.6%（収支 +5,210円）"
+    },
+    {
+      "label": "高知1R",
+      "cum_roi": 114.6,
+      "cum_profit": 5210,
+      "tooltip": "#68 2026.12.05 (土) 高知1R｜累積回収率 114.6%（収支 +5,210円）"
     }
   ],
   "daily_series": [
@@ -459,7 +465,7 @@ window.K18_DATA = {
       "day_roi": 87.8,
       "cum_roi": 114.6,
       "cum_profit": 5210,
-      "tooltip": "12/05｜単日 87.8% / 累積 114.6%（9/29R的中）"
+      "tooltip": "12/05｜単日 87.8% / 累積 114.6%（9/30R的中）"
     }
   ],
   "track_stats": [
@@ -510,6 +516,15 @@ window.K18_DATA = {
     },
     {
       "name": "佐賀",
+      "category": "NAR",
+      "races": 1,
+      "hits": 0,
+      "invest": 0,
+      "return": 0,
+      "roi": 0.0
+    },
+    {
+      "name": "高知",
       "category": "NAR",
       "races": 1,
       "hits": 0,
@@ -24048,8 +24063,12 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "03",
+        "07",
+        "01"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
