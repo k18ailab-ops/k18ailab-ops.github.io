@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026.12.05 15:23 JST",
+  "generated_at": "2026.12.05 15:28 JST",
   "summary": {
     "total_races": 74,
-    "settled_races": 71,
-    "pending_races": 3,
+    "settled_races": 72,
+    "pending_races": 2,
     "hits": 31,
     "plus_races": 11,
-    "hit_rate": 43.7,
+    "hit_rate": 43.1,
     "invest": 37600,
     "return": 41760,
     "profit": 4160,
@@ -24,7 +24,7 @@
       "roi": 83.3
     },
     "NAR": {
-      "races": 40,
+      "races": 41,
       "hits": 21,
       "invest": 19000,
       "return": 26260,
@@ -458,6 +458,12 @@
       "cum_roi": 111.1,
       "cum_profit": 4160,
       "tooltip": "#71 2026.12.05 (土) 中京11R｜累積回収率 111.1%（収支 +4,160円）"
+    },
+    {
+      "label": "佐賀2R",
+      "cum_roi": 111.1,
+      "cum_profit": 4160,
+      "tooltip": "#72 2026.12.05 (土) 佐賀2R｜累積回収率 111.1%（収支 +4,160円）"
     }
   ],
   "daily_series": [
@@ -483,7 +489,7 @@
       "day_roi": 83.3,
       "cum_roi": 111.1,
       "cum_profit": 4160,
-      "tooltip": "12/05｜単日 83.3% / 累積 111.1%（10/33R的中）"
+      "tooltip": "12/05｜単日 83.3% / 累積 111.1%（10/34R的中）"
     }
   ],
   "track_stats": [
@@ -535,7 +541,7 @@
     {
       "name": "佐賀",
       "category": "NAR",
-      "races": 1,
+      "races": 2,
       "hits": 0,
       "invest": 0,
       "return": 0,
@@ -27287,8 +27293,12 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "06",
+        "09",
+        "07"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
