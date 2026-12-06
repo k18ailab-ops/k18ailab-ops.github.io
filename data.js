@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 00:44 JST",
+  "generated_at": "2026.12.07 00:58 JST",
   "summary": {
     "total_races": 157,
     "settled_races": 140,
@@ -15,6 +15,17 @@ window.K18_DATA = {
     "roi": 101.4,
     "tansho_roi": 96.7,
     "tansho_hits": 13
+  },
+  "today_summary": {
+    "ymd": "20261206",
+    "label": "12/06",
+    "is_today": false,
+    "races": 36,
+    "hits": 12,
+    "invest": 21600,
+    "return": 23310,
+    "profit": 1710,
+    "roi": 107.9
   },
   "top_hits": [
     {

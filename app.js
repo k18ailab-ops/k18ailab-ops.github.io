@@ -36,7 +36,7 @@
     return await res.json();
   }
 
-  function renderKpis(summary) {
+  function renderKpis(summary, todaySummary) {
     const roiBadge = document.getElementById('roiOverBadge');
     if (roiBadge) {
       roiBadge.style.display = summary.roi >= 100 ? 'inline-flex' : 'none';
@@ -48,11 +48,24 @@
     const betRaces = summary.bet_races ?? summary.settled_races;
     const skipped = summary.skipped_races ?? 0;
 
+    const ts = todaySummary || { label: '-', is_today: true, races: 0, hits: 0, invest: 0, return: 0, profit: 0, roi: 0 };
+    const tsTitle = ts.is_today ? `本日の回収率（${ts.label}）` : `最新開催日の回収率（${ts.label}）`;
+    const tsCls = ts.roi >= 100 ? 'pos' : 'gold';
+    const tsSub =
+      ts.races > 0
+        ? `${ts.hits}/${ts.races}R的中（${fmtYen(ts.invest)}→${fmtYen(ts.return)}）`
+        : '本日の確定レース待ち';
+
     el.innerHTML = `
       <div class="kpi-box accent">
         <div class="kpi-label">通算回収率（全確定レース）</div>
         <div class="kpi-val ${roiCls}">${summary.roi.toFixed(1)}%</div>
         <div class="kpi-sub">投資 ${fmtYen(summary.invest)} → 払戻 ${fmtYen(summary.return)}</div>
+      </div>
+      <div class="kpi-box accent">
+        <div class="kpi-label">${esc(tsTitle)}</div>
+        <div class="kpi-val ${tsCls}">${ts.races > 0 ? ts.roi.toFixed(1) + '%' : '—'}</div>
+        <div class="kpi-sub">${tsSub}</div>
       </div>
       <div class="kpi-box">
         <div class="kpi-label">通算的中率（参戦レース）</div>
@@ -705,7 +718,7 @@
     try {
       state.data = await loadData();
       document.getElementById('lastUpdatedBadge').textContent = `更新: ${state.data.generated_at}`;
-      renderKpis(state.data.summary);
+      renderKpis(state.data.summary, state.data.today_summary);
       renderHighlights(state.data.top_hits);
       renderSelector();
       renderRaceDetail();
