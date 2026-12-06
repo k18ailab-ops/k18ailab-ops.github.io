@@ -6,7 +6,10 @@
     track: '',
     raceId: '',
     viewTab: 'umabashira',
+    runnerSort: 'num',
     chartMode: 'race',
+    ledgerPage: 1,
+    ledgerPageSize: 20,
   };
 
   function esc(str) {
@@ -34,10 +37,16 @@
   }
 
   function renderKpis(summary) {
+    const roiBadge = document.getElementById('roiOverBadge');
+    if (roiBadge) {
+      roiBadge.style.display = summary.roi >= 100 ? 'inline-flex' : 'none';
+    }
     const el = document.getElementById('kpiGrid');
     const roiCls = summary.roi >= 100 ? 'pos' : 'gold';
     const profCls = summary.profit >= 0 ? 'pos' : 'neg';
     const tanCls = (summary.tansho_roi || 0) >= 100 ? 'pos' : 'gold';
+    const betRaces = summary.bet_races ?? summary.settled_races;
+    const skipped = summary.skipped_races ?? 0;
 
     el.innerHTML = `
       <div class="kpi-box accent">
@@ -46,21 +55,100 @@
         <div class="kpi-sub">投資 ${fmtYen(summary.invest)} → 払戻 ${fmtYen(summary.return)}</div>
       </div>
       <div class="kpi-box">
-        <div class="kpi-label">通算的中率</div>
+        <div class="kpi-label">通算的中率（参戦レース）</div>
         <div class="kpi-val">${summary.hit_rate.toFixed(1)}%</div>
-        <div class="kpi-sub">${summary.hits} / ${summary.settled_races}R（プラス収支 ${summary.plus_races}R）</div>
+        <div class="kpi-sub">${summary.hits} / ${betRaces}R的中（プラス ${summary.plus_races}R・見送り ${skipped}R）</div>
       </div>
       <div class="kpi-box">
         <div class="kpi-label">本命（◎）単勝回収率</div>
         <div class="kpi-val ${tanCls}">${(summary.tansho_roi || 0).toFixed(1)}%</div>
-        <div class="kpi-sub">単勝的中 ${summary.tansho_hits} / ${summary.settled_races}R</div>
+        <div class="kpi-sub">単勝的中 ${summary.tansho_hits}件</div>
       </div>
       <div class="kpi-box">
         <div class="kpi-label">通算収支</div>
         <div class="kpi-val ${profCls}">${fmtProfit(summary.profit)}</div>
-        <div class="kpi-sub">公開総レース ${summary.total_races}R（発走待ち ${summary.pending_races}R）</div>
+        <div class="kpi-sub">公開総レース ${summary.total_races}R（確定 ${summary.settled_races}R）</div>
       </div>
     `;
+  }
+
+  function renderHighlights(topHits) {
+    const grid = document.getElementById('highlightsGrid');
+    if (!grid) return;
+    if (!topHits || topHits.length === 0) {
+      grid.innerHTML = '<div class="card empty-box" style="grid-column:1/-1;">的中データがまだありません。</div>';
+      return;
+    }
+    grid.innerHTML = topHits
+      .map((h, idx) => {
+        const rk = idx + 1;
+        const rkCls = rk <= 3 ? `r${rk}` : '';
+        const catTxt = h.category === 'JRA' ? 'JRA' : '地方';
+        const hitStr = (h.hits || []).slice(0, 2).join(' / ');
+        return `
+          <article class="hl-card ${rk === 1 ? 'rank-1' : ''}" data-rid="${esc(h.race_id)}">
+            <div>
+              <div class="hl-top">
+                <span class="hl-rank ${rkCls}">#${rk}</span>
+                <span class="hl-roi">回収率 ${Number(h.roi).toFixed(0)}%</span>
+              </div>
+              <div class="hl-payout">${fmtYen(h.return)}</div>
+              <div class="hl-race">${esc(h.track)} ${esc(h.race_num)} ${esc(h.race_name)}</div>
+              <div class="hl-meta">${esc(h.date)}（${catTxt}）｜投資 ${fmtYen(h.invest)}</div>
+            </div>
+            ${hitStr ? `<div class="hl-hits">🎯 ${esc(hitStr)}</div>` : ''}
+          </article>
+        `;
+      })
+      .join('');
+
+    grid.querySelectorAll('.hl-card[data-rid]').forEach((card) => {
+      card.addEventListener('click', () => {
+        jumpToRace(card.dataset.rid);
+      });
+    });
+  }
+
+  function renderCategoryCompare(catStats) {
+    const el = document.getElementById('catCompareGrid');
+    if (!el || !catStats) return;
+    const defs = [
+      { key: 'JRA', title: '中央競馬（JRA 全10場）', cls: 'jra' },
+      { key: 'NAR', title: '地方競馬（オッズパーク平地9場）', cls: 'nar' },
+    ];
+    el.innerHTML = defs
+      .map((d) => {
+        const s = catStats[d.key] || { races: 0, skipped: 0, hits: 0, hit_rate: 0, invest: 0, return: 0, profit: 0, roi: 0 };
+        const roiCls = s.roi >= 100 ? 'pos' : 'neg';
+        const profCls = s.profit >= 0 ? 'pos-txt' : 'neg-txt';
+        return `
+          <div class="compare-card ${d.cls}">
+            <div class="compare-head">
+              <div class="compare-title">${d.title}</div>
+              <div class="compare-roi ${roiCls}">${Number(s.roi).toFixed(1)}%</div>
+            </div>
+            <div class="compare-metrics">
+              <div><span>参戦 / 見送り</span><strong>${s.races}R / ${s.skipped || 0}R</strong></div>
+              <div><span>的中（的中率）</span><strong>${s.hits}R（${Number(s.hit_rate || 0).toFixed(1)}%）</strong></div>
+              <div><span>収支</span><strong class="${profCls}">${fmtProfit(s.profit)}</strong></div>
+            </div>
+          </div>
+        `;
+      })
+      .join('');
+  }
+
+  function jumpToRace(rid) {
+    const target = (state.data.races || []).find((x) => x.race_id === rid);
+    if (!target) return;
+    state.category = 'all';
+    state.ymd = target.ymd;
+    state.track = target.track;
+    state.raceId = target.race_id;
+    renderSelector();
+    renderRaceDetail();
+    renderLedgerTable();
+    document.getElementById('race-viewer').scrollIntoView({ behavior: 'smooth' });
   }
 
   function getFilteredRacesByCat() {
@@ -210,7 +298,9 @@
     const catLabel = r.category === 'JRA' ? '中央競馬 JRA' : '地方競馬 オッズパーク';
     let chipHtml = '<span class="status-chip chip-pending">⏳ 発走待ち（予想公開中）</span>';
     if (r.settled) {
-      if (r.return > r.invest) {
+      if (r.invest === 0) {
+        chipHtml = '<span class="status-chip chip-skip">⏸ 見送り（ケン）</span>';
+      } else if (r.return > r.invest) {
         chipHtml = `<span class="status-chip chip-plus">🎯 プラス収支 ${fmtProfit(r.return - r.invest)}</span>`;
       } else if (r.hit) {
         chipHtml = `<span class="status-chip chip-torigami">✅ 的中（トリガミ ${fmtProfit(r.return - r.invest)}）</span>`;
@@ -224,7 +314,14 @@
       top3Map[num] = i + 1;
     });
 
-    const runners = r.runners || [];
+    const runners = [...(r.runners || [])];
+    if (state.runnerSort === 'ai') {
+      runners.sort((a, b) => (Number(b.ai_index) || 0) - (Number(a.ai_index) || 0));
+    } else if (state.runnerSort === 'odds') {
+      runners.sort((a, b) => (Number(a.odds) || 999) - (Number(b.odds) || 999));
+    } else {
+      runners.sort((a, b) => (parseInt(a.num, 10) || 99) - (parseInt(b.num, 10) || 99));
+    }
     const umabashiraBody =
       runners.length > 0
         ? runners
@@ -344,6 +441,15 @@
         ${
           state.viewTab === 'umabashira'
             ? `${partialBanner}
+               <div class="sort-bar">
+                 <div class="sort-group" role="group" aria-label="馬柱の並び替え">
+                   <span class="sort-label">並び替え:</span>
+                   <button type="button" class="sort-btn ${state.runnerSort === 'num' ? 'active' : ''}" data-sort="num">馬番順</button>
+                   <button type="button" class="sort-btn ${state.runnerSort === 'ai' ? 'active' : ''}" data-sort="ai">AI指数順</button>
+                   <button type="button" class="sort-btn ${state.runnerSort === 'odds' ? 'active' : ''}" data-sort="odds">人気（オッズ）順</button>
+                 </div>
+                 <span style="font-size:12px;color:#5b6b82;">出走 ${runners.length}頭</span>
+               </div>
                <div class="umabashira-wrap">
                  <table class="umabashira">
                    <thead>
@@ -382,6 +488,13 @@
     card.querySelectorAll('.view-tab').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.viewTab = btn.dataset.vtab;
+        renderRaceDetail();
+      });
+    });
+
+    card.querySelectorAll('.sort-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.runnerSort = btn.dataset.sort;
         renderRaceDetail();
       });
     });
@@ -491,16 +604,20 @@
   }
 
   function renderLedgerTable() {
+    const catVal = document.getElementById('ledgerCatFilter')?.value || 'all';
     const statusVal = document.getElementById('ledgerStatusFilter').value;
     const q = document.getElementById('ledgerSearch').value.trim().toLowerCase();
     const tbody = document.getElementById('ledgerTbody');
+    const pagBar = document.getElementById('ledgerPagination');
 
     const rows = [...(state.data.races || [])]
-      .sort((a, b) => (b.ymd + b.post_time).localeCompare(a.ymd + a.post_time))
+      .sort((a, b) => (b.ymd + (b.post_time || '')).localeCompare(a.ymd + (a.post_time || '')))
       .filter((r) => {
-        if (statusVal === 'plus' && !(r.settled && r.return > r.invest)) return false;
-        if (statusVal === 'hit' && !(r.settled && r.hit)) return false;
-        if (statusVal === 'miss' && !(r.settled && !r.hit)) return false;
+        if (catVal !== 'all' && r.category !== catVal) return false;
+        if (statusVal === 'plus' && !(r.settled && r.invest > 0 && r.return > r.invest)) return false;
+        if (statusVal === 'hit' && !(r.settled && r.invest > 0 && r.hit)) return false;
+        if (statusVal === 'miss' && !(r.settled && r.invest > 0 && !r.hit)) return false;
+        if (statusVal === 'skip' && !(r.settled && r.invest === 0)) return false;
         if (statusVal === 'pending' && r.settled) return false;
         if (q) {
           const hay = [r.track, r.race_num, r.race_name, ...(r.picks || []).map((p) => p.horse)]
@@ -513,10 +630,16 @@
 
     if (rows.length === 0) {
       tbody.innerHTML = '<tr><td colspan="9" class="empty-box">条件に一致するレースがありません。</td></tr>';
+      if (pagBar) pagBar.innerHTML = '<span>0件</span>';
       return;
     }
 
-    tbody.innerHTML = rows
+    const totalPages = Math.max(1, Math.ceil(rows.length / state.ledgerPageSize));
+    if (state.ledgerPage > totalPages) state.ledgerPage = totalPages;
+    const startIdx = (state.ledgerPage - 1) * state.ledgerPageSize;
+    const pageRows = rows.slice(startIdx, startIdx + state.ledgerPageSize);
+
+    tbody.innerHTML = pageRows
       .map((r) => {
         const honmei = (r.picks || []).find((p) => p.mark === '◎');
         const honmeiTxt = honmei ? `${honmei.num} ${honmei.horse}` : '—';
@@ -525,7 +648,9 @@
         let st = '<span class="status-chip chip-pending">発走待ち</span>';
         if (r.settled) {
           st =
-            r.return > r.invest
+            r.invest === 0
+              ? '<span class="status-chip chip-skip">見送り</span>'
+              : r.return > r.invest
               ? '<span class="status-chip chip-plus">プラス収支</span>'
               : r.hit
               ? '<span class="status-chip chip-torigami">的中</span>'
@@ -541,26 +666,39 @@
             <td>${st}</td>
             <td class="num">${r.settled ? fmtYen(r.invest) : '—'}</td>
             <td class="num">${r.settled ? fmtYen(r.return) : '—'}</td>
-            <td class="num ${r.settled ? (profit >= 0 ? 'pos-txt' : 'neg-txt') : ''}">${r.settled ? fmtProfit(profit) : '—'}</td>
+            <td class="num ${r.settled && r.invest > 0 ? (profit >= 0 ? 'pos-txt' : 'neg-txt') : ''}">${r.settled ? fmtProfit(profit) : '—'}</td>
           </tr>`;
       })
       .join('');
 
     tbody.querySelectorAll('tr[data-rid]').forEach((tr) => {
       tr.addEventListener('click', () => {
-        const rid = tr.dataset.rid;
-        const target = state.data.races.find((x) => x.race_id === rid);
-        if (!target) return;
-        state.category = 'all';
-        state.ymd = target.ymd;
-        state.track = target.track;
-        state.raceId = target.race_id;
-        renderSelector();
-        renderRaceDetail();
-        renderLedgerTable();
-        document.getElementById('race-viewer').scrollIntoView({ behavior: 'smooth' });
+        jumpToRace(tr.dataset.rid);
       });
     });
+
+    if (pagBar) {
+      const endNum = Math.min(rows.length, startIdx + state.ledgerPageSize);
+      pagBar.innerHTML = `
+        <span>全 ${rows.length}件中 ${startIdx + 1}〜${endNum}件を表示（${state.ledgerPage} / ${totalPages}ページ）</span>
+        <div class="page-btns">
+          <button type="button" class="page-btn" id="pgPrev" ${state.ledgerPage <= 1 ? 'disabled' : ''}>← 前へ</button>
+          <button type="button" class="page-btn" id="pgNext" ${state.ledgerPage >= totalPages ? 'disabled' : ''}>次へ →</button>
+        </div>
+      `;
+      document.getElementById('pgPrev')?.addEventListener('click', () => {
+        if (state.ledgerPage > 1) {
+          state.ledgerPage--;
+          renderLedgerTable();
+        }
+      });
+      document.getElementById('pgNext')?.addEventListener('click', () => {
+        if (state.ledgerPage < totalPages) {
+          state.ledgerPage++;
+          renderLedgerTable();
+        }
+      });
+    }
   }
 
   async function init() {
@@ -568,9 +706,11 @@
       state.data = await loadData();
       document.getElementById('lastUpdatedBadge').textContent = `更新: ${state.data.generated_at}`;
       renderKpis(state.data.summary);
+      renderHighlights(state.data.top_hits);
       renderSelector();
       renderRaceDetail();
       renderChart();
+      renderCategoryCompare(state.data.category_stats);
       renderBars('trackStats', state.data.track_stats, true);
       renderBars('betTypeStats', state.data.bet_type_stats, false);
       renderLedgerTable();
@@ -613,8 +753,18 @@
         });
       });
 
-      document.getElementById('ledgerStatusFilter').addEventListener('change', renderLedgerTable);
-      document.getElementById('ledgerSearch').addEventListener('input', renderLedgerTable);
+      document.getElementById('ledgerCatFilter')?.addEventListener('change', () => {
+        state.ledgerPage = 1;
+        renderLedgerTable();
+      });
+      document.getElementById('ledgerStatusFilter').addEventListener('change', () => {
+        state.ledgerPage = 1;
+        renderLedgerTable();
+      });
+      document.getElementById('ledgerSearch').addEventListener('input', () => {
+        state.ledgerPage = 1;
+        renderLedgerTable();
+      });
     } catch (err) {
       console.error(err);
       document.getElementById('raceDetailCard').innerHTML =

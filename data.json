@@ -1,12 +1,14 @@
 {
-  "generated_at": "2026.12.07 00:32 JST",
+  "generated_at": "2026.12.07 00:44 JST",
   "summary": {
     "total_races": 157,
     "settled_races": 140,
+    "bet_races": 105,
+    "skipped_races": 35,
     "pending_races": 17,
     "hits": 43,
     "plus_races": 19,
-    "hit_rate": 30.7,
+    "hit_rate": 41.0,
     "invest": 64200,
     "return": 65070,
     "profit": 870,
@@ -14,18 +16,135 @@
     "tansho_roi": 96.7,
     "tansho_hits": 13
   },
+  "top_hits": [
+    {
+      "race_id": "202647120404",
+      "ymd": "20261204",
+      "date": "2026.12.04 (金)",
+      "category": "NAR",
+      "track": "笠松",
+      "race_num": "4R",
+      "race_name": "夢見ルビィ配信一周年記念(C)",
+      "top3": [
+        "09",
+        "04",
+        "07"
+      ],
+      "invest": 600,
+      "return": 14060,
+      "profit": 13460,
+      "roi": 2343.3,
+      "hits": [
+        "単勝 09（170円）",
+        "馬連 04-09（2,680円）",
+        "3連複 04-07-09（11,210円）"
+      ]
+    },
+    {
+      "race_id": "202606050109",
+      "ymd": "20261205",
+      "date": "2026.12.05 (土)",
+      "category": "JRA",
+      "track": "中山",
+      "race_num": "9R",
+      "race_name": "葉牡丹賞",
+      "top3": [
+        "03",
+        "07",
+        "04"
+      ],
+      "invest": 600,
+      "return": 7480,
+      "profit": 6880,
+      "roi": 1246.7,
+      "hits": [
+        "ワイド 04-07（1,090円）",
+        "3連複 03-04-07（6,390円）"
+      ]
+    },
+    {
+      "race_id": "202607040212",
+      "ymd": "20261206",
+      "date": "2026.12.06 (日)",
+      "category": "JRA",
+      "track": "中京",
+      "race_num": "12R",
+      "race_name": "鳴海特別",
+      "top3": [
+        "03",
+        "12",
+        "05"
+      ],
+      "invest": 600,
+      "return": 6700,
+      "profit": 6100,
+      "roi": 1116.7,
+      "hits": [
+        "馬連 03-12（960円）",
+        "ワイド 05-12（1,070円）",
+        "3連複 03-05-12（4,670円）"
+      ]
+    },
+    {
+      "race_id": "202607040203",
+      "ymd": "20261206",
+      "date": "2026.12.06 (日)",
+      "category": "JRA",
+      "track": "中京",
+      "race_num": "3R",
+      "race_name": "3歳以上1勝クラス",
+      "top3": [
+        "10",
+        "01",
+        "05"
+      ],
+      "invest": 600,
+      "return": 5910,
+      "profit": 5310,
+      "roi": 985.0,
+      "hits": [
+        "馬連 01-10（5,910円）"
+      ]
+    },
+    {
+      "race_id": "202606050103",
+      "ymd": "20261205",
+      "date": "2026.12.05 (土)",
+      "category": "JRA",
+      "track": "中山",
+      "race_num": "3R",
+      "race_name": "2歳未勝利",
+      "top3": [
+        "09",
+        "10",
+        "03"
+      ],
+      "invest": 600,
+      "return": 2970,
+      "profit": 2370,
+      "roi": 495.0,
+      "hits": [
+        "馬連 09-10（1,340円）",
+        "3連複 03-09-10（1,630円）"
+      ]
+    }
+  ],
   "category_stats": {
     "JRA": {
       "races": 72,
+      "skipped": 0,
       "hits": 22,
+      "hit_rate": 30.6,
       "invest": 43200,
       "return": 38810,
       "profit": -4390,
       "roi": 89.8
     },
     "NAR": {
-      "races": 68,
+      "races": 33,
+      "skipped": 35,
       "hits": 21,
+      "hit_rate": 63.6,
       "invest": 21000,
       "return": 26260,
       "profit": 5260,

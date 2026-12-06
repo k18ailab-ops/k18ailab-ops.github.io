@@ -55,12 +55,29 @@
         <div class="strip-top">
           <div class="strip-badges">
             <span class="badge-live"><i class="dot"></i>全レース正直集計中</span>
+            <span class="badge-roi-over" id="roiOverBadge" style="display:none;">🏆 通算回収率 100%超え達成中</span>
             <span class="badge-scope">対象：JRA中央全10場 ＋ 地方オッズパーク平地9場（南関東・門別・ばんえい除外）</span>
           </div>
           <span class="badge-roadmap">無料検証フェーズ（回収率100%超え実証後に限定プラン予定）</span>
         </div>
 
         <div class="kpi-row" id="kpiGrid">
+          <!-- JS描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 高配当的中ハイライト（Top 5） -->
+    <section class="section section-highlights" id="highlights">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">BIG HIT HIGHLIGHTS</span>
+            <h2>高配当的中ベスト5（クリックで馬柱を表示）</h2>
+          </div>
+          <span class="hl-sub-note">※不的中・見送りも含めた全レースの正直集計から上位5件を自動抽出</span>
+        </div>
+        <div class="highlights-grid" id="highlightsGrid">
           <!-- JS描画 -->
         </div>
       </div>
@@ -123,6 +140,11 @@
           <div class="chart-wrap" id="roiChartWrap"></div>
         </div>
 
+        <!-- 中央(JRA) vs 地方(オッズパーク平地) 比較 -->
+        <div class="cat-compare-grid" id="catCompareGrid">
+          <!-- JS描画 -->
+        </div>
+
         <div class="analytics-grid">
           <div class="card">
             <h3 class="sub-title">競馬場別 成績</h3>
@@ -145,11 +167,17 @@
             <h2>全レース成績一覧（クリックで馬柱を表示）</h2>
           </div>
           <div class="table-filters">
+            <select id="ledgerCatFilter">
+              <option value="all">中央＋地方</option>
+              <option value="JRA">中央競馬 (JRA)</option>
+              <option value="NAR">地方競馬 (オッズパーク)</option>
+            </select>
             <select id="ledgerStatusFilter">
-              <option value="all">すべて</option>
+              <option value="all">すべてのステータス</option>
               <option value="plus">プラス収支のみ</option>
               <option value="hit">的中（トリガミ含む）</option>
               <option value="miss">不的中のみ</option>
+              <option value="skip">見送り（ケン）</option>
               <option value="pending">発走待ち</option>
             </select>
             <input type="search" id="ledgerSearch" placeholder="レース名・馬名で絞り込み" />
@@ -175,6 +203,7 @@
               <tbody id="ledgerTbody"></tbody>
             </table>
           </div>
+          <div class="pagination-bar" id="ledgerPagination"></div>
         </div>
       </div>
     </section>
