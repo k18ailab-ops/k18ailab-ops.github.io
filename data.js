@@ -1,27 +1,27 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.06 11:04 JST",
+  "generated_at": "2026.12.06 11:09 JST",
   "summary": {
     "total_races": 109,
-    "settled_races": 106,
-    "pending_races": 3,
-    "hits": 33,
-    "plus_races": 13,
-    "hit_rate": 31.1,
-    "invest": 47400,
-    "return": 43060,
-    "profit": -4340,
-    "roi": 90.8,
+    "settled_races": 107,
+    "pending_races": 2,
+    "hits": 34,
+    "plus_races": 14,
+    "hit_rate": 31.8,
+    "invest": 48000,
+    "return": 48970,
+    "profit": 970,
+    "roi": 102.0,
     "tansho_roi": 96.7,
     "tansho_hits": 13
   },
   "category_stats": {
     "JRA": {
-      "races": 44,
-      "hits": 12,
-      "invest": 26400,
-      "return": 16800,
-      "profit": -9600,
-      "roi": 63.6
+      "races": 45,
+      "hits": 13,
+      "invest": 27000,
+      "return": 22710,
+      "profit": -4290,
+      "roi": 84.1
     },
     "NAR": {
       "races": 62,
@@ -668,6 +668,12 @@ window.K18_DATA = {
       "cum_roi": 90.8,
       "cum_profit": -4340,
       "tooltip": "#106 2026.12.06 (日) 中山3R｜累積回収率 90.8%（収支 -4,340円）"
+    },
+    {
+      "label": "中京3R",
+      "cum_roi": 102.0,
+      "cum_profit": 970,
+      "tooltip": "#107 2026.12.06 (日) 中京3R｜累積回収率 102.0%（収支 +970円）"
     }
   ],
   "daily_series": [
@@ -698,10 +704,10 @@ window.K18_DATA = {
     {
       "ymd": "20261206",
       "label": "12/06",
-      "day_roi": 27.1,
-      "cum_roi": 90.8,
-      "cum_profit": -4340,
-      "tooltip": "12/06｜単日 27.1% / 累積 90.8%（2/8R的中）"
+      "day_roi": 133.5,
+      "cum_roi": 102.0,
+      "cum_profit": 970,
+      "tooltip": "12/06｜単日 133.5% / 累積 102.0%（3/9R的中）"
     }
   ],
   "track_stats": [
@@ -733,6 +739,15 @@ window.K18_DATA = {
       "roi": 71.8
     },
     {
+      "name": "中京",
+      "category": "JRA",
+      "races": 15,
+      "hits": 1,
+      "invest": 9000,
+      "return": 5910,
+      "roi": 65.7
+    },
+    {
       "name": "阪神",
       "category": "JRA",
       "races": 15,
@@ -740,15 +755,6 @@ window.K18_DATA = {
       "invest": 9000,
       "return": 3920,
       "roi": 43.6
-    },
-    {
-      "name": "中京",
-      "category": "JRA",
-      "races": 14,
-      "hits": 0,
-      "invest": 8400,
-      "return": 0,
-      "roi": 0.0
     },
     {
       "name": "佐賀",
@@ -779,24 +785,24 @@ window.K18_DATA = {
     },
     {
       "name": "馬連",
-      "hits": 20,
-      "invest": 20400,
-      "return": 13780,
-      "roi": 67.5
+      "hits": 21,
+      "invest": 20700,
+      "return": 19690,
+      "roi": 95.1
     },
     {
       "name": "ワイド",
       "hits": 6,
-      "invest": 6600,
+      "invest": 6700,
       "return": 3290,
-      "roi": 49.8
+      "roi": 49.1
     },
     {
       "name": "3連複",
       "hits": 12,
-      "invest": 15600,
+      "invest": 15800,
       "return": 23380,
-      "roi": 149.9
+      "roi": 148.0
     }
   ],
   "races": [
@@ -76925,12 +76931,18 @@ window.K18_DATA = {
           ]
         ]
       },
-      "settled": false,
-      "top3": [],
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
+      "settled": true,
+      "top3": [
+        "10",
+        "01",
+        "05"
+      ],
+      "invest": 600,
+      "return": 5910,
+      "hit": true,
+      "hits": [
+        "馬連 01-10（5,910円）"
+      ]
     },
     {
       "race_id": "202609050204",
