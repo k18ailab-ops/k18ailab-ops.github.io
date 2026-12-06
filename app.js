@@ -286,7 +286,11 @@
           .filter(Boolean)
           .join(' ');
         const sub = r.settled
-          ? r.return > r.invest
+          ? r.cancelled
+            ? '中止'
+            : r.invest === 0
+            ? '見送り'
+            : r.return > r.invest
             ? `+¥${(r.return - r.invest).toLocaleString()}`
             : r.hit
             ? '的中'
@@ -507,7 +511,9 @@
     const catLabel = r.category === 'JRA' ? '中央競馬 JRA' : '地方競馬 オッズパーク';
     let chipHtml = '<span class="status-chip chip-pending">⏳ 発走待ち（予想公開中）</span>';
     if (r.settled) {
-      if (r.invest === 0) {
+      if (r.cancelled) {
+        chipHtml = '<span class="status-chip chip-skip">🌧 開催中止（全額返還）</span>';
+      } else if (r.invest === 0) {
         chipHtml = '<span class="status-chip chip-skip">⏸ 見送り（ケン）</span>';
       } else if (r.return > r.invest) {
         chipHtml = `<span class="status-chip chip-plus">🎯 プラス収支 ${fmtProfit(r.return - r.invest)}</span>`;
@@ -906,7 +912,9 @@
         let st = '<span class="status-chip chip-pending">発走待ち</span>';
         if (r.settled) {
           st =
-            r.invest === 0
+            r.cancelled
+              ? '<span class="status-chip chip-skip">中止（返還）</span>'
+              : r.invest === 0
               ? '<span class="status-chip chip-skip">見送り</span>'
               : r.return > r.invest
               ? '<span class="status-chip chip-plus">プラス収支</span>'

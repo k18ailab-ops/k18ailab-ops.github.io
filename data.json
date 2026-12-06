@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.07 01:30 JST",
+  "generated_at": "2026.12.07 01:36 JST",
   "summary": {
     "total_races": 157,
-    "settled_races": 140,
+    "settled_races": 157,
     "bet_races": 105,
-    "skipped_races": 35,
-    "pending_races": 17,
+    "skipped_races": 52,
+    "pending_races": 0,
     "hits": 43,
     "plus_races": 19,
     "hit_rate": 41.0,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 33,
-      "skipped": 35,
+      "skipped": 52,
       "hits": 21,
       "hit_rate": 63.6,
       "invest": 21000,
@@ -1002,6 +1002,108 @@
       "cum_roi": 101.4,
       "cum_profit": 870,
       "tooltip": "#140 2026.12.06 (日) 佐賀3R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知4R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#141 2026.12.06 (日) 高知4R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀4R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#142 2026.12.06 (日) 佐賀4R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知5R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#143 2026.12.06 (日) 高知5R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀5R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#144 2026.12.06 (日) 佐賀5R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知6R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#145 2026.12.06 (日) 高知6R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀6R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#146 2026.12.06 (日) 佐賀6R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知7R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#147 2026.12.06 (日) 高知7R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀7R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#148 2026.12.06 (日) 佐賀7R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知8R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#149 2026.12.06 (日) 高知8R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀8R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#150 2026.12.06 (日) 佐賀8R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知9R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#151 2026.12.06 (日) 高知9R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀9R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#152 2026.12.06 (日) 佐賀9R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知10R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#153 2026.12.06 (日) 高知10R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀10R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#154 2026.12.06 (日) 佐賀10R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知11R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#155 2026.12.06 (日) 高知11R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "佐賀11R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#156 2026.12.06 (日) 佐賀11R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "高知12R",
+      "cum_roi": 101.4,
+      "cum_profit": 870,
+      "tooltip": "#157 2026.12.06 (日) 高知12R｜累積回収率 101.4%（収支 +870円）"
     }
   ],
   "daily_series": [
@@ -1035,7 +1137,7 @@
       "day_roi": 107.9,
       "cum_roi": 101.4,
       "cum_profit": 870,
-      "tooltip": "12/06｜単日 107.9% / 累積 101.4%（12/42R的中）"
+      "tooltip": "12/06｜単日 107.9% / 累積 101.4%（12/59R的中）"
     }
   ],
   "track_stats": [
@@ -1087,7 +1189,7 @@
     {
       "name": "佐賀",
       "category": "NAR",
-      "races": 15,
+      "races": 23,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -1096,7 +1198,7 @@
     {
       "name": "高知",
       "category": "NAR",
-      "races": 15,
+      "races": 24,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -1114,23 +1216,23 @@
     {
       "name": "馬連",
       "hits": 28,
-      "invest": 28800,
+      "invest": 33000,
       "return": 25060,
-      "roi": 87.0
+      "roi": 75.9
     },
     {
       "name": "ワイド",
       "hits": 11,
-      "invest": 9400,
+      "invest": 10800,
       "return": 5910,
-      "roi": 62.9
+      "roi": 54.7
     },
     {
       "name": "3連複",
       "hits": 16,
-      "invest": 21200,
+      "invest": 24000,
       "return": 31490,
-      "roi": 148.5
+      "roi": 131.2
     }
   ],
   "races": [
@@ -1185,6 +1287,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "05",
@@ -1527,6 +1630,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "01",
@@ -1848,6 +1952,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "08",
@@ -2160,6 +2265,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "05",
@@ -2501,6 +2607,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "10",
@@ -2843,6 +2950,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "09",
@@ -3182,6 +3290,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "04",
@@ -3524,6 +3633,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "09",
@@ -3863,6 +3973,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "02",
@@ -4205,6 +4316,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "12",
         "04",
@@ -4548,6 +4660,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "08",
@@ -4890,6 +5003,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "01",
@@ -5231,6 +5345,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "07",
@@ -5572,6 +5687,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "05",
@@ -5911,6 +6027,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "05",
@@ -6250,6 +6367,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "01",
@@ -6592,6 +6710,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "08",
@@ -6933,6 +7052,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "08",
@@ -7272,6 +7392,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "02",
@@ -7613,6 +7734,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "05",
@@ -8254,6 +8376,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "10",
@@ -8964,6 +9087,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "04",
@@ -9675,6 +9799,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "10",
@@ -10447,6 +10572,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "11",
@@ -11280,6 +11406,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "05",
@@ -11989,6 +12116,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "04",
@@ -12822,6 +12950,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "02",
@@ -13531,6 +13660,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "10",
@@ -14161,6 +14291,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "03",
@@ -14932,6 +15063,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "09",
@@ -15525,6 +15657,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "03",
@@ -16182,6 +16315,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "09",
@@ -16905,6 +17039,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "08",
@@ -17628,6 +17763,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "08",
@@ -18483,6 +18619,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "12",
         "11",
@@ -19338,6 +19475,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "07",
@@ -20072,6 +20210,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "08",
@@ -20927,6 +21066,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "05",
@@ -21768,6 +21908,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "12",
@@ -22405,6 +22546,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "10",
@@ -23186,6 +23328,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "06",
@@ -24043,6 +24186,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "11",
@@ -24634,6 +24778,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "07",
@@ -25719,6 +25864,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "13",
@@ -26504,6 +26650,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "03",
@@ -27183,6 +27330,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "08",
@@ -27840,6 +27988,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "09",
@@ -28563,6 +28712,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "05",
@@ -29780,6 +29930,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "12",
@@ -30375,6 +30526,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "04",
@@ -31342,6 +31494,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "10",
@@ -32134,6 +32287,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "08",
@@ -32791,6 +32945,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "07",
@@ -33464,6 +33619,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "10",
@@ -33943,6 +34099,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "02",
@@ -34592,6 +34749,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "07",
@@ -35315,6 +35473,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "10",
@@ -36104,6 +36263,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "10",
@@ -37083,6 +37243,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "15",
         "07",
@@ -37364,6 +37525,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "03",
@@ -37695,6 +37857,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "04",
@@ -38352,6 +38515,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "02",
@@ -39207,6 +39371,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "01",
@@ -40292,6 +40457,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "10",
@@ -40597,6 +40763,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "02",
@@ -40974,6 +41141,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "12",
         "10",
@@ -41631,6 +41799,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "03",
@@ -42486,6 +42655,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "12",
         "09",
@@ -43571,6 +43741,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "09",
@@ -44524,6 +44695,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "06",
@@ -45741,6 +45913,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "07",
@@ -46598,6 +46771,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "05",
@@ -47189,6 +47363,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "07",
@@ -48538,6 +48713,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "15",
         "02",
@@ -48999,6 +49175,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "02",
@@ -49949,6 +50126,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "10",
@@ -50804,6 +50982,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "04",
@@ -51593,6 +51772,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "09",
@@ -52152,6 +52332,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "08",
@@ -53369,6 +53550,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "04",
@@ -53922,6 +54104,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "07",
@@ -54593,6 +54776,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "03",
@@ -55327,6 +55511,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "09",
@@ -56544,6 +56729,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "08",
@@ -57623,6 +57809,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "08",
@@ -58438,6 +58625,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "01",
@@ -59230,6 +59418,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "06",
@@ -59953,6 +60142,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "01",
@@ -60834,6 +61024,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "03",
@@ -62111,6 +62302,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "01",
@@ -63190,6 +63382,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "08",
@@ -63781,6 +63974,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "02",
@@ -64372,6 +64566,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "07",
@@ -65721,6 +65916,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "01",
@@ -66786,6 +66982,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "05",
@@ -68003,6 +68200,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "02",
@@ -68990,6 +69188,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "01",
@@ -69845,6 +70044,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "06",
@@ -70492,6 +70692,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "02",
@@ -71489,6 +71690,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "12",
         "16",
@@ -72176,6 +72378,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "05",
@@ -72925,6 +73128,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "01",
@@ -73506,6 +73710,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "07",
@@ -74229,6 +74434,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "06",
@@ -75076,6 +75282,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "06",
@@ -76029,6 +76236,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "03",
@@ -76818,6 +77026,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "04",
@@ -77607,6 +77816,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "09",
@@ -78474,6 +78684,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "14",
@@ -79281,6 +79492,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "12",
         "06",
@@ -80168,6 +80380,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "01",
@@ -80893,6 +81106,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "02",
@@ -81682,6 +81896,7 @@
         "sanrentan": []
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "10",
@@ -82279,6 +82494,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "10",
@@ -83102,6 +83318,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "05",
@@ -84095,6 +84312,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "02",
         "03",
@@ -84883,7 +85101,8 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -85450,7 +85669,8 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -85800,6 +86020,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "02",
@@ -86177,6 +86398,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "10",
@@ -86554,6 +86776,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "09",
@@ -87434,7 +87657,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -88153,7 +88377,8 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -88527,6 +88752,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "10",
         "03",
@@ -88856,6 +89082,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "04",
@@ -89875,6 +90102,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "11",
@@ -90689,7 +90917,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -91556,7 +91785,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -92076,6 +92306,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "02",
@@ -92767,6 +92998,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "03",
@@ -93967,6 +94199,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "16",
         "04",
@@ -94705,7 +94938,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -95318,7 +95552,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -96268,6 +96503,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "12",
@@ -97485,6 +97721,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "07",
@@ -98372,6 +98609,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "05",
@@ -99123,7 +99361,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -99868,7 +100107,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -100482,6 +100722,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "01",
@@ -101498,6 +101739,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "07",
         "09",
@@ -102849,6 +103091,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "08",
         "02",
@@ -103399,7 +103642,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -104078,7 +104322,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -104824,6 +105069,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "06",
         "10",
@@ -105971,6 +106217,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "04",
         "10",
@@ -106924,6 +107171,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "01",
@@ -107606,7 +107854,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -108219,7 +108468,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -109361,6 +109611,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "09",
         "06",
@@ -110506,6 +110757,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "02",
@@ -111651,6 +111903,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "11",
         "12",
@@ -112465,7 +112718,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -113474,7 +113728,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
@@ -114754,6 +115009,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "05",
         "16",
@@ -115905,6 +116161,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "01",
         "11",
@@ -117122,6 +117379,7 @@
         ]
       },
       "settled": true,
+      "cancelled": false,
       "top3": [
         "03",
         "12",
@@ -118006,7 +118264,8 @@
           ]
         ]
       },
-      "settled": false,
+      "settled": true,
+      "cancelled": true,
       "top3": [],
       "invest": 0,
       "return": 0,
