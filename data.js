@@ -1,30 +1,30 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.06 16:10 JST",
+  "generated_at": "2026.12.06 16:14 JST",
   "summary": {
     "total_races": 140,
-    "settled_races": 135,
-    "pending_races": 5,
+    "settled_races": 137,
+    "pending_races": 3,
     "hits": 42,
     "plus_races": 18,
-    "hit_rate": 31.1,
-    "invest": 62400,
+    "hit_rate": 30.7,
+    "invest": 63000,
     "return": 58370,
-    "profit": -4030,
-    "roi": 93.5,
+    "profit": -4630,
+    "roi": 92.7,
     "tansho_roi": 96.7,
     "tansho_hits": 13
   },
   "category_stats": {
     "JRA": {
-      "races": 69,
+      "races": 70,
       "hits": 21,
-      "invest": 41400,
+      "invest": 42000,
       "return": 32110,
-      "profit": -9290,
-      "roi": 77.6
+      "profit": -9890,
+      "roi": 76.5
     },
     "NAR": {
-      "races": 66,
+      "races": 67,
       "hits": 21,
       "invest": 21000,
       "return": 26260,
@@ -842,6 +842,18 @@ window.K18_DATA = {
       "cum_roi": 93.5,
       "cum_profit": -4030,
       "tooltip": "#135 2026.12.06 (日) 佐賀2R｜累積回収率 93.5%（収支 -4,030円）"
+    },
+    {
+      "label": "阪神12R",
+      "cum_roi": 92.7,
+      "cum_profit": -4630,
+      "tooltip": "#136 2026.12.06 (日) 阪神12R｜累積回収率 92.7%（収支 -4,630円）"
+    },
+    {
+      "label": "高知3R",
+      "cum_roi": 92.7,
+      "cum_profit": -4630,
+      "tooltip": "#137 2026.12.06 (日) 高知3R｜累積回収率 92.7%（収支 -4,630円）"
     }
   ],
   "daily_series": [
@@ -872,10 +884,10 @@ window.K18_DATA = {
     {
       "ymd": "20261206",
       "label": "12/06",
-      "day_roi": 83.9,
-      "cum_roi": 93.5,
-      "cum_profit": -4030,
-      "tooltip": "12/06｜単日 83.9% / 累積 93.5%（11/37R的中）"
+      "day_roi": 81.4,
+      "cum_roi": 92.7,
+      "cum_profit": -4630,
+      "tooltip": "12/06｜単日 81.4% / 累積 92.7%（11/39R的中）"
     }
   ],
   "track_stats": [
@@ -909,11 +921,11 @@ window.K18_DATA = {
     {
       "name": "阪神",
       "category": "JRA",
-      "races": 23,
+      "races": 24,
       "hits": 11,
-      "invest": 13800,
+      "invest": 14400,
       "return": 7940,
-      "roi": 57.5
+      "roi": 55.1
     },
     {
       "name": "中京",
@@ -936,7 +948,7 @@ window.K18_DATA = {
     {
       "name": "高知",
       "category": "NAR",
-      "races": 14,
+      "races": 15,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -954,23 +966,23 @@ window.K18_DATA = {
     {
       "name": "馬連",
       "hits": 27,
-      "invest": 27900,
+      "invest": 28200,
       "return": 24100,
-      "roi": 86.4
+      "roi": 85.5
     },
     {
       "name": "ワイド",
       "hits": 10,
-      "invest": 9100,
+      "invest": 9200,
       "return": 4840,
-      "roi": 53.2
+      "roi": 52.6
     },
     {
       "name": "3連複",
       "hits": 15,
-      "invest": 20600,
+      "invest": 20800,
       "return": 26820,
-      "roi": 130.2
+      "roi": 128.9
     }
   ],
   "races": [
@@ -80732,8 +80744,12 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "03",
+        "02",
+        "04"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
@@ -102783,9 +102799,13 @@ window.K18_DATA = {
           ]
         ]
       },
-      "settled": false,
-      "top3": [],
-      "invest": 0,
+      "settled": true,
+      "top3": [
+        "05",
+        "16",
+        "06"
+      ],
+      "invest": 600,
       "return": 0,
       "hit": false,
       "hits": []
