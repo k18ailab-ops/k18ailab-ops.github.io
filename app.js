@@ -408,8 +408,9 @@
     // 3) 馬名・騎手・オッズ行
     const horseRow = runners
       .map((h) => {
-        const oddsDisp = h.odds && h.odds < 99 ? `${Number(h.odds).toFixed(1)}倍` : '—';
-        const popDisp = h.pop_rank && h.pop_rank < 90 ? `${h.pop_rank}人気` : '';
+        const hasOdds = h.odds && Number(h.odds) < 99;
+        const oddsDisp = hasOdds ? `${Number(h.odds).toFixed(1)}倍` : '—';
+        const popDisp = hasOdds && h.pop_rank && h.pop_rank < 90 ? `${h.pop_rank}人気` : '';
         const tags = [];
         if (h.is_jra_drop) tags.push('<span class="htag htag-jra">JRA転入</span>');
         if (h.has_pace) tags.push('<span class="htag htag-pace">先行力◎</span>');
@@ -469,15 +470,24 @@
       }
     }
 
-    // 6) 確定結果行
+    // 6) 確定結果行（全頭の確定順位を表示）
+    const fposMap = r.finish_positions || {};
     const resRow = runners
       .map((h) => {
-        const fin = top3Map[h.num];
-        const inner = fin
-          ? `<span class="res-badge res-${fin}">${fin}着</span>`
-          : r.settled
-          ? '<span style="color:#94a3b8;font-weight:700;">着外</span>'
-          : '<span style="color:#cbd5e1;">—</span>';
+        const finStr = h.finish_pos || fposMap[h.num] || (top3Map[h.num] ? String(top3Map[h.num]) : '');
+        const finNum = /^\d+$/.test(String(finStr)) ? parseInt(finStr, 10) : null;
+        let inner = '<span style="color:#cbd5e1;">—</span>';
+        if (r.cancelled) {
+          inner = '<span style="color:#64748b;font-size:11px;font-weight:700;">中止</span>';
+        } else if (finNum && finNum <= 3) {
+          inner = `<span class="res-badge res-${finNum}">${finNum}着</span>`;
+        } else if (finNum) {
+          inner = `<span style="color:#334155;font-weight:800;font-size:12px;">${finNum}着</span>`;
+        } else if (finStr) {
+          inner = `<span style="color:#94a3b8;font-weight:700;font-size:11px;">${esc(finStr)}</span>`;
+        } else if (r.settled) {
+          inner = '<span style="color:#94a3b8;font-weight:700;">着外</span>';
+        }
         return `<td class="${colClass(h)} sp-res-cell">${inner}</td>`;
       })
       .join('');
@@ -549,8 +559,9 @@
                 .filter(Boolean)
                 .join(' ');
               const waku = Math.min(8, Math.max(1, Number(h.waku) || 1));
-              const oddsDisp = h.odds && h.odds < 99 ? `${Number(h.odds).toFixed(1)}倍` : '—';
-              const popDisp = h.pop_rank ? `${h.pop_rank}人気` : '';
+              const hasOdds = h.odds && Number(h.odds) < 99;
+              const oddsDisp = hasOdds ? `${Number(h.odds).toFixed(1)}倍` : '—';
+              const popDisp = hasOdds && h.pop_rank && h.pop_rank < 90 ? `${h.pop_rank}人気` : '';
               const aiIdx = h.ai_index ? Number(h.ai_index).toFixed(1) : '—';
               const aiPct = h.ai_index ? Math.min(100, Math.max(10, Number(h.ai_index))) : 0;
 
@@ -561,11 +572,20 @@
 
               const pasts = h.pasts || [];
               const pastCells = [0, 1, 2, 3].map((i) => renderPastCell(pasts[i])).join('');
-              const resCell = finishPos
-                ? `<span class="res-badge res-${finishPos}">${finishPos}着</span>`
-                : r.settled
-                ? '<span style="color:#94a3b8;">着外</span>'
-                : '<span style="color:#cbd5e1;">—</span>';
+              const finStr = h.finish_pos || (r.finish_positions || {})[h.num] || (finishPos ? String(finishPos) : '');
+              const finNum = /^\d+$/.test(String(finStr)) ? parseInt(finStr, 10) : null;
+              let resCell = '<span style="color:#cbd5e1;">—</span>';
+              if (r.cancelled) {
+                resCell = '<span style="color:#64748b;font-size:11px;font-weight:700;">中止</span>';
+              } else if (finNum && finNum <= 3) {
+                resCell = `<span class="res-badge res-${finNum}">${finNum}着</span>`;
+              } else if (finNum) {
+                resCell = `<span style="color:#334155;font-weight:800;">${finNum}着</span>`;
+              } else if (finStr) {
+                resCell = `<span style="color:#94a3b8;font-size:11px;">${esc(finStr)}</span>`;
+              } else if (r.settled) {
+                resCell = '<span style="color:#94a3b8;">着外</span>';
+              }
 
               return `
                 <tr class="${trCls}">
