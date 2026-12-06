@@ -1,0 +1,147 @@
+{
+  "updated_at": "2026-12-07T01:48:43.004243+09:00",
+  "target_ymd": "20261207",
+  "target_date": "2026.12.07(月)",
+  "site_url": "https://k18ailab-ops.github.io/",
+  "note_morning_url": "https://k18ailab-ops.github.io/note_morning.md",
+  "note_title": "【2026.12.07(月) 競馬AIラボ】本日の注目3レース＆AI注目馬｜発走15分前に最終EV買い目公開",
+  "picks": [
+    {
+      "race_id": "202648120711",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "11R",
+      "race_name": "プレアデス大空特別(B)",
+      "surface": "ダ",
+      "distance": 2100,
+      "post_time": "19:55",
+      "field_size": 10,
+      "has_odds": true,
+      "margin": 13.5,
+      "top3": [
+        {
+          "mark": "◎",
+          "horse_num": 9,
+          "horse_name": "ヨッシーリオ",
+          "jockey_name": "望月洵輝",
+          "odds": 1.7,
+          "pred_win_prob": 0.468,
+          "pred_top3_prob": 0.8301,
+          "horse_prev_runs": 3
+        },
+        {
+          "mark": "○",
+          "horse_num": 1,
+          "horse_name": "カトレアノクターン",
+          "jockey_name": "渡辺竜也",
+          "odds": 2.6,
+          "pred_win_prob": 0.3326,
+          "pred_top3_prob": 0.7536,
+          "horse_prev_runs": 2
+        },
+        {
+          "mark": "▲",
+          "horse_num": 2,
+          "horse_name": "シヴァールバーニ",
+          "jockey_name": "丹羽克輝",
+          "odds": 10.5,
+          "pred_win_prob": 0.0803,
+          "pred_top3_prob": 0.4682,
+          "horse_prev_runs": 6
+        }
+      ]
+    },
+    {
+      "race_id": "202655120711",
+      "category": "NAR",
+      "track": "佐賀",
+      "race_num": "11R",
+      "race_name": "大雪賞(A2)",
+      "surface": "ダ",
+      "distance": 1400,
+      "post_time": "20:05",
+      "field_size": 11,
+      "has_odds": true,
+      "margin": 35.0,
+      "top3": [
+        {
+          "mark": "◎",
+          "horse_num": 11,
+          "horse_name": "ラブミーテキーラ",
+          "jockey_name": "出水拓人",
+          "odds": 1.9,
+          "pred_win_prob": 0.4699,
+          "pred_top3_prob": 0.6819,
+          "horse_prev_runs": 4
+        },
+        {
+          "mark": "○",
+          "horse_num": 1,
+          "horse_name": "ニシノリンダ",
+          "jockey_name": "永野猛蔵",
+          "odds": 7.9,
+          "pred_win_prob": 0.1202,
+          "pred_top3_prob": 0.3569,
+          "horse_prev_runs": 4
+        },
+        {
+          "mark": "▲",
+          "horse_num": 6,
+          "horse_name": "フリーホースパーク",
+          "jockey_name": "飛田愛斗",
+          "odds": 7.5,
+          "pred_win_prob": 0.1006,
+          "pred_top3_prob": 0.3525,
+          "horse_prev_runs": 1
+        }
+      ]
+    },
+    {
+      "race_id": "202655120712",
+      "category": "NAR",
+      "track": "佐賀",
+      "race_num": "12R",
+      "race_name": "SAGAリベFEVER14(C2)",
+      "surface": "ダ",
+      "distance": 1400,
+      "post_time": "20:40",
+      "field_size": 14,
+      "has_odds": true,
+      "margin": 30.0,
+      "top3": [
+        {
+          "mark": "◎",
+          "horse_num": 5,
+          "horse_name": "グリュイエール",
+          "jockey_name": "山口勲",
+          "odds": 1.7,
+          "pred_win_prob": 0.4763,
+          "pred_top3_prob": 0.7483,
+          "horse_prev_runs": 3
+        },
+        {
+          "mark": "○",
+          "horse_num": 4,
+          "horse_name": "カズシ",
+          "jockey_name": "松井伸也",
+          "odds": 5.9,
+          "pred_win_prob": 0.176,
+          "pred_top3_prob": 0.4586,
+          "horse_prev_runs": 1
+        },
+        {
+          "mark": "▲",
+          "horse_num": 14,
+          "horse_name": "アッシュグレイス",
+          "jockey_name": "出水拓人",
+          "odds": 6.3,
+          "pred_win_prob": 0.1211,
+          "pred_top3_prob": 0.4077,
+          "horse_prev_runs": 4
+        }
+      ]
+    }
+  ],
+  "x_post_text": "☀️【12/7(月) 競馬AIラボ 朝の注目3レース】\n① 名古屋11R プレアデス大空特別((19:55)\n　◎09 ヨッシーリオ(望月洵輝)\n② 佐賀11R 大雪賞(A2)(20:05)\n　◎11 ラブミーテキーラ(出水拓人)\n③ 佐賀12R SAGAリベFEVE(20:40)\n　◎05 グリュイエール(山口勲)\n\n最終買い目(¥1,000 EV判定)は発走15分前にHPで無料公開👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #地方競馬 #中央競馬",
+  "instagram_caption": "☀️【2026.12.07(月) 競馬AIラボ｜朝の注目3レース】\n\n■ 名古屋11R プレアデス大空特別(B)（19:55発走）\n◎ 09 ヨッシーリオ（望月洵輝）\n○ 01 カトレアノクターン（渡辺竜也）\n\n■ 佐賀11R 大雪賞(A2)（20:05発走）\n◎ 11 ラブミーテキーラ（出水拓人）\n○ 01 ニシノリンダ（永野猛蔵）\n\n■ 佐賀12R SAGAリベFEVER14(C2)（20:40発走）\n◎ 05 グリュイエール（山口勲）\n○ 04 カズシ（松井伸也）\n\n最終的な買い目（1レース¥1,000 EV判定）と全レース無料馬柱は、発走15分前にプロフィールの公式HPへ自動公開📊\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #オッズパーク #馬柱"
+}
