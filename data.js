@@ -1,12 +1,12 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.06 15:36 JST",
+  "generated_at": "2026.12.06 15:38 JST",
   "summary": {
     "total_races": 135,
-    "settled_races": 132,
-    "pending_races": 3,
+    "settled_races": 133,
+    "pending_races": 2,
     "hits": 42,
     "plus_races": 18,
-    "hit_rate": 31.8,
+    "hit_rate": 31.6,
     "invest": 61800,
     "return": 58370,
     "profit": -3430,
@@ -24,7 +24,7 @@ window.K18_DATA = {
       "roi": 78.7
     },
     "NAR": {
-      "races": 64,
+      "races": 65,
       "hits": 21,
       "invest": 21000,
       "return": 26260,
@@ -824,6 +824,12 @@ window.K18_DATA = {
       "cum_roi": 94.4,
       "cum_profit": -3430,
       "tooltip": "#132 2026.12.06 (日) 中山11R｜累積回収率 94.4%（収支 -3,430円）"
+    },
+    {
+      "label": "高知2R",
+      "cum_roi": 94.4,
+      "cum_profit": -3430,
+      "tooltip": "#133 2026.12.06 (日) 高知2R｜累積回収率 94.4%（収支 -3,430円）"
     }
   ],
   "daily_series": [
@@ -857,7 +863,7 @@ window.K18_DATA = {
       "day_roi": 86.5,
       "cum_roi": 94.4,
       "cum_profit": -3430,
-      "tooltip": "12/06｜単日 86.5% / 累積 94.4%（11/34R的中）"
+      "tooltip": "12/06｜単日 86.5% / 累積 94.4%（11/35R的中）"
     }
   ],
   "track_stats": [
@@ -918,7 +924,7 @@ window.K18_DATA = {
     {
       "name": "高知",
       "category": "NAR",
-      "races": 13,
+      "races": 14,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -76639,8 +76645,12 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
-      "top3": [],
+      "settled": true,
+      "top3": [
+        "06",
+        "04",
+        "02"
+      ],
       "invest": 0,
       "return": 0,
       "hit": false,
