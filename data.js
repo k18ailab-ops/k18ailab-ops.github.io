@@ -1,27 +1,27 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.06 15:15 JST",
+  "generated_at": "2026.12.06 15:20 JST",
   "summary": {
     "total_races": 133,
-    "settled_races": 129,
-    "pending_races": 4,
+    "settled_races": 130,
+    "pending_races": 3,
     "hits": 42,
     "plus_races": 18,
-    "hit_rate": 32.6,
-    "invest": 60600,
+    "hit_rate": 32.3,
+    "invest": 61200,
     "return": 58370,
-    "profit": -2230,
-    "roi": 96.3,
+    "profit": -2830,
+    "roi": 95.4,
     "tansho_roi": 96.7,
     "tansho_hits": 13
   },
   "category_stats": {
     "JRA": {
-      "races": 66,
+      "races": 67,
       "hits": 21,
-      "invest": 39600,
+      "invest": 40200,
       "return": 32110,
-      "profit": -7490,
-      "roi": 81.1
+      "profit": -8090,
+      "roi": 79.9
     },
     "NAR": {
       "races": 63,
@@ -806,6 +806,12 @@ window.K18_DATA = {
       "cum_roi": 96.3,
       "cum_profit": -2230,
       "tooltip": "#129 2026.12.06 (日) 中京10R｜累積回収率 96.3%（収支 -2,230円）"
+    },
+    {
+      "label": "阪神11R",
+      "cum_roi": 95.4,
+      "cum_profit": -2830,
+      "tooltip": "#130 2026.12.06 (日) 阪神11R｜累積回収率 95.4%（収支 -2,830円）"
     }
   ],
   "daily_series": [
@@ -836,10 +842,10 @@ window.K18_DATA = {
     {
       "ymd": "20261206",
       "label": "12/06",
-      "day_roi": 92.3,
-      "cum_roi": 96.3,
-      "cum_profit": -2230,
-      "tooltip": "12/06｜単日 92.3% / 累積 96.3%（11/31R的中）"
+      "day_roi": 89.3,
+      "cum_roi": 95.4,
+      "cum_profit": -2830,
+      "tooltip": "12/06｜単日 89.3% / 累積 95.4%（11/32R的中）"
     }
   ],
   "track_stats": [
@@ -873,11 +879,11 @@ window.K18_DATA = {
     {
       "name": "阪神",
       "category": "JRA",
-      "races": 22,
+      "races": 23,
       "hits": 11,
-      "invest": 13200,
+      "invest": 13800,
       "return": 7940,
-      "roi": 60.2
+      "roi": 57.5
     },
     {
       "name": "中京",
@@ -918,23 +924,23 @@ window.K18_DATA = {
     {
       "name": "馬連",
       "hits": 27,
-      "invest": 27000,
+      "invest": 27300,
       "return": 24100,
-      "roi": 89.3
+      "roi": 88.3
     },
     {
       "name": "ワイド",
       "hits": 10,
-      "invest": 8800,
+      "invest": 8900,
       "return": 4840,
-      "roi": 55.0
+      "roi": 54.4
     },
     {
       "name": "3連複",
       "hits": 15,
-      "invest": 20000,
+      "invest": 20200,
       "return": 26820,
-      "roi": 134.1
+      "roi": 132.8
     }
   ],
   "races": [
@@ -96873,9 +96879,13 @@ window.K18_DATA = {
           ]
         ]
       },
-      "settled": false,
-      "top3": [],
-      "invest": 0,
+      "settled": true,
+      "top3": [
+        "09",
+        "06",
+        "12"
+      ],
+      "invest": 600,
       "return": 0,
       "hit": false,
       "hits": []
