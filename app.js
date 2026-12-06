@@ -1,4 +1,35 @@
 (function () {
+  const MY_MARKS = ['', '◎', '○', '▲', '△', '☆', '消'];
+
+  function loadMyMarks() {
+    try {
+      return JSON.parse(localStorage.getItem('k18_my_marks') || '{}');
+    } catch {
+      return {};
+    }
+  }
+
+  function saveMyMark(raceId, num, val) {
+    const all = loadMyMarks();
+    if (!all[raceId]) all[raceId] = {};
+    if (val) {
+      all[raceId][num] = val;
+    } else {
+      delete all[raceId][num];
+    }
+    try {
+      localStorage.setItem('k18_my_marks', JSON.stringify(all));
+    } catch {}
+  }
+
+  function getAiGrade(h) {
+    const idx = Number(h.ai_index) || 0;
+    if (h.ai_rank === 1 || idx >= 85) return 'S';
+    if (h.ai_rank <= 3 || idx >= 75) return 'A';
+    if (h.ai_rank <= 6 || idx >= 64) return 'B';
+    return 'C';
+  }
+
   const state = {
     data: null,
     category: 'all',
@@ -6,6 +37,8 @@
     track: '',
     raceId: '',
     viewTab: 'umabashira',
+    boardLayout: 'vertical', // 'vertical' (SPAIA新聞馬柱) | 'horizontal' (横一覧)
+    boardPreset: 'all',      // 'all' (標準) | 'ai' (AI重視) | 'past' (過去走重視)
     runnerSort: 'num',
     chartMode: 'race',
     ledgerPage: 1,
@@ -300,6 +333,169 @@
       </td>`;
   }
 
+  function renderSpaiaPastCell(p) {
+    if (!p || (!p.rank && !p.date && !p.track)) {
+      return '<td class="sp-past-cell"><div class="sp-past-empty">—</div></td>';
+    }
+    const rk = String(p.rank || '-');
+    const rkBg = rk === '1' ? 'rank-bg-1' : rk === '2' ? 'rank-bg-2' : rk === '3' ? 'rank-bg-3' : '';
+    const rkCls = rk === '1' ? 'r1' : rk === '2' ? 'r2' : rk === '3' ? 'r3' : '';
+    const diffStr =
+      p.diff !== null && p.diff !== undefined ? `着差 ${p.diff >= 0 ? '+' : ''}${Number(p.diff).toFixed(1)}` : '';
+    const topLeft = [p.date, p.track].filter(Boolean).join(' ') || (p.jra ? 'JRA' : '過去走');
+    const subParts = [p.passing ? `通過 ${p.passing}` : '', diffStr].filter(Boolean);
+
+    return `
+      <td class="sp-past-cell ${rkBg}">
+        <div class="sp-past-head">
+          <span>${esc(topLeft)}</span>
+          ${p.jra ? '<span style="color:#6d28d9;font-weight:900;">JRA</span>' : ''}
+        </div>
+        <div class="sp-past-main">
+          <span class="sp-past-rk ${rkCls}">${esc(rk)}<small style="font-size:10px;font-weight:700;">着</small></span>
+          <span class="sp-past-dist">${esc(p.dist || '')}</span>
+        </div>
+        ${subParts.length ? `<div class="sp-past-sub">${esc(subParts.join(' / '))}</div>` : ''}
+      </td>`;
+  }
+
+  function renderSpaiaVerticalBoard(r, runners, top3Map) {
+    if (!runners || runners.length === 0) {
+      return '<div class="empty-box">このレースの出馬表データはまだ記録されていません。</div>';
+    }
+    const myMarksMap = loadMyMarks()[r.race_id] || {};
+    const showAiRow = state.boardPreset === 'all' || state.boardPreset === 'ai';
+    const showPastRows = state.boardPreset === 'all' || state.boardPreset === 'past';
+    const pastCount = state.boardPreset === 'ai' ? 2 : 4;
+
+    const colClass = (h) => {
+      const fin = top3Map[h.num];
+      return ['spaia-col', h.mark === '◎' ? 'is-honmei' : '', fin === 1 ? 'is-winner' : ''].filter(Boolean).join(' ');
+    };
+
+    // 1) 枠番・馬番ヘッダー行
+    const wakuRow = runners
+      .map((h) => {
+        const w = Math.min(8, Math.max(1, Number(h.waku) || 1));
+        return `<th class="${colClass(h)}"><div class="sp-waku-head sp-waku-${w}"><span class="sp-waku-num">${w}枠</span><span class="sp-umaban">${esc(h.num)}</span></div></th>`;
+      })
+      .join('');
+
+    // 2) AI印＋MY印（タップ編集）行
+    const marksRow = runners
+      .map((h) => {
+        const my = myMarksMap[h.num] || '';
+        return `
+          <td class="${colClass(h)} sp-marks-cell">
+            <div class="sp-marks-row">
+              <div class="sp-ai-mark-box">
+                <span class="sp-mini-lbl">AI印</span>
+                <span class="sp-ai-mark mark-${esc(h.mark)}">${esc(h.mark || '—')}</span>
+              </div>
+              <button type="button" class="sp-my-btn ${my ? 'has-mark' : ''}" data-my-num="${esc(h.num)}" title="クリックで自分の予想印を切替">
+                <span class="sp-mini-lbl">MY印</span>
+                <span class="sp-my-val">${esc(my || '＋')}</span>
+              </button>
+            </div>
+          </td>`;
+      })
+      .join('');
+
+    // 3) 馬名・騎手・オッズ行
+    const horseRow = runners
+      .map((h) => {
+        const oddsDisp = h.odds && h.odds < 99 ? `${Number(h.odds).toFixed(1)}倍` : '—';
+        const popDisp = h.pop_rank && h.pop_rank < 90 ? `${h.pop_rank}人気` : '';
+        const tags = [];
+        if (h.is_jra_drop) tags.push('<span class="htag htag-jra">JRA転入</span>');
+        if (h.has_pace) tags.push('<span class="htag htag-pace">先行力◎</span>');
+        if (h.has_close) tags.push('<span class="htag htag-close">前走接戦</span>');
+        return `
+          <td class="${colClass(h)} sp-horse-cell">
+            <div class="sp-horse-name">${esc(h.name)}</div>
+            <div class="sp-jockey-line">
+              <span>${esc(h.jockey || '—')}</span>
+              <span>${h.kinryo ? `${esc(h.kinryo)}kg` : ''}</span>
+            </div>
+            ${h.sex_age || h.horse_weight ? `<div class="sp-meta-line">${esc([h.sex_age, h.horse_weight].filter(Boolean).join(' / '))}</div>` : ''}
+            ${tags.length ? `<div class="horse-tags">${tags.join('')}</div>` : ''}
+            <div class="sp-odds-row">
+              <span class="sp-odds-num">${oddsDisp}</span>
+              ${popDisp ? `<span class="sp-pop-badge ${h.pop_rank === 1 ? 'p1' : ''}">${esc(popDisp)}</span>` : ''}
+            </div>
+          </td>`;
+      })
+      .join('');
+
+    // 4) AI評価（S/A/B/C）・AI指数・勝率/複勝率・期待値(EV)行
+    const aiRow = runners
+      .map((h) => {
+        const grade = getAiGrade(h);
+        const aiIdx = h.ai_index ? Number(h.ai_index).toFixed(1) : '—';
+        const aiPct = h.ai_index ? Math.min(100, Math.max(10, Number(h.ai_index))) : 0;
+        const wp = h.pred_win_prob != null ? `勝率 ${(Number(h.pred_win_prob) * 100).toFixed(1)}%` : '';
+        const tp = h.pred_top3_prob != null ? `複勝 ${(Number(h.pred_top3_prob) * 100).toFixed(1)}%` : '';
+        const ev = h.ev_win != null ? Number(h.ev_win) : null;
+        return `
+          <td class="${colClass(h)} sp-ai-cell">
+            <div class="sp-ai-top">
+              <span class="sp-grade grade-${grade}">${grade}</span>
+              <span class="sp-ai-score ${h.ai_rank === 1 ? 'top1' : ''}">${aiIdx}</span>
+            </div>
+            <div class="ai-bar"><i style="width:${aiPct}%;"></i></div>
+            ${
+              wp || tp || ev != null
+                ? `<div class="sp-ai-metrics">
+                     ${wp || tp ? `<span>${esc([wp, tp].filter(Boolean).join(' / '))}</span>` : ''}
+                     ${ev != null ? `<span class="sp-ev-pill ${ev >= 1.0 ? 'ev-good' : ''}">期待値EV ${ev.toFixed(2)}</span>` : ''}
+                   </div>`
+                : `<div class="sp-ai-metrics"><span>AI順位 ${h.ai_rank || '-'}位</span></div>`
+            }
+          </td>`;
+      })
+      .join('');
+
+    // 5) 過去走 1〜4走前（行ごとに全頭横並び）
+    const pastLabels = ['前走', '2走前', '3走前', '4走前'];
+    let pastRowsHtml = '';
+    if (showPastRows || pastCount > 0) {
+      for (let i = 0; i < pastCount; i++) {
+        const cells = runners.map((h) => renderSpaiaPastCell((h.pasts || [])[i])).join('');
+        pastRowsHtml += `<tr><th class="spaia-row-label">${pastLabels[i]}</th>${cells}</tr>`;
+      }
+    }
+
+    // 6) 確定結果行
+    const resRow = runners
+      .map((h) => {
+        const fin = top3Map[h.num];
+        const inner = fin
+          ? `<span class="res-badge res-${fin}">${fin}着</span>`
+          : r.settled
+          ? '<span style="color:#94a3b8;font-weight:700;">着外</span>'
+          : '<span style="color:#cbd5e1;">—</span>';
+        return `<td class="${colClass(h)} sp-res-cell">${inner}</td>`;
+      })
+      .join('');
+
+    return `
+      <div class="spaia-board-wrap">
+        <table class="spaia-table">
+          <thead>
+            <tr><th class="spaia-row-label">枠 / 馬番</th>${wakuRow}</tr>
+          </thead>
+          <tbody>
+            <tr><th class="spaia-row-label">AI印<br>MY印</th>${marksRow}</tr>
+            <tr><th class="spaia-row-label">馬名<br>騎手<br>オッズ</th>${horseRow}</tr>
+            ${showAiRow ? `<tr><th class="spaia-row-label">AI評価<br>指数/EV</th>${aiRow}</tr>` : ''}
+            ${pastRowsHtml}
+            <tr><th class="spaia-row-label">確定結果</th>${resRow}</tr>
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+
   function renderRaceDetail() {
     const card = document.getElementById('raceDetailCard');
     const r = (state.data.races || []).find((x) => x.race_id === state.raceId);
@@ -431,6 +627,8 @@
       `
       : '<div style="font-size:13px;color:#64748b;">確定待ち（発走後に公式払戻金から自動精算されます）</div>';
 
+    const spaiaVerticalHtml = renderSpaiaVerticalBoard(r, runners, top3Map);
+
     card.innerHTML = `
       <div class="race-head">
         <div>
@@ -446,7 +644,7 @@
       </div>
 
       <div class="view-tabs" role="tablist">
-        <button type="button" class="view-tab ${state.viewTab === 'umabashira' ? 'active' : ''}" data-vtab="umabashira">出馬表・馬柱（AI指数）</button>
+        <button type="button" class="view-tab ${state.viewTab === 'umabashira' ? 'active' : ''}" data-vtab="umabashira">出馬表・馬柱（SPAIA風）</button>
         <button type="button" class="view-tab ${state.viewTab === 'prediction' ? 'active' : ''}" data-vtab="prediction">AI予想・買い目・結果検証</button>
       </div>
 
@@ -454,35 +652,58 @@
         ${
           state.viewTab === 'umabashira'
             ? `${partialBanner}
-               <div class="sort-bar">
-                 <div class="sort-group" role="group" aria-label="馬柱の並び替え">
-                   <span class="sort-label">並び替え:</span>
-                   <button type="button" class="sort-btn ${state.runnerSort === 'num' ? 'active' : ''}" data-sort="num">馬番順</button>
-                   <button type="button" class="sort-btn ${state.runnerSort === 'ai' ? 'active' : ''}" data-sort="ai">AI指数順</button>
-                   <button type="button" class="sort-btn ${state.runnerSort === 'odds' ? 'active' : ''}" data-sort="odds">人気（オッズ）順</button>
+               <div class="spaia-toolbar">
+                 <div class="spaia-tool-left">
+                   <div class="sort-group" role="group" aria-label="表示形式">
+                     <span class="sort-label">形式:</span>
+                     <button type="button" class="sort-btn ${state.boardLayout === 'vertical' ? 'active' : ''}" data-layout="vertical">新聞馬柱（縦）</button>
+                     <button type="button" class="sort-btn ${state.boardLayout === 'horizontal' ? 'active' : ''}" data-layout="horizontal">一覧表（横）</button>
+                   </div>
+                   ${
+                     state.boardLayout === 'vertical'
+                       ? `<div class="sort-group" role="group" aria-label="カスタム表示">
+                            <span class="sort-label">カスタム:</span>
+                            <button type="button" class="sort-btn ${state.boardPreset === 'all' ? 'active' : ''}" data-preset="all">標準</button>
+                            <button type="button" class="sort-btn ${state.boardPreset === 'ai' ? 'active' : ''}" data-preset="ai">AI重視</button>
+                            <button type="button" class="sort-btn ${state.boardPreset === 'past' ? 'active' : ''}" data-preset="past">過去走重視</button>
+                          </div>`
+                       : ''
+                   }
                  </div>
-                 <span style="font-size:12px;color:#5b6b82;">出走 ${runners.length}頭</span>
+                 <div class="spaia-tool-right">
+                   <div class="sort-group" role="group" aria-label="馬柱の並び替え">
+                     <span class="sort-label">並び:</span>
+                     <button type="button" class="sort-btn ${state.runnerSort === 'num' ? 'active' : ''}" data-sort="num">馬番順</button>
+                     <button type="button" class="sort-btn ${state.runnerSort === 'ai' ? 'active' : ''}" data-sort="ai">AI指数順</button>
+                     <button type="button" class="sort-btn ${state.runnerSort === 'odds' ? 'active' : ''}" data-sort="odds">人気順</button>
+                   </div>
+                   <span style="font-size:12px;color:#5b6b82;font-weight:700;">出走 ${runners.length}頭</span>
+                 </div>
                </div>
-               <div class="umabashira-wrap">
-                 <table class="umabashira">
-                   <thead>
-                     <tr>
-                       <th>枠</th>
-                       <th>番</th>
-                       <th>印</th>
-                       <th>AI指数</th>
-                       <th style="text-align:left;padding-left:10px;">馬名 / 騎手 / 特徴</th>
-                       <th>オッズ</th>
-                       <th>前走</th>
-                       <th>2走前</th>
-                       <th>3走前</th>
-                       <th>4走前</th>
-                       <th>結果</th>
-                     </tr>
-                   </thead>
-                   <tbody>${umabashiraBody}</tbody>
-                 </table>
-               </div>`
+               ${
+                 state.boardLayout === 'vertical'
+                   ? spaiaVerticalHtml
+                   : `<div class="umabashira-wrap">
+                        <table class="umabashira">
+                          <thead>
+                            <tr>
+                              <th>枠</th>
+                              <th>番</th>
+                              <th>印</th>
+                              <th>AI指数</th>
+                              <th style="text-align:left;padding-left:10px;">馬名 / 騎手 / 特徴</th>
+                              <th>オッズ</th>
+                              <th>前走</th>
+                              <th>2走前</th>
+                              <th>3走前</th>
+                              <th>4走前</th>
+                              <th>結果</th>
+                            </tr>
+                          </thead>
+                          <tbody>${umabashiraBody}</tbody>
+                        </table>
+                      </div>`
+               }`
             : `${picksHtml}
                <div class="bet-result-split">
                  <div class="info-panel">
@@ -505,9 +726,33 @@
       });
     });
 
-    card.querySelectorAll('.sort-btn').forEach((btn) => {
+    card.querySelectorAll('[data-layout]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.boardLayout = btn.dataset.layout;
+        renderRaceDetail();
+      });
+    });
+
+    card.querySelectorAll('[data-preset]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.boardPreset = btn.dataset.preset;
+        renderRaceDetail();
+      });
+    });
+
+    card.querySelectorAll('[data-sort]').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.runnerSort = btn.dataset.sort;
+        renderRaceDetail();
+      });
+    });
+
+    card.querySelectorAll('.sp-my-btn[data-my-num]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const num = btn.dataset.myNum;
+        const cur = (loadMyMarks()[r.race_id] || {})[num] || '';
+        const nextIdx = (MY_MARKS.indexOf(cur) + 1) % MY_MARKS.length;
+        saveMyMark(r.race_id, num, MY_MARKS[nextIdx]);
         renderRaceDetail();
       });
     });

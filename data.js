@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 01:07 JST",
+  "generated_at": "2026.12.07 01:30 JST",
   "summary": {
     "total_races": 157,
     "settled_races": 140,

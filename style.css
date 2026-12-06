@@ -1491,3 +1491,370 @@ body {
 @media (max-width: 560px) {
   .highlights-grid { grid-template-columns: 1fr; }
 }
+
+/* =========================================================
+   SPAIA競馬風：縦型デジタル馬柱（新聞レイアウト）＆カスタムUI
+   ========================================================= */
+.spaia-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.spaia-tool-left,
+.spaia-tool-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.spaia-board-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.spaia-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: max-content;
+  min-width: 100%;
+  font-size: 12px;
+}
+
+.spaia-table th,
+.spaia-table td {
+  border-right: 1px solid #dce3ee;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+/* 左端：項目見出し列（横スクロールしても固定） */
+.spaia-row-label {
+  position: sticky;
+  left: 0;
+  z-index: 12;
+  width: 74px;
+  min-width: 74px;
+  max-width: 74px;
+  background: #eef2f7;
+  color: #334155;
+  font-weight: 800;
+  font-size: 11px;
+  text-align: center;
+  padding: 8px 4px !important;
+  vertical-align: middle !important;
+  border-right: 2px solid #cbd5e1 !important;
+  box-shadow: 2px 0 6px rgba(15, 29, 54, 0.06);
+}
+
+.spaia-col {
+  width: 144px;
+  min-width: 144px;
+  max-width: 152px;
+  padding: 0;
+  background: #fff;
+}
+
+.spaia-col.is-honmei {
+  background: #fffdf2;
+}
+
+.spaia-col.is-winner {
+  background: #f2fbf6;
+}
+
+/* 枠番カラーヘッダー帯 */
+.sp-waku-head {
+  padding: 7px 6px;
+  text-align: center;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.sp-waku-1 { background: #ffffff; color: #111; border-bottom: 2px solid #94a3b8; }
+.sp-waku-2 { background: #1e293b; color: #fff; }
+.sp-waku-3 { background: #d93025; color: #fff; }
+.sp-waku-4 { background: #1a73e8; color: #fff; }
+.sp-waku-5 { background: #f5c518; color: #111; }
+.sp-waku-6 { background: #1e8e3e; color: #fff; }
+.sp-waku-7 { background: #f28b20; color: #fff; }
+.sp-waku-8 { background: #e86ca8; color: #fff; }
+
+.sp-waku-num {
+  font-size: 10px;
+  opacity: 0.85;
+  font-weight: 800;
+}
+
+.sp-umaban {
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+/* AI印＋MY印＋S/A/B/C評価セル */
+.sp-marks-cell {
+  padding: 7px 8px !important;
+  text-align: center;
+}
+
+.sp-marks-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.sp-ai-mark-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.sp-mini-lbl {
+  font-size: 9px;
+  font-weight: 800;
+  color: #64748b;
+  letter-spacing: 0.04em;
+}
+
+.sp-ai-mark {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.1;
+  min-height: 22px;
+}
+
+.sp-my-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+  border-radius: 6px;
+  padding: 2px 4px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.14s;
+}
+
+.sp-my-btn:hover {
+  border-color: var(--red);
+  background: #fff5f6;
+}
+
+.sp-my-btn .sp-my-val {
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.15;
+  color: #94a3b8;
+}
+
+.sp-my-btn.has-mark {
+  border-style: solid;
+  border-color: var(--blue);
+  background: var(--blue-soft);
+}
+
+.sp-my-btn.has-mark .sp-my-val {
+  color: var(--blue);
+}
+
+/* 馬名・騎手・オッズセル */
+.sp-horse-cell {
+  padding: 9px 8px !important;
+}
+
+.sp-horse-name {
+  font-size: 13.5px;
+  font-weight: 900;
+  color: var(--navy);
+  line-height: 1.25;
+  margin-bottom: 4px;
+  word-break: break-all;
+}
+
+.sp-jockey-line {
+  font-size: 11px;
+  color: #334155;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.sp-meta-line {
+  font-size: 10px;
+  color: var(--text-sub);
+  margin-top: 2px;
+}
+
+.sp-odds-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px dotted #dbe2ec;
+}
+
+.sp-odds-num {
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--red);
+}
+
+.sp-pop-badge {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #edf2f8;
+  color: #334155;
+}
+
+.sp-pop-badge.p1 { background: #fdecef; color: var(--red); }
+
+/* AI指数・評価ランク・勝率・EVセル */
+.sp-ai-cell {
+  padding: 8px 8px !important;
+}
+
+.sp-ai-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.sp-grade {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.grade-S { background: linear-gradient(135deg, #f5c518, #e69d00); color: #111; }
+.grade-A { background: #d92d4a; color: #fff; }
+.grade-B { background: #1a66d1; color: #fff; }
+.grade-C { background: #cbd5e1; color: #334155; }
+
+.sp-ai-score {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--navy);
+}
+
+.sp-ai-score.top1 { color: var(--red); }
+
+.sp-ai-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 5px;
+  font-size: 10px;
+  color: var(--text-sub);
+}
+
+.sp-ev-pill {
+  display: inline-block;
+  margin-top: 3px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 800;
+  background: #eef2f6;
+  color: #475569;
+}
+
+.sp-ev-pill.ev-good {
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+/* 新聞風 過去走セル（縦馬柱） */
+.sp-past-cell {
+  padding: 7px 7px !important;
+  min-height: 76px;
+  background: #fcfdff;
+}
+
+.sp-past-cell.rank-bg-1 { background: #fffbeb; }
+.sp-past-cell.rank-bg-2 { background: #eff6ff; }
+.sp-past-cell.rank-bg-3 { background: #fff7ed; }
+
+.sp-past-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  color: #64748b;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.sp-past-main {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.sp-past-rk {
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.1;
+  color: #334155;
+}
+
+.sp-past-rk.r1 { color: #b45309; }
+.sp-past-rk.r2 { color: #1d4ed8; }
+.sp-past-rk.r3 { color: #c2410c; }
+
+.sp-past-dist {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.sp-past-sub {
+  font-size: 10px;
+  color: #475569;
+  margin-top: 3px;
+  line-height: 1.3;
+}
+
+.sp-past-empty {
+  text-align: center;
+  color: #cbd5e1;
+  padding: 16px 0;
+  font-size: 11px;
+}
+
+/* 確定結果行 */
+.sp-res-cell {
+  padding: 7px 6px !important;
+  text-align: center;
+  vertical-align: middle !important;
+}
