@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.07 17:55 JST",
+  "generated_at": "2026.12.07 17:58 JST",
   "summary": {
     "total_races": 184,
-    "settled_races": 182,
+    "settled_races": 183,
     "bet_races": 110,
-    "skipped_races": 72,
-    "pending_races": 2,
+    "skipped_races": 73,
+    "pending_races": 1,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 40.9,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 38,
-      "skipped": 72,
+      "skipped": 73,
       "hits": 23,
       "hit_rate": 60.5,
       "invest": 26000,
@@ -1254,6 +1254,12 @@
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "#182 2026.12.07 (月) 名古屋7R｜累積回収率 98.5%（収支 -1,050円）"
+    },
+    {
+      "label": "佐賀7R",
+      "cum_roi": 98.5,
+      "cum_profit": -1050,
+      "tooltip": "#183 2026.12.07 (月) 佐賀7R｜累積回収率 98.5%（収支 -1,050円）"
     }
   ],
   "daily_series": [
@@ -1295,7 +1301,7 @@
       "day_roi": 61.6,
       "cum_roi": 98.5,
       "cum_profit": -1050,
-      "tooltip": "12/07｜単日 61.6% / 累積 98.5%（2/25R的中）"
+      "tooltip": "12/07｜単日 61.6% / 累積 98.5%（2/26R的中）"
     }
   ],
   "track_stats": [
@@ -1311,7 +1317,7 @@
     {
       "name": "佐賀",
       "category": "NAR",
-      "races": 29,
+      "races": 30,
       "hits": 1,
       "invest": 2000,
       "return": 2580,
@@ -133589,8 +133595,8 @@
           "kinryo": "54.0",
           "jockey": "山下裕貴",
           "horse_weight": "473 (-3) 9.7 3",
-          "odds": 9.8,
-          "pop_rank": 3,
+          "odds": 3.6,
+          "pop_rank": 2,
           "mark": "○",
           "ai_score": 21.22,
           "ai_index": 35.0,
@@ -133645,7 +133651,8 @@
               "passing": "2-2-1-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 4,
@@ -133909,7 +133916,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 7,
@@ -133919,8 +133927,8 @@
           "kinryo": "56.0",
           "jockey": "川島拓",
           "horse_weight": "473 (+4) 16.1 5",
-          "odds": 16.1,
-          "pop_rank": 5,
+          "odds": 12.2,
+          "pop_rank": 3,
           "mark": "",
           "ai_score": 11.53,
           "ai_index": 35.0,
@@ -133975,7 +133983,8 @@
               "passing": "2-2-2-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -134188,10 +134197,18 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "07",
+        "08",
+        "03"
+      ],
+      "finish_positions": {
+        "07": "1",
+        "08": "2",
+        "03": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
