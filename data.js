@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 13:45 JST",
+  "generated_at": "2026.12.07 13:51 JST",
   "summary": {
-    "total_races": 163,
+    "total_races": 164,
     "settled_races": 163,
     "bet_races": 106,
     "skipped_races": 57,
-    "pending_races": 0,
+    "pending_races": 1,
     "hits": 43,
     "plus_races": 19,
     "hit_rate": 40.6,
@@ -1301,7 +1301,6 @@ window.K18_DATA = {
       "course": "",
       "post_time": "11:00",
       "is_main": true,
-      "upcoming": false,
       "picks": [],
       "runners": [],
       "has_full_runners": false,
@@ -1380,7 +1379,6 @@ window.K18_DATA = {
       "course": "11:10発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "11:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -1735,7 +1733,6 @@ window.K18_DATA = {
       "course": "11:30発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "11:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -2069,7 +2066,6 @@ window.K18_DATA = {
       "course": "11:40発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "11:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -2393,7 +2389,6 @@ window.K18_DATA = {
       "course": "12:00発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:00",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -2749,7 +2744,6 @@ window.K18_DATA = {
       "course": "12:10発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:10",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -3102,7 +3096,6 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -3460,7 +3453,6 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1230m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -3815,7 +3807,6 @@ window.K18_DATA = {
       "course": "13:03発走 / ダ1580m (右) / 天候:曇 / 馬場:良",
       "post_time": "13:03",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -4171,7 +4162,6 @@ window.K18_DATA = {
       "course": "13:10発走 / ダ820m (右) / 天候:雨 / 馬場:良",
       "post_time": "13:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -4530,7 +4520,6 @@ window.K18_DATA = {
       "course": "13:33発走 / ダ1580m (右) / 天候:雨 / 馬場:良",
       "post_time": "13:33",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -4886,7 +4875,6 @@ window.K18_DATA = {
       "course": "13:40発走 / ダ1230m (右) / 天候:雨 / 馬場:良",
       "post_time": "13:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -5240,7 +5228,6 @@ window.K18_DATA = {
       "course": "14:03発走 / ダ1400m (右) / 天候:雨 / 馬場:良",
       "post_time": "14:03",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -5595,7 +5582,6 @@ window.K18_DATA = {
       "course": "14:10発走 / ダ820m (右) / 天候:雨 / 馬場:稍",
       "post_time": "14:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -5947,7 +5933,6 @@ window.K18_DATA = {
       "course": "14:35発走 / ダ1400m (右) / 天候:雨 / 馬場:稍",
       "post_time": "14:35",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -6302,7 +6287,6 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1230m (右) / 天候:雨 / 馬場:稍",
       "post_time": "14:45",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -6658,7 +6642,6 @@ window.K18_DATA = {
       "course": "15:10発走 / ダ1580m (右) / 天候:雨 / 馬場:稍",
       "post_time": "15:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -7013,7 +6996,6 @@ window.K18_DATA = {
       "course": "15:30発走 / ダ1230m (右) / 天候:雨 / 馬場:稍",
       "post_time": "15:30",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -7368,7 +7350,6 @@ window.K18_DATA = {
       "course": "15:45発走 / ダ1400m (右) / 天候:雨 / 馬場:稍",
       "post_time": "15:45",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -7721,7 +7702,6 @@ window.K18_DATA = {
       "course": "16:00発走 / ダ1400m (右) / 天候:雨 / 馬場:重",
       "post_time": "16:00",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -8078,7 +8058,6 @@ window.K18_DATA = {
       "course": "11:40発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "11:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -8745,7 +8724,6 @@ window.K18_DATA = {
       "course": "12:00発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -9480,7 +9458,6 @@ window.K18_DATA = {
       "course": "12:10発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:10",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -10214,7 +10191,6 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:30",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -11009,7 +10985,6 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1230m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -11870,7 +11845,6 @@ window.K18_DATA = {
       "course": "13:00発走 / ダ1580m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:00",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -12603,7 +12577,6 @@ window.K18_DATA = {
       "course": "13:10発走 / ダ820m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -13464,7 +13437,6 @@ window.K18_DATA = {
       "course": "13:30発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -14200,7 +14172,6 @@ window.K18_DATA = {
       "course": "13:40発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -14851,7 +14822,6 @@ window.K18_DATA = {
       "course": "14:00発走 / ダ1400m (右) / 天候:晴 / 馬場:良",
       "post_time": "14:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -15648,7 +15618,6 @@ window.K18_DATA = {
       "course": "14:35発走 / ダ1580m (右) / 天候:晴 / 馬場:良",
       "post_time": "14:35",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -16260,7 +16229,6 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "14:45",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -16939,7 +16907,6 @@ window.K18_DATA = {
       "course": "15:10発走 / ダ1580m (右) / 天候:晴 / 馬場:良",
       "post_time": "15:10",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -17686,7 +17653,6 @@ window.K18_DATA = {
       "course": "15:20発走 / ダ1700m (右) / 天候:晴 / 馬場:稍",
       "post_time": "15:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -18433,7 +18399,6 @@ window.K18_DATA = {
       "course": "15:45発走 / ダ1900m (右) / 天候:晴 / 馬場:良",
       "post_time": "15:45",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -19316,7 +19281,6 @@ window.K18_DATA = {
       "course": "15:55発走 / ダ1230m (右) / 天候:晴 / 馬場:稍",
       "post_time": "15:55",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -20199,7 +20163,6 @@ window.K18_DATA = {
       "course": "16:20発走 / ダ1400m (右) / 天候:晴 / 馬場:良",
       "post_time": "16:20",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -20957,7 +20920,6 @@ window.K18_DATA = {
       "course": "16:30発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "16:30",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -21840,7 +21802,6 @@ window.K18_DATA = {
       "course": "09:40発走 / ダ1400m 左 / 予報 稍 / 直線：弱横風",
       "post_time": "09:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -22643,7 +22604,6 @@ window.K18_DATA = {
       "course": "09:50発走 / ダ1400m 右 / 予報 稍 / 直線：無風",
       "post_time": "09:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -23236,7 +23196,6 @@ window.K18_DATA = {
       "course": "10:00発走 / ダ1200m 右 / 予報 良 / 直線：無風",
       "post_time": "10:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -23975,7 +23934,6 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "14:45",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -24858,7 +24816,6 @@ window.K18_DATA = {
       "course": "14:50発走 / ダ1600m (右) / 天候:晴 / 馬場:重",
       "post_time": "14:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -25469,7 +25426,6 @@ window.K18_DATA = {
       "course": "10:10発走 / ダ1800m 左 / 予報 稍 / 直線：弱横風",
       "post_time": "10:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -26514,7 +26470,6 @@ window.K18_DATA = {
       "course": "10:20発走 / 芝1600m 右 外 A / 予報 良 / 直線：無風",
       "post_time": "10:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -27261,7 +27216,6 @@ window.K18_DATA = {
       "course": "10:30発走 / ダ1800m 右 / 予報 良 / 直線：無風",
       "post_time": "10:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -27892,7 +27846,6 @@ window.K18_DATA = {
       "course": "15:20発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "15:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -28571,7 +28524,6 @@ window.K18_DATA = {
       "course": "15:25発走 / ダ1600m (右) / 天候:晴 / 馬場:重",
       "post_time": "15:25",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -29319,7 +29271,6 @@ window.K18_DATA = {
       "course": "10:40発走 / ダ1400m 左 / 予報 稍 / 直線：弱横風",
       "post_time": "10:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -30500,7 +30451,6 @@ window.K18_DATA = {
       "course": "10:50発走 / ダ1800m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "10:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -31045,7 +30995,6 @@ window.K18_DATA = {
       "course": "11:00発走 / 芝1600m 右 外 A / 予報 良 / 直線：無風",
       "post_time": "11:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -31979,7 +31928,6 @@ window.K18_DATA = {
       "course": "15:55発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "15:55",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -32794,7 +32742,6 @@ window.K18_DATA = {
       "course": "16:05発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "16:05",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -33473,7 +33420,6 @@ window.K18_DATA = {
       "course": "11:10発走 / 芝1600m 左 A / 予報 良 / 直線：弱横風",
       "post_time": "11:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -34102,7 +34048,6 @@ window.K18_DATA = {
       "course": "11:20発走 / 芝1800m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "11:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -34531,7 +34476,6 @@ window.K18_DATA = {
       "course": "11:30発走 / ダ1800m 右 / 予報 良 / 直線：無風",
       "post_time": "11:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -35132,7 +35076,6 @@ window.K18_DATA = {
       "course": "16:25発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "16:25",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -35879,7 +35822,6 @@ window.K18_DATA = {
       "course": "16:40発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "16:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -36694,7 +36636,6 @@ window.K18_DATA = {
       "course": "12:00発走 / 芝2000m 左 A / 予報 良 / 直線：弱横風",
       "post_time": "12:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -37641,7 +37582,6 @@ window.K18_DATA = {
       "course": "12:10発走 / 芝2000m 右 A / 予報 良 / 直線：弱横風",
       "post_time": "12:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -37944,7 +37884,6 @@ window.K18_DATA = {
       "course": "12:20発走 / 芝2000m 右 A / 予報 良 / 直線：弱追風",
       "post_time": "12:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -38297,7 +38236,6 @@ window.K18_DATA = {
       "course": "17:00発走 / ダ1750m (右) / 天候:曇 / 馬場:稍",
       "post_time": "17:00",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -38976,7 +38914,6 @@ window.K18_DATA = {
       "course": "17:15発走 / ダ1800m (右) / 天候:晴 / 馬場:重",
       "post_time": "17:15",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -39859,7 +39796,6 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1900m 左 / 予報 良 / 直線：弱横風",
       "post_time": "12:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -40904,7 +40840,6 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1200m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "12:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -41231,7 +41166,6 @@ window.K18_DATA = {
       "course": "12:50発走 / ダ1800m 右 / 予報 良 / 直線：弱横風",
       "post_time": "12:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -41636,7 +41570,6 @@ window.K18_DATA = {
       "course": "17:35発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "17:35",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -42315,7 +42248,6 @@ window.K18_DATA = {
       "course": "17:45発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "17:45",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -43198,7 +43130,6 @@ window.K18_DATA = {
       "course": "13:00発走 / ダ1200m 左 / 予報 良 / 直線：弱横風",
       "post_time": "13:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -44243,7 +44174,6 @@ window.K18_DATA = {
       "course": "13:10発走 / ダ1800m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "13:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -45152,7 +45082,6 @@ window.K18_DATA = {
       "course": "13:20発走 / ダ1200m 右 / 予報 良 / 直線：弱横風",
       "post_time": "13:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -46335,7 +46264,6 @@ window.K18_DATA = {
       "course": "18:05発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "18:05",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -47218,7 +47146,6 @@ window.K18_DATA = {
       "course": "18:20発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "18:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -47829,7 +47756,6 @@ window.K18_DATA = {
       "course": "13:30発走 / 芝2000m 左 A / 予報 良 / 直線：弱横風",
       "post_time": "13:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -49146,7 +49072,6 @@ window.K18_DATA = {
       "course": "13:45発走 / 芝1200m 右 A / 予報 良 / 直線：弱横風",
       "post_time": "13:45",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -49628,7 +49553,6 @@ window.K18_DATA = {
       "course": "13:55発走 / 障3570m 芝 / 予報 良 / 直線：弱横風",
       "post_time": "13:55",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -50605,7 +50529,6 @@ window.K18_DATA = {
       "course": "18:35発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "18:35",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -51488,7 +51411,6 @@ window.K18_DATA = {
       "course": "18:50発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "18:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -52303,7 +52225,6 @@ window.K18_DATA = {
       "course": "14:05発走 / 芝1600m 左 A / 予報 良 / 直線：弱向風",
       "post_time": "14:05",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -52810,7 +52731,6 @@ window.K18_DATA = {
       "course": "14:20発走 / ダ1200m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "14:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -53991,7 +53911,6 @@ window.K18_DATA = {
       "course": "14:31発走 / 芝2000m 右 A / 予報 良 / 直線：弱横風",
       "post_time": "14:31",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -54569,7 +54488,6 @@ window.K18_DATA = {
       "course": "19:05発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "19:05",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -55259,7 +55177,6 @@ window.K18_DATA = {
       "course": "19:20発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "19:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -56017,7 +55934,6 @@ window.K18_DATA = {
       "course": "14:40発走 / ダ1800m 左 / 予報 良 / 直線：無風",
       "post_time": "14:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -57198,7 +57114,6 @@ window.K18_DATA = {
       "course": "14:55発走 / ダ1200m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "14:55",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -58311,7 +58226,6 @@ window.K18_DATA = {
       "course": "15:05発走 / ダ1800m 右 / 予報 良 / 直線：弱横風",
       "post_time": "15:05",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -59155,7 +59069,6 @@ window.K18_DATA = {
       "course": "19:35発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "19:35",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -59970,7 +59883,6 @@ window.K18_DATA = {
       "course": "19:50発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "19:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -60717,7 +60629,6 @@ window.K18_DATA = {
       "course": "15:15発走 / 芝1600m 左 A / 予報 良 / 直線：無風",
       "post_time": "15:15",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -61626,7 +61537,6 @@ window.K18_DATA = {
       "course": "15:30発走 / 芝1800m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "15:30",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -62943,7 +62853,6 @@ window.K18_DATA = {
       "course": "15:45発走 / 芝3600m 右 内2周 A / 予報 良 / 直線：弱横風",
       "post_time": "15:45",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -64056,7 +63965,6 @@ window.K18_DATA = {
       "course": "20:10発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "20:10",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -64667,7 +64575,6 @@ window.K18_DATA = {
       "course": "20:20発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "20:20",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -65279,7 +65186,6 @@ window.K18_DATA = {
       "course": "16:01発走 / 芝1400m 左 A / 予報 良 / 直線：無風",
       "post_time": "16:01",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -66596,7 +66502,6 @@ window.K18_DATA = {
       "course": "16:10発走 / 芝2000m 右 A / 予報 良 / 直線：無風",
       "post_time": "16:10",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -67621,7 +67526,6 @@ window.K18_DATA = {
       "course": "16:20発走 / 芝1200m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "16:20",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -68802,7 +68706,6 @@ window.K18_DATA = {
       "course": "20:40発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "20:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -69821,7 +69724,6 @@ window.K18_DATA = {
       "course": "20:50発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "20:50",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -70704,7 +70606,6 @@ window.K18_DATA = {
       "course": "09:40発走 / ダ1800m 右 / 予報 不 / 直線：弱横風",
       "post_time": "09:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -71305,7 +71206,6 @@ window.K18_DATA = {
       "course": "09:50発走 / ダ1200m 右 / 予報 良 / 直線：弱向風",
       "post_time": "09:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -72266,7 +72166,6 @@ window.K18_DATA = {
       "course": "10:00発走 / ダ1800m 左 / 予報 稍 / 直線：無風",
       "post_time": "10:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -72907,7 +72806,6 @@ window.K18_DATA = {
       "course": "14:55発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "14:55",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -73682,7 +73580,6 @@ window.K18_DATA = {
       "course": "15:15発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "15:15",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -74283,7 +74180,6 @@ window.K18_DATA = {
       "course": "10:10発走 / ダ1200m 右 / 予報 不 / 直線：弱横風",
       "post_time": "10:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -74964,7 +74860,6 @@ window.K18_DATA = {
       "course": "10:20発走 / ダ1800m 右 / 予報 良 / 直線：弱向風",
       "post_time": "10:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -75769,7 +75664,6 @@ window.K18_DATA = {
       "course": "10:30発走 / ダ1200m 左 / 予報 稍 / 直線：無風",
       "post_time": "10:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -76678,7 +76572,6 @@ window.K18_DATA = {
       "course": "15:30発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "15:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -77493,7 +77386,6 @@ window.K18_DATA = {
       "course": "15:50発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "15:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -78308,7 +78200,6 @@ window.K18_DATA = {
       "course": "10:40発走 / 芝1400m 右 A / 予報 重 / 直線：弱横風",
       "post_time": "10:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -79141,7 +79032,6 @@ window.K18_DATA = {
       "course": "10:50発走 / 芝1800m 右 A / 予報 良 / 直線：弱向風",
       "post_time": "10:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -79906,7 +79796,6 @@ window.K18_DATA = {
       "course": "11:00発走 / ダ1800m 左 / 予報 稍 / 直線：無風",
       "post_time": "11:00",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -80749,7 +80638,6 @@ window.K18_DATA = {
       "course": "16:05発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:05",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -81496,7 +81384,6 @@ window.K18_DATA = {
       "course": "16:25発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:25",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -82311,7 +82198,6 @@ window.K18_DATA = {
       "course": "11:10発走 / 芝2000m 右 A / 予報 重 / 直線：弱横風",
       "post_time": "11:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -82864,7 +82750,6 @@ window.K18_DATA = {
       "course": "11:20発走 / 障2880m 芝 ダート / 予報 良 / 直線：弱向風",
       "post_time": "11:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -83641,7 +83526,6 @@ window.K18_DATA = {
       "course": "11:30発走 / 芝1200m 左 A / 予報 稍 / 直線：無風",
       "post_time": "11:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -84598,7 +84482,6 @@ window.K18_DATA = {
       "course": "16:35発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:35",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -85386,7 +85269,6 @@ window.K18_DATA = {
       "course": "16:55発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:55",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -85956,7 +85838,6 @@ window.K18_DATA = {
       "course": "12:01発走 / 芝1600m 右 外 A / 予報 重 / 直線：弱横風",
       "post_time": "12:01",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -86335,7 +86216,6 @@ window.K18_DATA = {
       "course": "12:10発走 / 芝1200m 右 外 A / 予報 良 / 直線：弱向風",
       "post_time": "12:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -86740,7 +86620,6 @@ window.K18_DATA = {
       "course": "12:20発走 / 芝1600m 左 A / 予報 重 / 直線：無風",
       "post_time": "12:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -87067,7 +86946,6 @@ window.K18_DATA = {
       "course": "17:05発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:05",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -87947,7 +87825,6 @@ window.K18_DATA = {
       "course": "17:30発走 / ダ900m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:30",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -88669,7 +88546,6 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1800m 右 / 予報 不 / 直線：弱横風",
       "post_time": "12:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -89074,7 +88950,6 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1200m 右 / 予報 良 / 直線：弱向風",
       "post_time": "12:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -89427,7 +89302,6 @@ window.K18_DATA = {
       "course": "12:50発走 / ダ1400m 左 / 予報 重 / 直線：無風",
       "post_time": "12:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -90404,7 +90278,6 @@ window.K18_DATA = {
       "course": "17:40発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -91218,7 +91091,6 @@ window.K18_DATA = {
       "course": "18:05発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:05",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -92088,7 +91960,6 @@ window.K18_DATA = {
       "course": "13:01発走 / ダ1200m 右 / 予報 不 / 直線：弱横風",
       "post_time": "13:01",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -92559,7 +92430,6 @@ window.K18_DATA = {
       "course": "13:10発走 / 芝2500m 右 A / 予報 良 / 直線：弱向風",
       "post_time": "13:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -93199,7 +93069,6 @@ window.K18_DATA = {
       "course": "13:20発走 / 芝1600m 左 A / 予報 重 / 直線：無風",
       "post_time": "13:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -94360,7 +94229,6 @@ window.K18_DATA = {
       "course": "18:15発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:15",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -95098,7 +94966,6 @@ window.K18_DATA = {
       "course": "18:40発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -95714,7 +95581,6 @@ window.K18_DATA = {
       "course": "13:30発走 / ダ1800m 右 / 予報 不 / 直線：弱横風",
       "post_time": "13:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -96623,7 +96489,6 @@ window.K18_DATA = {
       "course": "13:40発走 / ダ1200m 右 / 予報 良 / 直線：弱横風",
       "post_time": "13:40",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -97804,7 +97669,6 @@ window.K18_DATA = {
       "course": "13:50発走 / ダ1800m 左 / 予報 重 / 直線：無風",
       "post_time": "13:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -98648,7 +98512,6 @@ window.K18_DATA = {
       "course": "18:45発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:45",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -99396,7 +99259,6 @@ window.K18_DATA = {
       "course": "19:10発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -100144,7 +100006,6 @@ window.K18_DATA = {
       "course": "14:01発走 / 芝1800m 右 外 A / 予報 稍 / 直線：弱横風",
       "post_time": "14:01",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -100784,7 +100645,6 @@ window.K18_DATA = {
       "course": "14:10発走 / 芝1200m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "14:10",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -101831,7 +101691,6 @@ window.K18_DATA = {
       "course": "14:20発走 / 芝2200m 左 A / 予報 重 / 直線：無風",
       "post_time": "14:20",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -103148,7 +103007,6 @@ window.K18_DATA = {
       "course": "19:20発走 / ダ1600m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -103698,7 +103556,6 @@ window.K18_DATA = {
       "course": "19:40発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -104380,7 +104237,6 @@ window.K18_DATA = {
       "course": "14:35発走 / 芝1800m 右 外 A / 予報 稍 / 直線：弱横風",
       "post_time": "14:35",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -105155,7 +105011,6 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1800m 右 / 予報 良 / 直線：無風",
       "post_time": "14:45",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -106336,7 +106191,6 @@ window.K18_DATA = {
       "course": "15:01発走 / 芝1600m 左 A / 予報 重 / 直線：弱横風",
       "post_time": "15:01",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -107245,7 +107099,6 @@ window.K18_DATA = {
       "course": "19:50発走 / ダ1600m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:50",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -107927,7 +107780,6 @@ window.K18_DATA = {
       "course": "20:10発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:10",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -108543,7 +108395,6 @@ window.K18_DATA = {
       "course": "15:11発走 / ダ1200m 右 / 予報 不 / 直線：弱横風",
       "post_time": "15:11",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -109724,7 +109575,6 @@ window.K18_DATA = {
       "course": "15:20発走 / 芝1200m 右 外 A / 予報 良 / 直線：無風",
       "post_time": "15:20",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -110905,7 +110755,6 @@ window.K18_DATA = {
       "course": "15:40発走 / ダ1800m 左 / 予報 重 / 直線：弱横風",
       "post_time": "15:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -112086,7 +111935,6 @@ window.K18_DATA = {
       "course": "20:20発走 / ダ1600m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:20",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -112900,7 +112748,6 @@ window.K18_DATA = {
       "course": "20:40発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:40",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -113912,7 +113759,6 @@ window.K18_DATA = {
       "course": "16:01発走 / 芝1400m 右 A / 予報 稍 / 直線：無風",
       "post_time": "16:01",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -115161,7 +115007,6 @@ window.K18_DATA = {
       "course": "16:15発走 / ダ1800m 右 / 予報 良 / 直線：弱向風",
       "post_time": "16:15",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -116274,7 +116119,6 @@ window.K18_DATA = {
       "course": "16:25発走 / ダ1400m 左 / 予報 重 / 直線：弱横風",
       "post_time": "16:25",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -117459,7 +117303,6 @@ window.K18_DATA = {
       "course": "20:50発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:50",
       "is_main": true,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -118339,7 +118182,6 @@ window.K18_DATA = {
       "course": "10:35発走 / ダ850m (右) / 天候:曇 / 馬場:稍",
       "post_time": "10:35",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -118893,62 +118735,6 @@ window.K18_DATA = {
       "hits": []
     },
     {
-      "race_id": "202648120701",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "1R",
-      "race_num_int": 1,
-      "race_name": "2歳疾風戦",
-      "course": "発走予定 14:25（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "14:25",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120701",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "1R",
-      "race_num_int": 1,
-      "race_name": "2歳ー5組",
-      "course": "発走予定 14:35（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "14:35",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
       "race_id": "202636120702",
       "ymd": "20261207",
       "date": "2026.12.07 (月)",
@@ -118960,7 +118746,6 @@ window.K18_DATA = {
       "course": "11:10発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "11:10",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -119537,62 +119322,6 @@ window.K18_DATA = {
       "hits": []
     },
     {
-      "race_id": "202648120702",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "2R",
-      "race_num_int": 2,
-      "race_name": "C29組",
-      "course": "発走予定 15:00（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "15:00",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120702",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "2R",
-      "race_num_int": 2,
-      "race_name": "2歳ー4組",
-      "course": "発走予定 15:10（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "15:10",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
       "race_id": "202636120703",
       "ymd": "20261207",
       "date": "2026.12.07 (月)",
@@ -119604,7 +119333,6 @@ window.K18_DATA = {
       "course": "11:45発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "11:45",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -120392,62 +120120,6 @@ window.K18_DATA = {
       "hits": []
     },
     {
-      "race_id": "202648120703",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "3R",
-      "race_num_int": 3,
-      "race_name": "C28組",
-      "course": "発走予定 15:30（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "15:30",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120703",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "3R",
-      "race_num_int": 3,
-      "race_name": "C2ー11組",
-      "course": "発走予定 15:40（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "15:40",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
       "race_id": "202636120704",
       "ymd": "20261207",
       "date": "2026.12.07 (月)",
@@ -120459,7 +120131,6 @@ window.K18_DATA = {
       "course": "12:20発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "12:20",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -121237,62 +120908,6 @@ window.K18_DATA = {
       "hits": []
     },
     {
-      "race_id": "202648120704",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "4R",
-      "race_num_int": 4,
-      "race_name": "2歳5組",
-      "course": "発走予定 16:05（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "16:05",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120704",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "4R",
-      "race_num_int": 4,
-      "race_name": "C2ー10組",
-      "course": "発走予定 16:15（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "16:15",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
       "race_id": "202636120705",
       "ymd": "20261207",
       "date": "2026.12.07 (月)",
@@ -121304,7 +120919,6 @@ window.K18_DATA = {
       "course": "12:55発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "12:55",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -122092,62 +121706,6 @@ window.K18_DATA = {
       "hits": []
     },
     {
-      "race_id": "202648120705",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "5R",
-      "race_num_int": 5,
-      "race_name": "C27組",
-      "course": "発走予定 16:35（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "16:35",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120705",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "5R",
-      "race_num_int": 5,
-      "race_name": "C2ー9組",
-      "course": "発走予定 16:45（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "16:45",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
       "race_id": "202636120706",
       "ymd": "20261207",
       "date": "2026.12.07 (月)",
@@ -122159,7 +121717,6 @@ window.K18_DATA = {
       "course": "13:30発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "13:30",
       "is_main": false,
-      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -122947,62 +122504,6 @@ window.K18_DATA = {
       "hits": []
     },
     {
-      "race_id": "202648120706",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "6R",
-      "race_num_int": 6,
-      "race_name": "第3回TRG盃(C)",
-      "course": "発走予定 17:10（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "17:10",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120706",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "6R",
-      "race_num_int": 6,
-      "race_name": "C1ー8組",
-      "course": "発走予定 17:15（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "17:15",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
       "race_id": "202636120707",
       "ymd": "20261207",
       "date": "2026.12.07 (月)",
@@ -123011,492 +122512,709 @@ window.K18_DATA = {
       "race_num": "7R",
       "race_num_int": 7,
       "race_name": "C1",
-      "course": "発走予定 14:05（発走15分前に馬柱・AI予想を自動公開）",
+      "course": "14:05発走 / ダ850m (右) / 天候:曇 / 馬場:稍",
       "post_time": "14:05",
       "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
+      "picks": [
+        {
+          "mark": "◎",
+          "num": "10",
+          "horse": "オーケースマイル",
+          "note": "LGBv2.1 勝率73.5%/複勝98.0%・EV0.95｜単勝1.3倍・近走2-3-2-取（坂井瑛音）"
+        },
+        {
+          "mark": "○",
+          "num": "05",
+          "horse": "コスモレンブランサ",
+          "note": "LGBv2.1 勝率5.8%/複勝44.1%・EV0.42｜単勝7.2倍・近走2-3-11-12（関本玲花）"
+        },
+        {
+          "mark": "▲",
+          "num": "06",
+          "horse": "マルケイファイン",
+          "note": "LGBv2.1 勝率5.2%/複勝34.5%・EV0.72｜単勝13.8倍・近走5-12-2-8（山本聡哉）"
+        },
+        {
+          "mark": "△",
+          "num": "03",
+          "horse": "フエルテテソーロ",
+          "note": "LGBv2.1 勝率4.0%/複勝28.0%・EV0.39｜単勝9.6倍・近走2-12-12-8（小林凌）"
+        }
+      ],
+      "runners": [
+        {
+          "waku": 1,
+          "num": "01",
+          "name": "ダグザ",
+          "sex_age": "",
+          "kinryo": "56.0",
+          "jockey": "佐々木志",
+          "horse_weight": "494 (+13) 59.5 9",
+          "odds": 59.5,
+          "pop_rank": 9,
+          "mark": "",
+          "ai_score": 4.02,
+          "ai_index": 35.0,
+          "ai_rank": 8,
+          "pred_win_prob": 0.0123,
+          "pred_top3_prob": 0.1117,
+          "ev_win": 0.732,
+          "ev_abil": 2.076,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "12",
+            "12",
+            "9",
+            "9"
+          ],
+          "pasts": [
+            {
+              "date": "11.01",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "12",
+              "diff": 3.1,
+              "passing": "9-11",
+              "jra": false
+            },
+            {
+              "date": "10.19",
+              "track": "盛岡",
+              "dist": "ダ1200",
+              "rank": "12",
+              "diff": 6.7,
+              "passing": "10-12",
+              "jra": false
+            },
+            {
+              "date": "06.09",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "9",
+              "diff": 2.0,
+              "passing": "6-8",
+              "jra": false
+            },
+            {
+              "date": "05.05",
+              "track": "盛岡",
+              "dist": "ダ1200",
+              "rank": "9",
+              "diff": 3.5,
+              "passing": "7-7",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 2,
+          "num": "02",
+          "name": "アンエクスプロード",
+          "sex_age": "",
+          "kinryo": "56.0",
+          "jockey": "山本聡紀",
+          "horse_weight": "523 (0) 48.9 8",
+          "odds": 48.9,
+          "pop_rank": 8,
+          "mark": "",
+          "ai_score": 3.25,
+          "ai_index": 35.0,
+          "ai_rank": 9,
+          "pred_win_prob": 0.0109,
+          "pred_top3_prob": 0.0865,
+          "ev_win": 0.531,
+          "ev_abil": 0.561,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "8",
+            "9",
+            "8",
+            "9"
+          ],
+          "pasts": [
+            {
+              "date": "11.22",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "8",
+              "diff": 1.6,
+              "passing": "10-8",
+              "jra": false
+            },
+            {
+              "date": "11.02",
+              "track": "盛岡",
+              "dist": "ダ1400",
+              "rank": "9",
+              "diff": 1.6,
+              "passing": "9-5",
+              "jra": false
+            },
+            {
+              "date": "10.07",
+              "track": "門別",
+              "dist": "ダ1200",
+              "rank": "8",
+              "diff": 2.7,
+              "passing": "6-5",
+              "jra": false
+            },
+            {
+              "date": "09.24",
+              "track": "門別",
+              "dist": "ダ1800",
+              "rank": "9",
+              "diff": 8.3,
+              "passing": "1-1-2-7",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 3,
+          "num": "03",
+          "name": "フエルテテソーロ",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "小林凌",
+          "horse_weight": "483 (+6) 9.6 3",
+          "odds": 9.6,
+          "pop_rank": 3,
+          "mark": "△",
+          "ai_score": 11.02,
+          "ai_index": 35.0,
+          "ai_rank": 4,
+          "pred_win_prob": 0.0402,
+          "pred_top3_prob": 0.2802,
+          "ev_win": 0.386,
+          "ev_abil": 0.265,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": true,
+          "ranks": [
+            "2",
+            "12",
+            "12",
+            "8"
+          ],
+          "pasts": [
+            {
+              "date": "11.22",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "2",
+              "diff": 0.4,
+              "passing": "1-1",
+              "jra": false
+            },
+            {
+              "date": "11.09",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "12",
+              "diff": 2.2,
+              "passing": "5-7",
+              "jra": false
+            },
+            {
+              "date": "10.26",
+              "track": "盛岡",
+              "dist": "ダ1200",
+              "rank": "12",
+              "diff": 3.2,
+              "passing": "1-2",
+              "jra": false
+            },
+            {
+              "date": "10.13",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "8",
+              "diff": 1.0,
+              "passing": "2-2",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 4,
+          "num": "04",
+          "name": "セイブロッケン",
+          "sex_age": "",
+          "kinryo": "56.0",
+          "jockey": "岩本怜",
+          "horse_weight": "488 (+5) 27.8 7",
+          "odds": 27.8,
+          "pop_rank": 7,
+          "mark": "",
+          "ai_score": 7.24,
+          "ai_index": 35.0,
+          "ai_rank": 7,
+          "pred_win_prob": 0.0261,
+          "pred_top3_prob": 0.1853,
+          "ev_win": 0.726,
+          "ev_abil": 1.472,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": true,
+          "ranks": [
+            "3",
+            "10",
+            "8",
+            "1"
+          ],
+          "pasts": [
+            {
+              "date": "11.22",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "3",
+              "diff": 0.5,
+              "passing": "3-4",
+              "jra": false
+            },
+            {
+              "date": "11.08",
+              "track": "盛岡",
+              "dist": "ダ1400",
+              "rank": "10",
+              "diff": 1.7,
+              "passing": "2-2",
+              "jra": false
+            },
+            {
+              "date": "10.25",
+              "track": "盛岡",
+              "dist": "ダ1400",
+              "rank": "8",
+              "diff": 0.7,
+              "passing": "1-1",
+              "jra": false
+            },
+            {
+              "date": "10.13",
+              "track": "盛岡",
+              "dist": "ダ1400",
+              "rank": "1",
+              "diff": 0.0,
+              "passing": "1-1",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 5,
+          "num": "05",
+          "name": "コスモレンブランサ",
+          "sex_age": "",
+          "kinryo": "52.0",
+          "jockey": "関本玲花",
+          "horse_weight": "433 (-6) 7.2 2",
+          "odds": 7.2,
+          "pop_rank": 2,
+          "mark": "○",
+          "ai_score": 16.82,
+          "ai_index": 35.0,
+          "ai_rank": 2,
+          "pred_win_prob": 0.0579,
+          "pred_top3_prob": 0.4412,
+          "ev_win": 0.417,
+          "ev_abil": 1.05,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": false,
+          "ranks": [
+            "2",
+            "3",
+            "11",
+            "12"
+          ],
+          "pasts": [
+            {
+              "date": "11.23",
+              "track": "水沢",
+              "dist": "ダ1600",
+              "rank": "2",
+              "diff": 1.1,
+              "passing": "2-2-5-3",
+              "jra": false
+            },
+            {
+              "date": "11.10",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "3",
+              "diff": 0.5,
+              "passing": "3-2",
+              "jra": false
+            },
+            {
+              "date": "10.14",
+              "track": "門別",
+              "dist": "ダ1000",
+              "rank": "11",
+              "diff": 2.6,
+              "passing": "11-11",
+              "jra": false
+            },
+            {
+              "date": "10.01",
+              "track": "門別",
+              "dist": "ダ1200",
+              "rank": "12",
+              "diff": 4.2,
+              "passing": "12-12",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 6,
+          "num": "06",
+          "name": "マルケイファイン",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "山本聡哉",
+          "horse_weight": "413 (+2) 13.8 4",
+          "odds": 13.8,
+          "pop_rank": 4,
+          "mark": "▲",
+          "ai_score": 13.84,
+          "ai_index": 35.0,
+          "ai_rank": 3,
+          "pred_win_prob": 0.0522,
+          "pred_top3_prob": 0.3446,
+          "ev_win": 0.721,
+          "ev_abil": 1.478,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": false,
+          "ranks": [
+            "5",
+            "12",
+            "2",
+            "8"
+          ],
+          "pasts": [
+            {
+              "date": "11.22",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "5",
+              "diff": 0.7,
+              "passing": "2-3",
+              "jra": false
+            },
+            {
+              "date": "11.08",
+              "track": "盛岡",
+              "dist": "ダ1400",
+              "rank": "12",
+              "diff": 4.2,
+              "passing": "3-7",
+              "jra": false
+            },
+            {
+              "date": "10.25",
+              "track": "盛岡",
+              "dist": "ダ1400",
+              "rank": "2",
+              "diff": 0.1,
+              "passing": "1-1",
+              "jra": false
+            },
+            {
+              "date": "10.11",
+              "track": "盛岡",
+              "dist": "ダ1600",
+              "rank": "8",
+              "diff": 1.3,
+              "passing": "1-1",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 7,
+          "num": "07",
+          "name": "カンフーダンス",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "塚本涼人",
+          "horse_weight": "505 (0) 21.2 6",
+          "odds": 21.2,
+          "pop_rank": 6,
+          "mark": "",
+          "ai_score": 7.48,
+          "ai_index": 35.0,
+          "ai_rank": 6,
+          "pred_win_prob": 0.0278,
+          "pred_top3_prob": 0.1882,
+          "ev_win": 0.589,
+          "ev_abil": 1.585,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": true,
+          "ranks": [
+            "4",
+            "11",
+            "8",
+            "4"
+          ],
+          "pasts": [
+            {
+              "date": "11.09",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "4",
+              "diff": 0.5,
+              "passing": "1-1",
+              "jra": false
+            },
+            {
+              "date": "10.26",
+              "track": "盛岡",
+              "dist": "ダ1200",
+              "rank": "11",
+              "diff": 2.8,
+              "passing": "2-5",
+              "jra": false
+            },
+            {
+              "date": "10.12",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "8",
+              "diff": 1.3,
+              "passing": "3-5",
+              "jra": false
+            },
+            {
+              "date": "09.28",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "4",
+              "diff": 0.9,
+              "passing": "2-3",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 7,
+          "num": "08",
+          "name": "ディスクリプション",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "村上忍",
+          "horse_weight": "464 (0) 16.3 5",
+          "odds": 16.3,
+          "pop_rank": 5,
+          "mark": "",
+          "ai_score": 10.05,
+          "ai_index": 35.0,
+          "ai_rank": 5,
+          "pred_win_prob": 0.0294,
+          "pred_top3_prob": 0.2844,
+          "ev_win": 0.48,
+          "ev_abil": 4.206,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "5",
+            "2",
+            "6",
+            "4"
+          ],
+          "pasts": [
+            {
+              "date": "11.22",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "5",
+              "diff": 0.9,
+              "passing": "5-6",
+              "jra": false
+            },
+            {
+              "date": "11.09",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "2",
+              "diff": 0.5,
+              "passing": "3-3",
+              "jra": false
+            },
+            {
+              "date": "10.26",
+              "track": "盛岡",
+              "dist": "ダ1200",
+              "rank": "6",
+              "diff": 1.6,
+              "passing": "2-1",
+              "jra": false
+            },
+            {
+              "date": "10.05",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "4",
+              "diff": 1.0,
+              "passing": "6-5",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 8,
+          "num": "09",
+          "name": "ラミアヴィータ",
+          "sex_age": "",
+          "kinryo": "50.0",
+          "jockey": "斉藤友香",
+          "horse_weight": "466 (-4) 69.2 10",
+          "odds": 69.2,
+          "pop_rank": 10,
+          "mark": "",
+          "ai_score": 3.07,
+          "ai_index": 35.0,
+          "ai_rank": 10,
+          "pred_win_prob": 0.0083,
+          "pred_top3_prob": 0.0896,
+          "ev_win": 0.576,
+          "ev_abil": 0.602,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "8",
+            "10",
+            "10",
+            "9"
+          ],
+          "pasts": [
+            {
+              "date": "11.22",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "8",
+              "diff": 0.9,
+              "passing": "3-5",
+              "jra": false
+            },
+            {
+              "date": "11.01",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "10",
+              "diff": 2.2,
+              "passing": "6-9",
+              "jra": false
+            },
+            {
+              "date": "10.19",
+              "track": "盛岡",
+              "dist": "ダ1200",
+              "rank": "10",
+              "diff": 1.8,
+              "passing": "1-2",
+              "jra": false
+            },
+            {
+              "date": "10.05",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "9",
+              "diff": 1.5,
+              "passing": "6-7",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 8,
+          "num": "10",
+          "name": "オーケースマイル",
+          "sex_age": "",
+          "kinryo": "53.0",
+          "jockey": "坂井瑛音",
+          "horse_weight": "438 (-5) 1.3 1",
+          "odds": 1.3,
+          "pop_rank": 1,
+          "mark": "◎",
+          "ai_score": 97.99,
+          "ai_index": 97.0,
+          "ai_rank": 1,
+          "pred_win_prob": 0.7349,
+          "pred_top3_prob": 0.98,
+          "ev_win": 0.955,
+          "ev_abil": 0.362,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": true,
+          "ranks": [
+            "2",
+            "3",
+            "2",
+            "取"
+          ],
+          "pasts": [
+            {
+              "date": "11.24",
+              "track": "水沢",
+              "dist": "ダ850",
+              "rank": "2",
+              "diff": 0.1,
+              "passing": "2-2",
+              "jra": false
+            },
+            {
+              "date": "11.02",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "3",
+              "diff": 0.1,
+              "passing": "3-3",
+              "jra": false
+            },
+            {
+              "date": "10.26",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "2",
+              "diff": 0.4,
+              "passing": "4-5",
+              "jra": false
+            },
+            {
+              "date": "10.12",
+              "track": "盛岡",
+              "dist": "ダ1000",
+              "rank": "取",
+              "diff": 0.0,
+              "passing": "",
+              "jra": false
+            }
+          ]
+        }
+      ],
+      "has_full_runners": true,
+      "bet_plan": "【v2.1 見送り(ケン)／投資¥0】期待値基準未達のため見送り（参考印 ◎10 ○05 ▲06 △03）",
       "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202648120707",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "7R",
-      "race_num_int": 7,
-      "race_name": "C25組",
-      "course": "発走予定 17:40（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "17:40",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120707",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "7R",
-      "race_num_int": 7,
-      "race_name": "C1ー7組",
-      "course": "発走予定 17:50（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "17:50",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202636120708",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "水沢",
-      "race_num": "8R",
-      "race_num_int": 8,
-      "race_name": "C1",
-      "course": "発走予定 14:40（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "14:40",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202648120708",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "8R",
-      "race_num_int": 8,
-      "race_name": "C24組",
-      "course": "発走予定 18:10（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "18:10",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120708",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "8R",
-      "race_num_int": 8,
-      "race_name": "SAGAリベンジャ...(C2)",
-      "course": "発走予定 18:20（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "18:20",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202636120709",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "水沢",
-      "race_num": "9R",
-      "race_num_int": 9,
-      "race_name": "C1",
-      "course": "発走予定 15:20（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "15:20",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202648120709",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "9R",
-      "race_num_int": 9,
-      "race_name": "アルキオネ疾風特別(B)",
-      "course": "発走予定 18:45（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "18:45",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120709",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "9R",
-      "race_num_int": 9,
-      "race_name": "トパーズ特選(C1)",
-      "course": "発走予定 18:55（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "18:55",
-      "is_main": false,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202636120710",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "水沢",
-      "race_num": "10R",
-      "race_num_int": 10,
-      "race_name": "ペリドット賞(C1)",
-      "course": "発走予定 15:55（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "15:55",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202648120710",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "10R",
-      "race_num_int": 10,
-      "race_name": "すばる特別(B)",
-      "course": "発走予定 19:20（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "19:20",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120710",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "10R",
-      "race_num_int": 10,
-      "race_name": "晩秋特別(B)",
-      "course": "発走予定 19:30（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "19:30",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202636120711",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "水沢",
-      "race_num": "11R",
-      "race_num_int": 11,
-      "race_name": "ハヤテ特別(OP) OP",
-      "course": "発走予定 16:30（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "16:30",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202648120711",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "11R",
-      "race_num_int": 11,
-      "race_name": "プレアデス大空特別(B)",
-      "course": "発走予定 19:55（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "19:55",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120711",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "11R",
-      "race_num_int": 11,
-      "race_name": "大雪賞(A2)",
-      "course": "発走予定 20:05（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "20:05",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202636120712",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "水沢",
-      "race_num": "12R",
-      "race_num_int": 12,
-      "race_name": "スプリント特別(OP) OP",
-      "course": "発走予定 17:05（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "17:05",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202648120712",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "名古屋",
-      "race_num": "12R",
-      "race_num_int": 12,
-      "race_name": "金シャチ最終戦(C)",
-      "course": "発走予定 20:30（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "20:30",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "settled": false,
-      "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
-    },
-    {
-      "race_id": "202655120712",
-      "ymd": "20261207",
-      "date": "2026.12.07 (月)",
-      "category": "NAR",
-      "track": "佐賀",
-      "race_num": "12R",
-      "race_num_int": 12,
-      "race_name": "SAGAリベFEV...(C2)",
-      "course": "発走予定 20:40（発走15分前に馬柱・AI予想を自動公開）",
-      "post_time": "20:40",
-      "is_main": true,
-      "upcoming": true,
-      "picks": [],
-      "runners": [],
-      "has_full_runners": false,
-      "bet_plan": "",
-      "bet_plan_fallback": "",
-      "bets": {},
+      "bets": {
+        "tansho": [],
+        "fukusho": [],
+        "umaren": [],
+        "wide": [],
+        "umatan": [],
+        "sanrenpuku": [],
+        "sanrentan": []
+      },
       "settled": false,
       "cancelled": false,
       "top3": [],
