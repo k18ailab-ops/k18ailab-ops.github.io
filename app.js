@@ -217,11 +217,14 @@
       .sort((a, b) => (a.race_num_int || 0) - (b.race_num_int || 0));
 
     if (!trackRaces.some((r) => r.race_id === state.raceId)) {
-      // デフォルトは未確定があれば最初の未確定、なければメイン/最終レース
-      const pending = trackRaces.find((r) => !r.settled);
-      state.raceId = pending
-        ? pending.race_id
-        : trackRaces[trackRaces.length - 1]?.race_id || '';
+      // デフォルトは公開済み未確定 → 公開済み最新 → 最初の予定レース
+      const livePending = trackRaces.find((r) => !r.settled && !r.upcoming);
+      const published = trackRaces.filter((r) => !r.upcoming);
+      state.raceId = livePending
+        ? livePending.race_id
+        : published.length > 0
+        ? published[published.length - 1].race_id
+        : trackRaces[0]?.race_id || '';
     }
     return { dates, tracks, trackRaces };
   }
@@ -364,6 +367,12 @@
   }
 
   function renderSpaiaVerticalBoard(r, runners, top3Map) {
+    if (r.upcoming) {
+      return `<div class="empty-box" style="padding:44px 20px;">
+        <div style="font-size:16px;font-weight:900;color:#0b1220;margin-bottom:6px;">🕒 ${esc(r.track)} ${esc(r.race_num)}（${esc(r.post_time || '')}発走予定）</div>
+        <div>発走15分前に最新オッズを取得し、<strong>LightGBM AI指数・SPAIA風フル馬柱・EV買い目</strong>を自動で公開します。</div>
+      </div>`;
+    }
     if (!runners || runners.length === 0) {
       return '<div class="empty-box">このレースの出馬表データはまだ記録されていません。</div>';
     }
@@ -519,7 +528,9 @@
     }
 
     const catLabel = r.category === 'JRA' ? '中央競馬 JRA' : '地方競馬 オッズパーク';
-    let chipHtml = '<span class="status-chip chip-pending">⏳ 発走待ち（予想公開中）</span>';
+    let chipHtml = r.upcoming
+      ? `<span class="status-chip chip-skip">🕒 発走前（${esc(r.post_time || '')}発走・15分前に自動公開）</span>`
+      : '<span class="status-chip chip-pending">⏳ 発走待ち（予想公開中）</span>';
     if (r.settled) {
       if (r.cancelled) {
         chipHtml = '<span class="status-chip chip-skip">🌧 開催中止（全額返還）</span>';
@@ -895,6 +906,7 @@
     const pagBar = document.getElementById('ledgerPagination');
 
     const rows = [...(state.data.races || [])]
+      .filter((r) => !r.upcoming)
       .sort((a, b) => (b.ymd + (b.post_time || '')).localeCompare(a.ymd + (a.post_time || '')))
       .filter((r) => {
         if (catVal !== 'all' && r.category !== catVal) return false;
