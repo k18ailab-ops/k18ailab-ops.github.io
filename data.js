@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 15:41 JST",
+  "generated_at": "2026.12.07 15:48 JST",
   "summary": {
     "total_races": 173,
-    "settled_races": 171,
+    "settled_races": 172,
     "bet_races": 106,
-    "skipped_races": 65,
-    "pending_races": 2,
+    "skipped_races": 66,
+    "pending_races": 1,
     "hits": 43,
     "plus_races": 19,
     "hit_rate": 40.6,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 34,
-      "skipped": 65,
+      "skipped": 66,
       "hits": 21,
       "hit_rate": 61.8,
       "invest": 22000,
@@ -1188,6 +1188,12 @@ window.K18_DATA = {
       "cum_roi": 99.8,
       "cum_profit": -130,
       "tooltip": "#171 2026.12.07 (月) 名古屋3R｜累積回収率 99.8%（収支 -130円）"
+    },
+    {
+      "label": "佐賀3R",
+      "cum_roi": 99.8,
+      "cum_profit": -130,
+      "tooltip": "#172 2026.12.07 (月) 佐賀3R｜累積回収率 99.8%（収支 -130円）"
     }
   ],
   "daily_series": [
@@ -1229,7 +1235,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 99.8,
       "cum_profit": -130,
-      "tooltip": "12/07｜単日 0.0% / 累積 99.8%（0/14R的中）"
+      "tooltip": "12/07｜単日 0.0% / 累積 99.8%（0/15R的中）"
     }
   ],
   "track_stats": [
@@ -1281,7 +1287,7 @@ window.K18_DATA = {
     {
       "name": "佐賀",
       "category": "NAR",
-      "races": 25,
+      "races": 26,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -124165,7 +124171,7 @@ window.K18_DATA = {
           "kinryo": "56.0",
           "jockey": "中山蓮王",
           "horse_weight": "486 (-3) 2.4 2",
-          "odds": 2.4,
+          "odds": 3.6,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 56.27,
@@ -124221,7 +124227,8 @@ window.K18_DATA = {
               "passing": "9-9-3-4",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -124495,7 +124502,7 @@ window.K18_DATA = {
           "kinryo": "56.0",
           "jockey": "石川倭",
           "horse_weight": "456 (-8) 1.9 1",
-          "odds": 1.9,
+          "odds": 1.3,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 61.26,
@@ -124551,7 +124558,8 @@ window.K18_DATA = {
               "passing": "4-7",
               "jra": true
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -124627,8 +124635,8 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "石川慎将",
           "horse_weight": "455 (-2) 26.6 5",
-          "odds": 26.6,
-          "pop_rank": 5,
+          "odds": 11.3,
+          "pop_rank": 3,
           "mark": "",
           "ai_score": 8.06,
           "ai_index": 35.0,
@@ -124683,7 +124691,8 @@ window.K18_DATA = {
               "passing": "12-12-7-3",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         }
       ],
       "has_full_runners": true,
@@ -124698,10 +124707,18 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "12",
+        "10",
+        "05"
+      ],
+      "finish_positions": {
+        "12": "1",
+        "10": "2",
+        "05": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
