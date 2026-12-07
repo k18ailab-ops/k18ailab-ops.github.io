@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 13:16 JST",
+  "generated_at": "2026.12.07 13:38 JST",
   "summary": {
     "total_races": 163,
-    "settled_races": 162,
+    "settled_races": 163,
     "bet_races": 106,
-    "skipped_races": 56,
-    "pending_races": 1,
+    "skipped_races": 57,
+    "pending_races": 0,
     "hits": 43,
     "plus_races": 19,
     "hit_rate": 40.6,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 34,
-      "skipped": 56,
+      "skipped": 57,
       "hits": 21,
       "hit_rate": 61.8,
       "invest": 22000,
@@ -1134,6 +1134,12 @@ window.K18_DATA = {
       "cum_roi": 99.8,
       "cum_profit": -130,
       "tooltip": "#162 2026.12.07 (月) 水沢5R｜累積回収率 99.8%（収支 -130円）"
+    },
+    {
+      "label": "水沢6R",
+      "cum_roi": 99.8,
+      "cum_profit": -130,
+      "tooltip": "#163 2026.12.07 (月) 水沢6R｜累積回収率 99.8%（収支 -130円）"
     }
   ],
   "daily_series": [
@@ -1175,7 +1181,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 99.8,
       "cum_profit": -130,
-      "tooltip": "12/07｜単日 0.0% / 累積 99.8%（0/5R的中）"
+      "tooltip": "12/07｜単日 0.0% / 累積 99.8%（0/6R的中）"
     }
   ],
   "track_stats": [
@@ -1245,7 +1251,7 @@ window.K18_DATA = {
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 5,
+      "races": 6,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -121812,7 +121818,7 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "山本聡哉",
           "horse_weight": "422 (-8) 1.8 1",
-          "odds": 1.8,
+          "odds": 1.3,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 65.84,
@@ -121868,7 +121874,8 @@ window.K18_DATA = {
               "passing": "13-12-9-5",
               "jra": true
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 3,
@@ -121878,7 +121885,7 @@ window.K18_DATA = {
           "kinryo": "56.0",
           "jockey": "小林凌",
           "horse_weight": "503 (+2) 4.3 2",
-          "odds": 4.3,
+          "odds": 4.9,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 33.04,
@@ -121934,7 +121941,8 @@ window.K18_DATA = {
               "passing": "8-7-7-8",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 4,
@@ -122208,7 +122216,7 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "菅原辰徳",
           "horse_weight": "440 (-4) 91.7 10",
-          "odds": 91.7,
+          "odds": 306.7,
           "pop_rank": 10,
           "mark": "",
           "ai_score": 2.07,
@@ -122264,7 +122272,8 @@ window.K18_DATA = {
               "passing": "1-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 7,
@@ -122477,10 +122486,18 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "08",
+        "03",
+        "02"
+      ],
+      "finish_positions": {
+        "08": "1",
+        "03": "2",
+        "02": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
