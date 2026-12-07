@@ -1203,10 +1203,45 @@
 
   function renderFiveRaceGames(fg) {
     const el = document.getElementById('fiveGamesList');
+    const sumEl = document.getElementById('fiveSummaryBar');
     if (!el) return;
-    const list = fg ? (activeFiveTab === 'WIN5' ? fg.win5 : fg.loto5) || [] : [];
+    const isWin5 = activeFiveTab === 'WIN5';
+    const list = fg ? (isWin5 ? fg.win5 : fg.loto5) || [] : [];
+    const sum = fg ? (isWin5 ? fg.win5_summary : fg.loto5_summary) || null : null;
+
+    if (sumEl) {
+      if (sum && sum.total_games > 0) {
+        const profCls = sum.profit > 0 ? 'pos' : sum.profit < 0 ? 'neg' : '';
+        const roiCls = sum.roi_pct >= 100 ? 'pos' : '';
+        sumEl.innerHTML = `
+          <div class="fg-sum-item">
+            <span class="fg-sum-lbl">${isWin5 ? '中央 WIN5' : '公式 LOTO5'} 集計</span>
+            <strong class="fg-sum-val">${sum.total_games}開催（完全的中 ${sum.perfect_hits}回）</strong>
+          </div>
+          <div class="fg-sum-item">
+            <span class="fg-sum-lbl">総投資額</span>
+            <strong class="fg-sum-val">${fmtYen(sum.total_cost)}</strong>
+          </div>
+          <div class="fg-sum-item">
+            <span class="fg-sum-lbl">総払戻金</span>
+            <strong class="fg-sum-val ${sum.total_return > 0 ? 'gold' : ''}">${fmtYen(sum.total_return)}</strong>
+          </div>
+          <div class="fg-sum-item">
+            <span class="fg-sum-lbl">累計収支</span>
+            <strong class="fg-sum-val ${profCls}">${fmtSignedYen(sum.profit)}</strong>
+          </div>
+          <div class="fg-sum-item">
+            <span class="fg-sum-lbl">回収率</span>
+            <strong class="fg-sum-val ${roiCls}">${Number(sum.roi_pct || 0).toFixed(1)}%</strong>
+          </div>
+        `;
+      } else {
+        sumEl.innerHTML = `<div class="fg-sum-empty">${isWin5 ? '中央 WIN5' : '地方 LOTO5'} の確定・公式払戻データを集計中です。</div>`;
+      }
+    }
+
     if (!list.length) {
-      el.innerHTML = `<div class="empty-box">${activeFiveTab === 'WIN5' ? '中央 WIN5（日曜メイン5R）' : '地方 オッズパーク LOTO5（最終5R）'}の対象レースデータを待機中です。</div>`;
+      el.innerHTML = `<div class="empty-box">${isWin5 ? '中央 WIN5（日曜メイン5R）' : '地方 オッズパーク LOTO5（最終5R）'}の対象レースデータを待機中です。</div>`;
       return;
     }
 
@@ -1214,6 +1249,7 @@
       .map((g) => {
         const stCls = g.status; // perfect | alive | missed | pending
         const typeCls = g.game_type === 'WIN5' ? 'jra' : 'nar';
+        const unitLabel = g.game_type === 'WIN5' ? '票' : '口';
         const legsHtml = (g.legs || [])
           .map((lg) => {
             const legCls = lg.settled ? (lg.hit ? 'hit' : 'miss') : 'pending';
@@ -1242,6 +1278,61 @@
           })
           .join('');
 
+        let payoutBarHtml = '';
+        if (g.official_launched === true) {
+          const tickStr =
+            g.winning_tickets !== null && g.winning_tickets !== undefined
+              ? `${Number(g.winning_tickets).toLocaleString()}${unitLabel}`
+              : '-';
+          const coStr =
+            g.carryover_next && g.carryover_next > 0
+              ? `<span class="fg-co-badge">次回CO ${fmtYen(g.carryover_next)}</span>`
+              : '';
+          if (g.status === 'perfect') {
+            payoutBarHtml = `
+              <div class="fg-payout-bar is-perfect">
+                <div class="fg-pay-main">
+                  <span class="fg-pay-tag">🏆 AI 5重勝的中 払戻金</span>
+                  <strong class="fg-pay-yen">${fmtYen(g.actual_return)}</strong>
+                  <span class="fg-pay-profit pos">${fmtSignedYen(g.profit)}（回収率 ${Number(g.roi_pct || 0).toFixed(1)}%）</span>
+                </div>
+                <div class="fg-pay-sub">
+                  <span>公式1口払戻 ${fmtYen(g.official_payout)}（総当選 ${esc(tickStr)}）</span>
+                  ${coStr}
+                </div>
+              </div>
+            `;
+          } else {
+            const officialTxt =
+              g.official_payout === 0 && g.winning_tickets === 0
+                ? `公式払戻：<strong>的中なし（キャリーオーバー）</strong>`
+                : `公式払戻金：<strong>${fmtYen(g.official_payout)}</strong>（総当選 ${esc(tickStr)}）`;
+            payoutBarHtml = `
+              <div class="fg-payout-bar is-settled">
+                <div class="fg-pay-main">
+                  <span class="fg-pay-official">${officialTxt}</span>
+                  ${coStr}
+                </div>
+                <div class="fg-pay-sub">
+                  <span>AI収支：<strong class="neg">${fmtSignedYen(g.profit !== null && g.profit !== undefined ? g.profit : -g.cost)}</strong>（払戻 ¥0 / 投資 ${fmtYen(g.cost)}）</span>
+                </div>
+              </div>
+            `;
+          }
+        } else if (g.official_launched === false) {
+          payoutBarHtml = `
+            <div class="fg-payout-bar is-unlaunched">
+              <span>※ 当日はオッズパーク LOTO5 非発売開催（AI 5レース参考集計／公式収支対象外）</span>
+            </div>
+          `;
+        } else {
+          payoutBarHtml = `
+            <div class="fg-payout-bar is-pending">
+              <span>全5レース確定後に公式払戻金・的中票数を自動反映します</span>
+            </div>
+          `;
+        }
+
         return `
           <div class="fg-card card ${stCls}">
             <div class="fg-head">
@@ -1256,6 +1347,7 @@
                 <span class="fg-status ${stCls}">${esc(g.status_label)}</span>
               </div>
             </div>
+            ${payoutBarHtml}
             <div class="fg-legs-grid">${legsHtml}</div>
           </div>
         `;

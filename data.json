@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.08 01:19 JST",
+  "generated_at": "2026.12.08 01:29 JST",
   "summary": {
     "total_races": 193,
     "settled_races": 193,
@@ -6188,7 +6188,16 @@
             "winner": "11",
             "hit": true
           }
-        ]
+        ],
+        "official_launched": true,
+        "official_payout": 2847590,
+        "winning_tickets": 163,
+        "carryover_next": 0,
+        "winning_combo": "04-03-09-01-11",
+        "payout_source": "JRA公式/netkeiba",
+        "actual_return": 0,
+        "profit": -100,
+        "roi_pct": 0.0
       }
     ],
     "loto5": [
@@ -6335,7 +6344,17 @@
             "winner": "05",
             "hit": true
           }
-        ]
+        ],
+        "track": "佐賀",
+        "official_launched": true,
+        "official_payout": 25630,
+        "winning_tickets": 51,
+        "carryover_next": 0,
+        "winning_combo": "10-11-08-11-05",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 25630,
+        "profit": 23830,
+        "roi_pct": 1423.9
       },
       {
         "game_type": "LOTO5",
@@ -6468,7 +6487,15 @@
             "winner": "09",
             "hit": true
           }
-        ]
+        ],
+        "track": "名古屋",
+        "official_launched": false,
+        "official_payout": null,
+        "winning_tickets": null,
+        "carryover_next": 0,
+        "actual_return": 0,
+        "profit": null,
+        "roi_pct": null
       },
       {
         "game_type": "LOTO5",
@@ -6595,7 +6622,17 @@
             "winner": "10",
             "hit": true
           }
-        ]
+        ],
+        "track": "水沢",
+        "official_launched": true,
+        "official_payout": 364140,
+        "winning_tickets": 1,
+        "carryover_next": 0,
+        "winning_combo": "03-06-06-09-10",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 0,
+        "profit": -300,
+        "roi_pct": 0.0
       },
       {
         "game_type": "LOTO5",
@@ -6710,7 +6747,15 @@
             "winner": null,
             "hit": false
           }
-        ]
+        ],
+        "track": "佐賀",
+        "official_launched": null,
+        "official_payout": null,
+        "winning_tickets": null,
+        "carryover_next": 0,
+        "actual_return": 0,
+        "profit": null,
+        "roi_pct": null
       },
       {
         "game_type": "LOTO5",
@@ -6825,7 +6870,15 @@
             "winner": null,
             "hit": false
           }
-        ]
+        ],
+        "track": "高知",
+        "official_launched": null,
+        "official_payout": null,
+        "winning_tickets": null,
+        "carryover_next": 0,
+        "actual_return": 0,
+        "profit": null,
+        "roi_pct": null
       },
       {
         "game_type": "LOTO5",
@@ -6958,7 +7011,17 @@
             "winner": "09",
             "hit": true
           }
-        ]
+        ],
+        "track": "佐賀",
+        "official_launched": true,
+        "official_payout": 87690,
+        "winning_tickets": 17,
+        "carryover_next": 0,
+        "winning_combo": "09-09-02-06-09",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 0,
+        "profit": -600,
+        "roi_pct": 0.0
       },
       {
         "game_type": "LOTO5",
@@ -7097,7 +7160,15 @@
             "winner": "08",
             "hit": false
           }
-        ]
+        ],
+        "track": "高知",
+        "official_launched": false,
+        "official_payout": null,
+        "winning_tickets": null,
+        "carryover_next": 0,
+        "actual_return": 0,
+        "profit": null,
+        "roi_pct": null
       },
       {
         "game_type": "LOTO5",
@@ -7218,7 +7289,17 @@
             "winner": "01",
             "hit": false
           }
-        ]
+        ],
+        "track": "園田",
+        "official_launched": true,
+        "official_payout": 0,
+        "winning_tickets": 0,
+        "carryover_next": 1570380,
+        "winning_combo": "10-02-02-11-01",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 0,
+        "profit": -200,
+        "roi_pct": 0.0
       },
       {
         "game_type": "LOTO5",
@@ -7345,7 +7426,17 @@
             "winner": "07",
             "hit": true
           }
-        ]
+        ],
+        "track": "笠松",
+        "official_launched": true,
+        "official_payout": 128080,
+        "winning_tickets": 4,
+        "carryover_next": 0,
+        "winning_combo": "05-06-04-12-07",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 0,
+        "profit": -400,
+        "roi_pct": 0.0
       },
       {
         "game_type": "LOTO5",
@@ -7460,7 +7551,17 @@
             "winner": "03",
             "hit": true
           }
-        ]
+        ],
+        "track": "園田",
+        "official_launched": true,
+        "official_payout": 19640,
+        "winning_tickets": 68,
+        "carryover_next": 0,
+        "winning_combo": "02-05-03-03-09",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 0,
+        "profit": -100,
+        "roi_pct": 0.0
       },
       {
         "game_type": "LOTO5",
@@ -7575,9 +7676,35 @@
             "winner": "05",
             "hit": true
           }
-        ]
+        ],
+        "track": "笠松",
+        "official_launched": true,
+        "official_payout": 4420,
+        "winning_tickets": 117,
+        "carryover_next": 0,
+        "winning_combo": "10-07-09-05-07",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 0,
+        "profit": -100,
+        "roi_pct": 0.0
       }
-    ]
+    ],
+    "win5_summary": {
+      "total_games": 1,
+      "perfect_hits": 0,
+      "total_cost": 100,
+      "total_return": 0,
+      "profit": -100,
+      "roi_pct": 0.0
+    },
+    "loto5_summary": {
+      "total_games": 7,
+      "perfect_hits": 1,
+      "total_cost": 3500,
+      "total_return": 25630,
+      "profit": 22130,
+      "roi_pct": 732.3
+    }
   },
   "races": [
     {
