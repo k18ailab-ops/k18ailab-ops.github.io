@@ -1,147 +1,292 @@
 {
-  "updated_at": "2026-12-07T08:58:20.259620+09:00",
-  "target_ymd": "20261207",
-  "target_date": "2026.12.07(月)",
+  "updated_at": "2026-12-08T01:55:45.010185+09:00",
+  "target_ymd": "20261208",
+  "target_date": "2026.12.08(火)",
   "site_url": "https://k18ailab-ops.github.io/",
   "note_morning_url": "https://k18ailab-ops.github.io/note_morning.md",
-  "note_title": "【2026.12.07(月) 競馬AIラボ】本日の注目3レース＆AI注目馬｜発走15分前に最終EV買い目公開",
+  "note_title": "【2026.12.08(火) 競馬AIラボ】本日の注目3レース＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
   "picks": [
     {
-      "race_id": "202648120711",
+      "race_id": "202636120811",
       "category": "NAR",
-      "track": "名古屋",
+      "track": "水沢",
       "race_num": "11R",
-      "race_name": "プレアデス大空特別(B)",
+      "race_name": "ジニア賞(C1)",
       "surface": "ダ",
-      "distance": 2100,
-      "post_time": "19:55",
-      "field_size": 10,
+      "distance": 1600,
+      "post_time": "16:25",
+      "field_size": 11,
       "has_odds": true,
-      "margin": 13.5,
+      "margin": 25.4,
       "top3": [
         {
           "mark": "◎",
-          "horse_num": 9,
-          "horse_name": "ヨッシーリオ",
-          "jockey_name": "望月洵輝",
-          "odds": 1.7,
-          "pred_win_prob": 0.468,
-          "pred_top3_prob": 0.8303,
-          "horse_prev_runs": 3
+          "horse_num": 8,
+          "horse_name": "コスモスミッチー",
+          "jockey_name": "村上忍",
+          "odds": 2.4,
+          "pred_win_prob": 0.4131,
+          "pred_top3_prob": 0.6119,
+          "horse_prev_runs": 5
         },
         {
           "mark": "○",
-          "horse_num": 1,
-          "horse_name": "カトレアノクターン",
-          "jockey_name": "渡辺竜也",
-          "odds": 2.6,
-          "pred_win_prob": 0.3326,
-          "pred_top3_prob": 0.7537,
-          "horse_prev_runs": 2
+          "horse_num": 9,
+          "horse_name": "スターアドミラル",
+          "jockey_name": "山本聡哉",
+          "odds": 4.9,
+          "pred_win_prob": 0.1593,
+          "pred_top3_prob": 0.4355,
+          "horse_prev_runs": 5
         },
         {
           "mark": "▲",
           "horse_num": 2,
-          "horse_name": "シヴァールバーニ",
-          "jockey_name": "丹羽克輝",
-          "odds": 10.5,
-          "pred_win_prob": 0.0803,
-          "pred_top3_prob": 0.4682,
+          "horse_name": "ノクターナリティ",
+          "jockey_name": "望月洵輝",
+          "odds": 12.7,
+          "pred_win_prob": 0.0836,
+          "pred_top3_prob": 0.2789,
           "horse_prev_runs": 6
         }
       ]
     },
     {
-      "race_id": "202655120711",
+      "race_id": "202648120811",
       "category": "NAR",
-      "track": "佐賀",
+      "track": "名古屋",
       "race_num": "11R",
-      "race_name": "大雪賞(A2)",
+      "race_name": "大雪特別(A)",
       "surface": "ダ",
-      "distance": 1400,
-      "post_time": "20:05",
+      "distance": 1500,
+      "post_time": "19:50",
       "field_size": 11,
       "has_odds": true,
       "margin": 37.4,
       "top3": [
         {
           "mark": "◎",
-          "horse_num": 11,
-          "horse_name": "ラブミーテキーラ",
-          "jockey_name": "出水拓人",
-          "odds": 1.9,
-          "pred_win_prob": 0.4783,
-          "pred_top3_prob": 0.6795,
-          "horse_prev_runs": 4
+          "horse_num": 7,
+          "horse_name": "アーマードトラック",
+          "jockey_name": "渡辺竜也",
+          "odds": 1.5,
+          "pred_win_prob": 0.5349,
+          "pred_top3_prob": 0.73,
+          "horse_prev_runs": 3
         },
         {
           "mark": "○",
-          "horse_num": 1,
-          "horse_name": "ニシノリンダ",
-          "jockey_name": "永野猛蔵",
-          "odds": 7.9,
-          "pred_win_prob": 0.1045,
-          "pred_top3_prob": 0.3638,
-          "horse_prev_runs": 4
+          "horse_num": 3,
+          "horse_name": "マコトアディントン",
+          "jockey_name": "丸野勝虎",
+          "odds": 5.3,
+          "pred_win_prob": 0.1605,
+          "pred_top3_prob": 0.5331,
+          "horse_prev_runs": 3
         },
         {
           "mark": "▲",
-          "horse_num": 6,
-          "horse_name": "フリーホースパーク",
-          "jockey_name": "飛田愛斗",
-          "odds": 7.5,
-          "pred_win_prob": 0.1024,
-          "pred_top3_prob": 0.3512,
+          "horse_num": 11,
+          "horse_name": "コパカツ",
+          "jockey_name": "今井貴大",
+          "odds": 12.2,
+          "pred_win_prob": 0.0823,
+          "pred_top3_prob": 0.3188,
           "horse_prev_runs": 1
         }
       ]
     },
     {
-      "race_id": "202655120712",
+      "race_id": "202646120811",
       "category": "NAR",
-      "track": "佐賀",
-      "race_num": "12R",
-      "race_name": "SAGAリベFEVER14(C2)",
+      "track": "金沢",
+      "race_num": "11R",
+      "race_name": "金沢競馬で目指せ初勝利☆(C2)",
       "surface": "ダ",
       "distance": 1400,
       "post_time": "20:40",
-      "field_size": 14,
+      "field_size": 10,
       "has_odds": true,
-      "margin": 29.2,
+      "margin": 66.2,
       "top3": [
         {
           "mark": "◎",
-          "horse_num": 5,
-          "horse_name": "グリュイエール",
-          "jockey_name": "山口勲",
-          "odds": 1.7,
-          "pred_win_prob": 0.4727,
-          "pred_top3_prob": 0.7512,
-          "horse_prev_runs": 3
+          "horse_num": 6,
+          "horse_name": "テーオーニュートン",
+          "jockey_name": "青柳正義",
+          "odds": 1.2,
+          "pred_win_prob": 0.7534,
+          "pred_top3_prob": 0.98,
+          "horse_prev_runs": 4
         },
         {
           "mark": "○",
-          "horse_num": 4,
-          "horse_name": "カズシ",
-          "jockey_name": "松井伸也",
-          "odds": 5.9,
-          "pred_win_prob": 0.1808,
-          "pred_top3_prob": 0.4492,
+          "horse_num": 7,
+          "horse_name": "マルカンプレスト",
+          "jockey_name": "吉田晃浩",
+          "odds": 6.2,
+          "pred_win_prob": 0.0915,
+          "pred_top3_prob": 0.407,
           "horse_prev_runs": 1
         },
         {
           "mark": "▲",
-          "horse_num": 14,
-          "horse_name": "アッシュグレイス",
-          "jockey_name": "出水拓人",
-          "odds": 6.3,
-          "pred_win_prob": 0.1202,
-          "pred_top3_prob": 0.4093,
-          "horse_prev_runs": 4
+          "horse_num": 8,
+          "horse_name": "クロシオカレント",
+          "jockey_name": "松戸政也",
+          "odds": 10.8,
+          "pred_win_prob": 0.0509,
+          "pred_top3_prob": 0.4886,
+          "horse_prev_runs": 6
         }
       ]
     }
   ],
-  "x_post_text": "☀️【12/7(月) 競馬AIラボ 朝の注目3レース】\n① 名古屋11R プレアデス大空特別((19:55)\n　◎09 ヨッシーリオ(望月洵輝)\n② 佐賀11R 大雪賞(A2)(20:05)\n　◎11 ラブミーテキーラ(出水拓人)\n③ 佐賀12R SAGAリベFEVE(20:40)\n　◎05 グリュイエール(山口勲)\n\n最終買い目(¥1,000 EV判定)は発走15分前にHPで無料公開👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #地方競馬 #中央競馬",
-  "instagram_caption": "☀️【2026.12.07(月) 競馬AIラボ｜朝の注目3レース】\n\n■ 名古屋11R プレアデス大空特別(B)（19:55発走）\n◎ 09 ヨッシーリオ（望月洵輝）\n○ 01 カトレアノクターン（渡辺竜也）\n\n■ 佐賀11R 大雪賞(A2)（20:05発走）\n◎ 11 ラブミーテキーラ（出水拓人）\n○ 01 ニシノリンダ（永野猛蔵）\n\n■ 佐賀12R SAGAリベFEVER14(C2)（20:40発走）\n◎ 05 グリュイエール（山口勲）\n○ 04 カズシ（松井伸也）\n\n最終的な買い目（1レース¥1,000 EV判定）と全レース無料馬柱は、発走15分前にプロフィールの公式HPへ自動公開📊\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #オッズパーク #馬柱"
+  "five_race_forecasts": {
+    "win5": [],
+    "loto5": [
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261208",
+        "date_disp": "2026.12.08",
+        "label": "水沢 LOTO5（8R〜12R）",
+        "points": 12,
+        "cost": 1200,
+        "est_hit_prob_pct": 6.92,
+        "settled_legs": 0,
+        "hit_legs": 0,
+        "status": "pending",
+        "status_label": "発走待ち",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202636120808",
+            "track": "水沢",
+            "race_num": "8R",
+            "race_name": "C1四組",
+            "post_time": "14:35",
+            "picks": [
+              {
+                "num": "09",
+                "name": "スーパーハイウェイ",
+                "mark": "◎",
+                "odds": 3.8
+              },
+              {
+                "num": "04",
+                "name": "エクスペクタント",
+                "mark": "○",
+                "odds": 4.0
+              },
+              {
+                "num": "05",
+                "name": "スワトウ",
+                "mark": "▲",
+                "odds": 4.1
+              }
+            ],
+            "pick_count": 3,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202636120809",
+            "track": "水沢",
+            "race_num": "9R",
+            "race_name": "C1三組",
+            "post_time": "15:15",
+            "picks": [
+              {
+                "num": "04",
+                "name": "ライブリピュア",
+                "mark": "◎",
+                "odds": 3.1
+              },
+              {
+                "num": "03",
+                "name": "サトノトリニティ",
+                "mark": "○",
+                "odds": 4.0
+              }
+            ],
+            "pick_count": 2,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202636120810",
+            "track": "水沢",
+            "race_num": "10R",
+            "race_name": "C1二組",
+            "post_time": "15:50",
+            "picks": [
+              {
+                "num": "10",
+                "name": "テキサスバローズ",
+                "mark": "◎",
+                "odds": 1.2
+              }
+            ],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202636120811",
+            "track": "水沢",
+            "race_num": "11R",
+            "race_name": "ジニア賞(C1)",
+            "post_time": "16:25",
+            "picks": [
+              {
+                "num": "08",
+                "name": "コスモスミッチー",
+                "mark": "◎",
+                "odds": 2.4
+              }
+            ],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202636120812",
+            "track": "水沢",
+            "race_num": "12R",
+            "race_name": "北上川大賞典重賞",
+            "post_time": "17:00",
+            "picks": [
+              {
+                "num": "06",
+                "name": "タンゴバイラリン",
+                "mark": "◎",
+                "odds": 2.9
+              },
+              {
+                "num": "01",
+                "name": "サクラトップキッド",
+                "mark": "○",
+                "odds": 2.6
+              }
+            ],
+            "pick_count": 2,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          }
+        ],
+        "track": "水沢"
+      }
+    ]
+  },
+  "x_post_text": "☀️【12/8(火) 競馬AIラボ 朝の注目3レース】\n① 水沢11R ジニア賞(C1)(16:25)\n　◎08 コスモスミッチー(村上忍)\n② 名古屋11R 大雪特別(A)(19:50)\n　◎07 アーマードトラック(渡辺竜也)\n③ 金沢11R 金沢競馬で目指せ初勝(20:40)\n　◎06 テーオーニュートン(青柳正義)\n🎯水沢 LOTO5（8R〜12R） 12点予想も公開中\n\n最終買い目(¥1,000 EV判定)＆WIN5/LOTO5はHPで無料公開👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #地方競馬 #中央競馬",
+  "instagram_caption": "☀️【2026.12.08(火) 競馬AIラボ｜朝の注目3レース】\n\n■ 水沢11R ジニア賞(C1)（16:25発走）\n◎ 08 コスモスミッチー（村上忍）\n○ 09 スターアドミラル（山本聡哉）\n\n■ 名古屋11R 大雪特別(A)（19:50発走）\n◎ 07 アーマードトラック（渡辺竜也）\n○ 03 マコトアディントン（丸野勝虎）\n\n■ 金沢11R 金沢競馬で目指せ初勝利☆(C2)（20:40発走）\n◎ 06 テーオーニュートン（青柳正義）\n○ 07 マルカンプレスト（吉田晃浩）\n\n🎯【本日の WIN5 / LOTO5 朝イチAIフォーメーション】\n・水沢 LOTO5（8R〜12R）（12点 / ¥1,200）：09/04/05 × 04/03 × 10 × 08 × 06/01\n\n最終的な買い目（1レース¥1,000 EV判定）と全レース無料馬柱は、発走15分前にプロフィールの公式HPへ自動公開📊\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #オッズパーク #WIN5 #LOTO5"
 }
