@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026.12.07 17:01 JST",
+  "generated_at": "2026.12.07 17:13 JST",
   "summary": {
     "total_races": 181,
-    "settled_races": 178,
-    "bet_races": 108,
+    "settled_races": 179,
+    "bet_races": 109,
     "skipped_races": 70,
-    "pending_races": 3,
-    "hits": 44,
+    "pending_races": 2,
+    "hits": 45,
     "plus_races": 20,
-    "hit_rate": 40.7,
-    "invest": 67200,
-    "return": 67650,
-    "profit": 450,
-    "roi": 100.7,
-    "tansho_roi": 87.0,
+    "hit_rate": 41.3,
+    "invest": 68200,
+    "return": 68150,
+    "profit": -50,
+    "roi": 99.9,
+    "tansho_roi": 84.2,
     "tansho_hits": 13
   },
   "today_summary": {
     "ymd": "20261207",
     "label": "12/07",
     "is_today": true,
-    "races": 3,
-    "hits": 1,
-    "invest": 3000,
-    "return": 2580,
-    "profit": -420,
-    "roi": 86.0
+    "races": 4,
+    "hits": 2,
+    "invest": 4000,
+    "return": 3080,
+    "profit": -920,
+    "roi": 77.0
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@
       "roi": 89.8
     },
     "NAR": {
-      "races": 36,
+      "races": 37,
       "skipped": 70,
-      "hits": 22,
-      "hit_rate": 61.1,
-      "invest": 24000,
-      "return": 28840,
-      "profit": 4840,
-      "roi": 120.2
+      "hits": 23,
+      "hit_rate": 62.2,
+      "invest": 25000,
+      "return": 29340,
+      "profit": 4340,
+      "roi": 117.4
     }
   },
   "race_series": [
@@ -1230,6 +1230,12 @@
       "cum_roi": 100.7,
       "cum_profit": 450,
       "tooltip": "#178 2026.12.07 (月) 佐賀5R｜累積回収率 100.7%（収支 +450円）"
+    },
+    {
+      "label": "水沢12R",
+      "cum_roi": 99.9,
+      "cum_profit": -50,
+      "tooltip": "#179 2026.12.07 (月) 水沢12R｜累積回収率 99.9%（収支 -50円）"
     }
   ],
   "daily_series": [
@@ -1268,10 +1274,10 @@
     {
       "ymd": "20261207",
       "label": "12/07",
-      "day_roi": 86.0,
-      "cum_roi": 100.7,
-      "cum_profit": 450,
-      "tooltip": "12/07｜単日 86.0% / 累積 100.7%（1/21R的中）"
+      "day_roi": 77.0,
+      "cum_roi": 99.9,
+      "cum_profit": -50,
+      "tooltip": "12/07｜単日 77.0% / 累積 99.9%（2/22R的中）"
     }
   ],
   "track_stats": [
@@ -1330,20 +1336,20 @@
       "roi": 55.1
     },
     {
+      "name": "水沢",
+      "category": "NAR",
+      "races": 12,
+      "hits": 1,
+      "invest": 3000,
+      "return": 500,
+      "roi": 16.7
+    },
+    {
       "name": "高知",
       "category": "NAR",
       "races": 24,
       "hits": 0,
       "invest": 1000,
-      "return": 0,
-      "roi": 0.0
-    },
-    {
-      "name": "水沢",
-      "category": "NAR",
-      "races": 11,
-      "hits": 0,
-      "invest": 2000,
       "return": 0,
       "roi": 0.0
     },
@@ -1361,16 +1367,16 @@
     {
       "name": "単勝",
       "hits": 13,
-      "invest": 3000,
+      "invest": 3100,
       "return": 2610,
-      "roi": 87.0
+      "roi": 84.2
     },
     {
       "name": "馬連",
-      "hits": 29,
-      "invest": 33600,
+      "hits": 30,
+      "invest": 33800,
       "return": 25060,
-      "roi": 74.6
+      "roi": 74.1
     },
     {
       "name": "ワイド",
@@ -136003,7 +136009,7 @@
           "kinryo": "54.0",
           "jockey": "山本聡哉",
           "horse_weight": "484 (-7) 4.6 2",
-          "odds": 4.6,
+          "odds": 3.3,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 39.99,
@@ -136059,7 +136065,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -136069,7 +136076,7 @@
           "kinryo": "56.0",
           "jockey": "阿部英俊",
           "horse_weight": "484 (0) 11.0 3",
-          "odds": 11.0,
+          "odds": 7.6,
           "pop_rank": 3,
           "mark": "▲",
           "ai_score": 12.84,
@@ -136125,7 +136132,8 @@
               "passing": "2-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -136201,7 +136209,7 @@
           "kinryo": "56.0",
           "jockey": "塚本涼人",
           "horse_weight": "522 (+6) 1.4 1",
-          "odds": 1.4,
+          "odds": 1.8,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 77.31,
@@ -136257,7 +136265,8 @@
               "passing": "4-3",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         }
       ],
       "has_full_runners": true,
@@ -136283,14 +136292,24 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": []
+      "top3": [
+        "10",
+        "06",
+        "07"
+      ],
+      "finish_positions": {
+        "10": "1",
+        "06": "2",
+        "07": "3"
+      },
+      "invest": 1000,
+      "return": 500,
+      "hit": true,
+      "hits": [
+        "馬連 06-10（¥200→500円）"
+      ]
     }
   ]
 }
