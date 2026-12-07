@@ -1025,11 +1025,112 @@
     }
   }
 
+  function renderTrackChallenge(ch) {
+    const sumEl = document.getElementById('challengeSummary');
+    const gridEl = document.getElementById('challengeGrid');
+    const ruleEl = document.getElementById('challengeRuleNote');
+    if (!sumEl || !gridEl) return;
+    if (!ch || !Array.isArray(ch.tracks) || ch.tracks.length === 0) {
+      sumEl.innerHTML = '';
+      gridEl.innerHTML = '<div class="empty-box">チャレンジ集計対象の確定レースを待機中です。</div>';
+      return;
+    }
+    if (ruleEl && ch.rule) ruleEl.textContent = ch.rule;
+
+    const s = ch.summary || {};
+    const profCls = (s.total_profit || 0) >= 0 ? 'pos' : 'neg';
+    sumEl.innerHTML = `
+      <div class="ch-sum-item">
+        <span class="ch-sum-lbl">全場 合計残高</span>
+        <strong class="ch-sum-val ${profCls}">${fmtYen(s.total_balance)}</strong>
+        <span class="ch-sum-sub">初期 ${fmtYen(s.total_init)}（${fmtProfit(s.total_profit)} / ${Number(s.total_multiplier || 1).toFixed(2)}倍）</span>
+      </div>
+      <div class="ch-sum-item">
+        <span class="ch-sum-lbl">🏆 ¥10,000達成</span>
+        <strong class="ch-sum-val gold">${s.cleared_tracks || 0}場</strong>
+        <span class="ch-sum-sub">全 ${s.total_tracks || 0}場中</span>
+      </div>
+      <div class="ch-sum-item">
+        <span class="ch-sum-lbl">🔥 挑戦中</span>
+        <strong class="ch-sum-val">${s.active_tracks || 0}場</strong>
+        <span class="ch-sum-sub">自動複利で稼働中</span>
+      </div>
+      <div class="ch-sum-item">
+        <span class="ch-sum-lbl">💀 資金尽き</span>
+        <strong class="ch-sum-val muted">${s.bust_tracks || 0}場</strong>
+        <span class="ch-sum-sub">正直にそのまま公開</span>
+      </div>
+    `;
+
+    gridEl.innerHTML = ch.tracks
+      .map((t) => {
+        const isCleared = t.status === 'cleared';
+        const isBust = t.status === 'bust';
+        const stCls = isCleared ? 'cleared' : isBust ? 'bust' : 'active';
+        const stLabel = isCleared ? '🏆 ¥10,000達成！' : isBust ? '💀 資金尽き' : '🔥 挑戦中';
+        const catLabel = t.category === 'JRA' ? '中央 JRA' : '地方 OP';
+        const catCls = t.category === 'JRA' ? 'jra' : 'nar';
+        const pct = Math.max(0, Math.min(100, Number(t.progress_pct || 0)));
+        const balCls = isCleared ? 'gold' : t.balance >= t.init_balance ? 'pos' : 'neg';
+        const dots = (t.recent || [])
+          .map((h) => `<span class="ch-dot ${h.hit ? 'hit' : 'miss'}" title="${esc(h.label)} 賭¥${h.stake}→戻¥${h.return} (残¥${h.balance})"></span>`)
+          .join('');
+
+        return `
+          <div class="ch-card card ${stCls}" data-jump-race="${esc(t.latest_race_id || '')}">
+            <div class="ch-head">
+              <div class="ch-title-wrap">
+                <span class="ch-cat ${catCls}">${catLabel}</span>
+                <strong class="ch-track">${esc(t.track)}</strong>
+              </div>
+              <span class="ch-status ${stCls}">${stLabel}</span>
+            </div>
+            <div class="ch-balance-row">
+              <div class="ch-balance ${balCls}">${fmtYen(t.balance)}</div>
+              <div class="ch-mult">
+                <span class="${balCls}">${Number(t.multiplier || 0).toFixed(2)}倍</span>
+                <small>目標 ¥10,000 (${pct.toFixed(1)}%)</small>
+              </div>
+            </div>
+            <div class="ch-progress-track">
+              <div class="ch-progress-fill ${stCls}" style="width:${pct}%"></div>
+            </div>
+            <div class="ch-meta-row">
+              <span>参戦 ${t.races_bet}R（的中 ${t.hits}R / 見送 ${t.races_skipped}R）</span>
+              <span>最高 ${fmtYen(t.peak_balance)}</span>
+            </div>
+            <div class="ch-footer-row">
+              <span class="ch-recent-lbl">直近戦績</span>
+              <div class="ch-dots">${dots || '<small class="muted">参戦待ち</small>'}</div>
+            </div>
+          </div>
+        `;
+      })
+      .join('');
+
+    gridEl.querySelectorAll('.ch-card[data-jump-race]').forEach((card) => {
+      card.addEventListener('click', () => {
+        const rid = card.dataset.jumpRace;
+        if (!rid || !state.data) return;
+        const target = (state.data.races || []).find((r) => r.race_id === rid);
+        if (!target) return;
+        state.category = 'all';
+        state.ymd = target.ymd;
+        state.track = target.track;
+        state.raceId = target.race_id;
+        renderSelector();
+        renderRaceDetail();
+        document.getElementById('race-viewer')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  }
+
   async function init() {
     try {
       state.data = await loadData();
       document.getElementById('lastUpdatedBadge').textContent = `更新: ${state.data.generated_at}`;
       renderKpis(state.data.summary, state.data.today_summary);
+      renderTrackChallenge(state.data.track_challenge);
       renderHighlights(state.data.top_hits);
       renderSelector();
       renderRaceDetail();

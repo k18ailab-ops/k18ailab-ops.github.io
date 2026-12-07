@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 20:48 JST",
+  "generated_at": "2026.12.08 01:06 JST",
   "summary": {
     "total_races": 193,
     "settled_races": 193,
@@ -19,7 +19,7 @@ window.K18_DATA = {
   "today_summary": {
     "ymd": "20261207",
     "label": "12/07",
-    "is_today": true,
+    "is_today": false,
     "races": 5,
     "hits": 2,
     "invest": 5000,
@@ -1477,6 +1477,1193 @@ window.K18_DATA = {
       "roi": 131.2
     }
   ],
+  "track_challenge": {
+    "rule": "各競馬場 軍資金¥1,000スタート → 目標¥10,000（残高の30%・100円単位の複利運用／見送りレースは温存）",
+    "init_per_track": 1000,
+    "target_per_track": 10000,
+    "summary": {
+      "total_tracks": 9,
+      "cleared_tracks": 0,
+      "active_tracks": 6,
+      "bust_tracks": 3,
+      "total_init": 9000,
+      "total_balance": 4270,
+      "total_profit": -4730,
+      "total_multiplier": 0.47
+    },
+    "tracks": [
+      {
+        "track": "笠松",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 1350,
+        "peak_balance": 4960,
+        "status": "active",
+        "races_bet": 16,
+        "races_skipped": 3,
+        "hits": 12,
+        "total_stake": 7800,
+        "total_return": 8150,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202647120302",
+            "label": "2026.12.03 2R",
+            "stake": 300,
+            "return": 170,
+            "delta": -130,
+            "balance": 870,
+            "hit": true
+          },
+          {
+            "race_id": "202647120303",
+            "label": "2026.12.03 3R",
+            "stake": 300,
+            "return": 470,
+            "delta": 170,
+            "balance": 1040,
+            "hit": true
+          },
+          {
+            "race_id": "202647120304",
+            "label": "2026.12.03 4R",
+            "stake": 300,
+            "return": 180,
+            "delta": -120,
+            "balance": 920,
+            "hit": true
+          },
+          {
+            "race_id": "202647120305",
+            "label": "2026.12.03 5R",
+            "stake": 300,
+            "return": 260,
+            "delta": -40,
+            "balance": 880,
+            "hit": true
+          },
+          {
+            "race_id": "202647120306",
+            "label": "2026.12.03 6R",
+            "stake": 300,
+            "return": 770,
+            "delta": 470,
+            "balance": 1350,
+            "hit": true
+          },
+          {
+            "race_id": "202647120307",
+            "label": "2026.12.03 7R",
+            "stake": 400,
+            "return": 260,
+            "delta": -140,
+            "balance": 1210,
+            "hit": true
+          },
+          {
+            "race_id": "202647120308",
+            "label": "2026.12.03 8R",
+            "stake": 400,
+            "return": 220,
+            "delta": -180,
+            "balance": 1030,
+            "hit": true
+          },
+          {
+            "race_id": "202647120309",
+            "label": "2026.12.03 9R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 730,
+            "hit": false
+          },
+          {
+            "race_id": "202647120310",
+            "label": "2026.12.03 10R",
+            "stake": 200,
+            "return": 90,
+            "delta": -110,
+            "balance": 620,
+            "hit": true
+          },
+          {
+            "race_id": "202647120311",
+            "label": "2026.12.03 11R",
+            "stake": 200,
+            "return": 60,
+            "delta": -140,
+            "balance": 480,
+            "hit": true
+          },
+          {
+            "race_id": "202647120404",
+            "label": "2026.12.04 4R",
+            "stake": 200,
+            "return": 4680,
+            "delta": 4480,
+            "balance": 4960,
+            "hit": true
+          },
+          {
+            "race_id": "202647120405",
+            "label": "2026.12.04 5R",
+            "stake": 1500,
+            "return": 0,
+            "delta": -1500,
+            "balance": 3460,
+            "hit": false
+          },
+          {
+            "race_id": "202647120406",
+            "label": "2026.12.04 6R",
+            "stake": 1000,
+            "return": 0,
+            "delta": -1000,
+            "balance": 2460,
+            "hit": false
+          },
+          {
+            "race_id": "202647120407",
+            "label": "2026.12.04 7R",
+            "stake": 700,
+            "return": 770,
+            "delta": 70,
+            "balance": 2530,
+            "hit": true
+          },
+          {
+            "race_id": "202647120408",
+            "label": "2026.12.04 8R",
+            "stake": 800,
+            "return": 220,
+            "delta": -580,
+            "balance": 1950,
+            "hit": true
+          },
+          {
+            "race_id": "202647120412",
+            "label": "2026.12.04 12R",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 1350,
+            "hit": false
+          }
+        ],
+        "latest_race_id": "202647120412",
+        "progress_pct": 13.5,
+        "multiplier": 1.35,
+        "profit": 350,
+        "recent": [
+          {
+            "race_id": "202647120404",
+            "label": "2026.12.04 4R",
+            "stake": 200,
+            "return": 4680,
+            "delta": 4480,
+            "balance": 4960,
+            "hit": true
+          },
+          {
+            "race_id": "202647120405",
+            "label": "2026.12.04 5R",
+            "stake": 1500,
+            "return": 0,
+            "delta": -1500,
+            "balance": 3460,
+            "hit": false
+          },
+          {
+            "race_id": "202647120406",
+            "label": "2026.12.04 6R",
+            "stake": 1000,
+            "return": 0,
+            "delta": -1000,
+            "balance": 2460,
+            "hit": false
+          },
+          {
+            "race_id": "202647120407",
+            "label": "2026.12.04 7R",
+            "stake": 700,
+            "return": 770,
+            "delta": 70,
+            "balance": 2530,
+            "hit": true
+          },
+          {
+            "race_id": "202647120408",
+            "label": "2026.12.04 8R",
+            "stake": 800,
+            "return": 220,
+            "delta": -580,
+            "balance": 1950,
+            "hit": true
+          },
+          {
+            "race_id": "202647120412",
+            "label": "2026.12.04 12R",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 1350,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "track": "佐賀",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 1010,
+        "peak_balance": 1010,
+        "status": "active",
+        "races_bet": 2,
+        "races_skipped": 33,
+        "hits": 1,
+        "total_stake": 500,
+        "total_return": 510,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202655120509",
+            "label": "2026.12.05 9R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          },
+          {
+            "race_id": "202655120704",
+            "label": "2026.12.07 4R",
+            "stake": 200,
+            "return": 510,
+            "delta": 310,
+            "balance": 1010,
+            "hit": true
+          }
+        ],
+        "latest_race_id": "202655120712",
+        "progress_pct": 10.1,
+        "multiplier": 1.01,
+        "profit": 10,
+        "recent": [
+          {
+            "race_id": "202655120509",
+            "label": "2026.12.05 9R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          },
+          {
+            "race_id": "202655120704",
+            "label": "2026.12.07 4R",
+            "stake": 200,
+            "return": 510,
+            "delta": 310,
+            "balance": 1010,
+            "hit": true
+          }
+        ]
+      },
+      {
+        "track": "高知",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 700,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 1,
+        "races_skipped": 23,
+        "hits": 0,
+        "total_stake": 300,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202654120509",
+            "label": "2026.12.05 9R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          }
+        ],
+        "latest_race_id": "202654120612",
+        "progress_pct": 7.0,
+        "multiplier": 0.7,
+        "profit": -300,
+        "recent": [
+          {
+            "race_id": "202654120509",
+            "label": "2026.12.05 9R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "track": "名古屋",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 700,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 1,
+        "races_skipped": 11,
+        "hits": 0,
+        "total_stake": 300,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202648120707",
+            "label": "2026.12.07 7R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          }
+        ],
+        "latest_race_id": "202648120712",
+        "progress_pct": 7.0,
+        "multiplier": 0.7,
+        "profit": -300,
+        "recent": [
+          {
+            "race_id": "202648120707",
+            "label": "2026.12.07 7R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "track": "水沢",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 400,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 3,
+        "races_skipped": 9,
+        "hits": 1,
+        "total_stake": 700,
+        "total_return": 100,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202636120702",
+            "label": "2026.12.07 2R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          },
+          {
+            "race_id": "202636120710",
+            "label": "2026.12.07 10R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 500,
+            "hit": false
+          },
+          {
+            "race_id": "202636120712",
+            "label": "2026.12.07 12R",
+            "stake": 200,
+            "return": 100,
+            "delta": -100,
+            "balance": 400,
+            "hit": true
+          }
+        ],
+        "latest_race_id": "202636120712",
+        "progress_pct": 4.0,
+        "multiplier": 0.4,
+        "profit": -600,
+        "recent": [
+          {
+            "race_id": "202636120702",
+            "label": "2026.12.07 2R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          },
+          {
+            "race_id": "202636120710",
+            "label": "2026.12.07 10R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 500,
+            "hit": false
+          },
+          {
+            "race_id": "202636120712",
+            "label": "2026.12.07 12R",
+            "stake": 200,
+            "return": 100,
+            "delta": -100,
+            "balance": 400,
+            "hit": true
+          }
+        ]
+      },
+      {
+        "track": "中山",
+        "category": "JRA",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 110,
+        "peak_balance": 3020,
+        "status": "active",
+        "races_bet": 24,
+        "races_skipped": 0,
+        "hits": 8,
+        "total_stake": 7700,
+        "total_return": 6810,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202606050101",
+            "label": "2026.12.05 1R",
+            "stake": 300,
+            "return": 250,
+            "delta": -50,
+            "balance": 950,
+            "hit": true
+          },
+          {
+            "race_id": "202606050102",
+            "label": "2026.12.05 2R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 650,
+            "hit": false
+          },
+          {
+            "race_id": "202606050103",
+            "label": "2026.12.05 3R",
+            "stake": 200,
+            "return": 990,
+            "delta": 790,
+            "balance": 1440,
+            "hit": true
+          },
+          {
+            "race_id": "202606050104",
+            "label": "2026.12.05 4R",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 1040,
+            "hit": false
+          },
+          {
+            "race_id": "202606050105",
+            "label": "2026.12.05 5R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 740,
+            "hit": false
+          },
+          {
+            "race_id": "202606050106",
+            "label": "2026.12.05 6R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 540,
+            "hit": false
+          },
+          {
+            "race_id": "202606050107",
+            "label": "2026.12.05 7R",
+            "stake": 200,
+            "return": 390,
+            "delta": 190,
+            "balance": 730,
+            "hit": true
+          },
+          {
+            "race_id": "202606050108",
+            "label": "2026.12.05 8R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 530,
+            "hit": false
+          },
+          {
+            "race_id": "202606050109",
+            "label": "2026.12.05 9R",
+            "stake": 200,
+            "return": 2490,
+            "delta": 2290,
+            "balance": 2820,
+            "hit": true
+          },
+          {
+            "race_id": "202606050110",
+            "label": "2026.12.05 10R",
+            "stake": 800,
+            "return": 1000,
+            "delta": 200,
+            "balance": 3020,
+            "hit": true
+          },
+          {
+            "race_id": "202606050111",
+            "label": "2026.12.05 11R",
+            "stake": 900,
+            "return": 0,
+            "delta": -900,
+            "balance": 2120,
+            "hit": false
+          },
+          {
+            "race_id": "202606050112",
+            "label": "2026.12.05 12R",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 1520,
+            "hit": false
+          },
+          {
+            "race_id": "202606050201",
+            "label": "2026.12.06 1R",
+            "stake": 500,
+            "return": 0,
+            "delta": -500,
+            "balance": 1020,
+            "hit": false
+          },
+          {
+            "race_id": "202606050202",
+            "label": "2026.12.06 2R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 720,
+            "hit": false
+          },
+          {
+            "race_id": "202606050203",
+            "label": "2026.12.06 3R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 520,
+            "hit": false
+          },
+          {
+            "race_id": "202606050204",
+            "label": "2026.12.06 4R",
+            "stake": 200,
+            "return": 630,
+            "delta": 430,
+            "balance": 950,
+            "hit": true
+          },
+          {
+            "race_id": "202606050205",
+            "label": "2026.12.06 5R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 650,
+            "hit": false
+          },
+          {
+            "race_id": "202606050206",
+            "label": "2026.12.06 6R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 450,
+            "hit": false
+          },
+          {
+            "race_id": "202606050207",
+            "label": "2026.12.06 7R",
+            "stake": 200,
+            "return": 900,
+            "delta": 700,
+            "balance": 1150,
+            "hit": true
+          },
+          {
+            "race_id": "202606050208",
+            "label": "2026.12.06 8R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 850,
+            "hit": false
+          },
+          {
+            "race_id": "202606050209",
+            "label": "2026.12.06 9R",
+            "stake": 300,
+            "return": 160,
+            "delta": -140,
+            "balance": 710,
+            "hit": true
+          },
+          {
+            "race_id": "202606050210",
+            "label": "2026.12.06 10R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 510,
+            "hit": false
+          },
+          {
+            "race_id": "202606050211",
+            "label": "2026.12.06 11R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 310,
+            "hit": false
+          },
+          {
+            "race_id": "202606050212",
+            "label": "2026.12.06 12R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 110,
+            "hit": false
+          }
+        ],
+        "latest_race_id": "202606050212",
+        "progress_pct": 1.1,
+        "multiplier": 0.11,
+        "profit": -890,
+        "recent": [
+          {
+            "race_id": "202606050207",
+            "label": "2026.12.06 7R",
+            "stake": 200,
+            "return": 900,
+            "delta": 700,
+            "balance": 1150,
+            "hit": true
+          },
+          {
+            "race_id": "202606050208",
+            "label": "2026.12.06 8R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 850,
+            "hit": false
+          },
+          {
+            "race_id": "202606050209",
+            "label": "2026.12.06 9R",
+            "stake": 300,
+            "return": 160,
+            "delta": -140,
+            "balance": 710,
+            "hit": true
+          },
+          {
+            "race_id": "202606050210",
+            "label": "2026.12.06 10R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 510,
+            "hit": false
+          },
+          {
+            "race_id": "202606050211",
+            "label": "2026.12.06 11R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 310,
+            "hit": false
+          },
+          {
+            "race_id": "202606050212",
+            "label": "2026.12.06 12R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 110,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "track": "園田",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 0,
+        "peak_balance": 1000,
+        "status": "bust",
+        "races_bet": 12,
+        "races_skipped": 0,
+        "hits": 7,
+        "total_stake": 2170,
+        "total_return": 1170,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202650120302",
+            "label": "2026.12.03 2R",
+            "stake": 300,
+            "return": 140,
+            "delta": -160,
+            "balance": 840,
+            "hit": true
+          },
+          {
+            "race_id": "202650120303",
+            "label": "2026.12.03 3R",
+            "stake": 300,
+            "return": 220,
+            "delta": -80,
+            "balance": 760,
+            "hit": true
+          },
+          {
+            "race_id": "202650120304",
+            "label": "2026.12.03 4R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 560,
+            "hit": false
+          },
+          {
+            "race_id": "202650120305",
+            "label": "2026.12.03 5R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 360,
+            "hit": false
+          },
+          {
+            "race_id": "202650120306",
+            "label": "2026.12.03 6R",
+            "stake": 200,
+            "return": 560,
+            "delta": 360,
+            "balance": 720,
+            "hit": true
+          },
+          {
+            "race_id": "202650120307",
+            "label": "2026.12.03 7R",
+            "stake": 200,
+            "return": 60,
+            "delta": -140,
+            "balance": 580,
+            "hit": true
+          },
+          {
+            "race_id": "202650120308",
+            "label": "2026.12.03 8R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 380,
+            "hit": false
+          },
+          {
+            "race_id": "202650120309",
+            "label": "2026.12.03 9R",
+            "stake": 200,
+            "return": 150,
+            "delta": -50,
+            "balance": 330,
+            "hit": true
+          },
+          {
+            "race_id": "202650120310",
+            "label": "2026.12.03 10R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 130,
+            "hit": false
+          },
+          {
+            "race_id": "202650120311",
+            "label": "2026.12.03 11R",
+            "stake": 130,
+            "return": 30,
+            "delta": -100,
+            "balance": 30,
+            "hit": true
+          },
+          {
+            "race_id": "202650120403",
+            "label": "2026.12.04 3R",
+            "stake": 30,
+            "return": 10,
+            "delta": -20,
+            "balance": 10,
+            "hit": true
+          },
+          {
+            "race_id": "202650120404",
+            "label": "2026.12.04 4R",
+            "stake": 10,
+            "return": 0,
+            "delta": -10,
+            "balance": 0,
+            "hit": false
+          }
+        ],
+        "latest_race_id": "202650120412",
+        "progress_pct": 0.0,
+        "multiplier": 0.0,
+        "profit": -1000,
+        "recent": [
+          {
+            "race_id": "202650120308",
+            "label": "2026.12.03 8R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 380,
+            "hit": false
+          },
+          {
+            "race_id": "202650120309",
+            "label": "2026.12.03 9R",
+            "stake": 200,
+            "return": 150,
+            "delta": -50,
+            "balance": 330,
+            "hit": true
+          },
+          {
+            "race_id": "202650120310",
+            "label": "2026.12.03 10R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 130,
+            "hit": false
+          },
+          {
+            "race_id": "202650120311",
+            "label": "2026.12.03 11R",
+            "stake": 130,
+            "return": 30,
+            "delta": -100,
+            "balance": 30,
+            "hit": true
+          },
+          {
+            "race_id": "202650120403",
+            "label": "2026.12.04 3R",
+            "stake": 30,
+            "return": 10,
+            "delta": -20,
+            "balance": 10,
+            "hit": true
+          },
+          {
+            "race_id": "202650120404",
+            "label": "2026.12.04 4R",
+            "stake": 10,
+            "return": 0,
+            "delta": -10,
+            "balance": 0,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "track": "阪神",
+        "category": "JRA",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 0,
+        "peak_balance": 1000,
+        "status": "bust",
+        "races_bet": 7,
+        "races_skipped": 0,
+        "hits": 4,
+        "total_stake": 1600,
+        "total_return": 600,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202609050101",
+            "label": "2026.12.05 1R",
+            "stake": 300,
+            "return": 170,
+            "delta": -130,
+            "balance": 870,
+            "hit": true
+          },
+          {
+            "race_id": "202609050102",
+            "label": "2026.12.05 2R",
+            "stake": 300,
+            "return": 190,
+            "delta": -110,
+            "balance": 760,
+            "hit": true
+          },
+          {
+            "race_id": "202609050103",
+            "label": "2026.12.05 3R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 560,
+            "hit": false
+          },
+          {
+            "race_id": "202609050104",
+            "label": "2026.12.05 4R",
+            "stake": 200,
+            "return": 100,
+            "delta": -100,
+            "balance": 460,
+            "hit": true
+          },
+          {
+            "race_id": "202609050105",
+            "label": "2026.12.05 5R",
+            "stake": 200,
+            "return": 140,
+            "delta": -60,
+            "balance": 400,
+            "hit": true
+          },
+          {
+            "race_id": "202609050106",
+            "label": "2026.12.05 6R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 200,
+            "hit": false
+          },
+          {
+            "race_id": "202609050107",
+            "label": "2026.12.05 7R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false
+          }
+        ],
+        "latest_race_id": "202609050212",
+        "progress_pct": 0.0,
+        "multiplier": 0.0,
+        "profit": -1000,
+        "recent": [
+          {
+            "race_id": "202609050102",
+            "label": "2026.12.05 2R",
+            "stake": 300,
+            "return": 190,
+            "delta": -110,
+            "balance": 760,
+            "hit": true
+          },
+          {
+            "race_id": "202609050103",
+            "label": "2026.12.05 3R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 560,
+            "hit": false
+          },
+          {
+            "race_id": "202609050104",
+            "label": "2026.12.05 4R",
+            "stake": 200,
+            "return": 100,
+            "delta": -100,
+            "balance": 460,
+            "hit": true
+          },
+          {
+            "race_id": "202609050105",
+            "label": "2026.12.05 5R",
+            "stake": 200,
+            "return": 140,
+            "delta": -60,
+            "balance": 400,
+            "hit": true
+          },
+          {
+            "race_id": "202609050106",
+            "label": "2026.12.05 6R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 200,
+            "hit": false
+          },
+          {
+            "race_id": "202609050107",
+            "label": "2026.12.05 7R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "track": "中京",
+        "category": "JRA",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 0,
+        "peak_balance": 1000,
+        "status": "bust",
+        "races_bet": 5,
+        "races_skipped": 0,
+        "hits": 0,
+        "total_stake": 1000,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202607040101",
+            "label": "2026.12.05 1R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          },
+          {
+            "race_id": "202607040102",
+            "label": "2026.12.05 2R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 500,
+            "hit": false
+          },
+          {
+            "race_id": "202607040103",
+            "label": "2026.12.05 3R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 300,
+            "hit": false
+          },
+          {
+            "race_id": "202607040104",
+            "label": "2026.12.05 4R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 100,
+            "hit": false
+          },
+          {
+            "race_id": "202607040105",
+            "label": "2026.12.05 5R",
+            "stake": 100,
+            "return": 0,
+            "delta": -100,
+            "balance": 0,
+            "hit": false
+          }
+        ],
+        "latest_race_id": "202607040212",
+        "progress_pct": 0.0,
+        "multiplier": 0.0,
+        "profit": -1000,
+        "recent": [
+          {
+            "race_id": "202607040101",
+            "label": "2026.12.05 1R",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 700,
+            "hit": false
+          },
+          {
+            "race_id": "202607040102",
+            "label": "2026.12.05 2R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 500,
+            "hit": false
+          },
+          {
+            "race_id": "202607040103",
+            "label": "2026.12.05 3R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 300,
+            "hit": false
+          },
+          {
+            "race_id": "202607040104",
+            "label": "2026.12.05 4R",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 100,
+            "hit": false
+          },
+          {
+            "race_id": "202607040105",
+            "label": "2026.12.05 5R",
+            "stake": 100,
+            "return": 0,
+            "delta": -100,
+            "balance": 0,
+            "hit": false
+          }
+        ]
+      }
+    ]
+  },
   "races": [
     {
       "race_id": "202647120302",
@@ -1490,6 +2677,7 @@ window.K18_DATA = {
       "course": "",
       "post_time": "11:00",
       "is_main": true,
+      "upcoming": false,
       "picks": [],
       "runners": [],
       "has_full_runners": false,
@@ -1568,6 +2756,7 @@ window.K18_DATA = {
       "course": "11:10発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "11:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -1922,6 +3111,7 @@ window.K18_DATA = {
       "course": "11:30発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "11:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -2255,6 +3445,7 @@ window.K18_DATA = {
       "course": "11:40発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "11:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -2578,6 +3769,7 @@ window.K18_DATA = {
       "course": "12:00発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:00",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -2933,6 +4125,7 @@ window.K18_DATA = {
       "course": "12:10発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:10",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -3285,6 +4478,7 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1400m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -3642,6 +4836,7 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1230m (右) / 天候:曇 / 馬場:良",
       "post_time": "12:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -3996,6 +5191,7 @@ window.K18_DATA = {
       "course": "13:03発走 / ダ1580m (右) / 天候:曇 / 馬場:良",
       "post_time": "13:03",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -4351,6 +5547,7 @@ window.K18_DATA = {
       "course": "13:10発走 / ダ820m (右) / 天候:雨 / 馬場:良",
       "post_time": "13:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -4709,6 +5906,7 @@ window.K18_DATA = {
       "course": "13:33発走 / ダ1580m (右) / 天候:雨 / 馬場:良",
       "post_time": "13:33",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -5064,6 +6262,7 @@ window.K18_DATA = {
       "course": "13:40発走 / ダ1230m (右) / 天候:雨 / 馬場:良",
       "post_time": "13:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -5417,6 +6616,7 @@ window.K18_DATA = {
       "course": "14:03発走 / ダ1400m (右) / 天候:雨 / 馬場:良",
       "post_time": "14:03",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -5771,6 +6971,7 @@ window.K18_DATA = {
       "course": "14:10発走 / ダ820m (右) / 天候:雨 / 馬場:稍",
       "post_time": "14:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -6122,6 +7323,7 @@ window.K18_DATA = {
       "course": "14:35発走 / ダ1400m (右) / 天候:雨 / 馬場:稍",
       "post_time": "14:35",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -6476,6 +7678,7 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1230m (右) / 天候:雨 / 馬場:稍",
       "post_time": "14:45",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -6831,6 +8034,7 @@ window.K18_DATA = {
       "course": "15:10発走 / ダ1580m (右) / 天候:雨 / 馬場:稍",
       "post_time": "15:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -7185,6 +8389,7 @@ window.K18_DATA = {
       "course": "15:30発走 / ダ1230m (右) / 天候:雨 / 馬場:稍",
       "post_time": "15:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -7539,6 +8744,7 @@ window.K18_DATA = {
       "course": "15:45発走 / ダ1400m (右) / 天候:雨 / 馬場:稍",
       "post_time": "15:45",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -7891,6 +9097,7 @@ window.K18_DATA = {
       "course": "16:00発走 / ダ1400m (右) / 天候:雨 / 馬場:重",
       "post_time": "16:00",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -8247,6 +9454,7 @@ window.K18_DATA = {
       "course": "11:40発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "11:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -8913,6 +10121,7 @@ window.K18_DATA = {
       "course": "12:00発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -9647,6 +10856,7 @@ window.K18_DATA = {
       "course": "12:10発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:10",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -10380,6 +11590,7 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -11174,6 +12385,7 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1230m (右) / 天候:晴 / 馬場:稍",
       "post_time": "12:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -12034,6 +13246,7 @@ window.K18_DATA = {
       "course": "13:00発走 / ダ1580m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:00",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -12766,6 +13979,7 @@ window.K18_DATA = {
       "course": "13:10発走 / ダ820m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -13626,6 +14840,7 @@ window.K18_DATA = {
       "course": "13:30発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -14361,6 +15576,7 @@ window.K18_DATA = {
       "course": "13:40発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "13:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -15011,6 +16227,7 @@ window.K18_DATA = {
       "course": "14:00発走 / ダ1400m (右) / 天候:晴 / 馬場:良",
       "post_time": "14:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -15807,6 +17024,7 @@ window.K18_DATA = {
       "course": "14:35発走 / ダ1580m (右) / 天候:晴 / 馬場:良",
       "post_time": "14:35",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -16418,6 +17636,7 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "14:45",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -17096,6 +18315,7 @@ window.K18_DATA = {
       "course": "15:10発走 / ダ1580m (右) / 天候:晴 / 馬場:良",
       "post_time": "15:10",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -17842,6 +19062,7 @@ window.K18_DATA = {
       "course": "15:20発走 / ダ1700m (右) / 天候:晴 / 馬場:稍",
       "post_time": "15:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -18588,6 +19809,7 @@ window.K18_DATA = {
       "course": "15:45発走 / ダ1900m (右) / 天候:晴 / 馬場:良",
       "post_time": "15:45",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -19470,6 +20692,7 @@ window.K18_DATA = {
       "course": "15:55発走 / ダ1230m (右) / 天候:晴 / 馬場:稍",
       "post_time": "15:55",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -20352,6 +21575,7 @@ window.K18_DATA = {
       "course": "16:20発走 / ダ1400m (右) / 天候:晴 / 馬場:良",
       "post_time": "16:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -21109,6 +22333,7 @@ window.K18_DATA = {
       "course": "16:30発走 / ダ1400m (右) / 天候:晴 / 馬場:稍",
       "post_time": "16:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -21991,6 +23216,7 @@ window.K18_DATA = {
       "course": "09:40発走 / ダ1400m 左 / 予報 稍 / 直線：弱横風",
       "post_time": "09:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -22793,6 +24019,7 @@ window.K18_DATA = {
       "course": "09:50発走 / ダ1400m 右 / 予報 稍 / 直線：無風",
       "post_time": "09:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -23385,6 +24612,7 @@ window.K18_DATA = {
       "course": "10:00発走 / ダ1200m 右 / 予報 良 / 直線：無風",
       "post_time": "10:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -24123,6 +25351,7 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "14:45",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -25005,6 +26234,7 @@ window.K18_DATA = {
       "course": "14:50発走 / ダ1600m (右) / 天候:晴 / 馬場:重",
       "post_time": "14:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -25615,6 +26845,7 @@ window.K18_DATA = {
       "course": "10:10発走 / ダ1800m 左 / 予報 稍 / 直線：弱横風",
       "post_time": "10:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -26659,6 +27890,7 @@ window.K18_DATA = {
       "course": "10:20発走 / 芝1600m 右 外 A / 予報 良 / 直線：無風",
       "post_time": "10:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -27405,6 +28637,7 @@ window.K18_DATA = {
       "course": "10:30発走 / ダ1800m 右 / 予報 良 / 直線：無風",
       "post_time": "10:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -28035,6 +29268,7 @@ window.K18_DATA = {
       "course": "15:20発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "15:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -28713,6 +29947,7 @@ window.K18_DATA = {
       "course": "15:25発走 / ダ1600m (右) / 天候:晴 / 馬場:重",
       "post_time": "15:25",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -29460,6 +30695,7 @@ window.K18_DATA = {
       "course": "10:40発走 / ダ1400m 左 / 予報 稍 / 直線：弱横風",
       "post_time": "10:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -30640,6 +31876,7 @@ window.K18_DATA = {
       "course": "10:50発走 / ダ1800m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "10:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -31184,6 +32421,7 @@ window.K18_DATA = {
       "course": "11:00発走 / 芝1600m 右 外 A / 予報 良 / 直線：無風",
       "post_time": "11:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -32117,6 +33355,7 @@ window.K18_DATA = {
       "course": "15:55発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "15:55",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -32931,6 +34170,7 @@ window.K18_DATA = {
       "course": "16:05発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "16:05",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -33609,6 +34849,7 @@ window.K18_DATA = {
       "course": "11:10発走 / 芝1600m 左 A / 予報 良 / 直線：弱横風",
       "post_time": "11:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -34237,6 +35478,7 @@ window.K18_DATA = {
       "course": "11:20発走 / 芝1800m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "11:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -34665,6 +35907,7 @@ window.K18_DATA = {
       "course": "11:30発走 / ダ1800m 右 / 予報 良 / 直線：無風",
       "post_time": "11:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -35265,6 +36508,7 @@ window.K18_DATA = {
       "course": "16:25発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "16:25",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -36011,6 +37255,7 @@ window.K18_DATA = {
       "course": "16:40発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "16:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -36825,6 +38070,7 @@ window.K18_DATA = {
       "course": "12:00発走 / 芝2000m 左 A / 予報 良 / 直線：弱横風",
       "post_time": "12:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -37771,6 +39017,7 @@ window.K18_DATA = {
       "course": "12:10発走 / 芝2000m 右 A / 予報 良 / 直線：弱横風",
       "post_time": "12:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -38073,6 +39320,7 @@ window.K18_DATA = {
       "course": "12:20発走 / 芝2000m 右 A / 予報 良 / 直線：弱追風",
       "post_time": "12:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -38425,6 +39673,7 @@ window.K18_DATA = {
       "course": "17:00発走 / ダ1750m (右) / 天候:曇 / 馬場:稍",
       "post_time": "17:00",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -39103,6 +40352,7 @@ window.K18_DATA = {
       "course": "17:15発走 / ダ1800m (右) / 天候:晴 / 馬場:重",
       "post_time": "17:15",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -39985,6 +41235,7 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1900m 左 / 予報 良 / 直線：弱横風",
       "post_time": "12:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -41029,6 +42280,7 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1200m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "12:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -41355,6 +42607,7 @@ window.K18_DATA = {
       "course": "12:50発走 / ダ1800m 右 / 予報 良 / 直線：弱横風",
       "post_time": "12:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -41759,6 +43012,7 @@ window.K18_DATA = {
       "course": "17:35発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "17:35",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -42437,6 +43691,7 @@ window.K18_DATA = {
       "course": "17:45発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "17:45",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -43319,6 +44574,7 @@ window.K18_DATA = {
       "course": "13:00発走 / ダ1200m 左 / 予報 良 / 直線：弱横風",
       "post_time": "13:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -44363,6 +45619,7 @@ window.K18_DATA = {
       "course": "13:10発走 / ダ1800m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "13:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -45271,6 +46528,7 @@ window.K18_DATA = {
       "course": "13:20発走 / ダ1200m 右 / 予報 良 / 直線：弱横風",
       "post_time": "13:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -46453,6 +47711,7 @@ window.K18_DATA = {
       "course": "18:05発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "18:05",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -47335,6 +48594,7 @@ window.K18_DATA = {
       "course": "18:20発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "18:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -47945,6 +49205,7 @@ window.K18_DATA = {
       "course": "13:30発走 / 芝2000m 左 A / 予報 良 / 直線：弱横風",
       "post_time": "13:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -49261,6 +50522,7 @@ window.K18_DATA = {
       "course": "13:45発走 / 芝1200m 右 A / 予報 良 / 直線：弱横風",
       "post_time": "13:45",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -49742,6 +51004,7 @@ window.K18_DATA = {
       "course": "13:55発走 / 障3570m 芝 / 予報 良 / 直線：弱横風",
       "post_time": "13:55",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -50718,6 +51981,7 @@ window.K18_DATA = {
       "course": "18:35発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "18:35",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -51600,6 +52864,7 @@ window.K18_DATA = {
       "course": "18:50発走 / ダ1300m (右) / 天候:晴 / 馬場:重",
       "post_time": "18:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -52414,6 +53679,7 @@ window.K18_DATA = {
       "course": "14:05発走 / 芝1600m 左 A / 予報 良 / 直線：弱向風",
       "post_time": "14:05",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -52920,6 +54186,7 @@ window.K18_DATA = {
       "course": "14:20発走 / ダ1200m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "14:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -54100,6 +55367,7 @@ window.K18_DATA = {
       "course": "14:31発走 / 芝2000m 右 A / 予報 良 / 直線：弱横風",
       "post_time": "14:31",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -54677,6 +55945,7 @@ window.K18_DATA = {
       "course": "19:05発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "19:05",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -55366,6 +56635,7 @@ window.K18_DATA = {
       "course": "19:20発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "19:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -56123,6 +57393,7 @@ window.K18_DATA = {
       "course": "14:40発走 / ダ1800m 左 / 予報 良 / 直線：無風",
       "post_time": "14:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -57303,6 +58574,7 @@ window.K18_DATA = {
       "course": "14:55発走 / ダ1200m 右 / 予報 稍 / 直線：弱横風",
       "post_time": "14:55",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -58415,6 +59687,7 @@ window.K18_DATA = {
       "course": "15:05発走 / ダ1800m 右 / 予報 良 / 直線：弱横風",
       "post_time": "15:05",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -59258,6 +60531,7 @@ window.K18_DATA = {
       "course": "19:35発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "19:35",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -60072,6 +61346,7 @@ window.K18_DATA = {
       "course": "19:50発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "19:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -60818,6 +62093,7 @@ window.K18_DATA = {
       "course": "15:15発走 / 芝1600m 左 A / 予報 良 / 直線：無風",
       "post_time": "15:15",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -61726,6 +63002,7 @@ window.K18_DATA = {
       "course": "15:30発走 / 芝1800m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "15:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -63042,6 +64319,7 @@ window.K18_DATA = {
       "course": "15:45発走 / 芝3600m 右 内2周 A / 予報 良 / 直線：弱横風",
       "post_time": "15:45",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -64154,6 +65432,7 @@ window.K18_DATA = {
       "course": "20:10発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "20:10",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -64764,6 +66043,7 @@ window.K18_DATA = {
       "course": "20:20発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "20:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -65375,6 +66655,7 @@ window.K18_DATA = {
       "course": "16:01発走 / 芝1400m 左 A / 予報 良 / 直線：無風",
       "post_time": "16:01",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -66691,6 +67972,7 @@ window.K18_DATA = {
       "course": "16:10発走 / 芝2000m 右 A / 予報 良 / 直線：無風",
       "post_time": "16:10",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -67715,6 +68997,7 @@ window.K18_DATA = {
       "course": "16:20発走 / 芝1200m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "16:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -68895,6 +70178,7 @@ window.K18_DATA = {
       "course": "20:40発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "20:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -69913,6 +71197,7 @@ window.K18_DATA = {
       "course": "20:50発走 / ダ1400m (右) / 天候:晴 / 馬場:重",
       "post_time": "20:50",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -70795,6 +72080,7 @@ window.K18_DATA = {
       "course": "09:40発走 / ダ1800m 右 / 予報 不 / 直線：弱横風",
       "post_time": "09:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -71395,6 +72681,7 @@ window.K18_DATA = {
       "course": "09:50発走 / ダ1200m 右 / 予報 良 / 直線：弱向風",
       "post_time": "09:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -72355,6 +73642,7 @@ window.K18_DATA = {
       "course": "10:00発走 / ダ1800m 左 / 予報 稍 / 直線：無風",
       "post_time": "10:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -72995,6 +74283,7 @@ window.K18_DATA = {
       "course": "14:55発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "14:55",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -73769,6 +75058,7 @@ window.K18_DATA = {
       "course": "15:15発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "15:15",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -74369,6 +75659,7 @@ window.K18_DATA = {
       "course": "10:10発走 / ダ1200m 右 / 予報 不 / 直線：弱横風",
       "post_time": "10:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -75049,6 +76340,7 @@ window.K18_DATA = {
       "course": "10:20発走 / ダ1800m 右 / 予報 良 / 直線：弱向風",
       "post_time": "10:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -75853,6 +77145,7 @@ window.K18_DATA = {
       "course": "10:30発走 / ダ1200m 左 / 予報 稍 / 直線：無風",
       "post_time": "10:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -76761,6 +78054,7 @@ window.K18_DATA = {
       "course": "15:30発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "15:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -77575,6 +78869,7 @@ window.K18_DATA = {
       "course": "15:50発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "15:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -78389,6 +79684,7 @@ window.K18_DATA = {
       "course": "10:40発走 / 芝1400m 右 A / 予報 重 / 直線：弱横風",
       "post_time": "10:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -79221,6 +80517,7 @@ window.K18_DATA = {
       "course": "10:50発走 / 芝1800m 右 A / 予報 良 / 直線：弱向風",
       "post_time": "10:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -79985,6 +81282,7 @@ window.K18_DATA = {
       "course": "11:00発走 / ダ1800m 左 / 予報 稍 / 直線：無風",
       "post_time": "11:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -80827,6 +82125,7 @@ window.K18_DATA = {
       "course": "16:05発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:05",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -81573,6 +82872,7 @@ window.K18_DATA = {
       "course": "16:25発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:25",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -82387,6 +83687,7 @@ window.K18_DATA = {
       "course": "11:10発走 / 芝2000m 右 A / 予報 重 / 直線：弱横風",
       "post_time": "11:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -82939,6 +84240,7 @@ window.K18_DATA = {
       "course": "11:20発走 / 障2880m 芝 ダート / 予報 良 / 直線：弱向風",
       "post_time": "11:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -83715,6 +85017,7 @@ window.K18_DATA = {
       "course": "11:30発走 / 芝1200m 左 A / 予報 稍 / 直線：無風",
       "post_time": "11:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -84671,6 +85974,7 @@ window.K18_DATA = {
       "course": "16:35発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:35",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -85458,6 +86762,7 @@ window.K18_DATA = {
       "course": "16:55発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:55",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -86027,6 +87332,7 @@ window.K18_DATA = {
       "course": "12:01発走 / 芝1600m 右 外 A / 予報 重 / 直線：弱横風",
       "post_time": "12:01",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -86405,6 +87711,7 @@ window.K18_DATA = {
       "course": "12:10発走 / 芝1200m 右 外 A / 予報 良 / 直線：弱向風",
       "post_time": "12:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -86809,6 +88116,7 @@ window.K18_DATA = {
       "course": "12:20発走 / 芝1600m 左 A / 予報 重 / 直線：無風",
       "post_time": "12:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -87135,6 +88443,7 @@ window.K18_DATA = {
       "course": "17:05発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:05",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -88014,6 +89323,7 @@ window.K18_DATA = {
       "course": "17:30発走 / ダ900m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -88735,6 +90045,7 @@ window.K18_DATA = {
       "course": "12:30発走 / ダ1800m 右 / 予報 不 / 直線：弱横風",
       "post_time": "12:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -89139,6 +90450,7 @@ window.K18_DATA = {
       "course": "12:40発走 / ダ1200m 右 / 予報 良 / 直線：弱向風",
       "post_time": "12:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -89491,6 +90803,7 @@ window.K18_DATA = {
       "course": "12:50発走 / ダ1400m 左 / 予報 重 / 直線：無風",
       "post_time": "12:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -90467,6 +91780,7 @@ window.K18_DATA = {
       "course": "17:40発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -91280,6 +92594,7 @@ window.K18_DATA = {
       "course": "18:05発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:05",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -92149,6 +93464,7 @@ window.K18_DATA = {
       "course": "13:01発走 / ダ1200m 右 / 予報 不 / 直線：弱横風",
       "post_time": "13:01",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -92619,6 +93935,7 @@ window.K18_DATA = {
       "course": "13:10発走 / 芝2500m 右 A / 予報 良 / 直線：弱向風",
       "post_time": "13:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -93258,6 +94575,7 @@ window.K18_DATA = {
       "course": "13:20発走 / 芝1600m 左 A / 予報 重 / 直線：無風",
       "post_time": "13:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -94418,6 +95736,7 @@ window.K18_DATA = {
       "course": "18:15発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:15",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -95155,6 +96474,7 @@ window.K18_DATA = {
       "course": "18:40発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -95770,6 +97090,7 @@ window.K18_DATA = {
       "course": "13:30発走 / ダ1800m 右 / 予報 不 / 直線：弱横風",
       "post_time": "13:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -96678,6 +97999,7 @@ window.K18_DATA = {
       "course": "13:40発走 / ダ1200m 右 / 予報 良 / 直線：弱横風",
       "post_time": "13:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -97858,6 +99180,7 @@ window.K18_DATA = {
       "course": "13:50発走 / ダ1800m 左 / 予報 重 / 直線：無風",
       "post_time": "13:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -98701,6 +100024,7 @@ window.K18_DATA = {
       "course": "18:45発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:45",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -99448,6 +100772,7 @@ window.K18_DATA = {
       "course": "19:10発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -100195,6 +101520,7 @@ window.K18_DATA = {
       "course": "14:01発走 / 芝1800m 右 外 A / 予報 稍 / 直線：弱横風",
       "post_time": "14:01",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -100834,6 +102160,7 @@ window.K18_DATA = {
       "course": "14:10発走 / 芝1200m 右 外 A / 予報 良 / 直線：弱横風",
       "post_time": "14:10",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -101880,6 +103207,7 @@ window.K18_DATA = {
       "course": "14:20発走 / 芝2200m 左 A / 予報 重 / 直線：無風",
       "post_time": "14:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -103196,6 +104524,7 @@ window.K18_DATA = {
       "course": "19:20発走 / ダ1600m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -103745,6 +105074,7 @@ window.K18_DATA = {
       "course": "19:40発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -104426,6 +105756,7 @@ window.K18_DATA = {
       "course": "14:35発走 / 芝1800m 右 外 A / 予報 稍 / 直線：弱横風",
       "post_time": "14:35",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -105200,6 +106531,7 @@ window.K18_DATA = {
       "course": "14:45発走 / ダ1800m 右 / 予報 良 / 直線：無風",
       "post_time": "14:45",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -106380,6 +107712,7 @@ window.K18_DATA = {
       "course": "15:01発走 / 芝1600m 左 A / 予報 重 / 直線：弱横風",
       "post_time": "15:01",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -107288,6 +108621,7 @@ window.K18_DATA = {
       "course": "19:50発走 / ダ1600m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -107969,6 +109303,7 @@ window.K18_DATA = {
       "course": "20:10発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:10",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -108584,6 +109919,7 @@ window.K18_DATA = {
       "course": "15:11発走 / ダ1200m 右 / 予報 不 / 直線：弱横風",
       "post_time": "15:11",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -109764,6 +111100,7 @@ window.K18_DATA = {
       "course": "15:20発走 / 芝1200m 右 外 A / 予報 良 / 直線：無風",
       "post_time": "15:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -110944,6 +112281,7 @@ window.K18_DATA = {
       "course": "15:40発走 / ダ1800m 左 / 予報 重 / 直線：弱横風",
       "post_time": "15:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -112124,6 +113462,7 @@ window.K18_DATA = {
       "course": "20:20発走 / ダ1600m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -112937,6 +114276,7 @@ window.K18_DATA = {
       "course": "20:40発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -113948,6 +115288,7 @@ window.K18_DATA = {
       "course": "16:01発走 / 芝1400m 右 A / 予報 稍 / 直線：無風",
       "post_time": "16:01",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -115196,6 +116537,7 @@ window.K18_DATA = {
       "course": "16:15発走 / ダ1800m 右 / 予報 良 / 直線：弱向風",
       "post_time": "16:15",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -116308,6 +117650,7 @@ window.K18_DATA = {
       "course": "16:25発走 / ダ1400m 左 / 予報 重 / 直線：弱横風",
       "post_time": "16:25",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -117492,6 +118835,7 @@ window.K18_DATA = {
       "course": "20:50発走 / ダ1300m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:50",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -118371,6 +119715,7 @@ window.K18_DATA = {
       "course": "10:35発走 / ダ850m (右) / 天候:曇 / 馬場:稍",
       "post_time": "10:35",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -118935,6 +120280,7 @@ window.K18_DATA = {
       "course": "14:25発走 / ダ920m (右) / 天候:雨 / 馬場:重",
       "post_time": "14:25",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -119643,6 +120989,7 @@ window.K18_DATA = {
       "course": "14:35発走 / ダ1300m (右) / 天候:曇 / 馬場:重",
       "post_time": "14:35",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -120345,6 +121692,7 @@ window.K18_DATA = {
       "course": "11:10発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "11:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -120932,6 +122280,7 @@ window.K18_DATA = {
       "course": "15:00発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "15:00",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -121710,6 +123059,7 @@ window.K18_DATA = {
       "course": "15:10発走 / ダ1300m (右) / 天候:雨 / 馬場:重",
       "post_time": "15:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -122402,6 +123752,7 @@ window.K18_DATA = {
       "course": "11:45発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "11:45",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -123200,6 +124551,7 @@ window.K18_DATA = {
       "course": "15:30発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "15:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -123998,6 +125350,7 @@ window.K18_DATA = {
       "course": "15:40発走 / ダ1400m (右) / 天候:雨 / 馬場:重",
       "post_time": "15:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -124862,6 +126215,7 @@ window.K18_DATA = {
       "course": "12:20発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "12:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -125650,6 +127004,7 @@ window.K18_DATA = {
       "course": "16:05発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "16:05",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -126414,6 +127769,7 @@ window.K18_DATA = {
       "course": "16:15発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:15",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -127159,6 +128515,7 @@ window.K18_DATA = {
       "course": "12:55発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "12:55",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -127957,6 +129314,7 @@ window.K18_DATA = {
       "course": "16:35発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "16:35",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -128755,6 +130113,7 @@ window.K18_DATA = {
       "course": "16:45発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "16:45",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -129487,6 +130846,7 @@ window.K18_DATA = {
       "course": "13:30発走 / ダ1300m (右) / 天候:曇 / 馬場:稍",
       "post_time": "13:30",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -130285,6 +131645,7 @@ window.K18_DATA = {
       "course": "17:10発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "17:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -131083,6 +132444,7 @@ window.K18_DATA = {
       "course": "17:15発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:15",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -131881,6 +133243,7 @@ window.K18_DATA = {
       "course": "14:05発走 / ダ850m (右) / 天候:曇 / 馬場:稍",
       "post_time": "14:05",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -132613,6 +133976,7 @@ window.K18_DATA = {
       "course": "17:40発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "17:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -133488,6 +134852,7 @@ window.K18_DATA = {
       "course": "17:50発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "17:50",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -134286,6 +135651,7 @@ window.K18_DATA = {
       "course": "14:40発走 / ダ850m (右) / 天候:曇 / 馬場:稍",
       "post_time": "14:40",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -135018,6 +136384,7 @@ window.K18_DATA = {
       "course": "18:10発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "18:10",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -135862,6 +137229,7 @@ window.K18_DATA = {
       "course": "18:20発走 / ダ900m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -136594,6 +137962,7 @@ window.K18_DATA = {
       "course": "15:20発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "15:20",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -137458,6 +138827,7 @@ window.K18_DATA = {
       "course": "18:45発走 / ダ920m (右) / 天候:小雨 / 馬場:重",
       "post_time": "18:45",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -138322,6 +139692,7 @@ window.K18_DATA = {
       "course": "18:55発走 / ダ1750m (右) / 天候:雨 / 馬場:不",
       "post_time": "18:55",
       "is_main": false,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -139120,6 +140491,7 @@ window.K18_DATA = {
       "course": "15:55発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "15:55",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -139995,6 +141367,7 @@ window.K18_DATA = {
       "course": "19:20発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "19:20",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -140793,6 +142166,7 @@ window.K18_DATA = {
       "course": "19:30発走 / ダ1750m (右) / 天候:雨 / 馬場:不",
       "post_time": "19:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -141525,6 +142899,7 @@ window.K18_DATA = {
       "course": "16:30発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "16:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -142191,6 +143566,7 @@ window.K18_DATA = {
       "course": "19:55発走 / ダ2100m (右) / 天候:小雨 / 馬場:重",
       "post_time": "19:55",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -142857,6 +144233,7 @@ window.K18_DATA = {
       "course": "20:05発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:05",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -143655,6 +145032,7 @@ window.K18_DATA = {
       "course": "17:05発走 / ダ1400m (右) / 天候:曇 / 馬場:稍",
       "post_time": "17:05",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -144334,6 +145712,7 @@ window.K18_DATA = {
       "course": "20:30発走 / ダ1500m (右) / 天候:小雨 / 馬場:重",
       "post_time": "20:30",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",
@@ -145198,6 +146577,7 @@ window.K18_DATA = {
       "course": "20:40発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
       "post_time": "20:40",
       "is_main": true,
+      "upcoming": false,
       "picks": [
         {
           "mark": "◎",

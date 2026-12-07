@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261207204809" />
+  <link rel="stylesheet" href="./style.css?v=20261208010621" />
 </head>
 <body>
   <!-- プレミアム・スリムヘッダー -->
@@ -24,6 +24,7 @@
       </a>
 
       <nav class="global-nav" aria-label="メインナビゲーション">
+        <a href="#track-challenge" class="nav-link">1万円チャレンジ</a>
         <a href="#race-viewer" class="nav-link active" data-cat-jump="all">出馬表・馬柱</a>
         <a href="#race-viewer" class="nav-link" data-cat-jump="JRA">中央競馬</a>
         <a href="#race-viewer" class="nav-link" data-cat-jump="NAR">地方競馬</a>
@@ -75,6 +76,25 @@
         </div>
 
         <div class="kpi-row" id="kpiGrid">
+          <!-- JS描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 各競馬場 軍資金¥1,000 → ¥10,000 チャレンジ -->
+    <section class="section" id="track-challenge">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">1,000 → 10,000 BANKROLL CHALLENGE</span>
+            <h2>🔥 各競馬場 軍資金¥1,000 → ¥10,000 チャレンジ</h2>
+          </div>
+          <span class="hl-sub-note" id="challengeRuleNote">各場¥1,000スタート・残高30%複利運用（見送りレースは温存）</span>
+        </div>
+        <div class="challenge-summary-bar" id="challengeSummary">
+          <!-- JS描画 -->
+        </div>
+        <div class="challenge-grid" id="challengeGrid">
           <!-- JS描画 -->
         </div>
       </div>
@@ -285,7 +305,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261207204809"></script>
-  <script src="./app.js?v=20261207204809"></script>
+  <script src="./data.js?v=20261208010621"></script>
+  <script src="./app.js?v=20261208010621"></script>
 </body>
 </html>

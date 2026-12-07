@@ -1406,3 +1406,90 @@ body {
   font-size: 10.5px;
   color: #64748b;
 }
+
+
+/* === 各競馬場 軍資金¥1,000 → ¥10,000 チャレンジ === */
+.challenge-summary-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.ch-sum-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.ch-sum-lbl { font-size: 11.5px; font-weight: 700; color: var(--text-muted); }
+.ch-sum-val { font-size: 22px; font-weight: 900; color: var(--ink); line-height: 1.2; }
+.ch-sum-val.pos { color: var(--green); }
+.ch-sum-val.neg { color: var(--accent); }
+.ch-sum-val.gold { color: #b45309; }
+.ch-sum-val.muted { color: #64748b; }
+.ch-sum-sub { font-size: 11px; color: var(--text-muted); }
+
+.challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.ch-card {
+  padding: 15px 16px;
+  cursor: pointer;
+  transition: transform 0.14s, box-shadow 0.14s, border-color 0.14s;
+  border-top: 3px solid var(--blue);
+}
+.ch-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08); }
+.ch-card.cleared { border-top-color: #eab308; background: linear-gradient(180deg, #fffdf2 0%, #ffffff 45%); }
+.ch-card.bust { border-top-color: #94a3b8; opacity: 0.85; }
+
+.ch-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+.ch-title-wrap { display: flex; align-items: center; gap: 7px; }
+.ch-cat { font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 99px; }
+.ch-cat.jra { background: #ede9fe; color: #6d28d9; }
+.ch-cat.nar { background: #e0f2fe; color: #0369a1; }
+.ch-track { font-size: 17px; font-weight: 900; color: var(--ink); }
+
+.ch-status { font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 99px; white-space: nowrap; }
+.ch-status.active { background: #eff6ff; color: #1d4ed8; }
+.ch-status.cleared { background: #fef3c7; color: #b45309; }
+.ch-status.bust { background: #f1f5f9; color: #64748b; }
+
+.ch-balance-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+.ch-balance { font-size: 26px; font-weight: 900; letter-spacing: -0.02em; }
+.ch-balance.pos { color: var(--green); }
+.ch-balance.neg { color: var(--ink); }
+.ch-balance.gold { color: #b45309; }
+
+.ch-mult { text-align: right; display: flex; flex-direction: column; }
+.ch-mult span { font-size: 13px; font-weight: 900; }
+.ch-mult span.pos { color: var(--green); }
+.ch-mult span.neg { color: var(--accent); }
+.ch-mult span.gold { color: #b45309; }
+.ch-mult small { font-size: 10.5px; color: var(--text-muted); }
+
+.ch-progress-track { height: 8px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin-bottom: 10px; }
+.ch-progress-fill { height: 100%; border-radius: 99px; transition: width 0.3s ease; }
+.ch-progress-fill.active { background: linear-gradient(90deg, #2563eb, #10b981); }
+.ch-progress-fill.cleared { background: linear-gradient(90deg, #f59e0b, #eab308); }
+.ch-progress-fill.bust { background: #94a3b8; }
+
+.ch-meta-row { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-sub); margin-bottom: 8px; }
+.ch-footer-row { display: flex; justify-content: space-between; align-items: center; padding-top: 7px; border-top: 1px dashed var(--border); }
+.ch-recent-lbl { font-size: 10.5px; font-weight: 700; color: var(--text-muted); }
+.ch-dots { display: flex; gap: 5px; align-items: center; }
+.ch-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.ch-dot.hit { background: var(--green); }
+.ch-dot.miss { background: #cbd5e1; }
+
+@media (max-width: 960px) {
+  .challenge-summary-bar { grid-template-columns: repeat(2, 1fr); }
+  .challenge-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .challenge-grid { grid-template-columns: 1fr; }
+}
