@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 19:51 JST",
+  "generated_at": "2026.12.07 20:03 JST",
   "summary": {
     "total_races": 191,
-    "settled_races": 189,
+    "settled_races": 190,
     "bet_races": 110,
-    "skipped_races": 79,
-    "pending_races": 2,
+    "skipped_races": 80,
+    "pending_races": 1,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 40.9,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 38,
-      "skipped": 79,
+      "skipped": 80,
       "hits": 23,
       "hit_rate": 60.5,
       "invest": 26000,
@@ -1296,6 +1296,12 @@ window.K18_DATA = {
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "#189 2026.12.07 (月) 佐賀10R｜累積回収率 98.5%（収支 -1,050円）"
+    },
+    {
+      "label": "名古屋11R",
+      "cum_roi": 98.5,
+      "cum_profit": -1050,
+      "tooltip": "#190 2026.12.07 (月) 名古屋11R｜累積回収率 98.5%（収支 -1,050円）"
     }
   ],
   "daily_series": [
@@ -1337,7 +1343,7 @@ window.K18_DATA = {
       "day_roi": 61.6,
       "cum_roi": 98.5,
       "cum_profit": -1050,
-      "tooltip": "12/07｜単日 61.6% / 累積 98.5%（2/32R的中）"
+      "tooltip": "12/07｜単日 61.6% / 累積 98.5%（2/33R的中）"
     }
   ],
   "track_stats": [
@@ -1416,7 +1422,7 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 10,
+      "races": 11,
       "hits": 0,
       "invest": 1000,
       "return": 0,
@@ -142202,7 +142208,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "渡辺竜也",
           "horse_weight": "419 (+6) 6.0 2",
-          "odds": 6.2,
+          "odds": 6.3,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 24.2,
@@ -142258,7 +142264,8 @@ window.K18_DATA = {
               "passing": "10-10-13-11",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -142598,8 +142605,8 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "大畑雅章",
           "horse_weight": "483 (+1) 25.6 6",
-          "odds": 29.7,
-          "pop_rank": 6,
+          "odds": 16.5,
+          "pop_rank": 4,
           "mark": "△",
           "ai_score": 8.88,
           "ai_index": 35.0,
@@ -142654,7 +142661,8 @@ window.K18_DATA = {
               "passing": "6-6-13-13",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 8,
@@ -142720,7 +142728,8 @@ window.K18_DATA = {
               "passing": "3-5-3",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -142801,10 +142810,18 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "01",
+        "09",
+        "08"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "09": "2",
+        "08": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
