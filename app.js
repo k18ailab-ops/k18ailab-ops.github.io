@@ -1199,13 +1199,103 @@
     }
   }
 
+  let activeFiveTab = 'WIN5';
+
+  function renderFiveRaceGames(fg) {
+    const el = document.getElementById('fiveGamesList');
+    if (!el) return;
+    const list = fg ? (activeFiveTab === 'WIN5' ? fg.win5 : fg.loto5) || [] : [];
+    if (!list.length) {
+      el.innerHTML = `<div class="empty-box">${activeFiveTab === 'WIN5' ? '中央 WIN5（日曜メイン5R）' : '地方 オッズパーク LOTO5（最終5R）'}の対象レースデータを待機中です。</div>`;
+      return;
+    }
+
+    el.innerHTML = list
+      .map((g) => {
+        const stCls = g.status; // perfect | alive | missed | pending
+        const typeCls = g.game_type === 'WIN5' ? 'jra' : 'nar';
+        const legsHtml = (g.legs || [])
+          .map((lg) => {
+            const legCls = lg.settled ? (lg.hit ? 'hit' : 'miss') : 'pending';
+            const pickHtml = (lg.picks || [])
+              .map((p) => {
+                const isWin = lg.settled && lg.winner === p.num;
+                return `<span class="fg-pick ${isWin ? 'win' : ''}"><b>${esc(p.num)}</b> ${esc((p.name || '').slice(0, 7))}</span>`;
+              })
+              .join('');
+            const resTxt = lg.settled
+              ? lg.hit
+                ? `<span class="fg-leg-res hit">✅ 1着 ${esc(lg.winner)}</span>`
+                : `<span class="fg-leg-res miss">✕ 1着 ${esc(lg.winner || '-')}</span>`
+              : `<span class="fg-leg-res pending">${esc(lg.post_time || '発走前')}</span>`;
+            return `
+              <div class="fg-leg ${legCls}" data-jump-race="${esc(lg.race_id)}">
+                <div class="fg-leg-head">
+                  <span class="fg-leg-no">${lg.leg_no}R目</span>
+                  <span class="fg-leg-tr">${esc(lg.track)} ${esc(lg.race_num)}</span>
+                </div>
+                <div class="fg-leg-name">${esc(lg.race_name)}</div>
+                <div class="fg-picks">${pickHtml}</div>
+                <div class="fg-leg-foot">${resTxt}</div>
+              </div>
+            `;
+          })
+          .join('');
+
+        return `
+          <div class="fg-card card ${stCls}">
+            <div class="fg-head">
+              <div class="fg-title-wrap">
+                <span class="ch-cat ${typeCls}">${esc(g.game_type)}</span>
+                <span class="rv-date">${esc(g.date_disp)}</span>
+                <strong class="fg-title">${esc(g.label)}</strong>
+              </div>
+              <div class="fg-meta-right">
+                <span class="fg-cost">${g.points}点 / ${fmtYen(g.cost)}</span>
+                <span class="fg-prob">理論的中 ${Number(g.est_hit_prob_pct || 0).toFixed(1)}%</span>
+                <span class="fg-status ${stCls}">${esc(g.status_label)}</span>
+              </div>
+            </div>
+            <div class="fg-legs-grid">${legsHtml}</div>
+          </div>
+        `;
+      })
+      .join('');
+
+    el.querySelectorAll('.fg-leg[data-jump-race]').forEach((node) => {
+      node.addEventListener('click', () => {
+        const rid = node.dataset.jumpRace;
+        if (!rid || !state.data) return;
+        const target = (state.data.races || []).find((r) => r.race_id === rid);
+        if (!target) return;
+        state.category = 'all';
+        state.ymd = target.ymd;
+        state.track = target.track;
+        state.raceId = target.race_id;
+        renderSelector();
+        renderRaceDetail();
+        document.getElementById('race-viewer')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  }
+
   async function init() {
     try {
       state.data = await loadData();
       document.getElementById('lastUpdatedBadge').textContent = `更新: ${state.data.generated_at}`;
       renderKpis(state.data.summary, state.data.today_summary);
       renderTrackChallenge(state.data.track_challenge);
+      renderFiveRaceGames(state.data.five_race_games);
       renderHighlights(state.data.top_hits);
+
+      document.querySelectorAll('.five-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.five-tab').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeFiveTab = btn.dataset.fiveTab;
+          renderFiveRaceGames(state.data.five_race_games);
+        });
+      });
       renderSelector();
       renderRaceDetail();
       renderChart();

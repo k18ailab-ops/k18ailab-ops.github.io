@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261208011303" />
+  <link rel="stylesheet" href="./style.css?v=20261208011935" />
 </head>
 <body>
   <!-- プレミアム・スリムヘッダー -->
@@ -27,10 +27,11 @@
 
       <nav class="global-nav" aria-label="メインナビゲーション">
         <a href="#track-challenge" class="nav-link" style="white-space:nowrap;">1万円挑戦</a>
-        <a href="#daily-reviews" class="nav-link" style="white-space:nowrap;">振り返り記事</a>
-        <a href="#race-viewer" class="nav-link active" data-cat-jump="all">出馬表</a>
-        <a href="#performance" class="nav-link">回収率</a>
-        <a href="#history-table" class="nav-link">全履歴</a>
+        <a href="#daily-reviews" class="nav-link" style="white-space:nowrap;">振り返り</a>
+        <a href="#win5-loto5" class="nav-link" style="white-space:nowrap;">WIN5/LOTO5</a>
+        <a href="#race-viewer" class="nav-link active" data-cat-jump="all" style="white-space:nowrap;">出馬表</a>
+        <a href="#performance" class="nav-link" style="white-space:nowrap;">回収率</a>
+        <a href="#history-table" class="nav-link" style="white-space:nowrap;">全履歴</a>
       </nav>
 
       <div class="header-right">
@@ -115,6 +116,26 @@
           <span class="hl-sub-note" id="reviewDateBadge">開催日ごとに自動執筆・HP公開</span>
         </div>
         <div class="reviews-grid" id="dailyReviewsGrid">
+          <!-- JS描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 中央 WIN5 ＆ 地方 オッズパーク LOTO5 -->
+    <section class="section" id="win5-loto5">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">5-RACE JACKPOT FORECAST</span>
+            <h2>🎯 中央 WIN5 ＆ 地方 オッズパーク LOTO5</h2>
+          </div>
+          <div class="five-tabs" role="tablist" aria-label="WIN5とLOTO5の切替">
+            <button type="button" class="five-tab active" data-five-tab="WIN5">中央 WIN5</button>
+            <button type="button" class="five-tab" data-five-tab="LOTO5">地方 LOTO5</button>
+          </div>
+        </div>
+        <p class="challenge-rule-note">AI勝率差から1強レースは1〜2頭絞り・混戦レースは3頭広げで最大36点（¥3,600）以内に自動最適化。的中・突破状況もリアルタイム反映します。</p>
+        <div class="five-games-list" id="fiveGamesList">
           <!-- JS描画 -->
         </div>
       </div>
@@ -325,7 +346,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261208011303"></script>
-  <script src="./app.js?v=20261208011303"></script>
+  <script src="./data.js?v=20261208011935"></script>
+  <script src="./app.js?v=20261208011935"></script>
 </body>
 </html>

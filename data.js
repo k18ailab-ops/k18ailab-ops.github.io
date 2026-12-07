@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.08 01:13 JST",
+  "generated_at": "2026.12.08 01:19 JST",
   "summary": {
     "total_races": 193,
     "settled_races": 193,
@@ -6070,6 +6070,1512 @@ window.K18_DATA = {
           }
         ],
         "latest_race_id": "202636120712"
+      }
+    ]
+  },
+  "five_race_games": {
+    "win5": [
+      {
+        "game_type": "WIN5",
+        "ymd": "20261206",
+        "date_disp": "2026.12.06",
+        "label": "JRA WIN5（中山・中京・阪神）",
+        "points": 1,
+        "cost": 100,
+        "est_hit_prob_pct": 5.03,
+        "settled_legs": 5,
+        "hit_legs": 1,
+        "status": "missed",
+        "status_label": "終了（1/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202606050210",
+            "track": "中山",
+            "race_num": "10R",
+            "race_name": "市川S",
+            "post_time": "14:45",
+            "picks": [
+              {
+                "num": "09",
+                "name": "エアトベーレ",
+                "mark": "◎",
+                "odds": 4.6
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "04",
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202607040210",
+            "track": "中京",
+            "race_num": "10R",
+            "race_name": "志摩特別",
+            "post_time": "15:01",
+            "picks": [
+              {
+                "num": "11",
+                "name": "ストップザタイム",
+                "mark": "◎",
+                "odds": 4.3
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "03",
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202609050211",
+            "track": "阪神",
+            "race_num": "11R",
+            "race_name": "りんくうS",
+            "post_time": "15:11",
+            "picks": [
+              {
+                "num": "15",
+                "name": "グランフォーブル",
+                "mark": "◎",
+                "odds": 52.5
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "09",
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202606050211",
+            "track": "中山",
+            "race_num": "11R",
+            "race_name": "ラピスラズリS",
+            "post_time": "15:20",
+            "picks": [
+              {
+                "num": "05",
+                "name": "ヒシアイラ",
+                "mark": "◎",
+                "odds": 5.8
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "01",
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202607040211",
+            "track": "中京",
+            "race_num": "11R",
+            "race_name": "チャンピオンズC",
+            "post_time": "15:40",
+            "picks": [
+              {
+                "num": "11",
+                "name": "ミッキーファイト",
+                "mark": "◎",
+                "odds": 1.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "11",
+            "hit": true
+          }
+        ]
+      }
+    ],
+    "loto5": [
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261207",
+        "date_disp": "2026.12.07",
+        "label": "佐賀 LOTO5（8R〜12R）",
+        "points": 18,
+        "cost": 1800,
+        "est_hit_prob_pct": 10.33,
+        "settled_legs": 5,
+        "hit_legs": 5,
+        "status": "perfect",
+        "status_label": "🏆 5重勝 完全的中！",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202655120708",
+            "track": "佐賀",
+            "race_num": "8R",
+            "race_name": "SAGAリベンジャーズダッシュ1組(C2)",
+            "post_time": "18:20",
+            "picks": [
+              {
+                "num": "08",
+                "name": "エクセレンプライム",
+                "mark": "◎",
+                "odds": 2.9
+              },
+              {
+                "num": "10",
+                "name": "アーバンキング",
+                "mark": "○",
+                "odds": 4.9
+              }
+            ],
+            "pick_count": 2,
+            "settled": true,
+            "winner": "10",
+            "hit": true
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202655120709",
+            "track": "佐賀",
+            "race_num": "9R",
+            "race_name": "トパーズ特選(C1)",
+            "post_time": "18:55",
+            "picks": [
+              {
+                "num": "09",
+                "name": "アーチーテソーロ",
+                "mark": "◎",
+                "odds": 2.5
+              },
+              {
+                "num": "11",
+                "name": "ニシノガウェイン",
+                "mark": "○",
+                "odds": 5.2
+              },
+              {
+                "num": "02",
+                "name": "コンジャンクション",
+                "mark": "▲",
+                "odds": 4.5
+              }
+            ],
+            "pick_count": 3,
+            "settled": true,
+            "winner": "11",
+            "hit": true
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202655120710",
+            "track": "佐賀",
+            "race_num": "10R",
+            "race_name": "晩秋特別(B)",
+            "post_time": "19:30",
+            "picks": [
+              {
+                "num": "08",
+                "name": "ライジングハース",
+                "mark": "◎",
+                "odds": 3.3
+              },
+              {
+                "num": "07",
+                "name": "ブルーストレイル",
+                "mark": "○",
+                "odds": 3.0
+              },
+              {
+                "num": "06",
+                "name": "ジーティーレイナ",
+                "mark": "▲",
+                "odds": 5.6
+              }
+            ],
+            "pick_count": 3,
+            "settled": true,
+            "winner": "08",
+            "hit": true
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202655120711",
+            "track": "佐賀",
+            "race_num": "11R",
+            "race_name": "大雪賞(A2)",
+            "post_time": "20:05",
+            "picks": [
+              {
+                "num": "11",
+                "name": "ラブミーテキーラ",
+                "mark": "◎",
+                "odds": 1.5
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "11",
+            "hit": true
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202655120712",
+            "track": "佐賀",
+            "race_num": "12R",
+            "race_name": "SAGAリベFEVER14(C2)",
+            "post_time": "20:40",
+            "picks": [
+              {
+                "num": "05",
+                "name": "グリュイエール",
+                "mark": "◎",
+                "odds": 1.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "05",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261207",
+        "date_disp": "2026.12.07",
+        "label": "名古屋 LOTO5（8R〜12R）",
+        "points": 6,
+        "cost": 600,
+        "est_hit_prob_pct": 7.46,
+        "settled_legs": 5,
+        "hit_legs": 2,
+        "status": "missed",
+        "status_label": "終了（2/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202648120708",
+            "track": "名古屋",
+            "race_num": "8R",
+            "race_name": "C24組",
+            "post_time": "18:10",
+            "picks": [
+              {
+                "num": "12",
+                "name": "ペプチドマッハ",
+                "mark": "◎",
+                "odds": 1.1
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "12",
+            "hit": true
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202648120709",
+            "track": "名古屋",
+            "race_num": "9R",
+            "race_name": "アルキオネ疾風特別(B)",
+            "post_time": "18:45",
+            "picks": [
+              {
+                "num": "11",
+                "name": "パー",
+                "mark": "◎",
+                "odds": 5.8
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "03",
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202648120710",
+            "track": "名古屋",
+            "race_num": "10R",
+            "race_name": "すばる特別(B)",
+            "post_time": "19:20",
+            "picks": [
+              {
+                "num": "08",
+                "name": "トリスティ",
+                "mark": "◎",
+                "odds": 2.8
+              },
+              {
+                "num": "10",
+                "name": "ベラケンタウロス",
+                "mark": "○",
+                "odds": 3.9
+              }
+            ],
+            "pick_count": 2,
+            "settled": true,
+            "winner": "09",
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202648120711",
+            "track": "名古屋",
+            "race_num": "11R",
+            "race_name": "プレアデス大空特別(B)",
+            "post_time": "19:55",
+            "picks": [
+              {
+                "num": "09",
+                "name": "ヨッシーリオ",
+                "mark": "◎",
+                "odds": 1.1
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "01",
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202648120712",
+            "track": "名古屋",
+            "race_num": "12R",
+            "race_name": "金シャチ最終戦(C)",
+            "post_time": "20:30",
+            "picks": [
+              {
+                "num": "06",
+                "name": "コスモゼーリエ",
+                "mark": "◎",
+                "odds": 4.0
+              },
+              {
+                "num": "09",
+                "name": "アオゾラランチ",
+                "mark": "○",
+                "odds": 5.7
+              },
+              {
+                "num": "07",
+                "name": "ニシキエバー",
+                "mark": "▲",
+                "odds": 5.7
+              }
+            ],
+            "pick_count": 3,
+            "settled": true,
+            "winner": "09",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261207",
+        "date_disp": "2026.12.07",
+        "label": "水沢 LOTO5（8R〜12R）",
+        "points": 3,
+        "cost": 300,
+        "est_hit_prob_pct": 3.32,
+        "settled_legs": 5,
+        "hit_legs": 3,
+        "status": "missed",
+        "status_label": "終了（3/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202636120708",
+            "track": "水沢",
+            "race_num": "8R",
+            "race_name": "C1",
+            "post_time": "14:40",
+            "picks": [
+              {
+                "num": "03",
+                "name": "ポデローサ",
+                "mark": "◎",
+                "odds": 1.4
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "03",
+            "hit": true
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202636120709",
+            "track": "水沢",
+            "race_num": "9R",
+            "race_name": "C1",
+            "post_time": "15:20",
+            "picks": [
+              {
+                "num": "11",
+                "name": "リュウノハイル",
+                "mark": "◎",
+                "odds": 1.5
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "06",
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202636120710",
+            "track": "水沢",
+            "race_num": "10R",
+            "race_name": "ペリドット賞(C1)",
+            "post_time": "15:55",
+            "picks": [
+              {
+                "num": "11",
+                "name": "ミキノヒストリー",
+                "mark": "◎",
+                "odds": 4.4
+              },
+              {
+                "num": "10",
+                "name": "アステローペ",
+                "mark": "○",
+                "odds": 2.0
+              },
+              {
+                "num": "06",
+                "name": "ゴッドヴァレー",
+                "mark": "▲",
+                "odds": 11.0
+              }
+            ],
+            "pick_count": 3,
+            "settled": true,
+            "winner": "06",
+            "hit": true
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202636120711",
+            "track": "水沢",
+            "race_num": "11R",
+            "race_name": "ハヤテ特別OP",
+            "post_time": "16:30",
+            "picks": [
+              {
+                "num": "02",
+                "name": "ブラックストーム",
+                "mark": "◎",
+                "odds": 1.7
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "09",
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202636120712",
+            "track": "水沢",
+            "race_num": "12R",
+            "race_name": "スプリント特別OP",
+            "post_time": "17:05",
+            "picks": [
+              {
+                "num": "10",
+                "name": "スプラウティング",
+                "mark": "◎",
+                "odds": 1.8
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "10",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261206",
+        "date_disp": "2026.12.06",
+        "label": "佐賀 LOTO5（7R〜11R）",
+        "points": 1,
+        "cost": 100,
+        "est_hit_prob_pct": 5.03,
+        "settled_legs": 0,
+        "hit_legs": 0,
+        "status": "pending",
+        "status_label": "発走待ち",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202655120607",
+            "track": "佐賀",
+            "race_num": "7R",
+            "race_name": "C1ー6組",
+            "post_time": "18:40",
+            "picks": [
+              {
+                "num": "05",
+                "name": "スマイルブロッケン",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202655120608",
+            "track": "佐賀",
+            "race_num": "8R",
+            "race_name": "天山を駆け抜けろ!感動のOGI(C1)",
+            "post_time": "19:10",
+            "picks": [
+              {
+                "num": "08",
+                "name": "エイシンクァンタム",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202655120609",
+            "track": "佐賀",
+            "race_num": "9R",
+            "race_name": "音の日賞(A2)",
+            "post_time": "19:40",
+            "picks": [
+              {
+                "num": "09",
+                "name": "ウイントールキン",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202655120610",
+            "track": "佐賀",
+            "race_num": "10R",
+            "race_name": "ローズ特別(B)",
+            "post_time": "20:10",
+            "picks": [
+              {
+                "num": "03",
+                "name": "フラクタル",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202655120611",
+            "track": "佐賀",
+            "race_num": "11R",
+            "race_name": "SAGAリベンジャーズ極選(C2)",
+            "post_time": "20:40",
+            "picks": [
+              {
+                "num": "09",
+                "name": "テイエムスワーブ",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261206",
+        "date_disp": "2026.12.06",
+        "label": "高知 LOTO5（8R〜12R）",
+        "points": 1,
+        "cost": 100,
+        "est_hit_prob_pct": 5.03,
+        "settled_legs": 0,
+        "hit_legs": 0,
+        "status": "pending",
+        "status_label": "発走待ち",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202654120608",
+            "track": "高知",
+            "race_num": "8R",
+            "race_name": "C3ー13",
+            "post_time": "18:45",
+            "picks": [
+              {
+                "num": "04",
+                "name": "デルマタカチホ",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202654120609",
+            "track": "高知",
+            "race_num": "9R",
+            "race_name": "Aー4",
+            "post_time": "19:20",
+            "picks": [
+              {
+                "num": "03",
+                "name": "クスダマ",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202654120610",
+            "track": "高知",
+            "race_num": "10R",
+            "race_name": "Aー3",
+            "post_time": "19:50",
+            "picks": [
+              {
+                "num": "07",
+                "name": "ゴーマックス",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202654120611",
+            "track": "高知",
+            "race_num": "11R",
+            "race_name": "Aー2",
+            "post_time": "20:20",
+            "picks": [
+              {
+                "num": "01",
+                "name": "コロンバージュ",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202654120612",
+            "track": "高知",
+            "race_num": "12R",
+            "race_name": "ファイナルレース(C3)",
+            "post_time": "20:50",
+            "picks": [
+              {
+                "num": "09",
+                "name": "ダノンオンザビート",
+                "mark": "◎",
+                "odds": 99.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": null,
+            "hit": false
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261205",
+        "date_disp": "2026.12.05",
+        "label": "佐賀 LOTO5（8R〜12R）",
+        "points": 6,
+        "cost": 600,
+        "est_hit_prob_pct": 10.9,
+        "settled_legs": 5,
+        "hit_legs": 3,
+        "status": "missed",
+        "status_label": "終了（3/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202655120508",
+            "track": "佐賀",
+            "race_num": "8R",
+            "race_name": "SAGAリベンジャーズドリーム(C2)",
+            "post_time": "18:35",
+            "picks": [
+              {
+                "num": "01",
+                "name": "ジュンヴァッテッド",
+                "mark": "◎",
+                "odds": 1.3
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "09",
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202655120509",
+            "track": "佐賀",
+            "race_num": "9R",
+            "race_name": "KYUSHU DREAM賞(C1)",
+            "post_time": "19:05",
+            "picks": [
+              {
+                "num": "01",
+                "name": "タートルインメイ",
+                "mark": "◎",
+                "odds": 3.2
+              },
+              {
+                "num": "09",
+                "name": "セイブルーアイ",
+                "mark": "○",
+                "odds": 1.3
+              }
+            ],
+            "pick_count": 2,
+            "settled": true,
+            "winner": "09",
+            "hit": true
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202655120510",
+            "track": "佐賀",
+            "race_num": "10R",
+            "race_name": "サガデーナイト競馬賞(B)",
+            "post_time": "19:35",
+            "picks": [
+              {
+                "num": "09",
+                "name": "イージスバローズ",
+                "mark": "◎",
+                "odds": 10.3
+              },
+              {
+                "num": "02",
+                "name": "リヴァイデント",
+                "mark": "○",
+                "odds": 2.6
+              },
+              {
+                "num": "07",
+                "name": "ジャズダンス",
+                "mark": "▲",
+                "odds": 14.2
+              }
+            ],
+            "pick_count": 3,
+            "settled": true,
+            "winner": "02",
+            "hit": true
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202655120511",
+            "track": "佐賀",
+            "race_num": "11R",
+            "race_name": "国際ボランティア・デー賞",
+            "post_time": "20:10",
+            "picks": [
+              {
+                "num": "02",
+                "name": "アックアヴィリーレ",
+                "mark": "◎",
+                "odds": 1.0
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "06",
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202655120512",
+            "track": "佐賀",
+            "race_num": "12R",
+            "race_name": "SAGAリベFEVER14(C2)",
+            "post_time": "20:40",
+            "picks": [
+              {
+                "num": "09",
+                "name": "オメガストリーム",
+                "mark": "◎",
+                "odds": 1.4
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "09",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261205",
+        "date_disp": "2026.12.05",
+        "label": "高知 LOTO5（8R〜12R）",
+        "points": 9,
+        "cost": 900,
+        "est_hit_prob_pct": 2.31,
+        "settled_legs": 5,
+        "hit_legs": 3,
+        "status": "missed",
+        "status_label": "終了（3/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202654120508",
+            "track": "高知",
+            "race_num": "8R",
+            "race_name": "C3ー7",
+            "post_time": "18:50",
+            "picks": [
+              {
+                "num": "03",
+                "name": "マイネルジェロディ",
+                "mark": "◎",
+                "odds": 1.6
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "08",
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202654120509",
+            "track": "高知",
+            "race_num": "9R",
+            "race_name": "Bー3",
+            "post_time": "19:20",
+            "picks": [
+              {
+                "num": "03",
+                "name": "ドテライヤツ",
+                "mark": "◎",
+                "odds": 10.8
+              },
+              {
+                "num": "07",
+                "name": "スリーローズ",
+                "mark": "▲",
+                "odds": 2.8
+              },
+              {
+                "num": "09",
+                "name": "ベンダバリラビア",
+                "mark": "○",
+                "odds": 2.0
+              }
+            ],
+            "pick_count": 3,
+            "settled": true,
+            "winner": "07",
+            "hit": true
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202654120510",
+            "track": "高知",
+            "race_num": "10R",
+            "race_name": "Bー2",
+            "post_time": "19:50",
+            "picks": [
+              {
+                "num": "06",
+                "name": "ガラパゴス",
+                "mark": "◎",
+                "odds": 2.7
+              },
+              {
+                "num": "01",
+                "name": "プロテア",
+                "mark": "○",
+                "odds": 5.4
+              },
+              {
+                "num": "09",
+                "name": "マイネルフォーコン",
+                "mark": "▲",
+                "odds": 5.7
+              }
+            ],
+            "pick_count": 3,
+            "settled": true,
+            "winner": "06",
+            "hit": true
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202654120511",
+            "track": "高知",
+            "race_num": "11R",
+            "race_name": "新川川特別(B)",
+            "post_time": "20:20",
+            "picks": [
+              {
+                "num": "03",
+                "name": "メイショウジェンマ",
+                "mark": "◎",
+                "odds": 1.9
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "03",
+            "hit": true
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202654120512",
+            "track": "高知",
+            "race_num": "12R",
+            "race_name": "ファイナルレース(B)",
+            "post_time": "20:50",
+            "picks": [
+              {
+                "num": "12",
+                "name": "ウォーターレモン",
+                "mark": "◎",
+                "odds": 2.6
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "08",
+            "hit": false
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261204",
+        "date_disp": "2026.12.04",
+        "label": "園田 LOTO5（7R〜12R）",
+        "points": 2,
+        "cost": 200,
+        "est_hit_prob_pct": 6.4,
+        "settled_legs": 5,
+        "hit_legs": 2,
+        "status": "missed",
+        "status_label": "終了（2/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202650120407",
+            "track": "園田",
+            "race_num": "7R",
+            "race_name": "C2二",
+            "post_time": "13:40",
+            "picks": [
+              {
+                "num": "06",
+                "name": "ニネンエフグミ",
+                "mark": "◎",
+                "odds": 1.2
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "06",
+            "hit": true
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202650120409",
+            "track": "園田",
+            "race_num": "9R",
+            "race_name": "C1",
+            "post_time": "14:45",
+            "picks": [
+              {
+                "num": "09",
+                "name": "エイシンキーンラン",
+                "mark": "◎",
+                "odds": 2.3
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "02",
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202650120410",
+            "track": "園田",
+            "race_num": "10R",
+            "race_name": "C1",
+            "post_time": "15:20",
+            "picks": [
+              {
+                "num": "05",
+                "name": "アティラン",
+                "mark": "◎",
+                "odds": 1.6
+              },
+              {
+                "num": "08",
+                "name": "ボンヌーヴェル",
+                "mark": "○",
+                "odds": 5.1
+              }
+            ],
+            "pick_count": 2,
+            "settled": true,
+            "winner": "02",
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202650120411",
+            "track": "園田",
+            "race_num": "11R",
+            "race_name": "香美町ふるさと納税特別A2B1",
+            "post_time": "15:55",
+            "picks": [
+              {
+                "num": "11",
+                "name": "エイシンリガーズ",
+                "mark": "◎",
+                "odds": 1.1
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "11",
+            "hit": true
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202650120412",
+            "track": "園田",
+            "race_num": "12R",
+            "race_name": "B2",
+            "post_time": "16:30",
+            "picks": [
+              {
+                "num": "08",
+                "name": "シャオシンユン",
+                "mark": "◎",
+                "odds": 3.7
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "01",
+            "hit": false
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261204",
+        "date_disp": "2026.12.04",
+        "label": "笠松 LOTO5（8R〜12R）",
+        "points": 4,
+        "cost": 400,
+        "est_hit_prob_pct": 7.95,
+        "settled_legs": 5,
+        "hit_legs": 3,
+        "status": "missed",
+        "status_label": "終了（3/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202647120408",
+            "track": "笠松",
+            "race_num": "8R",
+            "race_name": "ゆき子と良子のパッパカ杯(C)",
+            "post_time": "14:00",
+            "picks": [
+              {
+                "num": "09",
+                "name": "ポルタシャーンス",
+                "mark": "◎",
+                "odds": 1.7
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "05",
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202647120409",
+            "track": "笠松",
+            "race_num": "9R",
+            "race_name": "C4組",
+            "post_time": "14:35",
+            "picks": [
+              {
+                "num": "03",
+                "name": "タイセイフリーデン",
+                "mark": "◎",
+                "odds": 2.1
+              },
+              {
+                "num": "09",
+                "name": "マルリンモンロー",
+                "mark": "○",
+                "odds": 2.0
+              }
+            ],
+            "pick_count": 2,
+            "settled": true,
+            "winner": "06",
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202647120410",
+            "track": "笠松",
+            "race_num": "10R",
+            "race_name": "湯の華特別(A)",
+            "post_time": "15:10",
+            "picks": [
+              {
+                "num": "04",
+                "name": "エイシンピストン",
+                "mark": "◎",
+                "odds": 1.7
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "04",
+            "hit": true
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202647120411",
+            "track": "笠松",
+            "race_num": "11R",
+            "race_name": "レジェンドハンター記念重賞",
+            "post_time": "15:45",
+            "picks": [
+              {
+                "num": "11",
+                "name": "アップショウグン",
+                "mark": "◎",
+                "odds": 1.6
+              },
+              {
+                "num": "12",
+                "name": "タロ",
+                "mark": "○",
+                "odds": 3.1
+              }
+            ],
+            "pick_count": 2,
+            "settled": true,
+            "winner": "12",
+            "hit": true
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202647120412",
+            "track": "笠松",
+            "race_num": "12R",
+            "race_name": "C級サバイバル",
+            "post_time": "16:20",
+            "picks": [
+              {
+                "num": "07",
+                "name": "ベルシエル",
+                "mark": "◎",
+                "odds": 1.6
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "07",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261203",
+        "date_disp": "2026.12.03",
+        "label": "園田 LOTO5（7R〜11R）",
+        "points": 1,
+        "cost": 100,
+        "est_hit_prob_pct": 2.72,
+        "settled_legs": 5,
+        "hit_legs": 3,
+        "status": "missed",
+        "status_label": "終了（3/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202650120307",
+            "track": "園田",
+            "race_num": "7R",
+            "race_name": "2歳特別二",
+            "post_time": "13:40",
+            "picks": [
+              {
+                "num": "05",
+                "name": "レディーダイヤ",
+                "mark": "◎",
+                "odds": 1.6
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "05",
+            "hit": true
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202650120308",
+            "track": "園田",
+            "race_num": "8R",
+            "race_name": "C1",
+            "post_time": "14:10",
+            "picks": [
+              {
+                "num": "01",
+                "name": "アサカラヴラヴ",
+                "mark": "◎",
+                "odds": 2.6
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "02",
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202650120309",
+            "track": "園田",
+            "race_num": "9R",
+            "race_name": "2歳特別一",
+            "post_time": "14:45",
+            "picks": [
+              {
+                "num": "05",
+                "name": "コパノジャマイカ",
+                "mark": "◎",
+                "odds": 2.3
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "05",
+            "hit": true
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202650120310",
+            "track": "園田",
+            "race_num": "10R",
+            "race_name": "ポインセチア賞C2",
+            "post_time": "15:30",
+            "picks": [
+              {
+                "num": "01",
+                "name": "スマルト",
+                "mark": "◎",
+                "odds": 6.0
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "03",
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202650120311",
+            "track": "園田",
+            "race_num": "11R",
+            "race_name": "師走特別B1",
+            "post_time": "16:00",
+            "picks": [
+              {
+                "num": "03",
+                "name": "クレスコユウシャ",
+                "mark": "◎",
+                "odds": 1.6
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "03",
+            "hit": true
+          }
+        ]
+      },
+      {
+        "game_type": "LOTO5",
+        "ymd": "20261203",
+        "date_disp": "2026.12.03",
+        "label": "笠松 LOTO5（7R〜11R）",
+        "points": 1,
+        "cost": 100,
+        "est_hit_prob_pct": 2.72,
+        "settled_legs": 5,
+        "hit_legs": 4,
+        "status": "missed",
+        "status_label": "終了（4/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202647120307",
+            "track": "笠松",
+            "race_num": "7R",
+            "race_name": "B7組",
+            "post_time": "13:33",
+            "picks": [
+              {
+                "num": "06",
+                "name": "ビロングトゥミー",
+                "mark": "◎",
+                "odds": 1.0
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "06",
+            "hit": true
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202647120308",
+            "track": "笠松",
+            "race_num": "8R",
+            "race_name": "B6組",
+            "post_time": "14:03",
+            "picks": [
+              {
+                "num": "10",
+                "name": "サイモンカーチス",
+                "mark": "◎",
+                "odds": 3.4
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "10",
+            "hit": true
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202647120309",
+            "track": "笠松",
+            "race_num": "9R",
+            "race_name": "B5組",
+            "post_time": "14:35",
+            "picks": [
+              {
+                "num": "02",
+                "name": "エイシンジャンブル",
+                "mark": "◎",
+                "odds": 16.3
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "07",
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202647120310",
+            "track": "笠松",
+            "race_num": "10R",
+            "race_name": "B4組",
+            "post_time": "15:10",
+            "picks": [
+              {
+                "num": "09",
+                "name": "ニホンピロペリー",
+                "mark": "◎",
+                "odds": 4.4
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "09",
+            "hit": true
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202647120311",
+            "track": "笠松",
+            "race_num": "11R",
+            "race_name": "養老温泉特別(2歳)",
+            "post_time": "15:45",
+            "picks": [
+              {
+                "num": "05",
+                "name": "テーオーベリー",
+                "mark": "◎",
+                "odds": 1.4
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "05",
+            "hit": true
+          }
+        ]
       }
     ]
   },
