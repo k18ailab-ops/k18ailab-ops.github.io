@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.07 16:23 JST",
+  "generated_at": "2026.12.07 16:31 JST",
   "summary": {
-    "total_races": 177,
+    "total_races": 178,
     "settled_races": 175,
     "bet_races": 108,
     "skipped_races": 67,
-    "pending_races": 2,
+    "pending_races": 3,
     "hits": 44,
     "plus_races": 20,
     "hit_rate": 40.7,
@@ -128605,6 +128605,727 @@ window.K18_DATA = {
       ],
       "has_full_runners": true,
       "bet_plan": "【v2.1 見送り(ケン)／投資¥0】期待値基準未達のため見送り（参考印 ◎05 ○04 ▲09 △11）",
+      "bet_plan_fallback": "",
+      "bets": {
+        "tansho": [],
+        "fukusho": [],
+        "umaren": [],
+        "wide": [],
+        "umatan": [],
+        "sanrenpuku": [],
+        "sanrentan": []
+      },
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": []
+    },
+    {
+      "race_id": "202655120705",
+      "ymd": "20261207",
+      "date": "2026.12.07 (月)",
+      "category": "NAR",
+      "track": "佐賀",
+      "race_num": "5R",
+      "race_num_int": 5,
+      "race_name": "C2ー9組",
+      "course": "16:45発走 / ダ1400m (右) / 天候:雨 / 馬場:不",
+      "post_time": "16:45",
+      "is_main": false,
+      "picks": [
+        {
+          "mark": "◎",
+          "num": "02",
+          "horse": "ダリアフレイバー",
+          "note": "LGBv2.1 勝率61.0%/複勝86.1%・EV0.92｜単勝2.1倍・近走1-1-5-17（長谷川蓮）"
+        },
+        {
+          "mark": "○",
+          "num": "03",
+          "horse": "ショウミーザマネー",
+          "note": "LGBv2.1 勝率15.2%/複勝51.4%・EV0.61｜単勝2.8倍・近走8-7-4-4（飛田愛斗）"
+        },
+        {
+          "mark": "▲",
+          "num": "07",
+          "horse": "オカノティアラ",
+          "note": "LGBv2.1 勝率9.2%/複勝44.5%・EV0.83｜単勝6.3倍・近走9-7-5-7（川島拓）"
+        },
+        {
+          "mark": "△",
+          "num": "04",
+          "horse": "スエズマックス",
+          "note": "LGBv2.1 勝率6.2%/複勝36.6%・EV0.69｜単勝14.0倍・近走3-11-8-5（石川倭）"
+        }
+      ],
+      "runners": [
+        {
+          "waku": 1,
+          "num": "01",
+          "name": "タマモルピナス",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "松井伸也",
+          "horse_weight": "459 (-6) 37.4 7",
+          "odds": 25.6,
+          "pop_rank": 6,
+          "mark": "",
+          "ai_score": 4.43,
+          "ai_index": 35.0,
+          "ai_rank": 8,
+          "pred_win_prob": 0.0149,
+          "pred_top3_prob": 0.1176,
+          "ev_win": 0.557,
+          "ev_abil": 0.279,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "9",
+            "12",
+            "7",
+            "6"
+          ],
+          "pasts": [
+            {
+              "date": "11.29",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "9",
+              "diff": 1.6,
+              "passing": "13-13-13-14",
+              "jra": false
+            },
+            {
+              "date": "11.15",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "12",
+              "diff": 2.7,
+              "passing": "14-14-13-12",
+              "jra": false
+            },
+            {
+              "date": "11.01",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "7",
+              "diff": 2.2,
+              "passing": "12-9-6-5",
+              "jra": false
+            },
+            {
+              "date": "10.18",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "6",
+              "diff": 2.6,
+              "passing": "14-13-13-11",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 2,
+          "num": "02",
+          "name": "ダリアフレイバー",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "長谷川蓮",
+          "horse_weight": "417 (-2) 1.5 1",
+          "odds": 2.1,
+          "pop_rank": 1,
+          "mark": "◎",
+          "ai_score": 82.53,
+          "ai_index": 97.0,
+          "ai_rank": 1,
+          "pred_win_prob": 0.61,
+          "pred_top3_prob": 0.8614,
+          "ev_win": 0.915,
+          "ev_abil": 0.65,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": true,
+          "ranks": [
+            "1",
+            "1",
+            "5",
+            "17"
+          ],
+          "pasts": [
+            {
+              "date": "11.22",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "1",
+              "diff": -0.3,
+              "passing": "8-8-8-6",
+              "jra": false
+            },
+            {
+              "date": "11.08",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "1",
+              "diff": 0.0,
+              "passing": "3-3-1-1",
+              "jra": false
+            },
+            {
+              "date": "10.24",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "5",
+              "diff": 2.4,
+              "passing": "11-11-7-6",
+              "jra": false
+            },
+            {
+              "date": "09.12",
+              "track": "阪神",
+              "dist": "芝1800",
+              "rank": "17",
+              "diff": 2.9,
+              "passing": "11-13",
+              "jra": true
+            }
+          ]
+        },
+        {
+          "waku": 3,
+          "num": "03",
+          "name": "ショウミーザマネー",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "飛田愛斗",
+          "horse_weight": "510 (-2) 4.0 2",
+          "odds": 2.8,
+          "pop_rank": 2,
+          "mark": "○",
+          "ai_score": 28.07,
+          "ai_index": 42.9,
+          "ai_rank": 2,
+          "pred_win_prob": 0.1521,
+          "pred_top3_prob": 0.5143,
+          "ev_win": 0.609,
+          "ev_abil": 1.141,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "8",
+            "7",
+            "4",
+            "4"
+          ],
+          "pasts": [
+            {
+              "date": "11.11",
+              "track": "門別",
+              "dist": "ダ1200",
+              "rank": "8",
+              "diff": 1.3,
+              "passing": "8-10",
+              "jra": false
+            },
+            {
+              "date": "11.05",
+              "track": "門別",
+              "dist": "ダ1200",
+              "rank": "7",
+              "diff": 1.2,
+              "passing": "5-7",
+              "jra": false
+            },
+            {
+              "date": "10.22",
+              "track": "門別",
+              "dist": "ダ1200",
+              "rank": "4",
+              "diff": 1.1,
+              "passing": "2-2",
+              "jra": false
+            },
+            {
+              "date": "10.07",
+              "track": "門別",
+              "dist": "ダ1000",
+              "rank": "4",
+              "diff": 0.4,
+              "passing": "7-9",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 4,
+          "num": "04",
+          "name": "スエズマックス",
+          "sex_age": "",
+          "kinryo": "56.0",
+          "jockey": "石川倭",
+          "horse_weight": "499 (+1) 11.1 4",
+          "odds": 14.0,
+          "pop_rank": 4,
+          "mark": "△",
+          "ai_score": 15.37,
+          "ai_index": 35.0,
+          "ai_rank": 4,
+          "pred_win_prob": 0.0623,
+          "pred_top3_prob": 0.3657,
+          "ev_win": 0.692,
+          "ev_abil": 1.798,
+          "is_jra_drop": false,
+          "has_pace": true,
+          "has_close": false,
+          "ranks": [
+            "3",
+            "11",
+            "8",
+            "5"
+          ],
+          "pasts": [
+            {
+              "date": "11.23",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "3",
+              "diff": 1.0,
+              "passing": "2-3-3-2",
+              "jra": false
+            },
+            {
+              "date": "11.09",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "11",
+              "diff": 2.1,
+              "passing": "3-4-8-10",
+              "jra": false
+            },
+            {
+              "date": "10.26",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "8",
+              "diff": 1.5,
+              "passing": "10-10-9-8",
+              "jra": false
+            },
+            {
+              "date": "10.12",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "5",
+              "diff": 1.1,
+              "passing": "8-10-10-8",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 5,
+          "num": "05",
+          "name": "カパラミプ",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "山下裕貴",
+          "horse_weight": "436 (-4) 32.8 5",
+          "odds": 22.5,
+          "pop_rank": 5,
+          "mark": "",
+          "ai_score": 6.72,
+          "ai_index": 35.0,
+          "ai_rank": 5,
+          "pred_win_prob": 0.0153,
+          "pred_top3_prob": 0.2077,
+          "ev_win": 0.503,
+          "ev_abil": 0.992,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "8",
+            "9",
+            "10",
+            "8"
+          ],
+          "pasts": [
+            {
+              "date": "11.29",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "8",
+              "diff": 1.6,
+              "passing": "6-7-8-8",
+              "jra": false
+            },
+            {
+              "date": "11.09",
+              "track": "佐賀",
+              "dist": "ダ900",
+              "rank": "9",
+              "diff": 2.7,
+              "passing": "6-7",
+              "jra": false
+            },
+            {
+              "date": "11.01",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "10",
+              "diff": 2.4,
+              "passing": "9-9-12-10",
+              "jra": false
+            },
+            {
+              "date": "10.18",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "8",
+              "diff": 1.2,
+              "passing": "2-3-5-5",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 6,
+          "num": "06",
+          "name": "ミラルージュ",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "小松丈二",
+          "horse_weight": "424 (-2) 38.7 8",
+          "odds": 26.5,
+          "pop_rank": 7,
+          "mark": "",
+          "ai_score": 5.33,
+          "ai_index": 35.0,
+          "ai_rank": 7,
+          "pred_win_prob": 0.0153,
+          "pred_top3_prob": 0.1522,
+          "ev_win": 0.59,
+          "ev_abil": 0.28,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "10",
+            "11",
+            "8",
+            "4"
+          ],
+          "pasts": [
+            {
+              "date": "11.29",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "10",
+              "diff": 1.8,
+              "passing": "11-11-11-11",
+              "jra": false
+            },
+            {
+              "date": "11.15",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "11",
+              "diff": 2.8,
+              "passing": "10-10-10-11",
+              "jra": false
+            },
+            {
+              "date": "11.01",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "8",
+              "diff": 2.2,
+              "passing": "11-12-11-12",
+              "jra": false
+            },
+            {
+              "date": "10.18",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "4",
+              "diff": 1.7,
+              "passing": "12-12-12-8",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 7,
+          "num": "07",
+          "name": "オカノティアラ",
+          "sex_age": "",
+          "kinryo": "54.0",
+          "jockey": "川島拓",
+          "horse_weight": "396 (-3) 9.1 3",
+          "odds": 6.3,
+          "pop_rank": 3,
+          "mark": "▲",
+          "ai_score": 20.3,
+          "ai_index": 35.2,
+          "ai_rank": 3,
+          "pred_win_prob": 0.0918,
+          "pred_top3_prob": 0.445,
+          "ev_win": 0.835,
+          "ev_abil": 0.191,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "9",
+            "7",
+            "5",
+            "7"
+          ],
+          "pasts": [
+            {
+              "date": "11.29",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "9",
+              "diff": 1.8,
+              "passing": "9-8-10-10",
+              "jra": false
+            },
+            {
+              "date": "11.15",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "7",
+              "diff": 1.9,
+              "passing": "11-11-11-10",
+              "jra": false
+            },
+            {
+              "date": "11.01",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "5",
+              "diff": 1.7,
+              "passing": "2-2-2-4",
+              "jra": false
+            },
+            {
+              "date": "10.18",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "7",
+              "diff": 1.2,
+              "passing": "5-6-8-9",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 7,
+          "num": "08",
+          "name": "メイショウトレック",
+          "sex_age": "",
+          "kinryo": "56.0",
+          "jockey": "田中直人",
+          "horse_weight": "453 (-5) 43.3 9",
+          "odds": 31.0,
+          "pop_rank": 8,
+          "mark": "",
+          "ai_score": 4.33,
+          "ai_index": 35.0,
+          "ai_rank": 9,
+          "pred_win_prob": 0.0151,
+          "pred_top3_prob": 0.1127,
+          "ev_win": 0.653,
+          "ev_abil": 1.313,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "2",
+            "4",
+            "6",
+            "5"
+          ],
+          "pasts": [
+            {
+              "date": "11.23",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "2",
+              "diff": 0.7,
+              "passing": "10-10-8-5",
+              "jra": false
+            },
+            {
+              "date": "11.09",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "4",
+              "diff": 1.6,
+              "passing": "10-10-10-5",
+              "jra": false
+            },
+            {
+              "date": "10.26",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "6",
+              "diff": 2.9,
+              "passing": "10-10-9-7",
+              "jra": false
+            },
+            {
+              "date": "10.12",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "5",
+              "diff": 2.3,
+              "passing": "10-9-9-7",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 8,
+          "num": "09",
+          "name": "スターティアラ",
+          "sex_age": "",
+          "kinryo": "51.0",
+          "jockey": "後藤武蔵",
+          "horse_weight": "462 (+2) 33.9 6",
+          "odds": 33.8,
+          "pop_rank": 9,
+          "mark": "",
+          "ai_score": 5.51,
+          "ai_index": 35.0,
+          "ai_rank": 6,
+          "pred_win_prob": 0.0143,
+          "pred_top3_prob": 0.1631,
+          "ev_win": 0.483,
+          "ev_abil": 0.365,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "8",
+            "8",
+            "10",
+            "8"
+          ],
+          "pasts": [
+            {
+              "date": "11.29",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "8",
+              "diff": 1.6,
+              "passing": "14-14-14-11",
+              "jra": false
+            },
+            {
+              "date": "11.15",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "8",
+              "diff": 2.1,
+              "passing": "13-13-13-10",
+              "jra": false
+            },
+            {
+              "date": "11.01",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "10",
+              "diff": 3.7,
+              "passing": "10-10-11-10",
+              "jra": false
+            },
+            {
+              "date": "10.18",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "8",
+              "diff": 2.9,
+              "passing": "10-10-8-7",
+              "jra": false
+            }
+          ]
+        },
+        {
+          "waku": 8,
+          "num": "10",
+          "name": "エスケーダンディ",
+          "sex_age": "",
+          "kinryo": "56.0",
+          "jockey": "加茂飛翔",
+          "horse_weight": "510 (-3) 72.3 10",
+          "odds": 53.1,
+          "pop_rank": 10,
+          "mark": "",
+          "ai_score": 2.41,
+          "ai_index": 35.0,
+          "ai_rank": 10,
+          "pred_win_prob": 0.009,
+          "pred_top3_prob": 0.0604,
+          "ev_win": 0.647,
+          "ev_abil": 0.916,
+          "is_jra_drop": false,
+          "has_pace": false,
+          "has_close": false,
+          "ranks": [
+            "7",
+            "10",
+            "12",
+            "10"
+          ],
+          "pasts": [
+            {
+              "date": "11.29",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "7",
+              "diff": 1.5,
+              "passing": "4-4-3-4",
+              "jra": false
+            },
+            {
+              "date": "11.15",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "10",
+              "diff": 2.4,
+              "passing": "8-8-6-8",
+              "jra": false
+            },
+            {
+              "date": "11.01",
+              "track": "佐賀",
+              "dist": "ダ1400",
+              "rank": "12",
+              "diff": 3.4,
+              "passing": "7-7-8-11",
+              "jra": false
+            },
+            {
+              "date": "10.18",
+              "track": "佐賀",
+              "dist": "ダ1300",
+              "rank": "10",
+              "diff": 1.9,
+              "passing": "9-10-10-10",
+              "jra": false
+            }
+          ]
+        }
+      ],
+      "has_full_runners": true,
+      "bet_plan": "【v2.1 見送り(ケン)／投資¥0】期待値基準未達のため見送り（参考印 ◎02 ○03 ▲07 △04）",
       "bet_plan_fallback": "",
       "bets": {
         "tansho": [],
