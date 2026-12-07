@@ -57,6 +57,11 @@
     return '¥' + Number(n || 0).toLocaleString('ja-JP');
   }
 
+  function fmtSignedYen(n) {
+    const v = Number(n || 0);
+    return (v >= 0 ? '+¥' : '-¥') + Math.abs(v).toLocaleString('ja-JP');
+  }
+
   function fmtProfit(n) {
     const v = Number(n || 0);
     return (v >= 0 ? '+¥' : '-¥') + Math.abs(v).toLocaleString('ja-JP');
