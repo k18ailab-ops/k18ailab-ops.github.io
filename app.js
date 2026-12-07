@@ -653,15 +653,40 @@
         : '<div class="partial-note">印の個別コメントは未記録の初期レースです。</div>';
 
     const profit = (r.return || 0) - (r.invest || 0);
+    const isSkipRace = (r.settled && !r.cancelled && r.invest === 0) || (r.bet_plan && r.bet_plan.includes('見送り'));
     const betText = r.bet_plan || r.bet_plan_fallback || '未記録';
+    let refFormationHtml = '';
+    if (isSkipRace && (r.picks || []).length >= 3) {
+      const nums = r.picks.map((p) => p.num);
+      const [n1, n2, n3, n4] = nums;
+      const refStr = n4
+        ? `単勝 ◎${n1} ／ 馬連 ${n1}-${n2},${n3} ／ ワイド ${n1}-${n4} ／ 3連複 ${n1}-${n2}-${n3},${n4}`
+        : `単勝 ◎${n1} ／ 馬連 ${n1}-${n2},${n3} ／ 3連複 ${n1}-${n2}-${n3}`;
+      refFormationHtml = `
+        <div class="ref-formation-box">
+          <div class="ref-formation-head">👀 観戦用・参考フォーメーション<span>（投資¥0・収支集計外）</span></div>
+          <div class="ref-formation-text">${esc(refStr)}</div>
+          <div class="ref-formation-note">※期待値(EV)基準未達のため公式の馬券購入は見送り（ケン）としています。AI印の参考としてご覧ください。</div>
+        </div>`;
+    }
     const resultBlock = r.settled
-      ? `
-        <div class="result-summary-line">
-          <span>確定着順：${(r.top3 || []).map((n) => `<strong>${esc(n)}</strong>`).join(' → ')}</span>
-          <span>払戻 ${fmtYen(r.return)} <span class="${profit >= 0 ? 'pos-txt' : 'neg-txt'}">(${fmtProfit(profit)})</span></span>
-        </div>
-        ${r.hits && r.hits.length ? `<div class="hit-list">✅ ${esc(r.hits.join(' ／ '))}</div>` : '<div style="margin-top:8px;font-size:12px;color:#64748b;">不的中（払戻 ¥0）</div>'}
-      `
+      ? r.cancelled
+        ? '<div style="font-size:13px;color:#64748b;">悪天候等により開催中止（全額返還）となりました。</div>'
+        : r.invest === 0
+        ? `
+          <div class="result-summary-line">
+            <span>確定着順：${(r.top3 || []).map((n) => `<strong>${esc(n)}</strong>`).join(' → ')}</span>
+            <span style="color:#64748b;">見送り（投資 ¥0）</span>
+          </div>
+          <div style="margin-top:8px;font-size:12px;color:#64748b;">期待値基準未達のため参戦見送り（収支±¥0）</div>
+        `
+        : `
+          <div class="result-summary-line">
+            <span>確定着順：${(r.top3 || []).map((n) => `<strong>${esc(n)}</strong>`).join(' → ')}</span>
+            <span>払戻 ${fmtYen(r.return)} <span class="${profit >= 0 ? 'pos-txt' : 'neg-txt'}">(${fmtProfit(profit)})</span></span>
+          </div>
+          ${r.hits && r.hits.length ? `<div class="hit-list">✅ ${esc(r.hits.join(' ／ '))}</div>` : '<div style="margin-top:8px;font-size:12px;color:#64748b;">不的中（払戻 ¥0）</div>'}
+        `
       : '<div style="font-size:13px;color:#64748b;">確定待ち（発走後に公式払戻金から自動精算されます）</div>';
 
     const spaiaVerticalHtml = renderSpaiaVerticalBoard(r, runners, top3Map);
@@ -744,8 +769,9 @@
             : `${picksHtml}
                <div class="bet-result-split">
                  <div class="info-panel">
-                   <h4>AI推奨買い目（1点100円・計6点基準）</h4>
+                   <h4>AI推奨買い目（公式集計対象）</h4>
                    <div class="bet-text">${esc(betText)}</div>
+                   ${refFormationHtml}
                  </div>
                  <div class="info-panel">
                    <h4>確定結果・収支</h4>
