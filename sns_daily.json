@@ -4,26 +4,26 @@
   "target_date": "2026.12.07",
   "site_url": "https://k18ailab-ops.github.io/",
   "note_markdown_url": "https://k18ailab-ops.github.io/note_daily.md",
-  "note_title": "【2026.12.07 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/0R）｜LightGBM全成績",
+  "note_title": "【2026.12.07 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/1R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 1,
-    "bet_races": 0,
+    "total_races": 2,
+    "bet_races": 1,
     "skipped_races": 1,
     "hits": 0,
-    "invest": 0,
+    "invest": 1000,
     "return": 0,
-    "profit": 0,
+    "profit": -1000,
     "roi": 0.0
   },
   "total_summary": {
-    "settled_races": 158,
+    "settled_races": 159,
     "hits": 43,
-    "invest": 64200,
+    "invest": 65200,
     "return": 65070,
-    "profit": 870,
-    "roi": 101.4
+    "profit": -130,
+    "roi": 99.8
   },
   "top_hits": [],
-  "instagram_caption": "📊【2026.12.07 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/0R）\n■ 投資 ¥0 → 払戻 ¥0（+0円）\n■ 通算回収率：101.4%（投資¥64,200 → 払戻¥65,070）\n\n不的中・見送りも含めた全レース成績と無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク",
-  "x_post_text": "📊2026.12.07 競馬AI検証レポート\n的中：0/0R｜回収率：0.0%\n投資¥0→払戻¥0（+0円）\n通算回収率：101.4%\n\n不的中含む全成績＆無料馬柱👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
+  "instagram_caption": "📊【2026.12.07 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/1R）\n■ 投資 ¥1,000 → 払戻 ¥0（-1,000円）\n■ 通算回収率：99.8%（投資¥65,200 → 払戻¥65,070）\n\n不的中・見送りも含めた全レース成績と無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク",
+  "x_post_text": "📊2026.12.07 競馬AI検証レポート\n的中：0/1R｜回収率：0.0%\n投資¥1,000→払戻¥0（-1,000円）\n通算回収率：99.8%\n\n不的中含む全成績＆無料馬柱👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
 }

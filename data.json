@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026.12.07 10:55 JST",
+  "generated_at": "2026.12.07 11:18 JST",
   "summary": {
     "total_races": 159,
-    "settled_races": 158,
-    "bet_races": 105,
+    "settled_races": 159,
+    "bet_races": 106,
     "skipped_races": 53,
-    "pending_races": 1,
+    "pending_races": 0,
     "hits": 43,
     "plus_races": 19,
-    "hit_rate": 41.0,
-    "invest": 64200,
+    "hit_rate": 40.6,
+    "invest": 65200,
     "return": 65070,
-    "profit": 870,
-    "roi": 101.4,
-    "tansho_roi": 96.7,
+    "profit": -130,
+    "roi": 99.8,
+    "tansho_roi": 93.2,
     "tansho_hits": 13
   },
   "today_summary": {
-    "ymd": "20261206",
-    "label": "12/06",
-    "is_today": false,
-    "races": 36,
-    "hits": 12,
-    "invest": 21600,
-    "return": 23310,
-    "profit": 1710,
-    "roi": 107.9
+    "ymd": "20261207",
+    "label": "12/07",
+    "is_today": true,
+    "races": 1,
+    "hits": 0,
+    "invest": 1000,
+    "return": 0,
+    "profit": -1000,
+    "roi": 0.0
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@
       "roi": 89.8
     },
     "NAR": {
-      "races": 33,
+      "races": 34,
       "skipped": 53,
       "hits": 21,
-      "hit_rate": 63.6,
-      "invest": 21000,
+      "hit_rate": 61.8,
+      "invest": 22000,
       "return": 26260,
-      "profit": 5260,
-      "roi": 125.0
+      "profit": 4260,
+      "roi": 119.4
     }
   },
   "race_series": [
@@ -1110,6 +1110,12 @@
       "cum_roi": 101.4,
       "cum_profit": 870,
       "tooltip": "#158 2026.12.07 (月) 水沢1R｜累積回収率 101.4%（収支 +870円）"
+    },
+    {
+      "label": "水沢2R",
+      "cum_roi": 99.8,
+      "cum_profit": -130,
+      "tooltip": "#159 2026.12.07 (月) 水沢2R｜累積回収率 99.8%（収支 -130円）"
     }
   ],
   "daily_series": [
@@ -1149,9 +1155,9 @@
       "ymd": "20261207",
       "label": "12/07",
       "day_roi": 0.0,
-      "cum_roi": 101.4,
-      "cum_profit": 870,
-      "tooltip": "12/07｜単日 0.0% / 累積 101.4%（0/1R的中）"
+      "cum_roi": 99.8,
+      "cum_profit": -130,
+      "tooltip": "12/07｜単日 0.0% / 累積 99.8%（0/2R的中）"
     }
   ],
   "track_stats": [
@@ -1221,9 +1227,9 @@
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 1,
+      "races": 2,
       "hits": 0,
-      "invest": 0,
+      "invest": 1000,
       "return": 0,
       "roi": 0.0
     }
@@ -1232,16 +1238,16 @@
     {
       "name": "単勝",
       "hits": 13,
-      "invest": 2700,
+      "invest": 2800,
       "return": 2610,
-      "roi": 96.7
+      "roi": 93.2
     },
     {
       "name": "馬連",
       "hits": 28,
-      "invest": 33000,
+      "invest": 33200,
       "return": 25060,
-      "roi": 75.9
+      "roi": 75.5
     },
     {
       "name": "ワイド",
@@ -118807,7 +118813,7 @@
           "kinryo": "55.0",
           "jockey": "菅原辰徳",
           "horse_weight": "434 (-18) 4.0 2",
-          "odds": 3.6,
+          "odds": 3.7,
           "pop_rank": 3,
           "mark": "▲",
           "ai_score": 23.49,
@@ -118863,7 +118869,8 @@
               "passing": "5-4",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 3,
@@ -118939,7 +118946,7 @@
           "kinryo": "55.0",
           "jockey": "南郷家全",
           "horse_weight": "478 (-8) 11.9 5",
-          "odds": 10.1,
+          "odds": 6.2,
           "pop_rank": 4,
           "mark": "",
           "ai_score": 14.29,
@@ -118985,7 +118992,8 @@
               "passing": "3-3",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 5,
@@ -118995,7 +119003,7 @@
           "kinryo": "55.0",
           "jockey": "小林凌",
           "horse_weight": "450 (0) 17.5 7",
-          "odds": 15.7,
+          "odds": 35.7,
           "pop_rank": 6,
           "mark": "",
           "ai_score": 11.3,
@@ -119041,7 +119049,8 @@
               "passing": "5-4",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 6,
@@ -119271,11 +119280,19 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "02",
+        "04",
+        "05"
+      ],
+      "finish_positions": {
+        "02": "1",
+        "04": "2",
+        "05": "3"
+      },
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": []
