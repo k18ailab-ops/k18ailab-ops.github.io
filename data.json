@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.07 17:18 JST",
+  "generated_at": "2026.12.07 17:23 JST",
   "summary": {
     "total_races": 181,
-    "settled_races": 180,
+    "settled_races": 181,
     "bet_races": 109,
-    "skipped_races": 71,
-    "pending_races": 1,
+    "skipped_races": 72,
+    "pending_races": 0,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 41.3,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 37,
-      "skipped": 71,
+      "skipped": 72,
       "hits": 23,
       "hit_rate": 62.2,
       "invest": 25000,
@@ -1242,6 +1242,12 @@
       "cum_roi": 99.9,
       "cum_profit": -50,
       "tooltip": "#180 2026.12.07 (月) 名古屋6R｜累積回収率 99.9%（収支 -50円）"
+    },
+    {
+      "label": "佐賀6R",
+      "cum_roi": 99.9,
+      "cum_profit": -50,
+      "tooltip": "#181 2026.12.07 (月) 佐賀6R｜累積回収率 99.9%（収支 -50円）"
     }
   ],
   "daily_series": [
@@ -1283,7 +1289,7 @@
       "day_roi": 77.0,
       "cum_roi": 99.9,
       "cum_profit": -50,
-      "tooltip": "12/07｜単日 77.0% / 累積 99.9%（2/23R的中）"
+      "tooltip": "12/07｜単日 77.0% / 累積 99.9%（2/24R的中）"
     }
   ],
   "track_stats": [
@@ -1299,7 +1305,7 @@
     {
       "name": "佐賀",
       "category": "NAR",
-      "races": 28,
+      "races": 29,
       "hits": 1,
       "invest": 2000,
       "return": 2580,
@@ -131040,7 +131046,7 @@
           "kinryo": "56.0",
           "jockey": "金山昇馬",
           "horse_weight": "535 (-12) 10.6 6",
-          "odds": 10.6,
+          "odds": 10.2,
           "pop_rank": 6,
           "mark": "",
           "ai_score": 12.01,
@@ -131096,7 +131102,8 @@
               "passing": "5-4",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 2,
@@ -131304,8 +131311,8 @@
           "kinryo": "56.0",
           "jockey": "石川倭",
           "horse_weight": "503 (-10) 7.3 3",
-          "odds": 7.3,
-          "pop_rank": 3,
+          "odds": 7.8,
+          "pop_rank": 5,
           "mark": "△",
           "ai_score": 20.46,
           "ai_index": 47.4,
@@ -131360,7 +131367,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -131370,8 +131378,8 @@
           "kinryo": "56.0",
           "jockey": "山口勲",
           "horse_weight": "498 (-7) 10.7 7",
-          "odds": 10.7,
-          "pop_rank": 7,
+          "odds": 2.5,
+          "pop_rank": 1,
           "mark": "",
           "ai_score": 12.87,
           "ai_index": 35.4,
@@ -131426,7 +131434,8 @@
               "passing": "6-3-3-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 6,
@@ -131771,10 +131780,18 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "06",
+        "05",
+        "01"
+      ],
+      "finish_positions": {
+        "06": "1",
+        "05": "2",
+        "01": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
