@@ -1302,7 +1302,7 @@
                   <span class="fg-pay-profit pos">${fmtSignedYen(g.profit)}（回収率 ${Number(g.roi_pct || 0).toFixed(1)}%）</span>
                 </div>
                 <div class="fg-pay-sub">
-                  <span>公式1口払戻 ${fmtYen(g.official_payout)}（総当選 ${esc(tickStr)}）</span>
+                  <span>公式1${unitLabel}払戻 ${fmtYen(g.official_payout)}（全国 <strong>${esc(tickStr)}的中</strong>）</span>
                   ${coStr}
                 </div>
               </div>
@@ -1310,8 +1310,8 @@
           } else {
             const officialTxt =
               g.official_payout === 0 && g.winning_tickets === 0
-                ? `公式払戻：<strong>的中なし（キャリーオーバー）</strong>`
-                : `公式払戻金：<strong>${fmtYen(g.official_payout)}</strong>（総当選 ${esc(tickStr)}）`;
+                ? `公式払戻金：<strong>¥0（0${unitLabel}的中・キャリーオーバー）</strong>`
+                : `公式払戻金：<strong>${fmtYen(g.official_payout)}</strong>（全国 <strong>${esc(tickStr)}的中</strong>）`;
             payoutBarHtml = `
               <div class="fg-payout-bar is-settled">
                 <div class="fg-pay-main">
@@ -1319,7 +1319,7 @@
                   ${coStr}
                 </div>
                 <div class="fg-pay-sub">
-                  <span>AI収支：<strong class="neg">${fmtSignedYen(g.profit !== null && g.profit !== undefined ? g.profit : -g.cost)}</strong>（払戻 ¥0 / 投資 ${fmtYen(g.cost)}）</span>
+                  <span>AI結果：不的中（払戻 ¥0 / 投資 ${fmtYen(g.cost)} / <strong class="neg">${fmtSignedYen(g.profit !== null && g.profit !== undefined ? g.profit : -g.cost)}</strong>）</span>
                 </div>
               </div>
             `;
@@ -1333,10 +1333,12 @@
         } else {
           payoutBarHtml = `
             <div class="fg-payout-bar is-pending">
-              <span>全5レース確定後に公式払戻金・的中票数を自動反映します</span>
+              <span>全5レース確定後に公式払戻金・的中${unitLabel}数を自動反映します</span>
             </div>
           `;
         }
+
+        const detailHref = `five_detail.html?id=${encodeURIComponent(g.ticket_id || '')}`;
 
         return `
           <div class="fg-card card ${stCls}">
@@ -1350,6 +1352,7 @@
                 <span class="fg-cost">${g.points}点 / ${fmtYen(g.cost)}</span>
                 <span class="fg-prob">理論的中 ${Number(g.est_hit_prob_pct || 0).toFixed(1)}%</span>
                 <span class="fg-status ${stCls}">${esc(g.status_label)}</span>
+                <a class="fg-detail-link" href="${detailHref}">詳細・払戻 →</a>
               </div>
             </div>
             ${payoutBarHtml}

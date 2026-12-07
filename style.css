@@ -1757,6 +1757,20 @@ body {
 .fg-status.alive { background: var(--green-soft); color: var(--green); }
 .fg-status.missed { background: #f1f5f9; color: #64748b; }
 .fg-status.pending { background: var(--blue-soft); color: var(--blue); }
+.fg-detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fde68a;
+  text-decoration: none;
+  transition: transform 0.14s, opacity 0.14s;
+}
+.fg-detail-link:hover { transform: translateY(-1px); opacity: 0.9; }
 
 .fg-legs-grid {
   display: grid;
