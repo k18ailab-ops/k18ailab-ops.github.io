@@ -1025,44 +1025,64 @@
     }
   }
 
-  function renderTrackChallenge(ch) {
+  function renderTrackChallenge(ch, selectedYmd) {
     const sumEl = document.getElementById('challengeSummary');
     const gridEl = document.getElementById('challengeGrid');
     const ruleEl = document.getElementById('challengeRuleNote');
+    const selEl = document.getElementById('challengeDateSelect');
+    const revGrid = document.getElementById('dailyReviewsGrid');
+    const revBadge = document.getElementById('reviewDateBadge');
     if (!sumEl || !gridEl) return;
-    if (!ch || !Array.isArray(ch.tracks) || ch.tracks.length === 0) {
+
+    const days = (ch && Array.isArray(ch.days)) ? ch.days : [];
+    if (!days.length) {
       sumEl.innerHTML = '';
       gridEl.innerHTML = '<div class="empty-box">チャレンジ集計対象の確定レースを待機中です。</div>';
+      if (revGrid) revGrid.innerHTML = '<div class="empty-box">振り返り記事を準備中です。</div>';
       return;
     }
     if (ruleEl && ch.rule) ruleEl.textContent = ch.rule;
 
-    const s = ch.summary || {};
+    // 日付セレクター初期化（初回のみ）
+    if (selEl && selEl.options.length === 0) {
+      selEl.innerHTML = days
+        .map((d) => `<option value="${esc(d.ymd)}">${esc(d.date_disp)}（${d.summary.total_tracks}場）</option>`)
+        .join('');
+      selEl.addEventListener('change', () => {
+        renderTrackChallenge(state.data.track_challenge, selEl.value);
+      });
+    }
+
+    const activeDay = days.find((d) => d.ymd === selectedYmd) || days[0];
+    if (selEl) selEl.value = activeDay.ymd;
+    if (revBadge) revBadge.textContent = `${activeDay.date_disp} 開催・各競馬場の自動振り返り記事`;
+
+    const s = activeDay.summary || {};
     const profCls = (s.total_profit || 0) >= 0 ? 'pos' : 'neg';
     sumEl.innerHTML = `
       <div class="ch-sum-item">
-        <span class="ch-sum-lbl">全場 合計残高</span>
+        <span class="ch-sum-lbl">${esc(activeDay.date_disp)} 全場合計残高</span>
         <strong class="ch-sum-val ${profCls}">${fmtYen(s.total_balance)}</strong>
-        <span class="ch-sum-sub">初期 ${fmtYen(s.total_init)}（${fmtProfit(s.total_profit)} / ${Number(s.total_multiplier || 1).toFixed(2)}倍）</span>
+        <span class="ch-sum-sub">当日初期 ${fmtYen(s.total_init)}（${fmtProfit(s.total_profit)} / ${Number(s.total_multiplier || 1).toFixed(2)}倍）</span>
       </div>
       <div class="ch-sum-item">
-        <span class="ch-sum-lbl">🏆 ¥10,000達成</span>
+        <span class="ch-sum-lbl">🏆 当日 ¥10,000達成</span>
         <strong class="ch-sum-val gold">${s.cleared_tracks || 0}場</strong>
-        <span class="ch-sum-sub">全 ${s.total_tracks || 0}場中</span>
+        <span class="ch-sum-sub">通算達成：${ch.total_cleared_count || 0}回</span>
       </div>
       <div class="ch-sum-item">
-        <span class="ch-sum-lbl">🔥 挑戦中</span>
+        <span class="ch-sum-lbl">🔥 挑戦中 / 残高あり</span>
         <strong class="ch-sum-val">${s.active_tracks || 0}場</strong>
-        <span class="ch-sum-sub">自動複利で稼働中</span>
+        <span class="ch-sum-sub">全 ${s.total_tracks || 0}場開催</span>
       </div>
       <div class="ch-sum-item">
         <span class="ch-sum-lbl">💀 資金尽き</span>
         <strong class="ch-sum-val muted">${s.bust_tracks || 0}場</strong>
-        <span class="ch-sum-sub">正直にそのまま公開</span>
+        <span class="ch-sum-sub">翌日¥1,000リセット</span>
       </div>
     `;
 
-    gridEl.innerHTML = ch.tracks
+    gridEl.innerHTML = (activeDay.tracks || [])
       .map((t) => {
         const isCleared = t.status === 'cleared';
         const isBust = t.status === 'bust';
@@ -1100,8 +1120,8 @@
               <span>最高 ${fmtYen(t.peak_balance)}</span>
             </div>
             <div class="ch-footer-row">
-              <span class="ch-recent-lbl">直近戦績</span>
-              <div class="ch-dots">${dots || '<small class="muted">参戦待ち</small>'}</div>
+              <span class="ch-recent-lbl">当日戦績</span>
+              <div class="ch-dots">${dots || '<small class="muted">全レース見送り</small>'}</div>
             </div>
           </div>
         `;
@@ -1123,6 +1143,60 @@
         document.getElementById('race-viewer')?.scrollIntoView({ behavior: 'smooth' });
       });
     });
+
+    // 競馬場別 デイリー振り返り記事を描画
+    if (revGrid) {
+      const reviews = activeDay.reviews || [];
+      revGrid.innerHTML = reviews
+        .map((rv) => {
+          const catLabel = rv.category === 'JRA' ? '中央 JRA' : '地方 OP';
+          const catCls = rv.category === 'JRA' ? 'jra' : 'nar';
+          const badgeCls =
+            rv.status === 'cleared' ? 'cleared' : rv.balance > 1000 ? 'pos' : rv.status === 'bust' ? 'bust' : 'neutral';
+          const tlRows = (rv.timeline || [])
+            .map(
+              (h) => `
+                <li class="rv-tl-item ${h.hit ? 'hit' : 'miss'}">
+                  <span class="rv-tl-race">${esc(h.race_num)} ${esc(h.race_name)}</span>
+                  <span class="rv-tl-money">賭${fmtYen(h.stake)} → 戻<strong>${fmtYen(h.return)}</strong></span>
+                  <span class="rv-tl-bal">残 ${fmtYen(h.balance)}</span>
+                </li>
+              `
+            )
+            .join('');
+
+          return `
+            <article class="rv-card card ${badgeCls}">
+              <div class="rv-top">
+                <div class="rv-badges">
+                  <span class="ch-cat ${catCls}">${catLabel}</span>
+                  <span class="rv-date">${esc(rv.date_disp)}</span>
+                  <span class="rv-tone ${badgeCls}">${esc(rv.tone_badge)}</span>
+                </div>
+                <strong class="rv-bal ${badgeCls}">${fmtYen(rv.balance)} <small>(${Number(rv.multiplier || 0).toFixed(2)}倍)</small></strong>
+              </div>
+              <h3 class="rv-headline">${esc(rv.headline)}</h3>
+              <p class="rv-lead">${esc(rv.lead)}</p>
+              <div class="rv-box">
+                <div class="rv-box-lbl">勝負のハイライト</div>
+                <p>${esc(rv.highlight)}</p>
+              </div>
+              <div class="rv-takeaway">
+                <strong>AI総評：</strong>${esc(rv.takeaway)}
+              </div>
+              ${
+                tlRows
+                  ? `<details class="rv-details">
+                      <summary>レース別 残高推移を見る（参戦 ${rv.races_bet}R / 見送り ${rv.races_skipped}R）</summary>
+                      <ul class="rv-tl-list">${tlRows}</ul>
+                    </details>`
+                  : `<div class="rv-skip-note">本日は全${rv.races_skipped}R見送り（軍資金¥1,000温存）</div>`
+              }
+            </article>
+          `;
+        })
+        .join('');
+    }
   }
 
   async function init() {

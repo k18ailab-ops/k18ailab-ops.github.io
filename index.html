@@ -6,17 +6,19 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>競馬AIラボ｜AI競馬予想・出馬表（馬柱）・回収率ダッシュボード</title>
   <meta name="description" content="JRA中央競馬全10場・地方競馬（オッズパーク平地9場）のAI指数・出馬表（馬柱）・買い目予想と全レース回収率を正直公開するデータサイト。" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=202612080115" />
+  <link rel="apple-touch-icon" href="./favicon.svg?v=202612080115" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261208010735" />
+  <link rel="stylesheet" href="./style.css?v=20261208011303" />
 </head>
 <body>
   <!-- プレミアム・スリムヘッダー -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="brand-logo">K18</span>
+        <span class="brand-logo"><img src="./favicon.svg?v=202612080115" alt="K18 AI Lab" width="38" height="38" /></span>
         <div class="brand-copy">
           <strong>競馬AIラボ</strong>
           <span>AI KEIBA ANALYTICS</span>
@@ -25,12 +27,10 @@
 
       <nav class="global-nav" aria-label="メインナビゲーション">
         <a href="#track-challenge" class="nav-link" style="white-space:nowrap;">1万円挑戦</a>
-        <a href="#race-viewer" class="nav-link active" data-cat-jump="all">出馬表・馬柱</a>
-        <a href="#race-viewer" class="nav-link" data-cat-jump="JRA">中央競馬</a>
-        <a href="#race-viewer" class="nav-link" data-cat-jump="NAR">地方競馬</a>
-        <a href="#performance" class="nav-link">回収率・分析</a>
-        <a href="#history-table" class="nav-link">全レース履歴</a>
-        <a href="#policy" class="nav-link">運営方針</a>
+        <a href="#daily-reviews" class="nav-link" style="white-space:nowrap;">振り返り記事</a>
+        <a href="#race-viewer" class="nav-link active" data-cat-jump="all">出馬表</a>
+        <a href="#performance" class="nav-link">回収率</a>
+        <a href="#history-table" class="nav-link">全履歴</a>
       </nav>
 
       <div class="header-right">
@@ -81,20 +81,40 @@
       </div>
     </section>
 
-    <!-- 各競馬場 軍資金¥1,000 → ¥10,000 チャレンジ -->
+    <!-- 各競馬場 軍資金¥1,000 → ¥10,000 デイリーチャレンジ -->
     <section class="section" id="track-challenge">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-eyebrow">1,000 → 10,000 BANKROLL CHALLENGE</span>
-            <h2>🔥 各競馬場 軍資金¥1,000 → ¥10,000 チャレンジ</h2>
+            <span class="section-eyebrow">DAILY 1,000 → 10,000 BANKROLL CHALLENGE</span>
+            <h2>🔥 各競馬場 軍資金¥1,000 → ¥10,000 チャレンジ（毎日リセット）</h2>
           </div>
-          <span class="hl-sub-note" id="challengeRuleNote">各場¥1,000スタート・残高30%複利運用（見送りレースは温存）</span>
+          <div class="challenge-controls">
+            <label for="challengeDateSelect">開催日</label>
+            <select id="challengeDateSelect"></select>
+          </div>
         </div>
+        <p class="challenge-rule-note" id="challengeRuleNote">毎日リセット制：各競馬場 軍資金¥1,000スタート → 当日中に¥10,000を目指す（残高30%複利／見送り温存）</p>
         <div class="challenge-summary-bar" id="challengeSummary">
           <!-- JS描画 -->
         </div>
         <div class="challenge-grid" id="challengeGrid">
+          <!-- JS描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 競馬場別 デイリー振り返り記事（毎日夜 自動更新） -->
+    <section class="section" id="daily-reviews">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">DAILY TRACK REVIEW ARTICLES</span>
+            <h2>📝 競馬場別 デイリー振り返り記事</h2>
+          </div>
+          <span class="hl-sub-note" id="reviewDateBadge">開催日ごとに自動執筆・HP公開</span>
+        </div>
+        <div class="reviews-grid" id="dailyReviewsGrid">
           <!-- JS描画 -->
         </div>
       </div>
@@ -292,7 +312,7 @@
     <div class="container footer-inner">
       <div class="footer-left">
         <div class="footer-brand">
-          <span class="brand-logo sm">K18</span>
+          <span class="brand-logo sm"><img src="./favicon.svg?v=202612080115" alt="K18" width="28" height="28" /></span>
           <strong>競馬AIラボ（@k18ailab）</strong>
         </div>
         <p>JRA中央競馬全10場 ＋ オッズパーク地方平地9場｜AIデータ予想・無料馬柱・全成績透明公開</p>
@@ -305,7 +325,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261208010735"></script>
-  <script src="./app.js?v=20261208010735"></script>
+  <script src="./data.js?v=20261208011303"></script>
+  <script src="./app.js?v=20261208011303"></script>
 </body>
 </html>
