@@ -29,8 +29,8 @@
       {
         "game_type": "LOTO5",
         "label": "水沢 LOTO5（8R〜12R）",
-        "points": 1,
-        "cost": 100,
+        "points": 4,
+        "cost": 400,
         "status": "pending",
         "status_label": "発走待ち",
         "official_launched": null,

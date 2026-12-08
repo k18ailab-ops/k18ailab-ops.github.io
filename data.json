@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.08 14:21 JST",
+  "generated_at": "2026.12.08 14:28 JST",
   "summary": {
     "total_races": 203,
     "settled_races": 201,
@@ -6162,9 +6162,9 @@
         "ymd": "20261208",
         "date_disp": "2026.12.08",
         "label": "水沢 LOTO5（8R〜12R）",
-        "points": 1,
-        "cost": 100,
-        "est_hit_prob_pct": 0.0,
+        "points": 4,
+        "cost": 400,
+        "est_hit_prob_pct": 2.21,
         "settled_legs": 0,
         "hit_legs": 0,
         "status": "pending",
@@ -6234,9 +6234,37 @@
             "race_num": "9R",
             "race_name": "C1三組",
             "post_time": "15:15",
-            "picks": [],
-            "candidates": [],
-            "pick_count": 1,
+            "picks": [
+              {
+                "num": "04",
+                "name": "ライブリピュア",
+                "mark": "◎",
+                "odds": 3.1
+              },
+              {
+                "num": "03",
+                "name": "サトノトリニティ",
+                "mark": "○",
+                "odds": 4.0
+              }
+            ],
+            "candidates": [
+              {
+                "num": "04",
+                "name": "ライブリピュア",
+                "mark": "◎",
+                "odds": 3.1,
+                "prob": 0.36
+              },
+              {
+                "num": "03",
+                "name": "サトノトリニティ",
+                "mark": "○",
+                "odds": 4.0,
+                "prob": 0.28
+              }
+            ],
+            "pick_count": 2,
             "settled": false,
             "winner": null,
             "hit": false
@@ -6248,8 +6276,23 @@
             "race_num": "10R",
             "race_name": "C1二組",
             "post_time": "15:50",
-            "picks": [],
-            "candidates": [],
+            "picks": [
+              {
+                "num": "10",
+                "name": "テキサスバローズ",
+                "mark": "◎",
+                "odds": 1.2
+              }
+            ],
+            "candidates": [
+              {
+                "num": "10",
+                "name": "テキサスバローズ",
+                "mark": "◎",
+                "odds": 1.2,
+                "prob": 0.36
+              }
+            ],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -6262,8 +6305,23 @@
             "race_num": "11R",
             "race_name": "ジニア賞(C1)",
             "post_time": "16:25",
-            "picks": [],
-            "candidates": [],
+            "picks": [
+              {
+                "num": "08",
+                "name": "コスモスミッチー",
+                "mark": "◎",
+                "odds": 2.4
+              }
+            ],
+            "candidates": [
+              {
+                "num": "08",
+                "name": "コスモスミッチー",
+                "mark": "◎",
+                "odds": 2.4,
+                "prob": 0.36
+              }
+            ],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -6276,9 +6334,37 @@
             "race_num": "12R",
             "race_name": "北上川大賞典 重賞",
             "post_time": "17:00",
-            "picks": [],
-            "candidates": [],
-            "pick_count": 1,
+            "picks": [
+              {
+                "num": "06",
+                "name": "タンゴバイラリン",
+                "mark": "◎",
+                "odds": 2.9
+              },
+              {
+                "num": "01",
+                "name": "サクラトップキッド",
+                "mark": "○",
+                "odds": 2.6
+              }
+            ],
+            "candidates": [
+              {
+                "num": "06",
+                "name": "タンゴバイラリン",
+                "mark": "◎",
+                "odds": 2.9,
+                "prob": 0.36
+              },
+              {
+                "num": "01",
+                "name": "サクラトップキッド",
+                "mark": "○",
+                "odds": 2.6,
+                "prob": 0.28
+              }
+            ],
+            "pick_count": 2,
             "settled": false,
             "winner": null,
             "hit": false
