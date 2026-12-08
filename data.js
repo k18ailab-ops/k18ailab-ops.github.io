@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.09 02:15 JST",
+  "generated_at": "2026.12.09 02:20 JST",
   "summary": {
     "total_races": 234,
     "settled_races": 228,
@@ -24924,7 +24924,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -26394,7 +26394,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -28059,7 +28059,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -28950,7 +28950,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -37524,7 +37524,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -41834,7 +41834,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -45850,7 +45850,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -51621,7 +51621,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -56586,7 +56586,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -57205,7 +57205,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -60899,7 +60899,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -61722,7 +61722,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -74258,7 +74258,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -74878,7 +74878,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -79455,7 +79455,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -83401,7 +83401,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -84010,7 +84010,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -88124,7 +88124,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -91359,7 +91359,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -92182,7 +92182,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -95910,7 +95910,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -129258,7 +129258,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -130718,7 +130718,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -132106,7 +132106,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -132807,7 +132807,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -133614,7 +133614,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -134421,7 +134421,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -136114,7 +136114,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -136887,7 +136887,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -138453,7 +138453,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -139260,7 +139260,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -140001,7 +140001,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -140808,7 +140808,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -143229,7 +143229,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -144925,7 +144925,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -145666,7 +145666,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -146519,7 +146519,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -148165,7 +148165,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -153083,7 +153083,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -153758,7 +153758,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -154565,7 +154565,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -156131,7 +156131,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -157136,7 +157136,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -157824,7 +157824,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },
@@ -159785,7 +159785,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
       }
     },

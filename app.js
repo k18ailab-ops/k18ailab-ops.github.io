@@ -37,7 +37,7 @@
     track: '',
     raceId: '',
     viewTab: 'umabashira',
-    boardLayout: 'vertical', // 'vertical' (SPAIA新聞馬柱) | 'horizontal' (横一覧)
+    boardLayout: 'horizontal', // 'horizontal' (見やすい横一覧馬柱) | 'vertical' (新聞馬柱・縦)
     boardPreset: 'all',      // 'all' (標準) | 'ai' (AI重視) | 'past' (過去走重視)
     runnerSort: 'num',
     chartMode: 'race',
@@ -662,9 +662,64 @@
            </div>`
         : '<div class="partial-note">印の個別コメントは未記録の初期レースです。</div>';
 
+    function renderTicketCardsFromText(rawText, hitsArr, isRef) {
+      const s = String(rawText || '').trim();
+      if (!s || s === '未記録') return `<div class="bet-text">${esc(s || '未記録')}</div>`;
+      // 「見送り」「先行公開」など買い目チケットが無いメッセージ系
+      if (!/(単勝|馬連|馬単|ワイド|3連複|3連単|枠連)/.test(s)) {
+        return `<div class="bet-text">${esc(s)}</div>`;
+      }
+      // 先頭の【...】見出しや「合計 ¥XXX｜」を抽出
+      let headerNote = '';
+      let body = s;
+      const pipeIdx = body.indexOf('｜');
+      if (pipeIdx >= 0 && /(合計|【)/.test(body.slice(0, pipeIdx))) {
+        headerNote = body.slice(0, pipeIdx).trim();
+        body = body.slice(pipeIdx + 1).trim();
+      } else {
+        const mHead = body.match(/^(【[^】]+】)\s*(.*)$/);
+        if (mHead) {
+          headerNote = mHead[1];
+          body = mHead[2];
+        }
+      }
+      const parts = body.split(/\s*[／/]\s*/).filter(Boolean);
+      const hitJoined = (hitsArr || []).join(' ');
+      const cards = [];
+      for (const part of parts) {
+        const m = part.match(/^(単勝|馬連|馬単|ワイド|3連複|3連単|枠連)\s*([^\s（(：:]+)(?:[：:]\s*(¥[\d,]+)|[（(](¥[\d,]+)[）)])?/);
+        if (!m) continue;
+        const btype = m[1];
+        const nums = m[2];
+        const yen = m[3] || m[4] || (isRef ? '参考' : '');
+        const clsMap = { 単勝: 'tan', 馬連: 'uma', 馬単: 'uma', ワイド: 'wide', '3連複': 'san', '3連単': 'san', 枠連: 'waku' };
+        const tCls = clsMap[btype] || 'tan';
+        const isHit = !isRef && hitJoined && hitJoined.includes(btype) && hitJoined.includes(nums.replace(/^◎/, ''));
+        cards.push(`
+          <div class="bt-card ${tCls} ${isHit ? 'is-hit' : ''} ${isRef ? 'is-ref' : ''}">
+            <div class="bt-card-top">
+              <span class="bt-type ${tCls}">${esc(btype)}</span>
+              ${isHit ? '<span class="bt-hit-badge">🎯 的中</span>' : yen ? `<span class="bt-yen">${esc(yen)}</span>` : ''}
+            </div>
+            <div class="bt-nums">${esc(nums)}</div>
+          </div>
+        `);
+      }
+      if (!cards.length) {
+        return `<div class="bet-text">${esc(s)}</div>`;
+      }
+      return `
+        ${headerNote ? `<div class="bt-head-note">${esc(headerNote)}</div>` : ''}
+        <div class="bt-cards-grid">${cards.join('')}</div>
+      `;
+    }
+
     const profit = (r.return || 0) - (r.invest || 0);
-    const isSkipRace = (r.settled && !r.cancelled && r.invest === 0) || (r.bet_plan && r.bet_plan.includes('見送り'));
+    const isSkipRace = (r.settled && !r.cancelled && r.invest === 0) || (r.bet_plan && (r.bet_plan.includes('見送り') || r.bet_plan.includes('先行公開')));
     const betText = r.bet_plan || r.bet_plan_fallback || '未記録';
+    const betCardsHtml = isSkipRace
+      ? `<div class="bt-skip-msg">${esc(betText)}</div>`
+      : renderTicketCardsFromText(betText, r.hits || [], false);
     let refFormationHtml = '';
     if (isSkipRace && (r.picks || []).length >= 3) {
       const nums = r.picks.map((p) => p.num);
@@ -675,8 +730,8 @@
       refFormationHtml = `
         <div class="ref-formation-box">
           <div class="ref-formation-head">👀 観戦用・参考フォーメーション<span>（投資¥0・収支集計外）</span></div>
-          <div class="ref-formation-text">${esc(refStr)}</div>
-          <div class="ref-formation-note">※期待値(EV)基準未達のため公式の馬券購入は見送り（ケン）としています。AI印の参考としてご覧ください。</div>
+          ${renderTicketCardsFromText(refStr, [], true)}
+          <div class="ref-formation-note">※期待値(EV)基準未達または先行公開中のため公式馬券購入は見送り（¥0）です。AI印の参考としてご覧ください。</div>
         </div>`;
     }
     const resultBlock = r.settled
@@ -709,16 +764,25 @@
         : '';
     if (cp.mode === 'challenge_only') {
       challengeBannerHtml = `
-        <div class="race-ch-banner is-challenge-only">
-          <span class="race-ch-tag">🔥 5,000円チャレンジ 買い目</span>
-          <strong>${esc(cp.label)}${esc(chResTxt)}</strong>
-          <span class="race-ch-note">（通常予想は見送り ¥0 ／ チャレンジ専用で参戦）</span>
+        <div class="race-ch-banner is-challenge-only is-card-layout">
+          <div class="race-ch-top">
+            <span class="race-ch-tag">🔥 5,000円チャレンジ 買い目</span>
+            ${chResTxt ? `<strong class="race-ch-res">${esc(chResTxt.replace(/^\s*→\s*/, ''))}</strong>` : ''}
+            <span class="race-ch-note">（通常予想は見送り ¥0 ／ チャレンジ専用で参戦）</span>
+          </div>
+          ${renderTicketCardsFromText(cp.label || '', [], false)}
         </div>`;
     } else if (cp.mode === 'normal') {
       challengeBannerHtml = `
         <div class="race-ch-banner is-normal">
           <span class="race-ch-tag">🔥 5,000円チャレンジ対象</span>
           <strong>${esc(cp.label)}${esc(chResTxt)}</strong>
+        </div>`;
+    } else if (cp.mode === 'pending' && r.preliminary) {
+      challengeBannerHtml = `
+        <div class="race-ch-banner is-skip">
+          <span class="race-ch-tag">🕒 出馬表 先行公開中</span>
+          <span>${esc(cp.label)}</span>
         </div>`;
     } else if (cp.mode === 'skip' && !r.upcoming) {
       challengeBannerHtml = `
@@ -807,8 +871,8 @@
             : `${picksHtml}
                <div class="bet-result-split">
                  <div class="info-panel">
-                   <h4>AI推奨買い目（公式集計対象）</h4>
-                   <div class="bet-text">${esc(betText)}</div>
+                   <h4>🎟️ AI推奨買い目（公式集計対象）</h4>
+                   ${betCardsHtml}
                    ${refFormationHtml}
                  </div>
                  <div class="info-panel">

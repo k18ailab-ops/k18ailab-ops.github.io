@@ -55,12 +55,12 @@
 - **名古屋 12R 金シャチ最終戦(C)**｜着順 `-`｜投資¥600 → 払戻¥0｜不的中
 
 ## 4. リアルタイム無料馬柱・WIN5/LOTO5・SNSはこちら
-JRA中央全10場＋地方オッズパーク平地9場の無料馬柱・AI指数・1万円チャレンジ・WIN5/LOTO5・全成績ダッシュボードは公式HPでリアルタイム公開中です。
+JRA中央全10場＋地方オッズパーク平地9場の無料馬柱・AI指数・5,000円チャレンジ・WIN5/LOTO5・全成績ダッシュボードは公式HPでリアルタイム公開中です。
 - 公式HP：https://k18ailab-ops.github.io/
 - WIN5 / LOTO5：https://k18ailab-ops.github.io/#win5-loto5
 
 ### 公式Instagram・Xでも毎日配信中！（フォロー歓迎）
-noteにスキありがとうございます！**公式Instagram**では「1万円チャレンジ」や本日の的中ハイライトを画像付きで見やすく配信しています。ぜひフォローお願いします！
+noteにスキありがとうございます！**公式Instagram**では「5,000円チャレンジ」や本日の的中ハイライトを画像付きで見やすく配信しています。ぜひフォローお願いします！
 - 公式Instagram（@k18ailab）：https://www.instagram.com/k18ailab/
 - 公式X（@K18AILab）：https://x.com/K18AILab
 
