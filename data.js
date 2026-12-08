@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.08 13:56 JST",
+  "generated_at": "2026.12.08 13:58 JST",
   "summary": {
     "total_races": 201,
     "settled_races": 199,
@@ -1530,8 +1530,8 @@ window.K18_DATA = {
     "summary": {
       "total_tracks": 3,
       "cleared_tracks": 0,
-      "active_tracks": 3,
-      "bust_tracks": 0,
+      "active_tracks": 2,
+      "bust_tracks": 1,
       "total_init": 3000,
       "total_balance": 2050,
       "total_profit": -950,
@@ -1592,7 +1592,7 @@ window.K18_DATA = {
         "target_balance": 10000,
         "balance": 50,
         "peak_balance": 1000,
-        "status": "active",
+        "status": "bust",
         "races_bet": 4,
         "races_skipped": 2,
         "races_scheduled": 12,
@@ -1725,8 +1725,8 @@ window.K18_DATA = {
         "summary": {
           "total_tracks": 3,
           "cleared_tracks": 0,
-          "active_tracks": 3,
-          "bust_tracks": 0,
+          "active_tracks": 2,
+          "bust_tracks": 1,
           "total_init": 3000,
           "total_balance": 2050,
           "total_profit": -950,
@@ -1787,7 +1787,7 @@ window.K18_DATA = {
             "target_balance": 10000,
             "balance": 50,
             "peak_balance": 1000,
-            "status": "active",
+            "status": "bust",
             "races_bet": 4,
             "races_skipped": 2,
             "races_scheduled": 12,
@@ -1959,10 +1959,10 @@ window.K18_DATA = {
             "date_disp": "2026.12.08",
             "track": "水沢",
             "category": "NAR",
-            "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥50（0.05倍・最高¥1,000）",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R・見送り2R）で残高¥50（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
             "balance": 50,
@@ -2037,12 +2037,12 @@ window.K18_DATA = {
         "summary": {
           "total_tracks": 3,
           "cleared_tracks": 0,
-          "active_tracks": 1,
-          "bust_tracks": 2,
+          "active_tracks": 0,
+          "bust_tracks": 3,
           "total_init": 3000,
-          "total_balance": 360,
-          "total_profit": -2640,
-          "total_multiplier": 0.12
+          "total_balance": 70,
+          "total_profit": -2930,
+          "total_multiplier": 0.02
         },
         "tracks": [
           {
@@ -2051,15 +2051,15 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 360,
+            "balance": 70,
             "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 5,
-            "races_skipped": 7,
+            "status": "bust",
+            "races_bet": 4,
+            "races_skipped": 4,
             "races_scheduled": 12,
-            "hits": 2,
-            "total_stake": 1770,
-            "total_return": 1130,
+            "hits": 1,
+            "total_stake": 1700,
+            "total_return": 770,
             "cleared_at": null,
             "history": [
               {
@@ -2117,26 +2117,12 @@ window.K18_DATA = {
                 "hits_detail": [
                   "挑単勝 08（不的中）"
                 ]
-              },
-              {
-                "race_id": "202655120709",
-                "race_num": "9R",
-                "race_name": "トパーズ特選(C1)",
-                "label": "9R トパーズ特選(C1)",
-                "stake": 70,
-                "return": 360,
-                "delta": 290,
-                "balance": 360,
-                "hit": true,
-                "hits_detail": [
-                  "挑単勝 11 ニシノガウェイン（5.2倍）"
-                ]
               }
             ],
             "latest_race_id": "202655120712",
-            "progress_pct": 3.6,
-            "multiplier": 0.36,
-            "profit": -640,
+            "progress_pct": 0.7,
+            "multiplier": 0.07,
+            "profit": -930,
             "recent": [
               {
                 "race_id": "202655120703",
@@ -2192,20 +2178,6 @@ window.K18_DATA = {
                 "hit": false,
                 "hits_detail": [
                   "挑単勝 08（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120709",
-                "race_num": "9R",
-                "race_name": "トパーズ特選(C1)",
-                "label": "9R トパーズ特選(C1)",
-                "stake": 70,
-                "return": 360,
-                "delta": 290,
-                "balance": 360,
-                "hit": true,
-                "hits_detail": [
-                  "挑単勝 11 ニシノガウェイン（5.2倍）"
                 ]
               }
             ]
@@ -2423,18 +2395,18 @@ window.K18_DATA = {
             "date_disp": "2026.12.07",
             "track": "佐賀",
             "category": "NAR",
-            "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.07 佐賀】振り返りレポート｜残高¥360（0.36倍・最高¥1,000）",
-            "lead": "本日の佐賀（地方(オッズパーク)）は参戦5R（的中2R・見送り7R）で残高¥360（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.07 佐賀】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+            "lead": "本日の佐賀（地方(オッズパーク)）は参戦4R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 4R C2ー10組。賭け金¥300に対し払戻¥770（収支+470円）を叩き出し、残高を¥870まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 360,
+            "balance": 70,
             "peak_balance": 1000,
-            "multiplier": 0.36,
-            "races_bet": 5,
-            "races_skipped": 7,
-            "hits": 2,
+            "multiplier": 0.07,
+            "races_bet": 4,
+            "races_skipped": 4,
+            "hits": 1,
             "timeline": [
               {
                 "race_id": "202655120703",
@@ -2490,20 +2462,6 @@ window.K18_DATA = {
                 "hit": false,
                 "hits_detail": [
                   "挑単勝 08（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120709",
-                "race_num": "9R",
-                "race_name": "トパーズ特選(C1)",
-                "label": "9R トパーズ特選(C1)",
-                "stake": 70,
-                "return": 360,
-                "delta": 290,
-                "balance": 360,
-                "hit": true,
-                "hits_detail": [
-                  "挑単勝 11 ニシノガウェイン（5.2倍）"
                 ]
               }
             ],
@@ -2640,9 +2598,9 @@ window.K18_DATA = {
           "active_tracks": 2,
           "bust_tracks": 3,
           "total_init": 5000,
-          "total_balance": 1100,
-          "total_profit": -3900,
-          "total_multiplier": 0.22
+          "total_balance": 1230,
+          "total_profit": -3770,
+          "total_multiplier": 0.25
         },
         "tracks": [
           {
@@ -2755,14 +2713,14 @@ window.K18_DATA = {
             "category": "JRA",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 80,
             "peak_balance": 1000,
             "status": "bust",
-            "races_bet": 6,
+            "races_bet": 5,
             "races_skipped": 0,
             "races_scheduled": 12,
             "hits": 1,
-            "total_stake": 1980,
+            "total_stake": 1900,
             "total_return": 980,
             "cleared_at": null,
             "history": [
@@ -2827,24 +2785,12 @@ window.K18_DATA = {
                 "balance": 80,
                 "hit": false,
                 "hits_detail": []
-              },
-              {
-                "race_id": "202607040206",
-                "race_num": "6R",
-                "race_name": "3歳以上1勝クラス",
-                "label": "6R 3歳以上1勝クラス",
-                "stake": 80,
-                "return": 0,
-                "delta": -80,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
               }
             ],
             "latest_race_id": "202607040212",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.8,
+            "multiplier": 0.08,
+            "profit": -920,
             "recent": [
               {
                 "race_id": "202607040201",
@@ -2907,18 +2853,6 @@ window.K18_DATA = {
                 "balance": 80,
                 "hit": false,
                 "hits_detail": []
-              },
-              {
-                "race_id": "202607040206",
-                "race_num": "6R",
-                "race_name": "3歳以上1勝クラス",
-                "label": "6R 3歳以上1勝クラス",
-                "stake": 80,
-                "return": 0,
-                "delta": -80,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
               }
             ]
           },
@@ -2928,14 +2862,14 @@ window.K18_DATA = {
             "category": "JRA",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 50,
             "peak_balance": 1000,
             "status": "bust",
-            "races_bet": 6,
+            "races_bet": 5,
             "races_skipped": 0,
             "races_scheduled": 12,
             "hits": 3,
-            "total_stake": 1850,
+            "total_stake": 1800,
             "total_return": 850,
             "cleared_at": null,
             "history": [
@@ -3004,24 +2938,12 @@ window.K18_DATA = {
                 "balance": 50,
                 "hit": false,
                 "hits_detail": []
-              },
-              {
-                "race_id": "202609050206",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 50,
-                "return": 0,
-                "delta": -50,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
               }
             ],
             "latest_race_id": "202609050212",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.5,
+            "multiplier": 0.05,
+            "profit": -950,
             "recent": [
               {
                 "race_id": "202609050201",
@@ -3086,18 +3008,6 @@ window.K18_DATA = {
                 "return": 0,
                 "delta": -300,
                 "balance": 50,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202609050206",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 50,
-                "return": 0,
-                "delta": -50,
-                "balance": 0,
                 "hit": false,
                 "hits_detail": []
               }
@@ -3279,13 +3189,13 @@ window.K18_DATA = {
             "status": "bust",
             "tone_badge": "資金尽き",
             "headline": "📝【2026.12.06 中京】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の中京（中央(JRA)）は参戦6R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "lead": "本日の中京（中央(JRA)）は参戦5R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 3R 3歳以上1勝クラス。賭け金¥100に対し払戻¥980（収支+880円）を叩き出し、残高を¥980まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 0,
+            "balance": 80,
             "peak_balance": 1000,
-            "multiplier": 0.0,
-            "races_bet": 6,
+            "multiplier": 0.08,
+            "races_bet": 5,
             "races_skipped": 0,
             "hits": 1,
             "timeline": [
@@ -3350,18 +3260,6 @@ window.K18_DATA = {
                 "balance": 80,
                 "hit": false,
                 "hits_detail": []
-              },
-              {
-                "race_id": "202607040206",
-                "race_num": "6R",
-                "race_name": "3歳以上1勝クラス",
-                "label": "6R 3歳以上1勝クラス",
-                "stake": 80,
-                "return": 0,
-                "delta": -80,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
               }
             ],
             "latest_race_id": "202607040212"
@@ -3374,13 +3272,13 @@ window.K18_DATA = {
             "status": "bust",
             "tone_badge": "資金尽き",
             "headline": "📝【2026.12.06 阪神】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の阪神（中央(JRA)）は参戦6R（的中3R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "lead": "本日の阪神（中央(JRA)）は参戦5R（的中3R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 3R 2歳未勝利。賭け金¥300に対し払戻¥330（収支+30円）を叩き出し、残高を¥440まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 0,
+            "balance": 50,
             "peak_balance": 1000,
-            "multiplier": 0.0,
-            "races_bet": 6,
+            "multiplier": 0.05,
+            "races_bet": 5,
             "races_skipped": 0,
             "hits": 3,
             "timeline": [
@@ -3447,18 +3345,6 @@ window.K18_DATA = {
                 "return": 0,
                 "delta": -300,
                 "balance": 50,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202609050206",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 50,
-                "return": 0,
-                "delta": -50,
-                "balance": 0,
                 "hit": false,
                 "hits_detail": []
               }
@@ -3533,9 +3419,9 @@ window.K18_DATA = {
           "active_tracks": 0,
           "bust_tracks": 5,
           "total_init": 5000,
-          "total_balance": 0,
-          "total_profit": -5000,
-          "total_multiplier": 0.0
+          "total_balance": 160,
+          "total_profit": -4840,
+          "total_multiplier": 0.03
         },
         "tracks": [
           {
@@ -3544,14 +3430,14 @@ window.K18_DATA = {
             "category": "JRA",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 90,
             "peak_balance": 1590,
             "status": "bust",
             "races_bet": 6,
             "races_skipped": 0,
             "races_scheduled": 12,
             "hits": 2,
-            "total_stake": 2990,
+            "total_stake": 2900,
             "total_return": 1990,
             "cleared_at": null,
             "history": [
@@ -3625,18 +3511,18 @@ window.K18_DATA = {
                 "race_num": "6R",
                 "race_name": "2歳新馬",
                 "label": "6R 2歳新馬",
-                "stake": 190,
+                "stake": 100,
                 "return": 0,
-                "delta": -190,
-                "balance": 0,
+                "delta": -100,
+                "balance": 90,
                 "hit": false,
                 "hits_detail": []
               }
             ],
             "latest_race_id": "202606050112",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.9,
+            "multiplier": 0.09,
+            "profit": -910,
             "recent": [
               {
                 "race_id": "202606050101",
@@ -3708,10 +3594,10 @@ window.K18_DATA = {
                 "race_num": "6R",
                 "race_name": "2歳新馬",
                 "label": "6R 2歳新馬",
-                "stake": 190,
+                "stake": 100,
                 "return": 0,
-                "delta": -190,
-                "balance": 0,
+                "delta": -100,
+                "balance": 90,
                 "hit": false,
                 "hits_detail": []
               }
@@ -3723,14 +3609,14 @@ window.K18_DATA = {
             "category": "JRA",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 70,
             "peak_balance": 1000,
             "status": "bust",
-            "races_bet": 6,
+            "races_bet": 5,
             "races_skipped": 0,
             "races_scheduled": 12,
             "hits": 4,
-            "total_stake": 1770,
+            "total_stake": 1700,
             "total_return": 770,
             "cleared_at": null,
             "history": [
@@ -3801,24 +3687,12 @@ window.K18_DATA = {
                 "hits_detail": [
                   "ワイド 01-04（420円）"
                 ]
-              },
-              {
-                "race_id": "202609050106",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 70,
-                "return": 0,
-                "delta": -70,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
               }
             ],
             "latest_race_id": "202609050112",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.7,
+            "multiplier": 0.07,
+            "profit": -930,
             "recent": [
               {
                 "race_id": "202609050101",
@@ -3887,18 +3761,6 @@ window.K18_DATA = {
                 "hits_detail": [
                   "ワイド 01-04（420円）"
                 ]
-              },
-              {
-                "race_id": "202609050106",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 70,
-                "return": 0,
-                "delta": -70,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
               }
             ]
           },
@@ -4226,9 +4088,9 @@ window.K18_DATA = {
             "lead": "本日の中山（中央(JRA)）は参戦6R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,590）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 3R 2歳未勝利。賭け金¥300に対し払戻¥1,480（収支+1,180円）を叩き出し、残高を¥1,590まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 0,
+            "balance": 90,
             "peak_balance": 1590,
-            "multiplier": 0.0,
+            "multiplier": 0.09,
             "races_bet": 6,
             "races_skipped": 0,
             "hits": 2,
@@ -4303,10 +4165,10 @@ window.K18_DATA = {
                 "race_num": "6R",
                 "race_name": "2歳新馬",
                 "label": "6R 2歳新馬",
-                "stake": 190,
+                "stake": 100,
                 "return": 0,
-                "delta": -190,
-                "balance": 0,
+                "delta": -100,
+                "balance": 90,
                 "hit": false,
                 "hits_detail": []
               }
@@ -4321,13 +4183,13 @@ window.K18_DATA = {
             "status": "bust",
             "tone_badge": "資金尽き",
             "headline": "📝【2026.12.05 阪神】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の阪神（中央(JRA)）は参戦6R（的中4R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "lead": "本日の阪神（中央(JRA)）は参戦5R（的中4R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 1R 2歳未勝利。賭け金¥600に対し払戻¥340（収支-260円）を叩き出し、残高を¥740まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 0,
+            "balance": 70,
             "peak_balance": 1000,
-            "multiplier": 0.0,
-            "races_bet": 6,
+            "multiplier": 0.07,
+            "races_bet": 5,
             "races_skipped": 0,
             "hits": 4,
             "timeline": [
@@ -4398,18 +4260,6 @@ window.K18_DATA = {
                 "hits_detail": [
                   "ワイド 01-04（420円）"
                 ]
-              },
-              {
-                "race_id": "202609050106",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 70,
-                "return": 0,
-                "delta": -70,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
               }
             ],
             "latest_race_id": "202609050112"
@@ -4606,9 +4456,9 @@ window.K18_DATA = {
           "active_tracks": 0,
           "bust_tracks": 1,
           "total_init": 2000,
-          "total_balance": 14460,
-          "total_profit": 12460,
-          "total_multiplier": 7.23
+          "total_balance": 14550,
+          "total_profit": 12550,
+          "total_multiplier": 7.28
         },
         "tracks": [
           {
@@ -4674,14 +4524,14 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 90,
             "peak_balance": 1000,
             "status": "bust",
             "races_bet": 4,
             "races_skipped": 0,
             "races_scheduled": 9,
             "hits": 2,
-            "total_stake": 1590,
+            "total_stake": 1500,
             "total_return": 590,
             "cleared_at": null,
             "history": [
@@ -4732,18 +4582,18 @@ window.K18_DATA = {
                 "race_num": "6R",
                 "race_name": "C2",
                 "label": "6R C2",
-                "stake": 190,
+                "stake": 100,
                 "return": 0,
-                "delta": -190,
-                "balance": 0,
+                "delta": -100,
+                "balance": 90,
                 "hit": false,
                 "hits_detail": []
               }
             ],
             "latest_race_id": "202650120412",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.9,
+            "multiplier": 0.09,
+            "profit": -910,
             "recent": [
               {
                 "race_id": "202650120403",
@@ -4792,10 +4642,10 @@ window.K18_DATA = {
                 "race_num": "6R",
                 "race_name": "C2",
                 "label": "6R C2",
-                "stake": 190,
+                "stake": 100,
                 "return": 0,
-                "delta": -190,
-                "balance": 0,
+                "delta": -100,
+                "balance": 90,
                 "hit": false,
                 "hits_detail": []
               }
@@ -4851,9 +4701,9 @@ window.K18_DATA = {
             "lead": "本日の園田（地方(オッズパーク)）は参戦4R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 4R ハマル賞C3一。賭け金¥400に対し払戻¥340（収支-60円）を叩き出し、残高を¥590まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 0,
+            "balance": 90,
             "peak_balance": 1000,
-            "multiplier": 0.0,
+            "multiplier": 0.09,
             "races_bet": 4,
             "races_skipped": 0,
             "hits": 2,
@@ -4905,10 +4755,10 @@ window.K18_DATA = {
                 "race_num": "6R",
                 "race_name": "C2",
                 "label": "6R C2",
-                "stake": 190,
+                "stake": 100,
                 "return": 0,
-                "delta": -190,
-                "balance": 0,
+                "delta": -100,
+                "balance": 90,
                 "hit": false,
                 "hits_detail": []
               }
@@ -4926,9 +4776,9 @@ window.K18_DATA = {
           "active_tracks": 1,
           "bust_tracks": 1,
           "total_init": 2000,
-          "total_balance": 60,
-          "total_profit": -1940,
-          "total_multiplier": 0.03
+          "total_balance": 190,
+          "total_profit": -1810,
+          "total_multiplier": 0.1
         },
         "tracks": [
           {
@@ -4937,15 +4787,15 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 60,
+            "balance": 110,
             "peak_balance": 1300,
             "status": "active",
             "races_bet": 10,
             "races_skipped": 0,
             "races_scheduled": 10,
             "hits": 9,
-            "total_stake": 4680,
-            "total_return": 3740,
+            "total_stake": 4600,
+            "total_return": 3710,
             "cleared_at": null,
             "history": [
               {
@@ -5083,10 +4933,10 @@ window.K18_DATA = {
                 "race_num": "11R",
                 "race_name": "養老温泉特別(2歳)",
                 "label": "11R 養老温泉特別(2歳)",
-                "stake": 180,
-                "return": 60,
-                "delta": -120,
-                "balance": 60,
+                "stake": 100,
+                "return": 30,
+                "delta": -70,
+                "balance": 110,
                 "hit": true,
                 "hits_detail": [
                   "単勝 05（200円）"
@@ -5094,9 +4944,9 @@ window.K18_DATA = {
               }
             ],
             "latest_race_id": "202647120311",
-            "progress_pct": 0.6,
-            "multiplier": 0.06,
-            "profit": -940,
+            "progress_pct": 1.1,
+            "multiplier": 0.11,
+            "profit": -890,
             "recent": [
               {
                 "race_id": "202647120306",
@@ -5173,10 +5023,10 @@ window.K18_DATA = {
                 "race_num": "11R",
                 "race_name": "養老温泉特別(2歳)",
                 "label": "11R 養老温泉特別(2歳)",
-                "stake": 180,
-                "return": 60,
-                "delta": -120,
-                "balance": 60,
+                "stake": 100,
+                "return": 30,
+                "delta": -70,
+                "balance": 110,
                 "hit": true,
                 "hits_detail": [
                   "単勝 05（200円）"
@@ -5190,14 +5040,14 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 80,
             "peak_balance": 1000,
             "status": "bust",
             "races_bet": 4,
             "races_skipped": 0,
             "races_scheduled": 10,
             "hits": 2,
-            "total_stake": 1580,
+            "total_stake": 1500,
             "total_return": 580,
             "cleared_at": null,
             "history": [
@@ -5246,18 +5096,18 @@ window.K18_DATA = {
                 "race_num": "5R",
                 "race_name": "HUK企画☆不撓不屈スプリントC3",
                 "label": "5R HUK企画☆不撓不屈",
-                "stake": 280,
+                "stake": 200,
                 "return": 0,
-                "delta": -280,
-                "balance": 0,
+                "delta": -200,
+                "balance": 80,
                 "hit": false,
                 "hits_detail": []
               }
             ],
             "latest_race_id": "202650120311",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.8,
+            "multiplier": 0.08,
+            "profit": -920,
             "recent": [
               {
                 "race_id": "202650120302",
@@ -5304,10 +5154,10 @@ window.K18_DATA = {
                 "race_num": "5R",
                 "race_name": "HUK企画☆不撓不屈スプリントC3",
                 "label": "5R HUK企画☆不撓不屈",
-                "stake": 280,
+                "stake": 200,
                 "return": 0,
-                "delta": -280,
-                "balance": 0,
+                "delta": -200,
+                "balance": 80,
                 "hit": false,
                 "hits_detail": []
               }
@@ -5322,13 +5172,13 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.03 笠松】振り返りレポート｜残高¥60（0.06倍・最高¥1,300）",
-            "lead": "本日の笠松（地方(オッズパーク)）は参戦10R（的中9R・見送り0R）で残高¥60（最高¥1,300）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "headline": "📊【2026.12.03 笠松】振り返りレポート｜残高¥110（0.11倍・最高¥1,300）",
+            "lead": "本日の笠松（地方(オッズパーク)）は参戦10R（的中9R・見送り0R）で残高¥110（最高¥1,300）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 6R 飛騨高山温泉特別(C)。賭け金¥400に対し払戻¥1,020（収支+620円）を叩き出し、残高を¥1,300まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 60,
+            "balance": 110,
             "peak_balance": 1300,
-            "multiplier": 0.06,
+            "multiplier": 0.11,
             "races_bet": 10,
             "races_skipped": 0,
             "hits": 9,
@@ -5468,10 +5318,10 @@ window.K18_DATA = {
                 "race_num": "11R",
                 "race_name": "養老温泉特別(2歳)",
                 "label": "11R 養老温泉特別(2歳)",
-                "stake": 180,
-                "return": 60,
-                "delta": -120,
-                "balance": 60,
+                "stake": 100,
+                "return": 30,
+                "delta": -70,
+                "balance": 110,
                 "hit": true,
                 "hits_detail": [
                   "単勝 05（200円）"
@@ -5491,9 +5341,9 @@ window.K18_DATA = {
             "lead": "本日の園田（地方(オッズパーク)）は参戦4R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 3R C2二。賭け金¥400に対し払戻¥300（収支-100円）を叩き出し、残高を¥580まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 0,
+            "balance": 80,
             "peak_balance": 1000,
-            "multiplier": 0.0,
+            "multiplier": 0.08,
             "races_bet": 4,
             "races_skipped": 0,
             "hits": 2,
@@ -5543,10 +5393,10 @@ window.K18_DATA = {
                 "race_num": "5R",
                 "race_name": "HUK企画☆不撓不屈スプリントC3",
                 "label": "5R HUK企画☆不撓不屈",
-                "stake": 280,
+                "stake": 200,
                 "return": 0,
-                "delta": -280,
-                "balance": 0,
+                "delta": -200,
+                "balance": 80,
                 "hit": false,
                 "hits_detail": []
               }
@@ -5602,10 +5452,10 @@ window.K18_DATA = {
         "date_disp": "2026.12.08",
         "track": "水沢",
         "category": "NAR",
-        "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥50（0.05倍・最高¥1,000）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R・見送り2R）で残高¥50（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "status": "bust",
+        "tone_badge": "資金尽き",
+        "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
         "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
         "balance": 50,
