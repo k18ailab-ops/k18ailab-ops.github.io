@@ -1238,6 +1238,7 @@
   }
 
   let activeFiveTab = 'WIN5';
+  let activeFiveDate = 'all';
   let activeFiveBudget = (() => {
     try {
       const saved = localStorage.getItem('k18_five_budget');
@@ -1381,12 +1382,31 @@
   function renderFiveRaceGames(fg) {
     const el = document.getElementById('fiveGamesList');
     const sumEl = document.getElementById('fiveSummaryBar');
+    const dateSel = document.getElementById('fiveDateSelect');
     if (!el) return;
     syncFiveBudgetUI();
     const isWin5 = activeFiveTab === 'WIN5';
     const rawList = fg ? (isWin5 ? fg.win5 : fg.loto5) || [] : [];
-    const list = rawList.map((g) => recomputeFiveTicket(g, activeFiveBudget));
-    const sum = activeFiveBudget === 'auto'
+
+    // 開催日セレクトボックスを現在のタブ（WIN5/LOTO5）の日付一覧で更新
+    if (dateSel) {
+      const dates = Array.from(new Set(rawList.map((g) => g.ymd).filter(Boolean))).sort().reverse();
+      if (activeFiveDate !== 'all' && !dates.includes(activeFiveDate)) {
+        activeFiveDate = 'all';
+      }
+      const opts = ['<option value="all">すべての日付</option>'].concat(
+        dates.map((ym) => {
+          const disp = `${ym.slice(0, 4)}.${ym.slice(4, 6)}.${ym.slice(6, 8)}`;
+          return `<option value="${esc(ym)}">${esc(disp)}</option>`;
+        })
+      );
+      dateSel.innerHTML = opts.join('');
+      dateSel.value = activeFiveDate;
+    }
+
+    const filteredRaw = activeFiveDate === 'all' ? rawList : rawList.filter((g) => g.ymd === activeFiveDate);
+    const list = filteredRaw.map((g) => recomputeFiveTicket(g, activeFiveBudget));
+    const sum = activeFiveBudget === 'auto' && activeFiveDate === 'all'
       ? (fg ? (isWin5 ? fg.win5_summary : fg.loto5_summary) || null : null)
       : summarizeFiveList(list);
 
@@ -1859,8 +1879,14 @@
           document.querySelectorAll('.five-tab').forEach((b) => b.classList.remove('active'));
           btn.classList.add('active');
           activeFiveTab = btn.dataset.fiveTab;
+          activeFiveDate = 'all';
           renderFiveRaceGames(state.data.five_race_games);
         });
+      });
+
+      document.getElementById('fiveDateSelect')?.addEventListener('change', (e) => {
+        activeFiveDate = e.target.value || 'all';
+        renderFiveRaceGames(state.data.five_race_games);
       });
 
       const applyFiveBudget = (val) => {

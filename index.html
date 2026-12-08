@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261209015830" />
+  <link rel="stylesheet" href="./style.css?v=20261209020246" />
 </head>
 <body class="portal-body">
   <!-- ポータル 2段ヘッダー（1段目：ブランド＆SNS / 2段目：ブルーメインタブバー） -->
@@ -352,9 +352,17 @@
             <span class="section-eyebrow">5-RACE JACKPOT FORECAST</span>
             <h2>🎯 中央 WIN5 ＆ 地方 オッズパーク LOTO5</h2>
           </div>
-          <div class="five-tabs" role="tablist" aria-label="WIN5とLOTO5の切替">
-            <button type="button" class="five-tab active" data-five-tab="WIN5">中央 WIN5</button>
-            <button type="button" class="five-tab" data-five-tab="LOTO5">地方 LOTO5</button>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <div class="challenge-controls">
+              <label for="fiveDateSelect">開催日</label>
+              <select id="fiveDateSelect">
+                <option value="all">すべての日付</option>
+              </select>
+            </div>
+            <div class="five-tabs" role="tablist" aria-label="WIN5とLOTO5の切替">
+              <button type="button" class="five-tab active" data-five-tab="WIN5">中央 WIN5</button>
+              <button type="button" class="five-tab" data-five-tab="LOTO5">地方 LOTO5</button>
+            </div>
           </div>
         </div>
         <p class="challenge-rule-note">AI勝率差から買い目を自動最適化。お好みの<strong>点数上限（予算）</strong>を選ぶと、各レースの選出頭数・理論的中率・収支をリアルタイムで再計算します。</p>
@@ -415,7 +423,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261209015830"></script>
-  <script src="./app.js?v=20261209015830"></script>
+  <script src="./data.js?v=20261209020246"></script>
+  <script src="./app.js?v=20261209020246"></script>
 </body>
 </html>

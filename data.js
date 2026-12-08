@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.09 01:58 JST",
+  "generated_at": "2026.12.09 02:02 JST",
   "summary": {
     "total_races": 228,
     "settled_races": 228,
@@ -9666,6 +9666,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -10035,6 +10036,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -10382,6 +10384,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -10718,6 +10721,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -11084,6 +11088,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -11452,6 +11457,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -11817,6 +11823,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -12187,6 +12194,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -12554,6 +12562,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -12922,6 +12931,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -13289,6 +13299,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -13657,6 +13668,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -14019,6 +14031,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -14386,6 +14399,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -14746,6 +14760,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -15113,6 +15128,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -15477,6 +15493,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -15844,6 +15861,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -16207,6 +16225,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -16572,6 +16591,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -17247,6 +17267,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -17994,6 +18015,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -18741,6 +18763,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -19550,6 +19573,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -20418,6 +20442,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -21165,6 +21190,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -22032,6 +22058,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -22779,6 +22806,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -23440,6 +23468,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -24243,6 +24272,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -24867,6 +24897,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -25553,6 +25584,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -26334,6 +26366,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -27088,6 +27121,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -27995,6 +28029,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -28885,6 +28920,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -29652,6 +29688,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -30541,6 +30578,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -31376,6 +31414,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -31983,6 +32022,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -32732,6 +32772,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -33630,6 +33671,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -34284,6 +34326,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -35353,6 +35396,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -36110,6 +36154,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -36758,6 +36803,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -37451,6 +37497,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -38204,6 +38251,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -39419,6 +39467,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -39983,6 +40032,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -40919,6 +40969,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -41754,6 +41805,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -42442,6 +42494,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -43109,6 +43162,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -43548,6 +43602,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -44160,6 +44215,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -44920,6 +44976,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -45764,6 +45821,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -46711,6 +46769,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -47030,6 +47089,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -47395,6 +47455,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -48087,6 +48148,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -49006,6 +49068,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -50084,6 +50147,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -50424,6 +50488,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -50834,6 +50899,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -51528,6 +51594,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -52415,6 +52482,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -53484,6 +53552,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -54403,6 +54472,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -55588,6 +55658,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -56485,6 +56556,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -57107,6 +57179,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -58421,6 +58494,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -58919,6 +58993,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -59901,6 +59976,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -60793,6 +60869,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -61616,6 +61693,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -62133,6 +62211,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -63314,6 +63393,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -63904,6 +63984,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -64605,6 +64686,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -65370,6 +65452,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -66553,6 +66636,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -67675,6 +67759,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -68528,6 +68613,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -69354,6 +69440,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -70128,6 +70215,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -71072,6 +71160,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -72391,6 +72480,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -73515,6 +73605,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -74141,6 +74232,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -74759,6 +74851,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -76074,6 +76167,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -77111,6 +77205,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -78298,6 +78393,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -79327,6 +79423,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -80219,6 +80316,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -80858,6 +80956,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -81826,6 +81925,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -82484,6 +82584,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -83271,6 +83372,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -83882,6 +83984,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -84564,6 +84667,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -85381,6 +85485,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -86304,6 +86409,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -87132,6 +87238,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -87988,6 +88095,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -88821,6 +88929,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -89602,6 +89711,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -90458,6 +90568,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -91220,6 +91331,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -92041,6 +92153,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -92599,6 +92712,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -93387,6 +93501,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -94348,6 +94463,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -95171,6 +95287,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -95780,6 +95897,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -96150,6 +96268,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -96566,6 +96685,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -96904,6 +97024,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -97810,6 +97931,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -98540,6 +98662,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -98969,6 +99092,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -99332,6 +99456,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -100314,6 +100439,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -101154,6 +101280,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -102032,6 +102159,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -102497,6 +102625,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -103143,6 +103272,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -104307,6 +104437,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -105074,6 +105205,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -105698,6 +105830,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -106598,6 +106731,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -107783,6 +107917,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -108637,6 +108772,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -109412,6 +109548,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -110168,6 +110305,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -110800,6 +110938,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -111850,6 +111989,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -113173,6 +113313,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -113754,6 +113895,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -114444,6 +114586,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -115210,6 +115353,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -116395,6 +116539,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -117316,6 +117461,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -118023,6 +118169,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -118647,6 +118794,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -119815,6 +119963,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -121004,6 +121153,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -122193,6 +122343,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -123036,6 +123187,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -124056,6 +124208,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -125291,6 +125444,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -126414,6 +126568,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -127602,6 +127757,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -128515,6 +128671,7 @@ window.K18_DATA = {
           ]
         ]
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -129080,6 +129237,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -129796,6 +129954,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -130538,6 +130697,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -131133,6 +131293,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -131924,6 +132085,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -132624,6 +132786,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -133430,6 +133593,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -134236,6 +134400,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -135108,6 +135273,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -135927,6 +136093,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -136699,6 +136866,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -137450,6 +137618,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -138263,6 +138432,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -139069,6 +139239,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -139809,6 +139980,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -140615,6 +140787,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -141421,6 +141594,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -142261,6 +142435,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -143033,6 +143208,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -143916,6 +144092,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -144727,6 +144904,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -145467,6 +145645,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -146319,6 +146498,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -147059,6 +147239,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -147963,6 +148144,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -148835,6 +149017,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -149673,6 +149856,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -150590,6 +150774,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -151401,6 +151586,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -152171,6 +152357,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -152875,6 +153062,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -153549,6 +153737,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -154355,6 +154544,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -155040,6 +155230,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -155919,6 +156110,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -156923,6 +157115,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -157603,6 +157796,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -158350,6 +158544,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -158893,6 +159088,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -159568,6 +159764,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -160308,6 +160505,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -160851,6 +161049,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -161724,6 +161923,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -162552,6 +162752,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -163095,6 +163296,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -163968,6 +164170,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -164806,6 +165009,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -165411,6 +165615,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -166280,6 +166485,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -167120,6 +167326,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -167725,6 +167932,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -168473,6 +168681,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -169284,6 +169493,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -169889,6 +170099,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -170758,6 +170969,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -171520,6 +171732,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -172191,6 +172404,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -173060,6 +173274,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -173797,6 +174012,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -174468,6 +174684,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -175337,6 +175554,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -176151,6 +176369,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -176954,6 +177173,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -177757,6 +177977,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -178428,6 +178649,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -179231,6 +179453,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -180034,6 +180257,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -180837,6 +181061,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -181574,6 +181799,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -182311,6 +182537,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -183180,6 +183407,7 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
+      "preliminary": false,
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -183230,7 +183458,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183262,7 +183490,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183294,7 +183522,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183326,7 +183554,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183358,7 +183586,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183390,7 +183618,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183422,7 +183650,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183454,7 +183682,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183486,7 +183714,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183518,7 +183746,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183550,7 +183778,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183582,7 +183810,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183614,7 +183842,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183646,7 +183874,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183678,7 +183906,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183710,7 +183938,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183742,7 +183970,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183774,7 +184002,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183806,7 +184034,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183838,7 +184066,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183870,7 +184098,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183902,7 +184130,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183934,7 +184162,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183966,7 +184194,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -183998,7 +184226,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184030,7 +184258,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184062,7 +184290,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184094,7 +184322,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184126,7 +184354,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184158,7 +184386,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184190,7 +184418,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184222,7 +184450,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184254,7 +184482,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184286,7 +184514,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184318,7 +184546,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     },
     {
@@ -184350,7 +184578,7 @@ window.K18_DATA = {
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前にAIが最適券種を自動判定"
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
       }
     }
   ]
