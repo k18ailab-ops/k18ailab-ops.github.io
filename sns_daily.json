@@ -28,35 +28,7 @@
     "day_games": [
       {
         "game_type": "LOTO5",
-        "label": "名古屋 LOTO5（8R〜12R）",
-        "points": 1,
-        "cost": 100,
-        "status": "pending",
-        "status_label": "発走待ち",
-        "official_launched": null,
-        "official_payout": null,
-        "winning_tickets": null,
-        "actual_return": 0,
-        "profit": null,
-        "roi_pct": null
-      },
-      {
-        "game_type": "LOTO5",
         "label": "水沢 LOTO5（8R〜12R）",
-        "points": 1,
-        "cost": 100,
-        "status": "pending",
-        "status_label": "発走待ち",
-        "official_launched": null,
-        "official_payout": null,
-        "winning_tickets": null,
-        "actual_return": 0,
-        "profit": null,
-        "roi_pct": null
-      },
-      {
-        "game_type": "LOTO5",
-        "label": "金沢 LOTO5（7R〜11R）",
         "points": 1,
         "cost": 100,
         "status": "pending",
