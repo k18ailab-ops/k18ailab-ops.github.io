@@ -299,7 +299,7 @@
             ? '中止'
             : r.invest === 0
             ? cpMode === 'challenge_only'
-              ? '🔥挑単勝'
+              ? '🔥挑AI'
               : '見送り'
             : r.return > r.invest
             ? `+¥${(r.return - r.invest).toLocaleString()}`
@@ -307,7 +307,7 @@
             ? '的中'
             : '確定'
           : cpMode === 'challenge_only'
-          ? '🔥挑単勝'
+          ? '🔥挑AI'
           : r.post_time || '予想中';
         return `
           <button type="button" class="${cls}" data-rid="${esc(r.race_id)}">
@@ -706,9 +706,9 @@
     if (cp.mode === 'challenge_only') {
       challengeBannerHtml = `
         <div class="race-ch-banner is-challenge-only">
-          <span class="race-ch-tag">🔥 1万円チャレンジ専用枠</span>
+          <span class="race-ch-tag">🔥 1万円チャレンジ AI最適買い</span>
           <strong>${esc(cp.label)}</strong>
-          <span class="race-ch-note">（通常予想は堅実EV基準のため見送り ¥0 ／ チャレンジのみ単勝1点・残高60%複利で勝負）</span>
+          <span class="race-ch-note">（通常予想は見送り ¥0 ／ チャレンジは残高60%複利でAI最適券種を選択）</span>
         </div>`;
     } else if (cp.mode === 'normal') {
       challengeBannerHtml = `

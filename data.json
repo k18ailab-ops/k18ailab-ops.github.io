@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.08 14:08 JST",
+  "generated_at": "2026.12.08 14:11 JST",
   "summary": {
     "total_races": 201,
     "settled_races": 200,
@@ -1539,8 +1539,8 @@
       "active_tracks": 2,
       "bust_tracks": 1,
       "total_init": 3000,
-      "total_balance": 2050,
-      "total_profit": -950,
+      "total_balance": 2040,
+      "total_profit": -960,
       "total_multiplier": 0.68
     },
     "tracks": [
@@ -1596,15 +1596,15 @@
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 10000,
-        "balance": 50,
-        "peak_balance": 1000,
+        "balance": 40,
+        "peak_balance": 1440,
         "status": "bust",
-        "races_bet": 4,
+        "races_bet": 5,
         "races_skipped": 2,
         "races_scheduled": 12,
-        "hits": 1,
-        "total_stake": 1700,
-        "total_return": 750,
+        "hits": 2,
+        "total_stake": 2600,
+        "total_return": 1640,
         "cleared_at": null,
         "history": [
           {
@@ -1613,12 +1613,12 @@
             "race_name": "C2七組",
             "label": "3R C2七組",
             "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
+            "return": 530,
+            "delta": -70,
+            "balance": 930,
+            "hit": true,
             "hits_detail": [
-              "挑単勝 12（不的中）"
+              "馬連 01-12(2.9倍)"
             ]
           },
           {
@@ -1626,13 +1626,14 @@
             "race_num": "4R",
             "race_name": "C2六組",
             "label": "4R C2六組",
-            "stake": 300,
-            "return": 750,
-            "delta": 450,
-            "balance": 850,
+            "stake": 600,
+            "return": 1110,
+            "delta": 510,
+            "balance": 1440,
             "hit": true,
             "hits_detail": [
-              "挑単勝 10 ハピネスドリーム（2.5倍）"
+              "単勝 10(2.5倍)",
+              "馬連 08-10(3.0倍)"
             ]
           },
           {
@@ -1640,13 +1641,13 @@
             "race_num": "5R",
             "race_name": "C2五組",
             "label": "5R C2五組",
-            "stake": 500,
+            "stake": 900,
             "return": 0,
-            "delta": -500,
-            "balance": 350,
+            "delta": -900,
+            "balance": 540,
             "hit": false,
             "hits_detail": [
-              "挑単勝 12（不的中）"
+              "上位拮抗・馬連＆3連複（不的中）"
             ]
           },
           {
@@ -1657,15 +1658,29 @@
             "stake": 300,
             "return": 0,
             "delta": -300,
-            "balance": 50,
+            "balance": 240,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202636120807",
+            "race_num": "7R",
+            "race_name": "C1五組",
+            "label": "7R C1五組",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 40,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ],
         "latest_race_id": "202636120807",
-        "progress_pct": 0.5,
-        "multiplier": 0.05,
-        "profit": -950,
+        "progress_pct": 0.4,
+        "multiplier": 0.04,
+        "profit": -960,
         "recent": [
           {
             "race_id": "202636120803",
@@ -1673,12 +1688,12 @@
             "race_name": "C2七組",
             "label": "3R C2七組",
             "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
+            "return": 530,
+            "delta": -70,
+            "balance": 930,
+            "hit": true,
             "hits_detail": [
-              "挑単勝 12（不的中）"
+              "馬連 01-12(2.9倍)"
             ]
           },
           {
@@ -1686,13 +1701,14 @@
             "race_num": "4R",
             "race_name": "C2六組",
             "label": "4R C2六組",
-            "stake": 300,
-            "return": 750,
-            "delta": 450,
-            "balance": 850,
+            "stake": 600,
+            "return": 1110,
+            "delta": 510,
+            "balance": 1440,
             "hit": true,
             "hits_detail": [
-              "挑単勝 10 ハピネスドリーム（2.5倍）"
+              "単勝 10(2.5倍)",
+              "馬連 08-10(3.0倍)"
             ]
           },
           {
@@ -1700,13 +1716,13 @@
             "race_num": "5R",
             "race_name": "C2五組",
             "label": "5R C2五組",
-            "stake": 500,
+            "stake": 900,
             "return": 0,
-            "delta": -500,
-            "balance": 350,
+            "delta": -900,
+            "balance": 540,
             "hit": false,
             "hits_detail": [
-              "挑単勝 12（不的中）"
+              "上位拮抗・馬連＆3連複（不的中）"
             ]
           },
           {
@@ -1717,9 +1733,23 @@
             "stake": 300,
             "return": 0,
             "delta": -300,
-            "balance": 50,
+            "balance": 240,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202636120807",
+            "race_num": "7R",
+            "race_name": "C1五組",
+            "label": "7R C1五組",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 40,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ]
       }
@@ -1734,8 +1764,8 @@
           "active_tracks": 2,
           "bust_tracks": 1,
           "total_init": 3000,
-          "total_balance": 2050,
-          "total_profit": -950,
+          "total_balance": 2040,
+          "total_profit": -960,
           "total_multiplier": 0.68
         },
         "tracks": [
@@ -1791,15 +1821,15 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 50,
-            "peak_balance": 1000,
+            "balance": 40,
+            "peak_balance": 1440,
             "status": "bust",
-            "races_bet": 4,
+            "races_bet": 5,
             "races_skipped": 2,
             "races_scheduled": 12,
-            "hits": 1,
-            "total_stake": 1700,
-            "total_return": 750,
+            "hits": 2,
+            "total_stake": 2600,
+            "total_return": 1640,
             "cleared_at": null,
             "history": [
               {
@@ -1808,12 +1838,12 @@
                 "race_name": "C2七組",
                 "label": "3R C2七組",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
+                "return": 530,
+                "delta": -70,
+                "balance": 930,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 12（不的中）"
+                  "馬連 01-12(2.9倍)"
                 ]
               },
               {
@@ -1821,13 +1851,14 @@
                 "race_num": "4R",
                 "race_name": "C2六組",
                 "label": "4R C2六組",
-                "stake": 300,
-                "return": 750,
-                "delta": 450,
-                "balance": 850,
+                "stake": 600,
+                "return": 1110,
+                "delta": 510,
+                "balance": 1440,
                 "hit": true,
                 "hits_detail": [
-                  "挑単勝 10 ハピネスドリーム（2.5倍）"
+                  "単勝 10(2.5倍)",
+                  "馬連 08-10(3.0倍)"
                 ]
               },
               {
@@ -1835,13 +1866,13 @@
                 "race_num": "5R",
                 "race_name": "C2五組",
                 "label": "5R C2五組",
-                "stake": 500,
+                "stake": 900,
                 "return": 0,
-                "delta": -500,
-                "balance": 350,
+                "delta": -900,
+                "balance": 540,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 12（不的中）"
+                  "上位拮抗・馬連＆3連複（不的中）"
                 ]
               },
               {
@@ -1852,15 +1883,29 @@
                 "stake": 300,
                 "return": 0,
                 "delta": -300,
-                "balance": 50,
+                "balance": 240,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202636120807",
+                "race_num": "7R",
+                "race_name": "C1五組",
+                "label": "7R C1五組",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 40,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ],
             "latest_race_id": "202636120807",
-            "progress_pct": 0.5,
-            "multiplier": 0.05,
-            "profit": -950,
+            "progress_pct": 0.4,
+            "multiplier": 0.04,
+            "profit": -960,
             "recent": [
               {
                 "race_id": "202636120803",
@@ -1868,12 +1913,12 @@
                 "race_name": "C2七組",
                 "label": "3R C2七組",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
+                "return": 530,
+                "delta": -70,
+                "balance": 930,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 12（不的中）"
+                  "馬連 01-12(2.9倍)"
                 ]
               },
               {
@@ -1881,13 +1926,14 @@
                 "race_num": "4R",
                 "race_name": "C2六組",
                 "label": "4R C2六組",
-                "stake": 300,
-                "return": 750,
-                "delta": 450,
-                "balance": 850,
+                "stake": 600,
+                "return": 1110,
+                "delta": 510,
+                "balance": 1440,
                 "hit": true,
                 "hits_detail": [
-                  "挑単勝 10 ハピネスドリーム（2.5倍）"
+                  "単勝 10(2.5倍)",
+                  "馬連 08-10(3.0倍)"
                 ]
               },
               {
@@ -1895,13 +1941,13 @@
                 "race_num": "5R",
                 "race_name": "C2五組",
                 "label": "5R C2五組",
-                "stake": 500,
+                "stake": 900,
                 "return": 0,
-                "delta": -500,
-                "balance": 350,
+                "delta": -900,
+                "balance": 540,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 12（不的中）"
+                  "上位拮抗・馬連＆3連複（不的中）"
                 ]
               },
               {
@@ -1912,9 +1958,23 @@
                 "stake": 300,
                 "return": 0,
                 "delta": -300,
-                "balance": 50,
+                "balance": 240,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202636120807",
+                "race_num": "7R",
+                "race_name": "C1五組",
+                "label": "7R C1五組",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 40,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ]
           }
@@ -1967,16 +2027,16 @@
             "category": "NAR",
             "status": "bust",
             "tone_badge": "資金尽き",
-            "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-            "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
+            "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥1,440からの敗因検証",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,440）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "勝負のハイライトは 4R C2六組。賭け金¥600に対し払戻¥1,110（収支+510円）を叩き出し、残高を¥1,440まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 50,
-            "peak_balance": 1000,
-            "multiplier": 0.05,
-            "races_bet": 4,
+            "balance": 40,
+            "peak_balance": 1440,
+            "multiplier": 0.04,
+            "races_bet": 5,
             "races_skipped": 2,
-            "hits": 1,
+            "hits": 2,
             "timeline": [
               {
                 "race_id": "202636120803",
@@ -1984,12 +2044,12 @@
                 "race_name": "C2七組",
                 "label": "3R C2七組",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
+                "return": 530,
+                "delta": -70,
+                "balance": 930,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 12（不的中）"
+                  "馬連 01-12(2.9倍)"
                 ]
               },
               {
@@ -1997,13 +2057,14 @@
                 "race_num": "4R",
                 "race_name": "C2六組",
                 "label": "4R C2六組",
-                "stake": 300,
-                "return": 750,
-                "delta": 450,
-                "balance": 850,
+                "stake": 600,
+                "return": 1110,
+                "delta": 510,
+                "balance": 1440,
                 "hit": true,
                 "hits_detail": [
-                  "挑単勝 10 ハピネスドリーム（2.5倍）"
+                  "単勝 10(2.5倍)",
+                  "馬連 08-10(3.0倍)"
                 ]
               },
               {
@@ -2011,13 +2072,13 @@
                 "race_num": "5R",
                 "race_name": "C2五組",
                 "label": "5R C2五組",
-                "stake": 500,
+                "stake": 900,
                 "return": 0,
-                "delta": -500,
-                "balance": 350,
+                "delta": -900,
+                "balance": 540,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 12（不的中）"
+                  "上位拮抗・馬連＆3連複（不的中）"
                 ]
               },
               {
@@ -2028,9 +2089,23 @@
                 "stake": 300,
                 "return": 0,
                 "delta": -300,
-                "balance": 50,
+                "balance": 240,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202636120807",
+                "race_num": "7R",
+                "race_name": "C1五組",
+                "label": "7R C1五組",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 40,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ],
             "latest_race_id": "202636120807"
@@ -2046,177 +2121,40 @@
           "active_tracks": 0,
           "bust_tracks": 3,
           "total_init": 3000,
-          "total_balance": 70,
-          "total_profit": -2930,
-          "total_multiplier": 0.02
+          "total_balance": 170,
+          "total_profit": -2830,
+          "total_multiplier": 0.06
         },
         "tracks": [
-          {
-            "ymd": "20261207",
-            "track": "佐賀",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 10000,
-            "balance": 70,
-            "peak_balance": 1000,
-            "status": "bust",
-            "races_bet": 4,
-            "races_skipped": 4,
-            "races_scheduled": 12,
-            "hits": 1,
-            "total_stake": 1700,
-            "total_return": 770,
-            "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202655120703",
-                "race_num": "3R",
-                "race_name": "C2ー11組",
-                "label": "3R C2ー11組",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 05（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120704",
-                "race_num": "4R",
-                "race_name": "C2ー10組",
-                "label": "4R C2ー10組",
-                "stake": 300,
-                "return": 770,
-                "delta": 470,
-                "balance": 870,
-                "hit": true,
-                "hits_detail": [
-                  "馬連 03-09（¥200→2,580円）"
-                ]
-              },
-              {
-                "race_id": "202655120706",
-                "race_num": "6R",
-                "race_name": "C1ー8組",
-                "label": "6R C1ー8組",
-                "stake": 500,
-                "return": 0,
-                "delta": -500,
-                "balance": 370,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 07（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120708",
-                "race_num": "8R",
-                "race_name": "SAGAリベンジャーズダッシュ1組(C2)",
-                "label": "8R SAGAリベンジャー",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 70,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 08（不的中）"
-                ]
-              }
-            ],
-            "latest_race_id": "202655120712",
-            "progress_pct": 0.7,
-            "multiplier": 0.07,
-            "profit": -930,
-            "recent": [
-              {
-                "race_id": "202655120703",
-                "race_num": "3R",
-                "race_name": "C2ー11組",
-                "label": "3R C2ー11組",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 05（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120704",
-                "race_num": "4R",
-                "race_name": "C2ー10組",
-                "label": "4R C2ー10組",
-                "stake": 300,
-                "return": 770,
-                "delta": 470,
-                "balance": 870,
-                "hit": true,
-                "hits_detail": [
-                  "馬連 03-09（¥200→2,580円）"
-                ]
-              },
-              {
-                "race_id": "202655120706",
-                "race_num": "6R",
-                "race_name": "C1ー8組",
-                "label": "6R C1ー8組",
-                "stake": 500,
-                "return": 0,
-                "delta": -500,
-                "balance": 370,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 07（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120708",
-                "race_num": "8R",
-                "race_name": "SAGAリベンジャーズダッシュ1組(C2)",
-                "label": "8R SAGAリベンジャー",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 70,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 08（不的中）"
-                ]
-              }
-            ]
-          },
           {
             "ymd": "20261207",
             "track": "名古屋",
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 80,
             "peak_balance": 1000,
             "status": "bust",
             "races_bet": 3,
             "races_skipped": 4,
             "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 1000,
-            "total_return": 0,
+            "hits": 1,
+            "total_stake": 1200,
+            "total_return": 280,
             "cleared_at": null,
             "history": [
               {
-                "race_id": "202648120703",
-                "race_num": "3R",
-                "race_name": "C28組",
-                "label": "3R C28組",
+                "race_id": "202648120701",
+                "race_num": "1R",
+                "race_name": "2歳疾風戦",
+                "label": "1R 2歳疾風戦",
                 "stake": 600,
                 "return": 0,
                 "delta": -600,
                 "balance": 400,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 04（不的中）"
+                  "1強ハイブリッド（不的中）"
                 ]
               },
               {
@@ -2225,12 +2163,12 @@
                 "race_name": "第3回TRG盃(C)",
                 "label": "6R 第3回TRG盃(C)",
                 "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
+                "return": 280,
+                "delta": -20,
+                "balance": 380,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 06（不的中）"
+                  "馬連 05-07(3.1倍)"
                 ]
               },
               {
@@ -2238,31 +2176,31 @@
                 "race_num": "7R",
                 "race_name": "C25組",
                 "label": "7R C25組",
-                "stake": 100,
+                "stake": 300,
                 "return": 0,
-                "delta": -100,
-                "balance": 0,
+                "delta": -300,
+                "balance": 80,
                 "hit": false,
                 "hits_detail": []
               }
             ],
             "latest_race_id": "202648120712",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.8,
+            "multiplier": 0.08,
+            "profit": -920,
             "recent": [
               {
-                "race_id": "202648120703",
-                "race_num": "3R",
-                "race_name": "C28組",
-                "label": "3R C28組",
+                "race_id": "202648120701",
+                "race_num": "1R",
+                "race_name": "2歳疾風戦",
+                "label": "1R 2歳疾風戦",
                 "stake": 600,
                 "return": 0,
                 "delta": -600,
                 "balance": 400,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 04（不的中）"
+                  "1強ハイブリッド（不的中）"
                 ]
               },
               {
@@ -2271,12 +2209,12 @@
                 "race_name": "第3回TRG盃(C)",
                 "label": "6R 第3回TRG盃(C)",
                 "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
+                "return": 280,
+                "delta": -20,
+                "balance": 380,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 06（不的中）"
+                  "馬連 05-07(3.1倍)"
                 ]
               },
               {
@@ -2284,10 +2222,10 @@
                 "race_num": "7R",
                 "race_name": "C25組",
                 "label": "7R C25組",
-                "stake": 100,
+                "stake": 300,
                 "return": 0,
-                "delta": -100,
-                "balance": 0,
+                "delta": -300,
+                "balance": 80,
                 "hit": false,
                 "hits_detail": []
               }
@@ -2299,15 +2237,15 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 0,
+            "balance": 50,
             "peak_balance": 1000,
             "status": "bust",
             "races_bet": 3,
-            "races_skipped": 7,
+            "races_skipped": 9,
             "races_scheduled": 12,
-            "hits": 0,
+            "hits": 1,
             "total_stake": 1000,
-            "total_return": 0,
+            "total_return": 50,
             "cleared_at": null,
             "history": [
               {
@@ -2323,36 +2261,36 @@
                 "hits_detail": []
               },
               {
-                "race_id": "202636120706",
-                "race_num": "6R",
-                "race_name": "C2八組",
-                "label": "6R C2八組",
+                "race_id": "202636120710",
+                "race_num": "10R",
+                "race_name": "ペリドット賞(C1)",
+                "label": "10R ペリドット賞(C1)",
                 "stake": 300,
                 "return": 0,
                 "delta": -300,
                 "balance": 100,
                 "hit": false,
-                "hits_detail": [
-                  "挑単勝 03（不的中）"
-                ]
+                "hits_detail": []
               },
               {
-                "race_id": "202636120710",
-                "race_num": "10R",
-                "race_name": "ペリドット賞(C1)",
-                "label": "10R ペリドット賞(C1)",
+                "race_id": "202636120712",
+                "race_num": "12R",
+                "race_name": "スプリント特別OP",
+                "label": "12R スプリント特別OP",
                 "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
+                "return": 50,
+                "delta": -50,
+                "balance": 50,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 06-10（¥200→500円）"
+                ]
               }
             ],
             "latest_race_id": "202636120712",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
+            "progress_pct": 0.5,
+            "multiplier": 0.05,
+            "profit": -950,
             "recent": [
               {
                 "race_id": "202636120702",
@@ -2367,65 +2305,62 @@
                 "hits_detail": []
               },
               {
-                "race_id": "202636120706",
-                "race_num": "6R",
-                "race_name": "C2八組",
-                "label": "6R C2八組",
+                "race_id": "202636120710",
+                "race_num": "10R",
+                "race_name": "ペリドット賞(C1)",
+                "label": "10R ペリドット賞(C1)",
                 "stake": 300,
                 "return": 0,
                 "delta": -300,
                 "balance": 100,
                 "hit": false,
-                "hits_detail": [
-                  "挑単勝 03（不的中）"
-                ]
+                "hits_detail": []
               },
               {
-                "race_id": "202636120710",
-                "race_num": "10R",
-                "race_name": "ペリドット賞(C1)",
-                "label": "10R ペリドット賞(C1)",
+                "race_id": "202636120712",
+                "race_num": "12R",
+                "race_name": "スプリント特別OP",
+                "label": "12R スプリント特別OP",
                 "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
+                "return": 50,
+                "delta": -50,
+                "balance": 50,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 06-10（¥200→500円）"
+                ]
               }
             ]
-          }
-        ],
-        "reviews": [
+          },
           {
             "ymd": "20261207",
-            "date_disp": "2026.12.07",
             "track": "佐賀",
             "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 10000,
+            "balance": 40,
+            "peak_balance": 1640,
             "status": "bust",
-            "tone_badge": "資金尽き",
-            "headline": "📝【2026.12.07 佐賀】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の佐賀（地方(オッズパーク)）は参戦4R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-            "highlight": "勝負のハイライトは 4R C2ー10組。賭け金¥300に対し払戻¥770（収支+470円）を叩き出し、残高を¥870まで押し上げました。",
-            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 70,
-            "peak_balance": 1000,
-            "multiplier": 0.07,
-            "races_bet": 4,
+            "races_bet": 5,
             "races_skipped": 4,
-            "hits": 1,
-            "timeline": [
+            "races_scheduled": 12,
+            "hits": 2,
+            "total_stake": 2700,
+            "total_return": 1740,
+            "cleared_at": null,
+            "history": [
               {
                 "race_id": "202655120703",
                 "race_num": "3R",
                 "race_name": "C2ー11組",
                 "label": "3R C2ー11組",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
+                "return": 450,
+                "delta": -150,
+                "balance": 850,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 05（不的中）"
+                  "ワイド 05-10(1.5倍)"
                 ]
               },
               {
@@ -2433,10 +2368,10 @@
                 "race_num": "4R",
                 "race_name": "C2ー10組",
                 "label": "4R C2ー10組",
-                "stake": 300,
-                "return": 770,
-                "delta": 470,
-                "balance": 870,
+                "stake": 500,
+                "return": 1290,
+                "delta": 790,
+                "balance": 1640,
                 "hit": true,
                 "hits_detail": [
                   "馬連 03-09（¥200→2,580円）"
@@ -2447,13 +2382,13 @@
                 "race_num": "6R",
                 "race_name": "C1ー8組",
                 "label": "6R C1ー8組",
-                "stake": 500,
+                "stake": 1000,
                 "return": 0,
-                "delta": -500,
-                "balance": 370,
+                "delta": -1000,
+                "balance": 640,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 07（不的中）"
+                  "1強ハイブリッド（不的中）"
                 ]
               },
               {
@@ -2461,18 +2396,109 @@
                 "race_num": "8R",
                 "race_name": "SAGAリベンジャーズダッシュ1組(C2)",
                 "label": "8R SAGAリベンジャー",
-                "stake": 300,
+                "stake": 400,
                 "return": 0,
-                "delta": -300,
-                "balance": 70,
+                "delta": -400,
+                "balance": 240,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 08（不的中）"
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120709",
+                "race_num": "9R",
+                "race_name": "トパーズ特選(C1)",
+                "label": "9R トパーズ特選(C1)",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 40,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・馬連＆3連複（不的中）"
                 ]
               }
             ],
-            "latest_race_id": "202655120712"
-          },
+            "latest_race_id": "202655120712",
+            "progress_pct": 0.4,
+            "multiplier": 0.04,
+            "profit": -960,
+            "recent": [
+              {
+                "race_id": "202655120703",
+                "race_num": "3R",
+                "race_name": "C2ー11組",
+                "label": "3R C2ー11組",
+                "stake": 600,
+                "return": 450,
+                "delta": -150,
+                "balance": 850,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 05-10(1.5倍)"
+                ]
+              },
+              {
+                "race_id": "202655120704",
+                "race_num": "4R",
+                "race_name": "C2ー10組",
+                "label": "4R C2ー10組",
+                "stake": 500,
+                "return": 1290,
+                "delta": 790,
+                "balance": 1640,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 03-09（¥200→2,580円）"
+                ]
+              },
+              {
+                "race_id": "202655120706",
+                "race_num": "6R",
+                "race_name": "C1ー8組",
+                "label": "6R C1ー8組",
+                "stake": 1000,
+                "return": 0,
+                "delta": -1000,
+                "balance": 640,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120708",
+                "race_num": "8R",
+                "race_name": "SAGAリベンジャーズダッシュ1組(C2)",
+                "label": "8R SAGAリベンジャー",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 240,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120709",
+                "race_num": "9R",
+                "race_name": "トパーズ特選(C1)",
+                "label": "9R トパーズ特選(C1)",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 40,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・馬連＆3連複（不的中）"
+                ]
+              }
+            ]
+          }
+        ],
+        "reviews": [
           {
             "ymd": "20261207",
             "date_disp": "2026.12.07",
@@ -2481,28 +2507,28 @@
             "status": "bust",
             "tone_badge": "資金尽き",
             "headline": "📝【2026.12.07 名古屋】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦3R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 7R C25組（賭¥100）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 0,
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦3R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "勝負のハイライトは 6R 第3回TRG盃(C)。賭け金¥300に対し払戻¥280（収支-20円）を叩き出し、残高を¥380まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 80,
             "peak_balance": 1000,
-            "multiplier": 0.0,
+            "multiplier": 0.08,
             "races_bet": 3,
             "races_skipped": 4,
-            "hits": 0,
+            "hits": 1,
             "timeline": [
               {
-                "race_id": "202648120703",
-                "race_num": "3R",
-                "race_name": "C28組",
-                "label": "3R C28組",
+                "race_id": "202648120701",
+                "race_num": "1R",
+                "race_name": "2歳疾風戦",
+                "label": "1R 2歳疾風戦",
                 "stake": 600,
                 "return": 0,
                 "delta": -600,
                 "balance": 400,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 04（不的中）"
+                  "1強ハイブリッド（不的中）"
                 ]
               },
               {
@@ -2511,12 +2537,12 @@
                 "race_name": "第3回TRG盃(C)",
                 "label": "6R 第3回TRG盃(C)",
                 "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
+                "return": 280,
+                "delta": -20,
+                "balance": 380,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 06（不的中）"
+                  "馬連 05-07(3.1倍)"
                 ]
               },
               {
@@ -2524,10 +2550,10 @@
                 "race_num": "7R",
                 "race_name": "C25組",
                 "label": "7R C25組",
-                "stake": 100,
+                "stake": 300,
                 "return": 0,
-                "delta": -100,
-                "balance": 0,
+                "delta": -300,
+                "balance": 80,
                 "hit": false,
                 "hits_detail": []
               }
@@ -2542,15 +2568,15 @@
             "status": "bust",
             "tone_badge": "資金尽き",
             "headline": "📝【2026.12.07 水沢】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦3R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 10R ペリドット賞(C1)（賭¥100）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 0,
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦3R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "勝負のハイライトは 12R スプリント特別OP。賭け金¥100に対し払戻¥50（収支-50円）を叩き出し、残高を¥50まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 50,
             "peak_balance": 1000,
-            "multiplier": 0.0,
+            "multiplier": 0.05,
             "races_bet": 3,
-            "races_skipped": 7,
-            "hits": 0,
+            "races_skipped": 9,
+            "hits": 1,
             "timeline": [
               {
                 "race_id": "202636120702",
@@ -2565,33 +2591,124 @@
                 "hits_detail": []
               },
               {
-                "race_id": "202636120706",
-                "race_num": "6R",
-                "race_name": "C2八組",
-                "label": "6R C2八組",
+                "race_id": "202636120710",
+                "race_num": "10R",
+                "race_name": "ペリドット賞(C1)",
+                "label": "10R ペリドット賞(C1)",
                 "stake": 300,
                 "return": 0,
                 "delta": -300,
                 "balance": 100,
                 "hit": false,
-                "hits_detail": [
-                  "挑単勝 03（不的中）"
-                ]
+                "hits_detail": []
               },
               {
-                "race_id": "202636120710",
-                "race_num": "10R",
-                "race_name": "ペリドット賞(C1)",
-                "label": "10R ペリドット賞(C1)",
+                "race_id": "202636120712",
+                "race_num": "12R",
+                "race_name": "スプリント特別OP",
+                "label": "12R スプリント特別OP",
                 "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
+                "return": 50,
+                "delta": -50,
+                "balance": 50,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 06-10（¥200→500円）"
+                ]
               }
             ],
             "latest_race_id": "202636120712"
+          },
+          {
+            "ymd": "20261207",
+            "date_disp": "2026.12.07",
+            "track": "佐賀",
+            "category": "NAR",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.07 佐賀】厳しく資金尽き（¥0）｜最高¥1,640からの敗因検証",
+            "lead": "本日の佐賀（地方(オッズパーク)）は参戦5R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,640）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "勝負のハイライトは 4R C2ー10組。賭け金¥500に対し払戻¥1,290（収支+790円）を叩き出し、残高を¥1,640まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 40,
+            "peak_balance": 1640,
+            "multiplier": 0.04,
+            "races_bet": 5,
+            "races_skipped": 4,
+            "hits": 2,
+            "timeline": [
+              {
+                "race_id": "202655120703",
+                "race_num": "3R",
+                "race_name": "C2ー11組",
+                "label": "3R C2ー11組",
+                "stake": 600,
+                "return": 450,
+                "delta": -150,
+                "balance": 850,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 05-10(1.5倍)"
+                ]
+              },
+              {
+                "race_id": "202655120704",
+                "race_num": "4R",
+                "race_name": "C2ー10組",
+                "label": "4R C2ー10組",
+                "stake": 500,
+                "return": 1290,
+                "delta": 790,
+                "balance": 1640,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 03-09（¥200→2,580円）"
+                ]
+              },
+              {
+                "race_id": "202655120706",
+                "race_num": "6R",
+                "race_name": "C1ー8組",
+                "label": "6R C1ー8組",
+                "stake": 1000,
+                "return": 0,
+                "delta": -1000,
+                "balance": 640,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120708",
+                "race_num": "8R",
+                "race_name": "SAGAリベンジャーズダッシュ1組(C2)",
+                "label": "8R SAGAリベンジャー",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 240,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120709",
+                "race_num": "9R",
+                "race_name": "トパーズ特選(C1)",
+                "label": "9R トパーズ特選(C1)",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 40,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・馬連＆3連複（不的中）"
+                ]
+              }
+            ],
+            "latest_race_id": "202655120712"
           }
         ]
       },
@@ -2604,9 +2721,9 @@
           "active_tracks": 2,
           "bust_tracks": 3,
           "total_init": 5000,
-          "total_balance": 1230,
-          "total_profit": -3770,
-          "total_multiplier": 0.25
+          "total_balance": 880,
+          "total_profit": -4120,
+          "total_multiplier": 0.18
         },
         "tracks": [
           {
@@ -2615,22 +2732,52 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 1000,
+            "balance": 400,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 0,
-            "races_skipped": 11,
+            "races_bet": 1,
+            "races_skipped": 10,
             "races_scheduled": 11,
             "hits": 0,
-            "total_stake": 0,
+            "total_stake": 600,
             "total_return": 0,
             "cleared_at": null,
-            "history": [],
+            "history": [
+              {
+                "race_id": "202655120605",
+                "race_num": "5R",
+                "race_name": "SAGAリベンジャーズダッシュ2組(C2)",
+                "label": "5R SAGAリベンジャー",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "結果未確定"
+                ]
+              }
+            ],
             "latest_race_id": "202655120611",
-            "progress_pct": 10.0,
-            "multiplier": 1.0,
-            "profit": 0,
-            "recent": []
+            "progress_pct": 4.0,
+            "multiplier": 0.4,
+            "profit": -600,
+            "recent": [
+              {
+                "race_id": "202655120605",
+                "race_num": "5R",
+                "race_name": "SAGAリベンジャーズダッシュ2組(C2)",
+                "label": "5R SAGAリベンジャー",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "結果未確定"
+                ]
+              }
+            ]
           },
           {
             "ymd": "20261206",
@@ -2638,15 +2785,15 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 100,
+            "balance": 350,
             "peak_balance": 1000,
             "status": "active",
             "races_bet": 2,
             "races_skipped": 10,
             "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 900,
-            "total_return": 0,
+            "hits": 1,
+            "total_stake": 1200,
+            "total_return": 550,
             "cleared_at": null,
             "history": [
               {
@@ -2655,12 +2802,12 @@
                 "race_name": "C3ー18",
                 "label": "2R C3ー18",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
+                "return": 550,
+                "delta": -50,
+                "balance": 950,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 09（不的中）"
+                  "馬連 04-06(3.1倍)"
                 ]
               },
               {
@@ -2668,20 +2815,20 @@
                 "race_num": "4R",
                 "race_name": "C3ー16",
                 "label": "4R C3ー16",
-                "stake": 300,
+                "stake": 600,
                 "return": 0,
-                "delta": -300,
-                "balance": 100,
+                "delta": -600,
+                "balance": 350,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 03（不的中）"
+                  "結果未確定"
                 ]
               }
             ],
             "latest_race_id": "202654120612",
-            "progress_pct": 1.0,
-            "multiplier": 0.1,
-            "profit": -900,
+            "progress_pct": 3.5,
+            "multiplier": 0.35,
+            "profit": -650,
             "recent": [
               {
                 "race_id": "202654120602",
@@ -2689,12 +2836,12 @@
                 "race_name": "C3ー18",
                 "label": "2R C3ー18",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
+                "return": 550,
+                "delta": -50,
+                "balance": 950,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 09（不的中）"
+                  "馬連 04-06(3.1倍)"
                 ]
               },
               {
@@ -2702,13 +2849,13 @@
                 "race_num": "4R",
                 "race_name": "C3ー16",
                 "label": "4R C3ー16",
-                "stake": 300,
+                "stake": 600,
                 "return": 0,
-                "delta": -300,
-                "balance": 100,
+                "delta": -600,
+                "balance": 350,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 03（不的中）"
+                  "結果未確定"
                 ]
               }
             ]
@@ -3124,18 +3271,33 @@
             "track": "佐賀",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "全見送り",
-            "headline": "🛡️【2026.12.06 佐賀】全11R見送り（ケン）で軍資金¥1,000を完全温存",
-            "lead": "本日の佐賀（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全11Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
-            "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
-            "takeaway": "見送り11Rの徹底が機能し、旨味のあるレースだけを狙い撃つEV戦略の強みが出ました。",
-            "balance": 1000,
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.06 佐賀】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+            "lead": "本日の佐賀（地方(オッズパーク)）は参戦1R（的中0R・見送り10R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 5R SAGAリベンジャーズダッシュ2組(C2)（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+            "balance": 400,
             "peak_balance": 1000,
-            "multiplier": 1.0,
-            "races_bet": 0,
-            "races_skipped": 11,
+            "multiplier": 0.4,
+            "races_bet": 1,
+            "races_skipped": 10,
             "hits": 0,
-            "timeline": [],
+            "timeline": [
+              {
+                "race_id": "202655120605",
+                "race_num": "5R",
+                "race_name": "SAGAリベンジャーズダッシュ2組(C2)",
+                "label": "5R SAGAリベンジャー",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "結果未確定"
+                ]
+              }
+            ],
             "latest_race_id": "202655120611"
           },
           {
@@ -3145,16 +3307,16 @@
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.06 高知】振り返りレポート｜残高¥100（0.10倍・最高¥1,000）",
-            "lead": "本日の高知（地方(オッズパーク)）は参戦2R（的中0R・見送り10R）で残高¥100（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 4R C3ー16（賭¥300）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 100,
+            "headline": "📊【2026.12.06 高知】振り返りレポート｜残高¥350（0.35倍・最高¥1,000）",
+            "lead": "本日の高知（地方(オッズパーク)）は参戦2R（的中1R・見送り10R）で残高¥350（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "勝負のハイライトは 2R C3ー18。賭け金¥600に対し払戻¥550（収支-50円）を叩き出し、残高を¥950まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 350,
             "peak_balance": 1000,
-            "multiplier": 0.1,
+            "multiplier": 0.35,
             "races_bet": 2,
             "races_skipped": 10,
-            "hits": 0,
+            "hits": 1,
             "timeline": [
               {
                 "race_id": "202654120602",
@@ -3162,12 +3324,12 @@
                 "race_name": "C3ー18",
                 "label": "2R C3ー18",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
+                "return": 550,
+                "delta": -50,
+                "balance": 950,
+                "hit": true,
                 "hits_detail": [
-                  "挑単勝 09（不的中）"
+                  "馬連 04-06(3.1倍)"
                 ]
               },
               {
@@ -3175,13 +3337,13 @@
                 "race_num": "4R",
                 "race_name": "C3ー16",
                 "label": "4R C3ー16",
-                "stake": 300,
+                "stake": 600,
                 "return": 0,
-                "delta": -300,
-                "balance": 100,
+                "delta": -600,
+                "balance": 350,
                 "hit": false,
                 "hits_detail": [
-                  "挑単勝 03（不的中）"
+                  "結果未確定"
                 ]
               }
             ],
@@ -3425,9 +3587,9 @@
           "active_tracks": 0,
           "bust_tracks": 5,
           "total_init": 5000,
-          "total_balance": 160,
-          "total_profit": -4840,
-          "total_multiplier": 0.03
+          "total_balance": 230,
+          "total_profit": -4770,
+          "total_multiplier": 0.05
         },
         "tracks": [
           {
@@ -3772,6 +3934,248 @@
           },
           {
             "ymd": "20261205",
+            "track": "高知",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 10000,
+            "balance": 70,
+            "peak_balance": 1000,
+            "status": "bust",
+            "races_bet": 3,
+            "races_skipped": 0,
+            "races_scheduled": 12,
+            "hits": 1,
+            "total_stake": 1000,
+            "total_return": 70,
+            "cleared_at": null,
+            "history": [
+              {
+                "race_id": "202654120501",
+                "race_num": "1R",
+                "race_name": "AB混合",
+                "label": "1R AB混合",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
+              },
+              {
+                "race_id": "202654120502",
+                "race_num": "2R",
+                "race_name": "C3ー12",
+                "label": "2R C3ー12",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202654120503",
+                "race_num": "3R",
+                "race_name": "C3ー11",
+                "label": "3R C3ー11",
+                "stake": 100,
+                "return": 70,
+                "delta": -30,
+                "balance": 70,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 07-09(2.5倍)"
+                ]
+              }
+            ],
+            "latest_race_id": "202654120512",
+            "progress_pct": 0.7,
+            "multiplier": 0.07,
+            "profit": -930,
+            "recent": [
+              {
+                "race_id": "202654120501",
+                "race_num": "1R",
+                "race_name": "AB混合",
+                "label": "1R AB混合",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
+              },
+              {
+                "race_id": "202654120502",
+                "race_num": "2R",
+                "race_name": "C3ー12",
+                "label": "2R C3ー12",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202654120503",
+                "race_num": "3R",
+                "race_name": "C3ー11",
+                "label": "3R C3ー11",
+                "stake": 100,
+                "return": 70,
+                "delta": -30,
+                "balance": 70,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 07-09(2.5倍)"
+                ]
+              }
+            ]
+          },
+          {
+            "ymd": "20261205",
+            "track": "佐賀",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 10000,
+            "balance": 0,
+            "peak_balance": 1000,
+            "status": "bust",
+            "races_bet": 4,
+            "races_skipped": 5,
+            "races_scheduled": 12,
+            "hits": 1,
+            "total_stake": 1100,
+            "total_return": 100,
+            "cleared_at": null,
+            "history": [
+              {
+                "race_id": "202655120501",
+                "race_num": "1R",
+                "race_name": "パッカルくんのおとしもの賞(C2)",
+                "label": "1R パッカルくんのおとし",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120504",
+                "race_num": "4R",
+                "race_name": "長崎街道北方宿特選(C1)",
+                "label": "4R 長崎街道北方宿特選(",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120505",
+                "race_num": "5R",
+                "race_name": "アルデバラン特別(2歳)",
+                "label": "5R アルデバラン特別(2",
+                "stake": 100,
+                "return": 100,
+                "delta": 0,
+                "balance": 100,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 02-07(5.0倍)"
+                ]
+              },
+              {
+                "race_id": "202655120509",
+                "race_num": "9R",
+                "race_name": "KYUSHU DREAM賞(C1)",
+                "label": "9R KYUSHU DRE",
+                "stake": 100,
+                "return": 0,
+                "delta": -100,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": []
+              }
+            ],
+            "latest_race_id": "202655120512",
+            "progress_pct": 0.0,
+            "multiplier": 0.0,
+            "profit": -1000,
+            "recent": [
+              {
+                "race_id": "202655120501",
+                "race_num": "1R",
+                "race_name": "パッカルくんのおとしもの賞(C2)",
+                "label": "1R パッカルくんのおとし",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120504",
+                "race_num": "4R",
+                "race_name": "長崎街道北方宿特選(C1)",
+                "label": "4R 長崎街道北方宿特選(",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120505",
+                "race_num": "5R",
+                "race_name": "アルデバラン特別(2歳)",
+                "label": "5R アルデバラン特別(2",
+                "stake": 100,
+                "return": 100,
+                "delta": 0,
+                "balance": 100,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 02-07(5.0倍)"
+                ]
+              },
+              {
+                "race_id": "202655120509",
+                "race_num": "9R",
+                "race_name": "KYUSHU DREAM賞(C1)",
+                "label": "9R KYUSHU DRE",
+                "stake": 100,
+                "return": 0,
+                "delta": -100,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": []
+              }
+            ]
+          },
+          {
+            "ymd": "20261205",
             "track": "中京",
             "category": "JRA",
             "init_balance": 1000,
@@ -3864,220 +4268,6 @@
                 "balance": 0,
                 "hit": false,
                 "hits_detail": []
-              }
-            ]
-          },
-          {
-            "ymd": "20261205",
-            "track": "佐賀",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 10000,
-            "balance": 0,
-            "peak_balance": 1000,
-            "status": "bust",
-            "races_bet": 3,
-            "races_skipped": 6,
-            "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 1000,
-            "total_return": 0,
-            "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202655120504",
-                "race_num": "4R",
-                "race_name": "長崎街道北方宿特選(C1)",
-                "label": "4R 長崎街道北方宿特選(",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 01（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120505",
-                "race_num": "5R",
-                "race_name": "アルデバラン特別(2歳)",
-                "label": "5R アルデバラン特別(2",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 06（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120509",
-                "race_num": "9R",
-                "race_name": "KYUSHU DREAM賞(C1)",
-                "label": "9R KYUSHU DRE",
-                "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
-            "latest_race_id": "202655120512",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
-            "recent": [
-              {
-                "race_id": "202655120504",
-                "race_num": "4R",
-                "race_name": "長崎街道北方宿特選(C1)",
-                "label": "4R 長崎街道北方宿特選(",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 01（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120505",
-                "race_num": "5R",
-                "race_name": "アルデバラン特別(2歳)",
-                "label": "5R アルデバラン特別(2",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 06（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120509",
-                "race_num": "9R",
-                "race_name": "KYUSHU DREAM賞(C1)",
-                "label": "9R KYUSHU DRE",
-                "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
-              }
-            ]
-          },
-          {
-            "ymd": "20261205",
-            "track": "高知",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 10000,
-            "balance": 0,
-            "peak_balance": 1000,
-            "status": "bust",
-            "races_bet": 3,
-            "races_skipped": 0,
-            "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 1000,
-            "total_return": 0,
-            "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202654120501",
-                "race_num": "1R",
-                "race_name": "AB混合",
-                "label": "1R AB混合",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 02（不的中）"
-                ]
-              },
-              {
-                "race_id": "202654120502",
-                "race_num": "2R",
-                "race_name": "C3ー12",
-                "label": "2R C3ー12",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 07（不的中）"
-                ]
-              },
-              {
-                "race_id": "202654120503",
-                "race_num": "3R",
-                "race_name": "C3ー11",
-                "label": "3R C3ー11",
-                "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 04（不的中）"
-                ]
-              }
-            ],
-            "latest_race_id": "202654120512",
-            "progress_pct": 0.0,
-            "multiplier": 0.0,
-            "profit": -1000,
-            "recent": [
-              {
-                "race_id": "202654120501",
-                "race_num": "1R",
-                "race_name": "AB混合",
-                "label": "1R AB混合",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 02（不的中）"
-                ]
-              },
-              {
-                "race_id": "202654120502",
-                "race_num": "2R",
-                "race_name": "C3ー12",
-                "label": "2R C3ー12",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 07（不的中）"
-                ]
-              },
-              {
-                "race_id": "202654120503",
-                "race_num": "3R",
-                "race_name": "C3ー11",
-                "label": "3R C3ー11",
-                "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 04（不的中）"
-                ]
               }
             ]
           }
@@ -4273,6 +4463,144 @@
           {
             "ymd": "20261205",
             "date_disp": "2026.12.05",
+            "track": "高知",
+            "category": "NAR",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.05 高知】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+            "lead": "本日の高知（地方(オッズパーク)）は参戦3R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "勝負のハイライトは 3R C3ー11。賭け金¥100に対し払戻¥70（収支-30円）を叩き出し、残高を¥70まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 70,
+            "peak_balance": 1000,
+            "multiplier": 0.07,
+            "races_bet": 3,
+            "races_skipped": 0,
+            "hits": 1,
+            "timeline": [
+              {
+                "race_id": "202654120501",
+                "race_num": "1R",
+                "race_name": "AB混合",
+                "label": "1R AB混合",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
+              },
+              {
+                "race_id": "202654120502",
+                "race_num": "2R",
+                "race_name": "C3ー12",
+                "label": "2R C3ー12",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202654120503",
+                "race_num": "3R",
+                "race_name": "C3ー11",
+                "label": "3R C3ー11",
+                "stake": 100,
+                "return": 70,
+                "delta": -30,
+                "balance": 70,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 07-09(2.5倍)"
+                ]
+              }
+            ],
+            "latest_race_id": "202654120512"
+          },
+          {
+            "ymd": "20261205",
+            "date_disp": "2026.12.05",
+            "track": "佐賀",
+            "category": "NAR",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.05 佐賀】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+            "lead": "本日の佐賀（地方(オッズパーク)）は参戦4R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "勝負のハイライトは 5R アルデバラン特別(2歳)。賭け金¥100に対し払戻¥100（収支+0円）を叩き出し、残高を¥100まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 0,
+            "peak_balance": 1000,
+            "multiplier": 0.0,
+            "races_bet": 4,
+            "races_skipped": 5,
+            "hits": 1,
+            "timeline": [
+              {
+                "race_id": "202655120501",
+                "race_num": "1R",
+                "race_name": "パッカルくんのおとしもの賞(C2)",
+                "label": "1R パッカルくんのおとし",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120504",
+                "race_num": "4R",
+                "race_name": "長崎街道北方宿特選(C1)",
+                "label": "4R 長崎街道北方宿特選(",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
+              },
+              {
+                "race_id": "202655120505",
+                "race_num": "5R",
+                "race_name": "アルデバラン特別(2歳)",
+                "label": "5R アルデバラン特別(2",
+                "stake": 100,
+                "return": 100,
+                "delta": 0,
+                "balance": 100,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 02-07(5.0倍)"
+                ]
+              },
+              {
+                "race_id": "202655120509",
+                "race_num": "9R",
+                "race_name": "KYUSHU DREAM賞(C1)",
+                "label": "9R KYUSHU DRE",
+                "stake": 100,
+                "return": 0,
+                "delta": -100,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": []
+              }
+            ],
+            "latest_race_id": "202655120512"
+          },
+          {
+            "ymd": "20261205",
+            "date_disp": "2026.12.05",
             "track": "中京",
             "category": "JRA",
             "status": "bust",
@@ -4326,130 +4654,6 @@
               }
             ],
             "latest_race_id": "202607040112"
-          },
-          {
-            "ymd": "20261205",
-            "date_disp": "2026.12.05",
-            "track": "佐賀",
-            "category": "NAR",
-            "status": "bust",
-            "tone_badge": "資金尽き",
-            "headline": "📝【2026.12.05 佐賀】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の佐賀（地方(オッズパーク)）は参戦3R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 9R KYUSHU DREAM賞(C1)（賭¥100）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 0,
-            "peak_balance": 1000,
-            "multiplier": 0.0,
-            "races_bet": 3,
-            "races_skipped": 6,
-            "hits": 0,
-            "timeline": [
-              {
-                "race_id": "202655120504",
-                "race_num": "4R",
-                "race_name": "長崎街道北方宿特選(C1)",
-                "label": "4R 長崎街道北方宿特選(",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 01（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120505",
-                "race_num": "5R",
-                "race_name": "アルデバラン特別(2歳)",
-                "label": "5R アルデバラン特別(2",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 06（不的中）"
-                ]
-              },
-              {
-                "race_id": "202655120509",
-                "race_num": "9R",
-                "race_name": "KYUSHU DREAM賞(C1)",
-                "label": "9R KYUSHU DRE",
-                "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
-            "latest_race_id": "202655120512"
-          },
-          {
-            "ymd": "20261205",
-            "date_disp": "2026.12.05",
-            "track": "高知",
-            "category": "NAR",
-            "status": "bust",
-            "tone_badge": "資金尽き",
-            "headline": "📝【2026.12.05 高知】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-            "lead": "本日の高知（地方(オッズパーク)）は参戦3R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 3R C3ー11（賭¥100）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 0,
-            "peak_balance": 1000,
-            "multiplier": 0.0,
-            "races_bet": 3,
-            "races_skipped": 0,
-            "hits": 0,
-            "timeline": [
-              {
-                "race_id": "202654120501",
-                "race_num": "1R",
-                "race_name": "AB混合",
-                "label": "1R AB混合",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 02（不的中）"
-                ]
-              },
-              {
-                "race_id": "202654120502",
-                "race_num": "2R",
-                "race_name": "C3ー12",
-                "label": "2R C3ー12",
-                "stake": 300,
-                "return": 0,
-                "delta": -300,
-                "balance": 100,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 07（不的中）"
-                ]
-              },
-              {
-                "race_id": "202654120503",
-                "race_num": "3R",
-                "race_name": "C3ー11",
-                "label": "3R C3ー11",
-                "stake": 100,
-                "return": 0,
-                "delta": -100,
-                "balance": 0,
-                "hit": false,
-                "hits_detail": [
-                  "挑単勝 04（不的中）"
-                ]
-              }
-            ],
-            "latest_race_id": "202654120512"
           }
         ]
       },
@@ -5460,16 +5664,16 @@
         "category": "NAR",
         "status": "bust",
         "tone_badge": "資金尽き",
-        "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-        "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
+        "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥1,440からの敗因検証",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,440）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+        "highlight": "勝負のハイライトは 4R C2六組。賭け金¥600に対し払戻¥1,110（収支+510円）を叩き出し、残高を¥1,440まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 50,
-        "peak_balance": 1000,
-        "multiplier": 0.05,
-        "races_bet": 4,
+        "balance": 40,
+        "peak_balance": 1440,
+        "multiplier": 0.04,
+        "races_bet": 5,
         "races_skipped": 2,
-        "hits": 1,
+        "hits": 2,
         "timeline": [
           {
             "race_id": "202636120803",
@@ -5477,12 +5681,12 @@
             "race_name": "C2七組",
             "label": "3R C2七組",
             "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
+            "return": 530,
+            "delta": -70,
+            "balance": 930,
+            "hit": true,
             "hits_detail": [
-              "挑単勝 12（不的中）"
+              "馬連 01-12(2.9倍)"
             ]
           },
           {
@@ -5490,13 +5694,14 @@
             "race_num": "4R",
             "race_name": "C2六組",
             "label": "4R C2六組",
-            "stake": 300,
-            "return": 750,
-            "delta": 450,
-            "balance": 850,
+            "stake": 600,
+            "return": 1110,
+            "delta": 510,
+            "balance": 1440,
             "hit": true,
             "hits_detail": [
-              "挑単勝 10 ハピネスドリーム（2.5倍）"
+              "単勝 10(2.5倍)",
+              "馬連 08-10(3.0倍)"
             ]
           },
           {
@@ -5504,13 +5709,13 @@
             "race_num": "5R",
             "race_name": "C2五組",
             "label": "5R C2五組",
-            "stake": 500,
+            "stake": 900,
             "return": 0,
-            "delta": -500,
-            "balance": 350,
+            "delta": -900,
+            "balance": 540,
             "hit": false,
             "hits_detail": [
-              "挑単勝 12（不的中）"
+              "上位拮抗・馬連＆3連複（不的中）"
             ]
           },
           {
@@ -5521,9 +5726,23 @@
             "stake": 300,
             "return": 0,
             "delta": -300,
-            "balance": 50,
+            "balance": 240,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202636120807",
+            "race_num": "7R",
+            "race_name": "C1五組",
+            "label": "7R C1五組",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 40,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ],
         "latest_race_id": "202636120807"
@@ -8553,10 +8772,13 @@
         "単勝 02（160円）",
         "ワイド 02-05（190円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -8913,10 +9135,13 @@
       "hits": [
         "馬連 01-10（280円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -9252,10 +9477,13 @@
         "単勝 03（390円）",
         "馬連 03-08（560円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -9581,10 +9809,13 @@
       "hits": [
         "3連複 02-05-06（450円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -9942,10 +10173,13 @@
         "単勝 08（120円）",
         "馬連 08-10（240円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -10300,10 +10534,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -10663,10 +10900,13 @@
         "単勝 11（230円）",
         "馬連 04-11（290円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -11023,10 +11263,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -11384,10 +11627,13 @@
         "馬連 01-02（660円）",
         "3連複 01-02-05（880円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -11748,10 +11994,13 @@
         "馬連 04-12（690円）",
         "3連複 04-10-12（850円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -12109,10 +12358,13 @@
         "単勝 06（100円）",
         "ワイド 06-09（290円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -12468,10 +12720,13 @@
       "hits": [
         "単勝 05（200円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -12828,10 +13083,13 @@
       "hits": [
         "単勝 10（330円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -13185,10 +13443,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -13545,10 +13806,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -13906,10 +14170,13 @@
         "単勝 05（140円）",
         "馬連 01-05（310円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -14266,10 +14533,13 @@
       "hits": [
         "単勝 09（270円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -14626,10 +14896,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -14984,10 +15257,13 @@
       "hits": [
         "単勝 05（200円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -15346,10 +15622,13 @@
       "hits": [
         "単勝 03（150円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -16018,10 +16297,13 @@
         "馬連 10-11（110円）",
         "3連複 08-10-11（140円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -16758,10 +17040,13 @@
         "馬連 04-09（2,680円）",
         "3連複 04-07-09（11,210円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -17497,10 +17782,13 @@
         "馬連 05-10（340円）",
         "3連複 03-05-10（170円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -18297,10 +18585,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -19163,10 +19454,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -19901,10 +20195,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -20767,10 +21064,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -21508,10 +21808,13 @@
         "馬連 09-10（310円）",
         "3連複 03-09-10（350円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -22164,10 +22467,13 @@
       "hits": [
         "馬連 03-06（2,480円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -22966,10 +23272,13 @@
       "hits": [
         "3連複 05-07-09（170円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -23583,10 +23892,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -24267,14 +24578,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "09",
-        "name": "エイシンキーンラン",
-        "odds": 2.3,
-        "ev": 1.01,
-        "label": "単勝 09 エイシンキーンラン（2.3倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 09(50%) ＋ 馬連 09-05(30%) / 09-02(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "09"
+            ],
+            "weight": 0.5,
+            "odds": 2.3
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "05",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 2.2217999999999996
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "09"
+            ],
+            "weight": 0.2,
+            "est_odds": 3.960599999999999
+          }
+        ]
       }
     },
     {
@@ -25023,10 +25360,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -25775,14 +26114,31 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "08",
-        "name": "ボンヌーヴェル",
-        "odds": 5.1,
-        "ev": 1.09,
-        "label": "単勝 08 ボンヌーヴェル（5.1倍）で勝負"
+        "strategy": "中穴EV＋ワイド保険",
+        "label": "【中穴保険型】単勝 08(50%) ＋ ワイド 08-05(50%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "08"
+            ],
+            "weight": 0.5,
+            "odds": 5.1
+          },
+          {
+            "type": "wide",
+            "nums": [
+              "05",
+              "08"
+            ],
+            "weight": 0.5,
+            "est_odds": 1.5
+          }
+        ]
       }
     },
     {
@@ -26667,14 +27023,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "challenge_only",
-        "num": "12",
-        "name": "タロ",
-        "odds": 3.1,
-        "ev": 0.99,
-        "label": "単勝 12 タロ（3.1倍）で勝負"
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -27559,10 +27913,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -28322,10 +28678,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -29210,14 +29569,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "08",
-        "name": "シャオシンユン",
-        "odds": 3.7,
-        "ev": 2.32,
-        "label": "単勝 08 シャオシンユン（3.7倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 08(50%) ＋ 馬連 08-05(30%) / 08-10(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "08"
+            ],
+            "weight": 0.5,
+            "odds": 3.7
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "05",
+              "08"
+            ],
+            "weight": 0.3,
+            "est_odds": 3.108
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "08",
+              "10"
+            ],
+            "weight": 0.2,
+            "est_odds": 7.1484
+          }
+        ]
       }
     },
     {
@@ -30022,10 +30407,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -30620,10 +31008,13 @@
       "hits": [
         "馬連 04-10（340円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -31364,10 +31755,13 @@
       "hits": [
         "馬連 06-07（510円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -32252,10 +32646,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "mode": "challenge_only",
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 04(50%) ＋ 馬連 04-11(30%) / 04-12(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "04"
+            ],
+            "weight": 0.5,
+            "odds": 2.1
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "11"
+            ],
+            "weight": 0.3,
+            "est_odds": 2.9105999999999996
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "12"
+            ],
+            "weight": 0.2,
+            "est_odds": 3.7044
+          }
+        ]
       }
     },
     {
@@ -32868,14 +33292,31 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "02",
-        "name": "セイウンガレオン",
-        "odds": 14.3,
-        "ev": 1.43,
-        "label": "単勝 02 セイウンガレオン（14.3倍）で勝負"
+        "strategy": "中穴EV＋ワイド保険",
+        "label": "【中穴保険型】単勝 02(50%) ＋ ワイド 02-01(50%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "02"
+            ],
+            "weight": 0.5,
+            "odds": 14.3
+          },
+          {
+            "type": "wide",
+            "nums": [
+              "01",
+              "02"
+            ],
+            "weight": 0.5,
+            "est_odds": 3.4320000000000004
+          }
+        ]
       }
     },
     {
@@ -33922,10 +34363,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -34674,10 +35118,13 @@
       "hits": [
         "馬連 02-03（390円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -35310,10 +35757,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -35994,10 +36444,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -36747,14 +37199,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "07",
-        "name": "メジロピオラ",
-        "odds": 3.2,
-        "ev": 1.31,
-        "label": "単勝 07 メジロピオラ（3.2倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 07(50%) ＋ 馬連 07-04(30%) / 07-01(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "07"
+            ],
+            "weight": 0.5,
+            "odds": 3.2
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "07"
+            ],
+            "weight": 0.3,
+            "est_odds": 6.8544
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "01",
+              "07"
+            ],
+            "weight": 0.2,
+            "est_odds": 21.638400000000004
+          }
+        ]
       }
     },
     {
@@ -37937,10 +38415,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -38487,10 +38968,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -39426,10 +39910,13 @@
         "馬連 09-10（1,340円）",
         "3連複 03-09-10（1,630円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -40246,10 +40733,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -40930,14 +41419,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "04",
-        "name": "デアアテナ",
-        "odds": 7.6,
-        "ev": 1.43,
-        "label": "単勝 04 デアアテナ（7.6倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 09-04(40%) / 09-07(30%) ＋ 3連複 09-04-07(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "09"
+            ],
+            "weight": 0.4,
+            "est_odds": 8.299199999999999
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "07",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 2.5
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "04",
+              "07",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 5.5328
+          }
+        ]
       }
     },
     {
@@ -41568,10 +42085,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -42002,10 +42522,13 @@
       "hits": [
         "馬連 01-02（300円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -42608,10 +43131,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -43360,14 +43886,31 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "01",
-        "name": "サクセスビービー",
-        "odds": 14.4,
-        "ev": 2.3,
-        "label": "単勝 01 サクセスビービー（14.4倍）で勝負"
+        "strategy": "中穴EV＋ワイド保険",
+        "label": "【中穴保険型】単勝 01(50%) ＋ ワイド 01-09(50%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "01"
+            ],
+            "weight": 0.5,
+            "odds": 14.4
+          },
+          {
+            "type": "wide",
+            "nums": [
+              "01",
+              "09"
+            ],
+            "weight": 0.5,
+            "est_odds": 2.3040000000000003
+          }
+        ]
       }
     },
     {
@@ -44184,10 +44727,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -45136,10 +45681,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -45444,10 +45992,13 @@
       "hits": [
         "ワイド 01-04（420円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -45802,10 +46353,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -46486,14 +47040,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "06",
-        "name": "シリントーン",
-        "odds": 10.5,
-        "ev": 1.67,
-        "label": "単勝 06 シリントーン（10.5倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 02(50%) ＋ 馬連 02-06(30%) / 02-07(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "02"
+            ],
+            "weight": 0.5,
+            "odds": 2.1
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "06"
+            ],
+            "weight": 0.3,
+            "est_odds": 9.261
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "07"
+            ],
+            "weight": 0.2,
+            "est_odds": 5.0274
+          }
+        ]
       }
     },
     {
@@ -47378,10 +47958,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "mode": "challenge_only",
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 01(50%) ＋ 馬連 01-10(30%) / 01-05(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "01"
+            ],
+            "weight": 0.5,
+            "odds": 2.1
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "01",
+              "10"
+            ],
+            "weight": 0.3,
+            "est_odds": 2.2932
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "01",
+              "05"
+            ],
+            "weight": 0.2,
+            "est_odds": 5.2038
+          }
+        ]
       }
     },
     {
@@ -48428,10 +49038,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -48760,10 +49373,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -49170,10 +49786,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -49854,10 +50473,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -50742,14 +51363,31 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "11",
-        "name": "フルフィルメント",
-        "odds": 8.9,
-        "ev": 1.15,
-        "label": "単勝 11 フルフィルメント（8.9倍）で勝負"
+        "strategy": "中穴EV＋ワイド保険",
+        "label": "【中穴保険型】単勝 11(50%) ＋ ワイド 11-09(50%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "11"
+            ],
+            "weight": 0.5,
+            "odds": 8.9
+          },
+          {
+            "type": "wide",
+            "nums": [
+              "09",
+              "11"
+            ],
+            "weight": 0.5,
+            "est_odds": 2.7056
+          }
+        ]
       }
     },
     {
@@ -51796,10 +52434,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -52710,10 +53351,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -53898,10 +54542,13 @@
       "hits": [
         "馬連 07-08（1,170円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -54786,10 +55433,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -55402,10 +56051,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -56724,10 +57375,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -57211,10 +57865,13 @@
         "馬連 02-03（630円）",
         "3連複 01-02-03（540円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -58193,10 +58850,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -59081,10 +59741,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -59901,10 +60563,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -60413,10 +61077,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -61599,10 +62266,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -62182,10 +62852,13 @@
         "ワイド 04-07（1,090円）",
         "3連複 03-04-07（6,390円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -62877,10 +63550,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -63640,10 +64316,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -64826,10 +65505,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -65944,10 +66626,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -66793,10 +67478,13 @@
         "馬連 01-04（150円）",
         "3連複 01-04-11（600円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -67613,14 +68301,31 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "09",
-        "name": "イージスバローズ",
-        "odds": 10.3,
-        "ev": 2.17,
-        "label": "単勝 09 イージスバローズ（10.3倍）で勝負"
+        "strategy": "中穴EV＋ワイド保険",
+        "label": "【中穴保険型】単勝 09(50%) ＋ ワイド 09-02(50%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "09"
+            ],
+            "weight": 0.5,
+            "odds": 10.3
+          },
+          {
+            "type": "wide",
+            "nums": [
+              "02",
+              "09"
+            ],
+            "weight": 0.5,
+            "est_odds": 4.284800000000001
+          }
+        ]
       }
     },
     {
@@ -68369,14 +69074,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "01",
-        "name": "プロテア",
-        "odds": 5.4,
-        "ev": 1.17,
-        "label": "単勝 01 プロテア（5.4倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 06-01(40%) / 06-09(30%) ＋ 3連複 06-01-09(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "01",
+              "06"
+            ],
+            "weight": 0.4,
+            "est_odds": 6.123600000000001
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "06",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 6.463800000000001
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "01",
+              "06",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 11.634840000000002
+          }
+        ]
       }
     },
     {
@@ -69287,10 +70020,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -70609,10 +71345,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -71727,10 +72466,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -72343,10 +73085,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -72960,10 +73704,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -74282,10 +75028,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -75312,10 +76061,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -76498,10 +77250,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -77522,10 +78277,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -78410,14 +79167,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "02",
-        "name": "シンデレラスマイル",
-        "odds": 6.7,
-        "ev": 0.98,
-        "label": "単勝 02 シンデレラスマイル（6.7倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 12-02(40%) / 12-05(30%) ＋ 3連複 12-02-05(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "12"
+            ],
+            "weight": 0.4,
+            "est_odds": 7.316400000000001
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "05",
+              "12"
+            ],
+            "weight": 0.3,
+            "est_odds": 7.207199999999999
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "02",
+              "05",
+              "12"
+            ],
+            "weight": 0.3,
+            "est_odds": 16.096080000000004
+          }
+        ]
       }
     },
     {
@@ -79020,10 +79805,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -79986,10 +80774,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -80632,10 +81423,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -81412,10 +82206,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -82018,10 +82814,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -82704,10 +83502,13 @@
       "hits": [
         "ワイド 06-07（630円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -83514,10 +84315,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -84428,10 +85232,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -85248,14 +86055,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "09",
-        "name": "ベンテンカグラ",
-        "odds": 13.7,
-        "ev": 2.45,
-        "label": "単勝 09 ベンテンカグラ（13.7倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 04-09(40%) / 04-06(30%) ＋ 3連複 04-09-06(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "09"
+            ],
+            "weight": 0.4,
+            "est_odds": 12.0834
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "06"
+            ],
+            "weight": 0.3,
+            "est_odds": 3.087
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "04",
+              "06",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 14.0973
+          }
+        ]
       }
     },
     {
@@ -86072,10 +86907,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -86910,10 +87747,13 @@
       "hits": [
         "ワイド 14-15（670円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -87680,10 +88520,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -88528,10 +89371,13 @@
       "hits": [
         "馬連 01-10（5,910円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -89280,10 +90126,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -90100,10 +90948,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -90658,10 +91508,13 @@
       "hits": [
         "ワイド 05-10（430円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -91440,10 +92293,13 @@
         "ワイド 03-05（270円）",
         "3連複 02-03-05（670円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -92402,10 +93258,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -93195,14 +94054,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "03",
-        "name": "トーアウィリアム",
-        "odds": 2.3,
-        "ev": 0.97,
-        "label": "単勝 03 トーアウィリアム（2.3倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 03(50%) ＋ 馬連 03-08(30%) / 03-09(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "03"
+            ],
+            "weight": 0.5,
+            "odds": 2.3
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "03",
+              "08"
+            ],
+            "weight": 0.3,
+            "est_odds": 4.83
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "03",
+              "09"
+            ],
+            "weight": 0.2,
+            "est_odds": 5.312999999999999
+          }
+        ]
       }
     },
     {
@@ -93774,10 +94659,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -94158,10 +95045,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -94568,10 +95458,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -94900,10 +95793,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -95785,10 +96681,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -96512,10 +97411,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "mode": "challenge_only",
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 04-06(40%) / 04-02(30%) ＋ 3連複 04-06-02(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "06"
+            ],
+            "weight": 0.4,
+            "est_odds": 2.625
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "04"
+            ],
+            "weight": 0.3,
+            "est_odds": 5.46
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "02",
+              "04",
+              "06"
+            ],
+            "weight": 0.3,
+            "est_odds": 4.550000000000001
+          }
+        ]
       }
     },
     {
@@ -96922,10 +97853,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -97280,10 +98214,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -98262,10 +99199,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -99081,10 +100021,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -99956,10 +100899,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -100432,10 +101378,13 @@
       "hits": [
         "馬連 02-04（690円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -101077,10 +102026,13 @@
         "ワイド 03-06（700円）",
         "3連複 03-05-06（2,020円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -102243,10 +103195,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -102986,10 +103941,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -103607,10 +104565,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -104521,10 +105482,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -105707,10 +106671,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -106556,10 +107523,13 @@
         "馬連 03-05（280円）",
         "ワイド 05-07（150円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -107309,10 +108279,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -108062,10 +109035,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -108707,10 +109683,13 @@
         "馬連 01-06（1,560円）",
         "3連複 01-02-06（750円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -109759,10 +110738,13 @@
       "hits": [
         "馬連 07-09（330円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -111081,10 +112063,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -111636,10 +112621,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -112323,10 +113311,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -113103,10 +114094,13 @@
       "hits": [
         "馬連 06-10（590円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -114289,10 +115283,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -115203,10 +116200,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -115890,10 +116890,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -116511,10 +117514,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -117697,10 +118703,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -118883,10 +119892,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -120069,10 +121081,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -120888,10 +121903,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -121905,10 +122923,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -123159,10 +124180,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -124277,10 +125301,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -125467,10 +126494,13 @@
         "ワイド 05-12（1,070円）",
         "3連複 03-05-12（4,670円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -126352,10 +127382,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -126922,10 +127955,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -127636,10 +128671,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "mode": "challenge_only",
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 11(50%) ＋ 馬連 11-02(30%) / 11-07(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "11"
+            ],
+            "weight": 0.5,
+            "odds": 2.1
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "11"
+            ],
+            "weight": 0.3,
+            "est_odds": 6.174
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "07",
+              "11"
+            ],
+            "weight": 0.2,
+            "est_odds": 5.733
+          }
+        ]
       }
     },
     {
@@ -128344,10 +129409,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -128937,10 +130004,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -129721,10 +130791,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -130419,10 +131491,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -131223,10 +132297,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -132027,14 +133103,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "challenge_only",
-        "num": "04",
-        "name": "ウワサノモアナ",
-        "odds": 6.7,
-        "ev": 0.97,
-        "label": "単勝 04 ウワサノモアナ（6.7倍）で勝負"
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -132901,14 +133975,31 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "05",
-        "name": "テイエムファントム",
-        "odds": 3.6,
-        "ev": 1.36,
-        "label": "単勝 05 テイエムファントム（3.6倍）で勝負"
+        "strategy": "中穴EV＋ワイド保険",
+        "label": "【中穴保険型】単勝 05(50%) ＋ ワイド 05-10(50%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "05"
+            ],
+            "weight": 0.5,
+            "odds": 3.6
+          },
+          {
+            "type": "wide",
+            "nums": [
+              "05",
+              "10"
+            ],
+            "weight": 0.5,
+            "est_odds": 1.5
+          }
+        ]
       }
     },
     {
@@ -133699,10 +134790,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -134469,10 +135562,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -135220,10 +136315,13 @@
       "hits": [
         "馬連 03-09（¥200→2,580円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -136024,10 +137122,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -136828,10 +137928,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -137566,10 +138668,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -138370,14 +139474,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "challenge_only",
-        "num": "03",
-        "name": "ドドーニサンサン",
-        "odds": 4.9,
-        "ev": 0.97,
-        "label": "単勝 03 ドドーニサンサン（4.9倍）で勝負"
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -139178,14 +140280,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "06",
-        "name": "チャームドウイング",
-        "odds": 5.2,
-        "ev": 0.95,
-        "label": "単勝 06 チャームドウイング（5.2倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 05-06(40%) / 05-07(30%) ＋ 3連複 05-06-07(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "05",
+              "06"
+            ],
+            "weight": 0.4,
+            "est_odds": 5.2416
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "05",
+              "07"
+            ],
+            "weight": 0.3,
+            "est_odds": 3.1247999999999996
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "05",
+              "06",
+              "07"
+            ],
+            "weight": 0.3,
+            "est_odds": 5.416320000000001
+          }
+        ]
       }
     },
     {
@@ -139986,14 +141116,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "07",
-        "name": "カシノフレックス",
-        "odds": 2.7,
-        "ev": 1.01,
-        "label": "単勝 07 カシノフレックス（2.7倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 07(50%) ＋ 馬連 07-08(30%) / 07-02(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "07"
+            ],
+            "weight": 0.5,
+            "odds": 2.7
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "07",
+              "08"
+            ],
+            "weight": 0.3,
+            "est_odds": 4.4226
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "07"
+            ],
+            "weight": 0.2,
+            "est_odds": 8.6184
+          }
+        ]
       }
     },
     {
@@ -140728,10 +141884,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -141609,10 +142767,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -142413,10 +143574,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -143151,10 +144314,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -144001,10 +145166,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -144739,14 +145906,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "08",
-        "name": "エクセレンプライム",
-        "odds": 2.9,
-        "ev": 1.04,
-        "label": "単勝 08 エクセレンプライム（2.9倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 08(50%) ＋ 馬連 08-10(30%) / 08-02(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "08"
+            ],
+            "weight": 0.5,
+            "odds": 2.9
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "08",
+              "10"
+            ],
+            "weight": 0.3,
+            "est_odds": 5.9682
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "08"
+            ],
+            "weight": 0.2,
+            "est_odds": 5.480999999999999
+          }
+        ]
       }
     },
     {
@@ -145613,10 +146806,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -146483,14 +147678,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "11",
-        "name": "パー",
-        "odds": 5.8,
-        "ev": 3.03,
-        "label": "単勝 11 パー（5.8倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 11(50%) ＋ 馬連 11-03(30%) / 11-02(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "11"
+            ],
+            "weight": 0.5,
+            "odds": 5.8
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "03",
+              "11"
+            ],
+            "weight": 0.3,
+            "est_odds": 4.6284
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "11"
+            ],
+            "weight": 0.2,
+            "est_odds": 20.706
+          }
+        ]
       }
     },
     {
@@ -147291,14 +148512,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "11",
-        "name": "ニシノガウェイン",
-        "odds": 5.2,
-        "ev": 1.15,
-        "label": "単勝 11 ニシノガウェイン（5.2倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 09-11(40%) / 09-02(30%) ＋ 3連複 09-11-02(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "09",
+              "11"
+            ],
+            "weight": 0.4,
+            "est_odds": 5.46
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 4.725
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "02",
+              "09",
+              "11"
+            ],
+            "weight": 0.3,
+            "est_odds": 8.190000000000001
+          }
+        ]
       }
     },
     {
@@ -148176,10 +149425,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -148980,14 +150232,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "10",
-        "name": "ベラケンタウロス",
-        "odds": 3.9,
-        "ev": 1.0,
-        "label": "単勝 10 ベラケンタウロス（3.9倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 08-10(40%) / 08-09(30%) ＋ 3連複 08-10-09(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "08",
+              "10"
+            ],
+            "weight": 0.4,
+            "est_odds": 4.586399999999999
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "08",
+              "09"
+            ],
+            "weight": 0.3,
+            "est_odds": 3.8807999999999994
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "08",
+              "09",
+              "10"
+            ],
+            "weight": 0.3,
+            "est_odds": 5.045040000000001
+          }
+        ]
       }
     },
     {
@@ -149722,10 +151002,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "mode": "challenge_only",
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 08-07(40%) / 08-06(30%) ＋ 3連複 08-07-06(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "07",
+              "08"
+            ],
+            "weight": 0.4,
+            "est_odds": 4.1579999999999995
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "06",
+              "08"
+            ],
+            "weight": 0.3,
+            "est_odds": 7.761599999999999
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "06",
+              "07",
+              "08"
+            ],
+            "weight": 0.3,
+            "est_odds": 7.7616
+          }
+        ]
       }
     },
     {
@@ -150394,10 +151706,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -151066,10 +152380,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -151870,10 +153186,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -152555,10 +153873,13 @@
       "hits": [
         "馬連 06-10（¥200→500円）"
       ],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -153425,10 +154746,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -154427,10 +155750,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -155112,10 +156437,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -155839,10 +157166,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -155874,7 +157203,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -156543,10 +157872,12 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "skip",
-        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       }
     },
     {
@@ -156578,7 +157909,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -156610,7 +157941,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -157477,14 +158808,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "12",
-        "name": "ノボキセキ",
-        "odds": 2.6,
-        "ev": 1.23,
-        "label": "単勝 12 ノボキセキ（2.6倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 12(50%) ＋ 馬連 12-01(30%) / 12-04(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "12"
+            ],
+            "weight": 0.5,
+            "odds": 2.6
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "01",
+              "12"
+            ],
+            "weight": 0.3,
+            "est_odds": 2.9484
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "12"
+            ],
+            "weight": 0.2,
+            "est_odds": 6.2244
+          }
+        ]
       }
     },
     {
@@ -157516,7 +158873,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -157548,7 +158905,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -158415,14 +159772,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "10",
-        "name": "ハピネスドリーム",
-        "odds": 2.5,
-        "ev": 1.1,
-        "label": "単勝 10 ハピネスドリーム（2.5倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 10(50%) ＋ 馬連 10-01(30%) / 10-08(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "10"
+            ],
+            "weight": 0.5,
+            "odds": 2.5
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "01",
+              "10"
+            ],
+            "weight": 0.3,
+            "est_odds": 2.73
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "08",
+              "10"
+            ],
+            "weight": 0.2,
+            "est_odds": 3.045
+          }
+        ]
       }
     },
     {
@@ -158454,7 +159837,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -158486,7 +159869,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -159353,14 +160736,42 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "12",
-        "name": "ヴェルサイユシエル",
-        "odds": 3.3,
-        "ev": 0.97,
-        "label": "単勝 12 ヴェルサイユシエル（3.3倍）で勝負"
+        "strategy": "上位拮抗・馬連＆3連複",
+        "label": "【上位拮抗型】馬連 12-04(40%) / 12-03(30%) ＋ 3連複 12-04-03(30%)",
+        "tickets": [
+          {
+            "type": "umaren",
+            "nums": [
+              "04",
+              "12"
+            ],
+            "weight": 0.4,
+            "est_odds": 4.989599999999999
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "03",
+              "12"
+            ],
+            "weight": 0.3,
+            "est_odds": 7.068599999999999
+          },
+          {
+            "type": "sanrenpuku",
+            "nums": [
+              "03",
+              "04",
+              "12"
+            ],
+            "weight": 0.3,
+            "est_odds": 8.48232
+          }
+        ]
       }
     },
     {
@@ -159392,7 +160803,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -159424,7 +160835,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -160170,10 +161581,13 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "normal",
-        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）",
+        "tickets": []
       }
     },
     {
@@ -160205,7 +161619,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -160237,7 +161651,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161104,14 +162518,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
+      "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "challenge_only",
-        "num": "02",
-        "name": "ロッキータイタン",
-        "odds": 3.3,
-        "ev": 1.34,
-        "label": "単勝 02 ロッキータイタン（3.3倍）で勝負"
+        "strategy": "1強ハイブリッド",
+        "label": "【1強型】単勝 02(50%) ＋ 馬連 02-03(30%) / 02-09(20%)",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "02"
+            ],
+            "weight": 0.5,
+            "odds": 3.3
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "03"
+            ],
+            "weight": 0.3,
+            "est_odds": 4.850999999999999
+          },
+          {
+            "type": "umaren",
+            "nums": [
+              "02",
+              "09"
+            ],
+            "weight": 0.2,
+            "est_odds": 7.207199999999999
+          }
+        ]
       }
     },
     {
@@ -161143,7 +162583,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161175,7 +162615,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161207,7 +162647,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161239,7 +162679,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161271,7 +162711,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161303,7 +162743,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161335,7 +162775,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161367,7 +162807,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161399,7 +162839,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161431,7 +162871,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161463,7 +162903,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161495,7 +162935,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161527,7 +162967,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161559,7 +162999,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161591,7 +163031,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     },
     {
@@ -161623,7 +163063,7 @@
       "hits": [],
       "challenge_pick": {
         "mode": "pending",
-        "label": "発走15分前に判定"
+        "label": "発走15分前にAIが最適券種を自動判定"
       }
     }
   ]
