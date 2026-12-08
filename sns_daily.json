@@ -4,7 +4,8 @@
   "target_date": "2026.12.07",
   "site_url": "https://k18ailab-ops.github.io/",
   "note_markdown_url": "https://k18ailab-ops.github.io/note_daily.md",
-  "note_title": "【2026.12.07 競馬AIラボ】全レース正直検証レポート 本日回収率61.6%（的中2/5R）｜LightGBM全成績",
+  "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
+  "note_title": "【2026.12.07 競馬AIラボ】🏆 LOTO5完全的中＆払戻¥25,630！ 本日回収率61.6%（的中2/5R）｜LightGBM全成績",
   "daily_summary": {
     "total_races": 36,
     "bet_races": 5,
@@ -22,6 +23,68 @@
     "return": 68150,
     "profit": -1050,
     "roi": 98.5
+  },
+  "five_race_results": {
+    "day_games": [
+      {
+        "game_type": "LOTO5",
+        "label": "佐賀 LOTO5（8R〜12R）",
+        "points": 18,
+        "cost": 1800,
+        "status": "perfect",
+        "status_label": "🏆 5重勝 完全的中！",
+        "official_launched": true,
+        "official_payout": 25630,
+        "winning_tickets": 51,
+        "actual_return": 25630,
+        "profit": 23830,
+        "roi_pct": 1423.9
+      },
+      {
+        "game_type": "LOTO5",
+        "label": "名古屋 LOTO5（8R〜12R）",
+        "points": 6,
+        "cost": 600,
+        "status": "missed",
+        "status_label": "終了（2/5R的中）",
+        "official_launched": false,
+        "official_payout": null,
+        "winning_tickets": null,
+        "actual_return": 0,
+        "profit": null,
+        "roi_pct": null
+      },
+      {
+        "game_type": "LOTO5",
+        "label": "水沢 LOTO5（8R〜12R）",
+        "points": 3,
+        "cost": 300,
+        "status": "missed",
+        "status_label": "終了（3/5R的中）",
+        "official_launched": true,
+        "official_payout": 364140,
+        "winning_tickets": 1,
+        "actual_return": 0,
+        "profit": -300,
+        "roi_pct": 0.0
+      }
+    ],
+    "win5_summary": {
+      "total_games": 1,
+      "perfect_hits": 0,
+      "total_cost": 100,
+      "total_return": 0,
+      "profit": -100,
+      "roi_pct": 0.0
+    },
+    "loto5_summary": {
+      "total_games": 7,
+      "perfect_hits": 1,
+      "total_cost": 3500,
+      "total_return": 25630,
+      "profit": 22130,
+      "roi_pct": 732.3
+    }
   },
   "top_hits": [
     {
@@ -61,6 +124,6 @@
       "bet_plan": "【v2.1 S特選／¥1,000】単勝 06(¥600) ／ 馬連 06-10(¥200) ／ 馬連 06-07(¥200)"
     }
   ],
-  "instagram_caption": "📊【2026.12.07 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：61.6%（的中 2/5R）\n■ 投資 ¥5,000 → 払戻 ¥3,080（-1,920円）\n🏆 最高払戻：佐賀4R ¥2,580（258.0%）\n■ 通算回収率：98.5%（投資¥69,200 → 払戻¥68,150）\n\n不的中・見送りも含めた全レース成績と無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク",
-  "x_post_text": "📊2026.12.07 競馬AI検証レポート\n的中：2/5R｜回収率：61.6%\n投資¥5,000→払戻¥3,080（-1,920円）\n🏆 最高払戻：佐賀4R ¥2,580（258.0%）\n通算回収率：98.5%\n\n不的中含む全成績＆無料馬柱👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
+  "instagram_caption": "📊【2026.12.07 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：61.6%（的中 2/5R）\n■ 投資 ¥5,000 → 払戻 ¥3,080（-1,920円）\n🏆 最高払戻：佐賀4R ¥2,580（258.0%）\n🎯 佐賀 LOTO5（8R〜12R） 5重勝完全的中！払戻 ¥25,630（+23,830円 / 回収率1423.9%）\n■ 通算回収率：98.5%（投資¥69,200 → 払戻¥68,150）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
+  "x_post_text": "📊2026.12.07 競馬AI検証レポート\n的中：2/5R｜回収率：61.6%\n投資¥5,000→払戻¥3,080（-1,920円）\n🏆 最高払戻：佐賀4R ¥2,580（258.0%）\n🎯 佐賀 LOTO5（8R〜12R） 5重勝完全的中！払戻 ¥25,630（+23,830円 / 回収率1423.9%）\n通算回収率：98.5%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
 }
