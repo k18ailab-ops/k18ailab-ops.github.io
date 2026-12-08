@@ -1,31 +1,31 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.08 13:12 JST",
+  "generated_at": "2026.12.08 13:33 JST",
   "summary": {
     "total_races": 199,
-    "settled_races": 198,
-    "bet_races": 110,
+    "settled_races": 199,
+    "bet_races": 111,
     "skipped_races": 88,
-    "pending_races": 1,
+    "pending_races": 0,
     "hits": 45,
     "plus_races": 20,
-    "hit_rate": 40.9,
-    "invest": 69200,
+    "hit_rate": 40.5,
+    "invest": 70200,
     "return": 68150,
-    "profit": -1050,
-    "roi": 98.5,
-    "tansho_roi": 81.6,
+    "profit": -2050,
+    "roi": 97.1,
+    "tansho_roi": 79.1,
     "tansho_hits": 13
   },
   "today_summary": {
-    "ymd": "20261207",
-    "label": "12/07",
-    "is_today": false,
-    "races": 5,
-    "hits": 2,
-    "invest": 5000,
-    "return": 3080,
-    "profit": -1920,
-    "roi": 61.6
+    "ymd": "20261208",
+    "label": "12/08",
+    "is_today": true,
+    "races": 1,
+    "hits": 0,
+    "invest": 1000,
+    "return": 0,
+    "profit": -1000,
+    "roi": 0.0
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@ window.K18_DATA = {
       "roi": 89.8
     },
     "NAR": {
-      "races": 38,
+      "races": 39,
       "skipped": 88,
       "hits": 23,
-      "hit_rate": 60.5,
-      "invest": 26000,
+      "hit_rate": 59.0,
+      "invest": 27000,
       "return": 29340,
-      "profit": 3340,
-      "roi": 112.8
+      "profit": 2340,
+      "roi": 108.7
     }
   },
   "race_series": [
@@ -1350,6 +1350,12 @@ window.K18_DATA = {
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "#198 2026.12.08 (火) 水沢5R｜累積回収率 98.5%（収支 -1,050円）"
+    },
+    {
+      "label": "水沢6R",
+      "cum_roi": 97.1,
+      "cum_profit": -2050,
+      "tooltip": "#199 2026.12.08 (火) 水沢6R｜累積回収率 97.1%（収支 -2,050円）"
     }
   ],
   "daily_series": [
@@ -1397,9 +1403,9 @@ window.K18_DATA = {
       "ymd": "20261208",
       "label": "12/08",
       "day_roi": 0.0,
-      "cum_roi": 98.5,
-      "cum_profit": -1050,
-      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/5R的中）"
+      "cum_roi": 97.1,
+      "cum_profit": -2050,
+      "tooltip": "12/08｜単日 0.0% / 累積 97.1%（0/6R的中）"
     }
   ],
   "track_stats": [
@@ -1460,11 +1466,11 @@ window.K18_DATA = {
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 17,
+      "races": 18,
       "hits": 1,
-      "invest": 3000,
+      "invest": 4000,
       "return": 500,
-      "roi": 16.7
+      "roi": 12.5
     },
     {
       "name": "高知",
@@ -1489,16 +1495,16 @@ window.K18_DATA = {
     {
       "name": "単勝",
       "hits": 13,
-      "invest": 3200,
+      "invest": 3300,
       "return": 2610,
-      "roi": 81.6
+      "roi": 79.1
     },
     {
       "name": "馬連",
       "hits": 30,
-      "invest": 34000,
+      "invest": 34200,
       "return": 25060,
-      "roi": 73.7
+      "roi": 73.3
     },
     {
       "name": "ワイド",
@@ -1527,9 +1533,9 @@ window.K18_DATA = {
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 2350,
-      "total_profit": -650,
-      "total_multiplier": 0.78
+      "total_balance": 2050,
+      "total_profit": -950,
+      "total_multiplier": 0.68
     },
     "tracks": [
       {
@@ -1584,14 +1590,14 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 10000,
-        "balance": 350,
+        "balance": 50,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 3,
+        "races_bet": 4,
         "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 1,
-        "total_stake": 1400,
+        "total_stake": 1700,
         "total_return": 750,
         "cleared_at": null,
         "history": [
@@ -1636,12 +1642,24 @@ window.K18_DATA = {
             "hits_detail": [
               "挑単勝 12（不的中）"
             ]
+          },
+          {
+            "race_id": "202636120806",
+            "race_num": "6R",
+            "race_name": "C2",
+            "label": "6R C2",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 50,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202636120805",
-        "progress_pct": 3.5,
-        "multiplier": 0.35,
-        "profit": -650,
+        "latest_race_id": "202636120806",
+        "progress_pct": 0.5,
+        "multiplier": 0.05,
+        "profit": -950,
         "recent": [
           {
             "race_id": "202636120803",
@@ -1684,6 +1702,18 @@ window.K18_DATA = {
             "hits_detail": [
               "挑単勝 12（不的中）"
             ]
+          },
+          {
+            "race_id": "202636120806",
+            "race_num": "6R",
+            "race_name": "C2",
+            "label": "6R C2",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 50,
+            "hit": false,
+            "hits_detail": []
           }
         ]
       }
@@ -1698,9 +1728,9 @@ window.K18_DATA = {
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 2350,
-          "total_profit": -650,
-          "total_multiplier": 0.78
+          "total_balance": 2050,
+          "total_profit": -950,
+          "total_multiplier": 0.68
         },
         "tracks": [
           {
@@ -1755,14 +1785,14 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 350,
+            "balance": 50,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 3,
+            "races_bet": 4,
             "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 1,
-            "total_stake": 1400,
+            "total_stake": 1700,
             "total_return": 750,
             "cleared_at": null,
             "history": [
@@ -1807,12 +1837,24 @@ window.K18_DATA = {
                 "hits_detail": [
                   "挑単勝 12（不的中）"
                 ]
+              },
+              {
+                "race_id": "202636120806",
+                "race_num": "6R",
+                "race_name": "C2",
+                "label": "6R C2",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 50,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202636120805",
-            "progress_pct": 3.5,
-            "multiplier": 0.35,
-            "profit": -650,
+            "latest_race_id": "202636120806",
+            "progress_pct": 0.5,
+            "multiplier": 0.05,
+            "profit": -950,
             "recent": [
               {
                 "race_id": "202636120803",
@@ -1855,6 +1897,18 @@ window.K18_DATA = {
                 "hits_detail": [
                   "挑単勝 12（不的中）"
                 ]
+              },
+              {
+                "race_id": "202636120806",
+                "race_num": "6R",
+                "race_name": "C2",
+                "label": "6R C2",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 50,
+                "hit": false,
+                "hits_detail": []
               }
             ]
           }
@@ -1907,14 +1961,14 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥350（0.35倍・最高¥1,000）",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦3R（的中1R・見送り2R）で残高¥350（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥50（0.05倍・最高¥1,000）",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R・見送り2R）で残高¥50（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 350,
+            "balance": 50,
             "peak_balance": 1000,
-            "multiplier": 0.35,
-            "races_bet": 3,
+            "multiplier": 0.05,
+            "races_bet": 4,
             "races_skipped": 2,
             "hits": 1,
             "timeline": [
@@ -1959,9 +2013,21 @@ window.K18_DATA = {
                 "hits_detail": [
                   "挑単勝 12（不的中）"
                 ]
+              },
+              {
+                "race_id": "202636120806",
+                "race_num": "6R",
+                "race_name": "C2",
+                "label": "6R C2",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 50,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202636120805"
+            "latest_race_id": "202636120806"
           }
         ]
       },
@@ -5538,14 +5604,14 @@ window.K18_DATA = {
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥350（0.35倍・最高¥1,000）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦3R（的中1R・見送り2R）で残高¥350（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥50（0.05倍・最高¥1,000）",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中1R・見送り2R）で残高¥50（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 350,
+        "balance": 50,
         "peak_balance": 1000,
-        "multiplier": 0.35,
-        "races_bet": 3,
+        "multiplier": 0.05,
+        "races_bet": 4,
         "races_skipped": 2,
         "hits": 1,
         "timeline": [
@@ -5590,9 +5656,21 @@ window.K18_DATA = {
             "hits_detail": [
               "挑単勝 12（不的中）"
             ]
+          },
+          {
+            "race_id": "202636120806",
+            "race_num": "6R",
+            "race_name": "C2",
+            "label": "6R C2",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 50,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202636120805"
+        "latest_race_id": "202636120806"
       }
     ]
   },
@@ -158104,7 +158182,7 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "菅原辰徳",
           "horse_weight": "420 (+4) 20.8 5",
-          "odds": 20.8,
+          "odds": 7.7,
           "pop_rank": 5,
           "mark": "",
           "ai_score": 7.67,
@@ -158160,7 +158238,8 @@ window.K18_DATA = {
               "passing": "3-2",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -158302,8 +158381,8 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "望月洵輝",
           "horse_weight": "449 (-3) 5.1 2",
-          "odds": 5.1,
-          "pop_rank": 2,
+          "odds": 5.3,
+          "pop_rank": 4,
           "mark": "△",
           "ai_score": 21.59,
           "ai_index": 38.3,
@@ -158358,7 +158437,8 @@ window.K18_DATA = {
               "passing": "1-1-8-13",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 7,
@@ -158434,8 +158514,8 @@ window.K18_DATA = {
           "kinryo": "53.0",
           "jockey": "坂井瑛音",
           "horse_weight": "403 (-5) 11.1 4",
-          "odds": 11.1,
-          "pop_rank": 4,
+          "odds": 4.7,
+          "pop_rank": 2,
           "mark": "▲",
           "ai_score": 19.09,
           "ai_index": 35.6,
@@ -158490,7 +158570,8 @@ window.K18_DATA = {
               "passing": "4-5",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -158582,11 +158663,19 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "07",
+        "09",
+        "04"
+      ],
+      "finish_positions": {
+        "07": "1",
+        "09": "2",
+        "04": "3"
+      },
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": [],

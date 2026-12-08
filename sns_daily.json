@@ -5,24 +5,24 @@
   "site_url": "https://k18ailab-ops.github.io/",
   "note_markdown_url": "https://k18ailab-ops.github.io/note_daily.md",
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
-  "note_title": "【2026.12.08 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/0R）｜LightGBM全成績",
+  "note_title": "【2026.12.08 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/1R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 5,
-    "bet_races": 0,
+    "total_races": 6,
+    "bet_races": 1,
     "skipped_races": 5,
     "hits": 0,
-    "invest": 0,
+    "invest": 1000,
     "return": 0,
-    "profit": 0,
+    "profit": -1000,
     "roi": 0.0
   },
   "total_summary": {
-    "settled_races": 198,
+    "settled_races": 199,
     "hits": 45,
-    "invest": 69200,
+    "invest": 70200,
     "return": 68150,
-    "profit": -1050,
-    "roi": 98.5
+    "profit": -2050,
+    "roi": 97.1
   },
   "five_race_results": {
     "day_games": [
@@ -59,6 +59,6 @@
     }
   },
   "top_hits": [],
-  "instagram_caption": "📊【2026.12.08 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/0R）\n■ 投資 ¥0 → 払戻 ¥0（+0円）\n■ 通算回収率：98.5%（投資¥69,200 → 払戻¥68,150）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
-  "x_post_text": "📊2026.12.08 競馬AI検証レポート\n的中：0/0R｜回収率：0.0%\n投資¥0→払戻¥0（+0円）\n通算回収率：98.5%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
+  "instagram_caption": "📊【2026.12.08 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/1R）\n■ 投資 ¥1,000 → 払戻 ¥0（-1,000円）\n■ 通算回収率：97.1%（投資¥70,200 → 払戻¥68,150）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
+  "x_post_text": "📊2026.12.08 競馬AI検証レポート\n的中：0/1R｜回収率：0.0%\n投資¥1,000→払戻¥0（-1,000円）\n通算回収率：97.1%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
 }
