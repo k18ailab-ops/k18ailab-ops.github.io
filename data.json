@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.08 12:36 JST",
+  "generated_at": "2026.12.08 12:58 JST",
   "summary": {
     "total_races": 198,
-    "settled_races": 197,
+    "settled_races": 198,
     "bet_races": 110,
-    "skipped_races": 87,
-    "pending_races": 1,
+    "skipped_races": 88,
+    "pending_races": 0,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 40.9,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 38,
-      "skipped": 87,
+      "skipped": 88,
       "hits": 23,
       "hit_rate": 60.5,
       "invest": 26000,
@@ -1344,6 +1344,12 @@
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "#197 2026.12.08 (火) 水沢4R｜累積回収率 98.5%（収支 -1,050円）"
+    },
+    {
+      "label": "水沢5R",
+      "cum_roi": 98.5,
+      "cum_profit": -1050,
+      "tooltip": "#198 2026.12.08 (火) 水沢5R｜累積回収率 98.5%（収支 -1,050円）"
     }
   ],
   "daily_series": [
@@ -1393,7 +1399,7 @@
       "day_roi": 0.0,
       "cum_roi": 98.5,
       "cum_profit": -1050,
-      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/4R的中）"
+      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/5R的中）"
     }
   ],
   "track_stats": [
@@ -1454,7 +1460,7 @@
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 16,
+      "races": 17,
       "hits": 1,
       "invest": 3000,
       "return": 500,
@@ -1521,9 +1527,9 @@
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 2850,
-      "total_profit": -150,
-      "total_multiplier": 0.95
+      "total_balance": 2350,
+      "total_profit": -650,
+      "total_multiplier": 0.78
     },
     "tracks": [
       {
@@ -1578,14 +1584,14 @@
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 10000,
-        "balance": 850,
+        "balance": 350,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 2,
+        "races_bet": 3,
         "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 1,
-        "total_stake": 900,
+        "total_stake": 1400,
         "total_return": 750,
         "cleared_at": null,
         "history": [
@@ -1616,12 +1622,26 @@
             "hits_detail": [
               "挑単勝 10 ハピネスドリーム（2.5倍）"
             ]
+          },
+          {
+            "race_id": "202636120805",
+            "race_num": "5R",
+            "race_name": "C2五組",
+            "label": "5R C2五組",
+            "stake": 500,
+            "return": 0,
+            "delta": -500,
+            "balance": 350,
+            "hit": false,
+            "hits_detail": [
+              "挑単勝 12（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202636120804",
-        "progress_pct": 8.5,
-        "multiplier": 0.85,
-        "profit": -150,
+        "latest_race_id": "202636120805",
+        "progress_pct": 3.5,
+        "multiplier": 0.35,
+        "profit": -650,
         "recent": [
           {
             "race_id": "202636120803",
@@ -1650,6 +1670,20 @@
             "hits_detail": [
               "挑単勝 10 ハピネスドリーム（2.5倍）"
             ]
+          },
+          {
+            "race_id": "202636120805",
+            "race_num": "5R",
+            "race_name": "C2五組",
+            "label": "5R C2五組",
+            "stake": 500,
+            "return": 0,
+            "delta": -500,
+            "balance": 350,
+            "hit": false,
+            "hits_detail": [
+              "挑単勝 12（不的中）"
+            ]
           }
         ]
       }
@@ -1664,9 +1698,9 @@
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 2850,
-          "total_profit": -150,
-          "total_multiplier": 0.95
+          "total_balance": 2350,
+          "total_profit": -650,
+          "total_multiplier": 0.78
         },
         "tracks": [
           {
@@ -1721,14 +1755,14 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 10000,
-            "balance": 850,
+            "balance": 350,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 2,
+            "races_bet": 3,
             "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 1,
-            "total_stake": 900,
+            "total_stake": 1400,
             "total_return": 750,
             "cleared_at": null,
             "history": [
@@ -1759,12 +1793,26 @@
                 "hits_detail": [
                   "挑単勝 10 ハピネスドリーム（2.5倍）"
                 ]
+              },
+              {
+                "race_id": "202636120805",
+                "race_num": "5R",
+                "race_name": "C2五組",
+                "label": "5R C2五組",
+                "stake": 500,
+                "return": 0,
+                "delta": -500,
+                "balance": 350,
+                "hit": false,
+                "hits_detail": [
+                  "挑単勝 12（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202636120804",
-            "progress_pct": 8.5,
-            "multiplier": 0.85,
-            "profit": -150,
+            "latest_race_id": "202636120805",
+            "progress_pct": 3.5,
+            "multiplier": 0.35,
+            "profit": -650,
             "recent": [
               {
                 "race_id": "202636120803",
@@ -1792,6 +1840,20 @@
                 "hit": true,
                 "hits_detail": [
                   "挑単勝 10 ハピネスドリーム（2.5倍）"
+                ]
+              },
+              {
+                "race_id": "202636120805",
+                "race_num": "5R",
+                "race_name": "C2五組",
+                "label": "5R C2五組",
+                "stake": 500,
+                "return": 0,
+                "delta": -500,
+                "balance": 350,
+                "hit": false,
+                "hits_detail": [
+                  "挑単勝 12（不的中）"
                 ]
               }
             ]
@@ -1845,14 +1907,14 @@
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥850（0.85倍・最高¥1,000）",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦2R（的中1R・見送り2R）で残高¥850（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥350（0.35倍・最高¥1,000）",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦3R（的中1R・見送り2R）で残高¥350（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 850,
+            "balance": 350,
             "peak_balance": 1000,
-            "multiplier": 0.85,
-            "races_bet": 2,
+            "multiplier": 0.35,
+            "races_bet": 3,
             "races_skipped": 2,
             "hits": 1,
             "timeline": [
@@ -1883,9 +1945,23 @@
                 "hits_detail": [
                   "挑単勝 10 ハピネスドリーム（2.5倍）"
                 ]
+              },
+              {
+                "race_id": "202636120805",
+                "race_num": "5R",
+                "race_name": "C2五組",
+                "label": "5R C2五組",
+                "stake": 500,
+                "return": 0,
+                "delta": -500,
+                "balance": 350,
+                "hit": false,
+                "hits_detail": [
+                  "挑単勝 12（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202636120804"
+            "latest_race_id": "202636120805"
           }
         ]
       },
@@ -5462,14 +5538,14 @@
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥850（0.85倍・最高¥1,000）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦2R（的中1R・見送り2R）で残高¥850（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥350（0.35倍・最高¥1,000）",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦3R（的中1R・見送り2R）で残高¥350（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 4R C2六組。賭け金¥300に対し払戻¥750（収支+450円）を叩き出し、残高を¥850まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 850,
+        "balance": 350,
         "peak_balance": 1000,
-        "multiplier": 0.85,
-        "races_bet": 2,
+        "multiplier": 0.35,
+        "races_bet": 3,
         "races_skipped": 2,
         "hits": 1,
         "timeline": [
@@ -5500,9 +5576,23 @@
             "hits_detail": [
               "挑単勝 10 ハピネスドリーム（2.5倍）"
             ]
+          },
+          {
+            "race_id": "202636120805",
+            "race_num": "5R",
+            "race_name": "C2五組",
+            "label": "5R C2五組",
+            "stake": 500,
+            "return": 0,
+            "delta": -500,
+            "balance": 350,
+            "hit": false,
+            "hits_detail": [
+              "挑単勝 12（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202636120804"
+        "latest_race_id": "202636120805"
       }
     ]
   },
@@ -157092,7 +157182,7 @@
           "kinryo": "56.0",
           "jockey": "鈴木祐",
           "horse_weight": "461 (-3) 3.8 2",
-          "odds": 3.7,
+          "odds": 3.6,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 33.39,
@@ -157148,7 +157238,8 @@
               "passing": "6-4",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 5,
@@ -157422,7 +157513,7 @@
           "kinryo": "53.0",
           "jockey": "坂井瑛音",
           "horse_weight": "489 (-3) 61.4 10",
-          "odds": 61.6,
+          "odds": 64.2,
           "pop_rank": 10,
           "mark": "",
           "ai_score": 3.06,
@@ -157478,7 +157569,8 @@
               "passing": "7-8",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -157488,8 +157580,8 @@
           "kinryo": "56.0",
           "jockey": "高橋悠里",
           "horse_weight": "495 (-3) 20.6 7",
-          "odds": 20.9,
-          "pop_rank": 7,
+          "odds": 24.1,
+          "pop_rank": 8,
           "mark": "",
           "ai_score": 8.23,
           "ai_index": 35.0,
@@ -157544,7 +157636,8 @@
               "passing": "",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -157691,10 +157784,18 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "10",
+        "04",
+        "09"
+      ],
+      "finish_positions": {
+        "10": "1",
+        "04": "2",
+        "09": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
