@@ -710,14 +710,14 @@
     if (cp.mode === 'challenge_only') {
       challengeBannerHtml = `
         <div class="race-ch-banner is-challenge-only">
-          <span class="race-ch-tag">🔥 1万円チャレンジ 買い目</span>
+          <span class="race-ch-tag">🔥 5,000円チャレンジ 買い目</span>
           <strong>${esc(cp.label)}${esc(chResTxt)}</strong>
           <span class="race-ch-note">（通常予想は見送り ¥0 ／ チャレンジ専用で参戦）</span>
         </div>`;
     } else if (cp.mode === 'normal') {
       challengeBannerHtml = `
         <div class="race-ch-banner is-normal">
-          <span class="race-ch-tag">🔥 1万円チャレンジ対象</span>
+          <span class="race-ch-tag">🔥 5,000円チャレンジ対象</span>
           <strong>${esc(cp.label)}${esc(chResTxt)}</strong>
         </div>`;
     } else if (cp.mode === 'skip' && !r.upcoming) {
@@ -1104,7 +1104,7 @@
         <span class="ch-sum-sub">当日初期 ${fmtYen(s.total_init)}（${fmtProfit(s.total_profit)} / ${Number(s.total_multiplier || 1).toFixed(2)}倍）</span>
       </div>
       <div class="ch-sum-item">
-        <span class="ch-sum-lbl">🏆 当日 ¥10,000達成</span>
+        <span class="ch-sum-lbl">🏆 当日 ¥5,000達成</span>
         <strong class="ch-sum-val gold">${s.cleared_tracks || 0}場</strong>
         <span class="ch-sum-sub">通算達成：${ch.total_cleared_count || 0}回</span>
       </div>
@@ -1125,7 +1125,7 @@
         const isCleared = t.status === 'cleared';
         const isBust = t.status === 'bust';
         const stCls = isCleared ? 'cleared' : isBust ? 'bust' : 'active';
-        const stLabel = isCleared ? '🏆 ¥10,000達成！' : isBust ? '💀 資金尽き' : '🔥 挑戦中';
+        const stLabel = isCleared ? '🏆 ¥5,000達成！' : isBust ? '💀 資金尽き' : '🔥 挑戦中';
         const catLabel = t.category === 'JRA' ? '中央 JRA' : '地方 OP';
         const catCls = t.category === 'JRA' ? 'jra' : 'nar';
         const pct = Math.max(0, Math.min(100, Number(t.progress_pct || 0)));
@@ -1147,7 +1147,7 @@
               <div class="ch-balance ${balCls}">${fmtYen(t.balance)}</div>
               <div class="ch-mult">
                 <span class="${balCls}">${Number(t.multiplier || 0).toFixed(2)}倍</span>
-                <small>目標 ¥10,000 (${pct.toFixed(1)}%)</small>
+                <small>目標 ¥5,000 (${pct.toFixed(1)}%)</small>
               </div>
             </div>
             <div class="ch-progress-track">
@@ -1542,28 +1542,317 @@
     el.querySelectorAll('.fg-leg[data-jump-race]').forEach((node) => {
       node.addEventListener('click', () => {
         const rid = node.dataset.jumpRace;
-        if (!rid || !state.data) return;
-        const target = (state.data.races || []).find((r) => r.race_id === rid);
-        if (!target) return;
-        state.category = 'all';
-        state.ymd = target.ymd;
-        state.track = target.track;
-        state.raceId = target.race_id;
-        renderSelector();
-        renderRaceDetail();
-        document.getElementById('race-viewer')?.scrollIntoView({ behavior: 'smooth' });
+        if (rid) jumpToRace(rid);
       });
     });
+  }
+
+  // =========================================================
+  // ポータル型タブ切替・トップ画面・その日のレース一覧
+  // =========================================================
+  let activePortalPanel = 'top';
+
+  function switchPortalPanel(panelName, scrollTop = true) {
+    const valid = ['top', 'races', 'ai', 'challenge', 'win5', 'reviews'];
+    const target = valid.includes(panelName) ? panelName : 'top';
+    activePortalPanel = target;
+    document.querySelectorAll('.portal-panel').forEach((sec) => {
+      sec.classList.toggle('active', sec.dataset.panel === target);
+    });
+    document.querySelectorAll('.portal-tab').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.panelTab === target);
+    });
+    if (target === 'ai' && state.data) {
+      renderChart();
+    }
+    if (scrollTop) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+
+  function resolvePanelFromHash() {
+    const h = (window.location.hash || '').replace('#', '').toLowerCase();
+    if (!h || h === 'top' || h === 'panel-top') return 'top';
+    if (h === 'races' || h === 'race-viewer') return 'races';
+    if (h === 'ai' || h === 'performance' || h === 'highlights' || h === 'history-table') return 'ai';
+    if (h === 'challenge' || h === 'track-challenge') return 'challenge';
+    if (h === 'win5' || h === 'win5-loto5') return 'win5';
+    if (h === 'reviews' || h === 'daily-reviews') return 'reviews';
+    return 'top';
+  }
+
+  function jumpToRace(rid) {
+    if (!rid || !state.data) return;
+    const target = (state.data.races || []).find((r) => r.race_id === rid);
+    if (!target) return;
+    state.category = 'all';
+    state.ymd = target.ymd;
+    state.track = target.track;
+    state.raceId = target.race_id;
+    switchPortalPanel('races', false);
+    renderSelector();
+    renderDayRaceOverview();
+    renderRaceDetail();
+    renderLedgerTable();
+    setTimeout(() => {
+      document.getElementById('raceDetailCard')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+  }
+
+  function renderDayRaceOverview() {
+    const wrap = document.getElementById('dayRaceOverview');
+    if (!wrap || !state.data) return;
+    const dayRaces = (state.data.races || []).filter(
+      (r) => r.ymd === state.ymd && (state.category === 'all' || r.category === state.category)
+    );
+    if (!dayRaces.length) {
+      wrap.innerHTML = '';
+      return;
+    }
+    const byTrack = {};
+    dayRaces.forEach((r) => {
+      if (!byTrack[r.track]) byTrack[r.track] = [];
+      byTrack[r.track].push(r);
+    });
+    const tracks = Object.keys(byTrack);
+    wrap.innerHTML = `
+      <div class="day-ov-head">
+        <strong>📋 ${esc(dayRaces[0].date || state.ymd)} の開催レース一覧（全${dayRaces.length}R）</strong>
+        <span>クリックすると下のAI馬柱が開きます</span>
+      </div>
+      <div class="day-ov-grid">
+        ${tracks
+          .map((tr) => {
+            const list = byTrack[tr].sort((a, b) => (a.race_num_int || 0) - (b.race_num_int || 0));
+            const cat = list[0]?.category === 'JRA' ? '中央 JRA' : '地方 OP';
+            const catCls = list[0]?.category === 'JRA' ? 'jra' : 'nar';
+            const rows = list
+              .map((r) => {
+                const isAct = r.race_id === state.raceId ? 'active' : '';
+                const honmei = r.picks && r.picks[0] ? `◎${r.picks[0].num} ${(r.picks[0].name || '').slice(0, 6)}` : '';
+                const cpMode = (r.challenge_pick || {}).mode || '';
+                let badge = `<span class="ov-st pending">${esc(r.post_time || '予定')}</span>`;
+                if (r.settled) {
+                  if (r.cancelled) badge = `<span class="ov-st skip">中止</span>`;
+                  else if (r.return > 0) badge = `<span class="ov-st hit">🎯 ${fmtYen(r.return)}</span>`;
+                  else if (r.invest > 0) badge = `<span class="ov-st miss">確定</span>`;
+                  else if (cpMode === 'challenge_only') badge = `<span class="ov-st ch">🔥挑AI</span>`;
+                  else badge = `<span class="ov-st skip">見送り</span>`;
+                } else if (cpMode === 'challenge_only') {
+                  badge = `<span class="ov-st ch">🔥挑AI</span>`;
+                } else if (!r.upcoming) {
+                  badge = `<span class="ov-st live">予想公開</span>`;
+                }
+                return `
+                  <button type="button" class="ov-row ${isAct}" data-ov-rid="${esc(r.race_id)}">
+                    <span class="ov-rnum">${esc(r.race_num)}</span>
+                    <span class="ov-time">${esc(r.post_time || '')}</span>
+                    <span class="ov-name">${esc(r.race_name)}</span>
+                    <span class="ov-pick">${esc(honmei)}</span>
+                    ${badge}
+                  </button>`;
+              })
+              .join('');
+            return `
+              <div class="day-ov-card">
+                <div class="day-ov-card-head">
+                  <span class="ch-cat ${catCls}">${cat}</span>
+                  <strong>${esc(tr)}競馬（全${list.length}R）</strong>
+                </div>
+                <div class="day-ov-rows">${rows}</div>
+              </div>`;
+          })
+          .join('')}
+      </div>
+    `;
+    wrap.querySelectorAll('.ov-row[data-ov-rid]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        jumpToRace(btn.dataset.ovRid);
+      });
+    });
+  }
+
+  function renderPortalTop(data) {
+    const pf = data.portal_feed || {};
+    const notes = pf.note_articles || [];
+    const flash = pf.payout_flash || [];
+
+    const noteEl = document.getElementById('portalNoteFeatured');
+    if (noteEl) {
+      if (!notes.length) {
+        noteEl.innerHTML = '<div class="empty-box">最新note記事を準備中です。</div>';
+      } else {
+        const hero = notes[0];
+        const rest = notes.slice(1);
+        noteEl.innerHTML = `
+          <a class="portal-lead-article" href="${esc(hero.url)}" target="_blank" rel="noopener noreferrer">
+            <div class="portal-lead-body">
+              <div class="portal-lead-meta">
+                <span class="portal-badge note">${esc(hero.badge)}</span>
+                <span class="portal-date">${esc(hero.date)}</span>
+              </div>
+              <h3 class="portal-lead-title">${esc(hero.title)}</h3>
+              <p class="portal-lead-desc">${esc(hero.summary)}</p>
+            </div>
+            <div class="portal-lead-thumb">
+              <img src="${esc(hero.image)}" alt="${esc(hero.title)}" loading="lazy" />
+            </div>
+          </a>
+          <ul class="portal-news-list" style="margin-top:8px;">
+            ${rest
+              .map(
+                (n) => `
+              <li>
+                <a class="portal-news-row" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">
+                  <span class="portal-news-title">${esc(n.title)}</span>
+                  <span class="portal-news-tag">${esc(n.badge)}</span>
+                </a>
+              </li>`
+              )
+              .join('')}
+          </ul>
+        `;
+      }
+    }
+
+    const flashEl = document.getElementById('portalPayoutFlash');
+    if (flashEl) {
+      if (!flash.length) {
+        flashEl.innerHTML = '<li class="empty-box">確定済みの払戻速報を待機中です。</li>';
+      } else {
+        flashEl.innerHTML = flash
+          .map((item) => {
+            const kindCls = item.kind === 'WIN5' || item.kind === 'JRA' ? 'jra' : 'nar';
+            const hiCls = item.highlight ? 'is-hi' : '';
+            if (item.href) {
+              return `
+                <li>
+                  <a class="portal-flash-row ${hiCls}" href="${esc(item.href)}">
+                    <span class="ch-cat ${kindCls}">${esc(item.kind)}</span>
+                    <div class="portal-flash-main">
+                      <strong>${esc(item.title)}</strong>
+                      <span>${esc(item.sub)}</span>
+                    </div>
+                    <span class="portal-flash-date">${esc(item.date_disp)}</span>
+                  </a>
+                </li>`;
+            }
+            return `
+              <li>
+                <button type="button" class="portal-flash-row ${hiCls}" data-flash-rid="${esc(item.race_id)}">
+                  <span class="ch-cat ${kindCls}">${esc(item.kind)}</span>
+                  <div class="portal-flash-main">
+                    <strong>${esc(item.title)}</strong>
+                    <span>${esc(item.sub)}</span>
+                  </div>
+                  <span class="portal-flash-date">${esc(item.date_disp)}</span>
+                </button>
+              </li>`;
+          })
+          .join('');
+        flashEl.querySelectorAll('button[data-flash-rid]').forEach((btn) => {
+          btn.addEventListener('click', () => jumpToRace(btn.dataset.flashRid));
+        });
+      }
+    }
+
+    const stripEl = document.getElementById('portalTodayRaces');
+    if (stripEl) {
+      const allR = data.races || [];
+      const latestYmd = allR.length ? allR.reduce((m, r) => (r.ymd > m ? r.ymd : m), '') : '';
+      const latestR = allR
+        .filter((r) => r.ymd === latestYmd)
+        .sort((a, b) => (b.is_main ? 1 : 0) - (a.is_main ? 1 : 0) || (b.race_num_int || 0) - (a.race_num_int || 0))
+        .slice(0, 6);
+      stripEl.innerHTML = latestR
+        .map((r) => {
+          const honmei = r.picks && r.picks[0] ? `◎${r.picks[0].num} ${r.picks[0].name}` : `${r.post_time || ''}発走予定`;
+          return `
+            <button type="button" class="portal-race-mini" data-mini-rid="${esc(r.race_id)}">
+              <div class="portal-race-mini-top">
+                <span class="ch-cat ${r.category === 'JRA' ? 'jra' : 'nar'}">${esc(r.track)} ${esc(r.race_num)}</span>
+                <span>${esc(r.post_time || '')}</span>
+              </div>
+              <strong class="portal-race-mini-name">${esc(r.race_name)}</strong>
+              <span class="portal-race-mini-pick">${esc(honmei)}</span>
+            </button>`;
+        })
+        .join('');
+      stripEl.querySelectorAll('[data-mini-rid]').forEach((btn) => {
+        btn.addEventListener('click', () => jumpToRace(btn.dataset.miniRid));
+      });
+    }
+
+    const skEl = document.getElementById('portalSideKpis');
+    if (skEl) {
+      const s = data.summary || {};
+      const t = data.today_summary || {};
+      skEl.innerHTML = `
+        <div class="ps-kpi"><span>通算回収率</span><strong class="${s.roi >= 100 ? 'pos' : ''}">${Number(s.roi || 0).toFixed(1)}%</strong></div>
+        <div class="ps-kpi"><span>通算払戻 / 投資</span><strong>${fmtYen(s.return)} / ${fmtYen(s.invest)}</strong></div>
+        <div class="ps-kpi"><span>直近(${esc(t.label || '-')})回収率</span><strong class="${t.roi >= 100 ? 'pos' : ''}">${Number(t.roi || 0).toFixed(1)}%</strong></div>
+        <div class="ps-kpi"><span>的中レース</span><strong>${s.hits || 0} / ${s.bet_races || 0}R（見送り ${s.skipped_races || 0}R）</strong></div>
+      `;
+    }
+
+    const scEl = document.getElementById('portalSideChallenge');
+    if (scEl) {
+      const tc = data.track_challenge || {};
+      const trs = (tc.tracks || []).slice(0, 4);
+      scEl.innerHTML = trs.length
+        ? trs
+            .map((t) => {
+              const cls = t.status === 'cleared' ? 'gold' : t.balance > 1000 ? 'pos' : t.status === 'bust' ? 'neg' : '';
+              return `
+                <div class="ps-row">
+                  <span><strong>${esc(t.track)}</strong> <small>(${t.races_bet}R参戦)</small></span>
+                  <strong class="${cls}">${fmtYen(t.balance)}</strong>
+                </div>`;
+            })
+            .join('')
+        : '<div class="ps-empty">開催データ待機中</div>';
+    }
+
+    const sfEl = document.getElementById('portalSideFive');
+    if (sfEl) {
+      const fg = data.five_race_games || {};
+      const l5s = fg.loto5_summary || {};
+      const w5s = fg.win5_summary || {};
+      sfEl.innerHTML = `
+        <div class="ps-row">
+          <span><strong>地方 LOTO5 累計</strong><br><small>公式${l5s.total_games || 0}開催 / 完全的中${l5s.perfect_hits || 0}回</small></span>
+          <strong class="${(l5s.roi_pct || 0) >= 100 ? 'gold' : ''}">${Number(l5s.roi_pct || 0).toFixed(1)}%<br><small>${fmtSignedYen(l5s.profit || 0)}</small></strong>
+        </div>
+        <div class="ps-row">
+          <span><strong>中央 WIN5 累計</strong><br><small>公式${w5s.total_games || 0}開催 / 完全的中${w5s.perfect_hits || 0}回</small></span>
+          <strong>${Number(w5s.roi_pct || 0).toFixed(1)}%<br><small>${fmtSignedYen(w5s.profit || 0)}</small></strong>
+        </div>
+      `;
+    }
   }
 
   async function init() {
     try {
       state.data = await loadData();
       document.getElementById('lastUpdatedBadge').textContent = `更新: ${state.data.generated_at}`;
+      renderPortalTop(state.data);
       renderKpis(state.data.summary, state.data.today_summary);
       renderTrackChallenge(state.data.track_challenge);
       renderFiveRaceGames(state.data.five_race_games);
       renderHighlights(state.data.top_hits);
+
+      document.querySelectorAll('.portal-tab[data-panel-tab]').forEach((btn) => {
+        btn.addEventListener('click', () => switchPortalPanel(btn.dataset.panelTab));
+      });
+      document.querySelectorAll('[data-goto-panel]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          switchPortalPanel(el.dataset.gotoPanel);
+        });
+      });
+      window.addEventListener('hashchange', () => {
+        switchPortalPanel(resolvePanelFromHash(), false);
+      });
 
       document.querySelectorAll('.five-tab').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -1603,28 +1892,21 @@
         }
       });
       renderSelector();
+      renderDayRaceOverview();
       renderRaceDetail();
       renderChart();
       renderCategoryCompare(state.data.category_stats);
       renderBars('trackStats', state.data.track_stats, true);
       renderBars('betTypeStats', state.data.bet_type_stats, false);
       renderLedgerTable();
+      switchPortalPanel(resolvePanelFromHash(), false);
 
       document.querySelectorAll('.cat-tab').forEach((btn) => {
         btn.addEventListener('click', () => {
           state.category = btn.dataset.cat;
           state.raceId = '';
           renderSelector();
-          renderRaceDetail();
-          renderLedgerTable();
-        });
-      });
-
-      document.querySelectorAll('.nav-link[data-cat-jump]').forEach((a) => {
-        a.addEventListener('click', () => {
-          state.category = a.dataset.catJump;
-          state.raceId = '';
-          renderSelector();
+          renderDayRaceOverview();
           renderRaceDetail();
           renderLedgerTable();
         });
@@ -1635,6 +1917,7 @@
         state.track = '';
         state.raceId = '';
         renderSelector();
+        renderDayRaceOverview();
         renderRaceDetail();
         renderLedgerTable();
       });
