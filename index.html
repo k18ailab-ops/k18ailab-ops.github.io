@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261209015435" />
+  <link rel="stylesheet" href="./style.css?v=20261209015643" />
 </head>
 <body class="portal-body">
   <!-- ポータル 2段ヘッダー（1段目：ブランド＆SNS / 2段目：ブルーメインタブバー） -->
@@ -180,7 +180,7 @@
             <!-- JS描画 -->
           </div>
 
-          <div class="track-bar" id="trackBar" aria-label="競馬場選択"></div>
+          <div class="track-bar" id="trackTabs" aria-label="競馬場選択"></div>
           <div class="race-num-bar" id="raceNumBar" aria-label="レース番号選択"></div>
         </div>
 
@@ -218,7 +218,7 @@
         </div>
 
         <!-- 4大KPI -->
-        <div class="hero-kpis" id="heroKpis" style="margin-bottom:18px;">
+        <div class="hero-kpis" id="kpiGrid" style="margin-bottom:18px;">
           <!-- JS描画 -->
         </div>
 
@@ -250,15 +250,15 @@
           <div class="chart-legend">
             <span><i class="dot dot-roi"></i>累積回収率（%）</span>
             <span><i class="dot dot-base"></i>損益分岐ライン 100%</span>
-            <span id="chartSummaryNote" class="chart-note"></span>
+            <span id="chartTitle" class="chart-note"></span>
           </div>
-          <div class="chart-wrap" id="perfChart"></div>
+          <div class="chart-wrap" id="roiChartWrap"></div>
         </div>
 
         <div class="analytics-grid">
           <div class="card analytics-card">
             <h3>中央 (JRA) vs 地方 (オッズパーク)</h3>
-            <div id="categoryCompare"></div>
+            <div id="catCompareGrid"></div>
           </div>
           <div class="card analytics-card">
             <h3>競馬場別 回収率</h3>
@@ -309,10 +309,10 @@
                   <th>結果</th>
                 </tr>
               </thead>
-              <tbody id="ledgerBody"></tbody>
+              <tbody id="ledgerTbody"></tbody>
             </table>
           </div>
-          <div class="table-footer" id="ledgerFooter"></div>
+          <div class="table-footer" id="ledgerPagination"></div>
         </div>
       </div>
     </section>
@@ -397,7 +397,7 @@
           </div>
           <span class="hl-sub-note" id="reviewDateBadge">最新開催日</span>
         </div>
-        <div class="reviews-grid" id="reviewsGrid">
+        <div class="reviews-grid" id="dailyReviewsGrid">
           <!-- JS描画 -->
         </div>
       </div>
@@ -415,7 +415,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261209015435"></script>
-  <script src="./app.js?v=20261209015435"></script>
+  <script src="./data.js?v=20261209015643"></script>
+  <script src="./app.js?v=20261209015643"></script>
 </body>
 </html>

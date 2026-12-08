@@ -2151,6 +2151,14 @@ body {
   padding: 5px 10px;
   border-radius: 99px;
 }
+.portal-header-top .sns-x {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+.portal-header-top .sns-x:hover {
+  background: #1e293b;
+}
 
 /* ブルー メインタブバー */
 .portal-nav-bar {
