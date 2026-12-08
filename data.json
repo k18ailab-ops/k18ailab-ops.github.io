@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.08 11:10 JST",
+  "generated_at": "2026.12.08 11:13 JST",
   "summary": {
     "total_races": 195,
-    "settled_races": 194,
+    "settled_races": 195,
     "bet_races": 110,
-    "skipped_races": 84,
-    "pending_races": 1,
+    "skipped_races": 85,
+    "pending_races": 0,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 40.9,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 38,
-      "skipped": 84,
+      "skipped": 85,
       "hits": 23,
       "hit_rate": 60.5,
       "invest": 26000,
@@ -1326,6 +1326,12 @@
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "#194 2026.12.08 (火) 水沢1R｜累積回収率 98.5%（収支 -1,050円）"
+    },
+    {
+      "label": "水沢2R",
+      "cum_roi": 98.5,
+      "cum_profit": -1050,
+      "tooltip": "#195 2026.12.08 (火) 水沢2R｜累積回収率 98.5%（収支 -1,050円）"
     }
   ],
   "daily_series": [
@@ -1375,7 +1381,7 @@
       "day_roi": 0.0,
       "cum_roi": 98.5,
       "cum_profit": -1050,
-      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/1R的中）"
+      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/2R的中）"
     }
   ],
   "track_stats": [
@@ -1436,7 +1442,7 @@
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 13,
+      "races": 14,
       "hits": 1,
       "invest": 3000,
       "return": 500,
@@ -1541,14 +1547,14 @@
         "peak_balance": 1000,
         "status": "active",
         "races_bet": 0,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 0,
         "total_stake": 0,
         "total_return": 0,
         "cleared_at": null,
         "history": [],
-        "latest_race_id": "202636120801",
+        "latest_race_id": "202636120802",
         "progress_pct": 10.0,
         "multiplier": 1.0,
         "profit": 0,
@@ -1626,14 +1632,14 @@
             "peak_balance": 1000,
             "status": "active",
             "races_bet": 0,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 0,
             "total_stake": 0,
             "total_return": 0,
             "cleared_at": null,
             "history": [],
-            "latest_race_id": "202636120801",
+            "latest_race_id": "202636120802",
             "progress_pct": 10.0,
             "multiplier": 1.0,
             "profit": 0,
@@ -1691,18 +1697,18 @@
             "category": "NAR",
             "status": "active",
             "tone_badge": "全見送り",
-            "headline": "🛡️【2026.12.08 水沢】全1R見送り（ケン）で軍資金¥1,000を完全温存",
-            "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+            "headline": "🛡️【2026.12.08 水沢】全2R見送り（ケン）で軍資金¥1,000を完全温存",
+            "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全2Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
             "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
             "balance": 1000,
             "peak_balance": 1000,
             "multiplier": 1.0,
             "races_bet": 0,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "hits": 0,
             "timeline": [],
-            "latest_race_id": "202636120801"
+            "latest_race_id": "202636120802"
           },
           {
             "ymd": "20261208",
@@ -5279,18 +5285,18 @@
         "category": "NAR",
         "status": "active",
         "tone_badge": "全見送り",
-        "headline": "🛡️【2026.12.08 水沢】全1R見送り（ケン）で軍資金¥1,000を完全温存",
-        "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+        "headline": "🛡️【2026.12.08 水沢】全2R見送り（ケン）で軍資金¥1,000を完全温存",
+        "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全2Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
         "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
         "balance": 1000,
         "peak_balance": 1000,
         "multiplier": 1.0,
         "races_bet": 0,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "hits": 0,
         "timeline": [],
-        "latest_race_id": "202636120801"
+        "latest_race_id": "202636120802"
       },
       {
         "ymd": "20261208",
@@ -153192,7 +153198,7 @@
           "kinryo": "54.0",
           "jockey": "山本政聡",
           "horse_weight": "475 (+3) 4.1 2",
-          "odds": 3.8,
+          "odds": 4.0,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 36.97,
@@ -153248,7 +153254,8 @@
               "passing": "1-2",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 3,
@@ -153588,7 +153595,7 @@
           "kinryo": "56.0",
           "jockey": "小林凌",
           "horse_weight": "520 (+19) 10.4 3",
-          "odds": 9.9,
+          "odds": 5.8,
           "pop_rank": 3,
           "mark": "▲",
           "ai_score": 13.09,
@@ -153644,7 +153651,8 @@
               "passing": "9-7",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -153654,7 +153662,7 @@
           "kinryo": "54.0",
           "jockey": "高橋悠里",
           "horse_weight": "457 (-12) 1.4 1",
-          "odds": 1.5,
+          "odds": 1.4,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 81.38,
@@ -153710,7 +153718,8 @@
               "passing": "1-1",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         }
       ],
       "has_full_runners": true,
@@ -153725,10 +153734,18 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "10",
+        "08",
+        "02"
+      ],
+      "finish_positions": {
+        "10": "1",
+        "08": "2",
+        "02": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
