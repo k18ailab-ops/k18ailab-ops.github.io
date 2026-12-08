@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.08 13:58 JST",
+  "generated_at": "2026.12.08 14:05 JST",
   "summary": {
     "total_races": 201,
     "settled_races": 199,
@@ -8547,7 +8547,11 @@ window.K18_DATA = {
         "単勝 02（160円）",
         "ワイド 02-05（190円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120302",
@@ -8903,7 +8907,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 01-10（280円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120303",
@@ -9238,7 +9246,11 @@ window.K18_DATA = {
         "単勝 03（390円）",
         "馬連 03-08（560円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120303",
@@ -9563,7 +9575,11 @@ window.K18_DATA = {
       "hits": [
         "3連複 02-05-06（450円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120304",
@@ -9920,7 +9936,11 @@ window.K18_DATA = {
         "単勝 08（120円）",
         "馬連 08-10（240円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120304",
@@ -10274,7 +10294,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120305",
@@ -10633,7 +10657,11 @@ window.K18_DATA = {
         "単勝 11（230円）",
         "馬連 04-11（290円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120305",
@@ -10989,7 +11017,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120306",
@@ -11346,7 +11378,11 @@ window.K18_DATA = {
         "馬連 01-02（660円）",
         "3連複 01-02-05（880円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120306",
@@ -11706,7 +11742,11 @@ window.K18_DATA = {
         "馬連 04-12（690円）",
         "3連複 04-10-12（850円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120307",
@@ -12063,7 +12103,11 @@ window.K18_DATA = {
         "単勝 06（100円）",
         "ワイド 06-09（290円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120307",
@@ -12418,7 +12462,11 @@ window.K18_DATA = {
       "hits": [
         "単勝 05（200円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120308",
@@ -12774,7 +12822,11 @@ window.K18_DATA = {
       "hits": [
         "単勝 10（330円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120308",
@@ -13127,7 +13179,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120309",
@@ -13483,7 +13539,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120309",
@@ -13840,7 +13900,11 @@ window.K18_DATA = {
         "単勝 05（140円）",
         "馬連 01-05（310円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120310",
@@ -14196,7 +14260,11 @@ window.K18_DATA = {
       "hits": [
         "単勝 09（270円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120310",
@@ -14552,7 +14620,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120311",
@@ -14906,7 +14978,11 @@ window.K18_DATA = {
       "hits": [
         "単勝 05（200円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120311",
@@ -15264,7 +15340,11 @@ window.K18_DATA = {
       "hits": [
         "単勝 03（150円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120403",
@@ -15932,7 +16012,11 @@ window.K18_DATA = {
         "馬連 10-11（110円）",
         "3連複 08-10-11（140円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120404",
@@ -16668,7 +16752,11 @@ window.K18_DATA = {
         "馬連 04-09（2,680円）",
         "3連複 04-07-09（11,210円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120404",
@@ -17403,7 +17491,11 @@ window.K18_DATA = {
         "馬連 05-10（340円）",
         "3連複 03-05-10（170円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120405",
@@ -18199,7 +18291,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120405",
@@ -19061,7 +19157,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120406",
@@ -19795,7 +19895,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120406",
@@ -20657,7 +20761,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120407",
@@ -21394,7 +21502,11 @@ window.K18_DATA = {
         "馬連 09-10（310円）",
         "3連複 03-09-10（350円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120407",
@@ -22046,7 +22158,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 03-06（2,480円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120408",
@@ -22844,7 +22960,11 @@ window.K18_DATA = {
       "hits": [
         "3連複 05-07-09（170円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202647120409",
@@ -23457,7 +23577,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202650120409",
@@ -24137,7 +24261,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "09",
+        "name": "エイシンキーンラン",
+        "odds": 2.3,
+        "ev": 1.01,
+        "label": "単勝 09 エイシンキーンラン（2.3倍）で勝負"
+      }
     },
     {
       "race_id": "202647120410",
@@ -24885,7 +25017,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202650120410",
@@ -25633,7 +25769,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "08",
+        "name": "ボンヌーヴェル",
+        "odds": 5.1,
+        "ev": 1.09,
+        "label": "単勝 08 ボンヌーヴェル（5.1倍）で勝負"
+      }
     },
     {
       "race_id": "202647120411",
@@ -26517,7 +26661,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "12",
+        "name": "タロ",
+        "odds": 3.1,
+        "ev": 0.99,
+        "label": "単勝 12 タロ（3.1倍）で勝負"
+      }
     },
     {
       "race_id": "202650120411",
@@ -27401,7 +27553,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202647120412",
@@ -28160,7 +28316,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202650120412",
@@ -29044,7 +29204,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "08",
+        "name": "シャオシンユン",
+        "odds": 3.7,
+        "ev": 2.32,
+        "label": "単勝 08 シャオシンユン（3.7倍）で勝負"
+      }
     },
     {
       "race_id": "202607040101",
@@ -29848,7 +30016,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050101",
@@ -30442,7 +30614,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 04-10（340円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050101",
@@ -31182,7 +31358,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 06-07（510円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120501",
@@ -32066,7 +32246,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120501",
@@ -32678,7 +32862,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "02",
+        "name": "セイウンガレオン",
+        "odds": 14.3,
+        "ev": 1.43,
+        "label": "単勝 02 セイウンガレオン（14.3倍）で勝負"
+      }
     },
     {
       "race_id": "202607040102",
@@ -33724,7 +33916,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050102",
@@ -34472,7 +34668,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 02-03（390円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050102",
@@ -35104,7 +35304,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120502",
@@ -35784,7 +35988,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120502",
@@ -36533,7 +36741,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "07",
+        "name": "メジロピオラ",
+        "odds": 3.2,
+        "ev": 1.31,
+        "label": "単勝 07 メジロピオラ（3.2倍）で勝負"
+      }
     },
     {
       "race_id": "202607040103",
@@ -37715,7 +37931,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050103",
@@ -38261,7 +38481,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050103",
@@ -39196,7 +39420,11 @@ window.K18_DATA = {
         "馬連 09-10（1,340円）",
         "3連複 03-09-10（1,630円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120503",
@@ -40012,7 +40240,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120503",
@@ -40692,7 +40924,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "04",
+        "name": "デアアテナ",
+        "odds": 7.6,
+        "ev": 1.43,
+        "label": "単勝 04 デアアテナ（7.6倍）で勝負"
+      }
     },
     {
       "race_id": "202607040104",
@@ -41322,7 +41562,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050104",
@@ -41752,7 +41996,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 01-02（300円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050104",
@@ -42354,7 +42602,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120504",
@@ -43102,7 +43354,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "01",
+        "name": "サクセスビービー",
+        "odds": 14.4,
+        "ev": 2.3,
+        "label": "単勝 01 サクセスビービー（14.4倍）で勝負"
+      }
     },
     {
       "race_id": "202654120504",
@@ -43918,7 +44178,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202607040105",
@@ -44866,7 +45130,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050105",
@@ -45170,7 +45438,11 @@ window.K18_DATA = {
       "hits": [
         "ワイド 01-04（420円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050105",
@@ -45524,7 +45796,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120505",
@@ -46204,7 +46480,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "06",
+        "name": "シリントーン",
+        "odds": 10.5,
+        "ev": 1.67,
+        "label": "単勝 06 シリントーン（10.5倍）で勝負"
+      }
     },
     {
       "race_id": "202654120505",
@@ -47088,7 +47372,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202607040106",
@@ -48134,7 +48422,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050106",
@@ -48462,7 +48754,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050106",
@@ -48868,7 +49164,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120506",
@@ -49548,7 +49848,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120506",
@@ -50432,7 +50736,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "11",
+        "name": "フルフィルメント",
+        "odds": 8.9,
+        "ev": 1.15,
+        "label": "単勝 11 フルフィルメント（8.9倍）で勝負"
+      }
     },
     {
       "race_id": "202607040107",
@@ -51478,7 +51790,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050107",
@@ -52388,7 +52704,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050107",
@@ -53572,7 +53892,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 07-08（1,170円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120507",
@@ -54456,7 +54780,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120507",
@@ -55068,7 +55396,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202607040108",
@@ -56386,7 +56718,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050108",
@@ -56869,7 +57205,11 @@ window.K18_DATA = {
         "馬連 02-03（630円）",
         "3連複 01-02-03（540円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050108",
@@ -57847,7 +58187,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120508",
@@ -58731,7 +59075,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120508",
@@ -59547,7 +59895,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202607040109",
@@ -60055,7 +60407,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050109",
@@ -61237,7 +61593,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050109",
@@ -61816,7 +62176,11 @@ window.K18_DATA = {
         "ワイド 04-07（1,090円）",
         "3連複 03-04-07（6,390円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120509",
@@ -62507,7 +62871,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120509",
@@ -63266,7 +63634,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040110",
@@ -64448,7 +64820,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050110",
@@ -65562,7 +65938,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050110",
@@ -66407,7 +66787,11 @@ window.K18_DATA = {
         "馬連 01-04（150円）",
         "3連複 01-04-11（600円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120510",
@@ -67223,7 +67607,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "09",
+        "name": "イージスバローズ",
+        "odds": 10.3,
+        "ev": 2.17,
+        "label": "単勝 09 イージスバローズ（10.3倍）で勝負"
+      }
     },
     {
       "race_id": "202654120510",
@@ -67971,7 +68363,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "01",
+        "name": "プロテア",
+        "odds": 5.4,
+        "ev": 1.17,
+        "label": "単勝 01 プロテア（5.4倍）で勝負"
+      }
     },
     {
       "race_id": "202607040111",
@@ -68881,7 +69281,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050111",
@@ -70199,7 +70603,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050111",
@@ -71313,7 +71721,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120511",
@@ -71925,7 +72337,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120511",
@@ -72538,7 +72954,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202607040112",
@@ -73856,7 +74276,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050112",
@@ -74882,7 +75306,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050112",
@@ -76064,7 +76492,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120512",
@@ -77084,7 +77516,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202654120512",
@@ -77968,7 +78404,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "02",
+        "name": "シンデレラスマイル",
+        "odds": 6.7,
+        "ev": 0.98,
+        "label": "単勝 02 シンデレラスマイル（6.7倍）で勝負"
+      }
     },
     {
       "race_id": "202609050201",
@@ -78570,7 +79014,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050201",
@@ -79532,7 +79980,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040201",
@@ -80174,7 +80626,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120601",
@@ -80950,7 +81406,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120601",
@@ -81552,7 +82012,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202609050202",
@@ -82234,7 +82698,11 @@ window.K18_DATA = {
       "hits": [
         "ワイド 06-07（630円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050202",
@@ -83040,7 +83508,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040202",
@@ -83950,7 +84422,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120602",
@@ -84766,7 +85242,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "09",
+        "name": "ベンテンカグラ",
+        "odds": 13.7,
+        "ev": 2.45,
+        "label": "単勝 09 ベンテンカグラ（13.7倍）で勝負"
+      }
     },
     {
       "race_id": "202655120602",
@@ -85582,7 +86066,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202609050203",
@@ -86416,7 +86904,11 @@ window.K18_DATA = {
       "hits": [
         "ワイド 14-15（670円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050203",
@@ -87182,7 +87674,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040203",
@@ -88026,7 +88522,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 01-10（5,910円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120603",
@@ -88774,7 +89274,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120603",
@@ -89590,7 +90094,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202609050204",
@@ -90144,7 +90652,11 @@ window.K18_DATA = {
       "hits": [
         "ワイド 05-10（430円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050204",
@@ -90922,7 +91434,11 @@ window.K18_DATA = {
         "ワイド 03-05（270円）",
         "3連複 02-03-05（670円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040204",
@@ -91880,7 +92396,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120604",
@@ -92669,7 +93189,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "03",
+        "name": "トーアウィリアム",
+        "odds": 2.3,
+        "ev": 0.97,
+        "label": "単勝 03 トーアウィリアム（2.3倍）で勝負"
+      }
     },
     {
       "race_id": "202655120604",
@@ -93240,7 +93768,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202609050205",
@@ -93620,7 +94152,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050205",
@@ -94026,7 +94562,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040205",
@@ -94354,7 +94894,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120605",
@@ -95235,7 +95779,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120605",
@@ -95958,7 +96506,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202609050206",
@@ -96364,7 +96916,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050206",
@@ -96718,7 +97274,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040206",
@@ -97696,7 +98256,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120606",
@@ -98511,7 +99075,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120606",
@@ -99382,7 +99950,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050207",
@@ -99854,7 +100426,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 02-04（690円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050207",
@@ -100495,7 +101071,11 @@ window.K18_DATA = {
         "ワイド 03-06（700円）",
         "3連複 03-05-06（2,020円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040207",
@@ -101657,7 +102237,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120607",
@@ -102396,7 +102980,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120607",
@@ -103013,7 +103601,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050208",
@@ -103923,7 +104515,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050208",
@@ -105105,7 +105701,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040208",
@@ -105950,7 +106550,11 @@ window.K18_DATA = {
         "馬連 03-05（280円）",
         "ワイド 05-07（150円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120608",
@@ -106699,7 +107303,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120608",
@@ -107448,7 +108056,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050209",
@@ -108089,7 +108701,11 @@ window.K18_DATA = {
         "馬連 01-06（1,560円）",
         "3連複 01-02-06（750円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050209",
@@ -109137,7 +109753,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 07-09（330円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040209",
@@ -110455,7 +111075,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120609",
@@ -111006,7 +111630,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120609",
@@ -111689,7 +112317,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050210",
@@ -112465,7 +113097,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 06-10（590円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050210",
@@ -113647,7 +114283,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040210",
@@ -114557,7 +115197,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120610",
@@ -115240,7 +115884,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120610",
@@ -115857,7 +116505,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050211",
@@ -117039,7 +117691,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050211",
@@ -118221,7 +118877,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040211",
@@ -119403,7 +120063,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120611",
@@ -120218,7 +120882,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120611",
@@ -121231,7 +121899,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202609050212",
@@ -122481,7 +123153,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202606050212",
@@ -123595,7 +124271,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202607040212",
@@ -124781,7 +125461,11 @@ window.K18_DATA = {
         "ワイド 05-12（1,070円）",
         "3連複 03-05-12（4,670円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202654120612",
@@ -125662,7 +126346,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202636120701",
@@ -126228,7 +126916,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120701",
@@ -126938,7 +127630,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120701",
@@ -127642,7 +128338,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202636120702",
@@ -128231,7 +128931,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202648120702",
@@ -129011,7 +129715,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120702",
@@ -129705,7 +130413,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202636120703",
@@ -130505,7 +131217,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120703",
@@ -131305,7 +132021,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "04",
+        "name": "ウワサノモアナ",
+        "odds": 6.7,
+        "ev": 0.97,
+        "label": "単勝 04 ウワサノモアナ（6.7倍）で勝負"
+      }
     },
     {
       "race_id": "202655120703",
@@ -132171,7 +132895,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "05",
+        "name": "テイエムファントム",
+        "odds": 3.6,
+        "ev": 1.36,
+        "label": "単勝 05 テイエムファントム（3.6倍）で勝負"
+      }
     },
     {
       "race_id": "202636120704",
@@ -132961,7 +133693,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120704",
@@ -133727,7 +134463,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120704",
@@ -134474,7 +135214,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 03-09（¥200→2,580円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202636120705",
@@ -135274,7 +136018,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120705",
@@ -136074,7 +136822,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120705",
@@ -136808,7 +137560,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202636120706",
@@ -137608,7 +138364,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "03",
+        "name": "ドドーニサンサン",
+        "odds": 4.9,
+        "ev": 0.97,
+        "label": "単勝 03 ドドーニサンサン（4.9倍）で勝負"
+      }
     },
     {
       "race_id": "202648120706",
@@ -138408,7 +139172,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "06",
+        "name": "チャームドウイング",
+        "odds": 5.2,
+        "ev": 0.95,
+        "label": "単勝 06 チャームドウイング（5.2倍）で勝負"
+      }
     },
     {
       "race_id": "202655120706",
@@ -139208,7 +139980,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "07",
+        "name": "カシノフレックス",
+        "odds": 2.7,
+        "ev": 1.01,
+        "label": "単勝 07 カシノフレックス（2.7倍）で勝負"
+      }
     },
     {
       "race_id": "202636120707",
@@ -139942,7 +140722,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120707",
@@ -140819,7 +141603,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202655120707",
@@ -141619,7 +142407,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202636120708",
@@ -142353,7 +143145,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120708",
@@ -143199,7 +143995,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120708",
@@ -143933,7 +144733,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "08",
+        "name": "エクセレンプライム",
+        "odds": 2.9,
+        "ev": 1.04,
+        "label": "単勝 08 エクセレンプライム（2.9倍）で勝負"
+      }
     },
     {
       "race_id": "202636120709",
@@ -144799,7 +145607,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120709",
@@ -145665,7 +146477,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "11",
+        "name": "パー",
+        "odds": 5.8,
+        "ev": 3.03,
+        "label": "単勝 11 パー（5.8倍）で勝負"
+      }
     },
     {
       "race_id": "202655120709",
@@ -146465,7 +147285,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "11",
+        "name": "ニシノガウェイン",
+        "odds": 5.2,
+        "ev": 1.15,
+        "label": "単勝 11 ニシノガウェイン（5.2倍）で勝負"
+      }
     },
     {
       "race_id": "202636120710",
@@ -147342,7 +148170,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202648120710",
@@ -148142,7 +148974,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "10",
+        "name": "ベラケンタウロス",
+        "odds": 3.9,
+        "ev": 1.0,
+        "label": "単勝 10 ベラケンタウロス（3.9倍）で勝負"
+      }
     },
     {
       "race_id": "202655120710",
@@ -148876,7 +149716,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202636120711",
@@ -149544,7 +150388,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120711",
@@ -150212,7 +151060,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120711",
@@ -151012,7 +151864,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202636120712",
@@ -151693,7 +152549,11 @@ window.K18_DATA = {
       "hits": [
         "馬連 06-10（¥200→500円）"
       ],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202648120712",
@@ -152559,7 +153419,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202655120712",
@@ -153557,7 +154421,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202636120801",
@@ -154238,7 +155106,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120801",
@@ -154961,7 +155833,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202646120801",
@@ -154989,7 +155865,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120802",
@@ -155657,7 +156537,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "skip",
+        "label": "通常予想・1万円チャレンジともに見送り（完全ケン）"
+      }
     },
     {
       "race_id": "202648120802",
@@ -155685,7 +156569,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120802",
@@ -155713,7 +156601,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120803",
@@ -156579,7 +157471,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "12",
+        "name": "ノボキセキ",
+        "odds": 2.6,
+        "ev": 1.23,
+        "label": "単勝 12 ノボキセキ（2.6倍）で勝負"
+      }
     },
     {
       "race_id": "202648120803",
@@ -156607,7 +157507,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120803",
@@ -156635,7 +157539,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120804",
@@ -157501,7 +158409,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "10",
+        "name": "ハピネスドリーム",
+        "odds": 2.5,
+        "ev": 1.1,
+        "label": "単勝 10 ハピネスドリーム（2.5倍）で勝負"
+      }
     },
     {
       "race_id": "202648120804",
@@ -157529,7 +158445,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120804",
@@ -157557,7 +158477,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120805",
@@ -158423,7 +159347,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "12",
+        "name": "ヴェルサイユシエル",
+        "odds": 3.3,
+        "ev": 0.97,
+        "label": "単勝 12 ヴェルサイユシエル（3.3倍）で勝負"
+      }
     },
     {
       "race_id": "202648120805",
@@ -158451,7 +159383,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120805",
@@ -158479,7 +159415,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120806",
@@ -159224,7 +160164,11 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "normal",
+        "label": "通常予想と同じ買い目で勝負（残高60%複利）"
+      }
     },
     {
       "race_id": "202648120806",
@@ -159252,7 +160196,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120806",
@@ -159280,7 +160228,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120807",
@@ -160135,7 +161087,15 @@ window.K18_DATA = {
       "return": 0,
       "hit": false,
       "hits": [],
-      "tansho_payout": null
+      "tansho_payout": null,
+      "challenge_pick": {
+        "mode": "challenge_only",
+        "num": "02",
+        "name": "ロッキータイタン",
+        "odds": 2.5,
+        "ev": 1.02,
+        "label": "単勝 02 ロッキータイタン（2.5倍）で勝負"
+      }
     },
     {
       "race_id": "202648120807",
@@ -160163,7 +161123,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120807",
@@ -160191,7 +161155,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120808",
@@ -160219,7 +161187,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202648120808",
@@ -160247,7 +161219,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120808",
@@ -160275,7 +161251,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120809",
@@ -160303,7 +161283,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202648120809",
@@ -160331,7 +161315,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120809",
@@ -160359,7 +161347,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120810",
@@ -160387,7 +161379,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202648120810",
@@ -160415,7 +161411,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120810",
@@ -160443,7 +161443,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120811",
@@ -160471,7 +161475,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202648120811",
@@ -160499,7 +161507,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202646120811",
@@ -160527,7 +161539,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202636120812",
@@ -160555,7 +161571,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     },
     {
       "race_id": "202648120812",
@@ -160583,7 +161603,11 @@ window.K18_DATA = {
       "invest": 0,
       "return": 0,
       "hit": false,
-      "hits": []
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "発走15分前に判定"
+      }
     }
   ]
 };

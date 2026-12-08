@@ -293,16 +293,21 @@
         ]
           .filter(Boolean)
           .join(' ');
+        const cpMode = (r.challenge_pick || {}).mode || '';
         const sub = r.settled
           ? r.cancelled
             ? '中止'
             : r.invest === 0
-            ? '見送り'
+            ? cpMode === 'challenge_only'
+              ? '🔥挑単勝'
+              : '見送り'
             : r.return > r.invest
             ? `+¥${(r.return - r.invest).toLocaleString()}`
             : r.hit
             ? '的中'
             : '確定'
+          : cpMode === 'challenge_only'
+          ? '🔥挑単勝'
           : r.post_time || '予想中';
         return `
           <button type="button" class="${cls}" data-rid="${esc(r.race_id)}">
@@ -696,6 +701,30 @@
 
     const spaiaVerticalHtml = renderSpaiaVerticalBoard(r, runners, top3Map);
 
+    const cp = r.challenge_pick || {};
+    let challengeBannerHtml = '';
+    if (cp.mode === 'challenge_only') {
+      challengeBannerHtml = `
+        <div class="race-ch-banner is-challenge-only">
+          <span class="race-ch-tag">🔥 1万円チャレンジ専用枠</span>
+          <strong>${esc(cp.label)}</strong>
+          <span class="race-ch-note">（通常予想は堅実EV基準のため見送り ¥0 ／ チャレンジのみ単勝1点・残高60%複利で勝負）</span>
+        </div>`;
+    } else if (cp.mode === 'normal') {
+      challengeBannerHtml = `
+        <div class="race-ch-banner is-normal">
+          <span class="race-ch-tag">🔥 1万円チャレンジ対象</span>
+          <strong>${esc(cp.label)}</strong>
+          <span class="race-ch-note">（通常予想・1万円チャレンジの両方で参戦）</span>
+        </div>`;
+    } else if (cp.mode === 'skip' && !r.upcoming) {
+      challengeBannerHtml = `
+        <div class="race-ch-banner is-skip">
+          <span class="race-ch-tag">🛡️ 完全見送り（ケン）</span>
+          <span>${esc(cp.label)}</span>
+        </div>`;
+    }
+
     card.innerHTML = `
       <div class="race-head">
         <div>
@@ -709,6 +738,7 @@
         </div>
         ${chipHtml}
       </div>
+      ${challengeBannerHtml}
 
       <div class="view-tabs" role="tablist">
         <button type="button" class="view-tab ${state.viewTab === 'umabashira' ? 'active' : ''}" data-vtab="umabashira">出馬表・AI馬柱</button>
