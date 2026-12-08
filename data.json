@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.08 10:40 JST",
+  "generated_at": "2026.12.08 10:46 JST",
   "summary": {
     "total_races": 194,
-    "settled_races": 193,
+    "settled_races": 194,
     "bet_races": 110,
-    "skipped_races": 83,
-    "pending_races": 1,
+    "skipped_races": 84,
+    "pending_races": 0,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 40.9,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 38,
-      "skipped": 83,
+      "skipped": 84,
       "hits": 23,
       "hit_rate": 60.5,
       "invest": 26000,
@@ -1320,6 +1320,12 @@
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "#193 2026.12.07 (月) 佐賀12R｜累積回収率 98.5%（収支 -1,050円）"
+    },
+    {
+      "label": "水沢1R",
+      "cum_roi": 98.5,
+      "cum_profit": -1050,
+      "tooltip": "#194 2026.12.08 (火) 水沢1R｜累積回収率 98.5%（収支 -1,050円）"
     }
   ],
   "daily_series": [
@@ -1362,6 +1368,14 @@
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "12/07｜単日 61.6% / 累積 98.5%（2/36R的中）"
+    },
+    {
+      "ymd": "20261208",
+      "label": "12/08",
+      "day_roi": 0.0,
+      "cum_roi": 98.5,
+      "cum_profit": -1050,
+      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/1R的中）"
     }
   ],
   "track_stats": [
@@ -1422,7 +1436,7 @@
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 12,
+      "races": 13,
       "hits": 1,
       "invest": 3000,
       "return": 500,
@@ -1527,7 +1541,7 @@
         "peak_balance": 1000,
         "status": "active",
         "races_bet": 0,
-        "races_skipped": 0,
+        "races_skipped": 1,
         "races_scheduled": 12,
         "hits": 0,
         "total_stake": 0,
@@ -1612,7 +1626,7 @@
             "peak_balance": 1000,
             "status": "active",
             "races_bet": 0,
-            "races_skipped": 0,
+            "races_skipped": 1,
             "races_scheduled": 12,
             "hits": 0,
             "total_stake": 0,
@@ -1676,16 +1690,16 @@
             "track": "水沢",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "発走待機中",
-            "headline": "⏳【2026.12.08 水沢】本日の1万円チャレンジ待機中（全12R予定・¥1,000スタート）",
-            "lead": "本日（2026.12.08）の水沢（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥10,000を目指します。",
-            "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+            "tone_badge": "全見送り",
+            "headline": "🛡️【2026.12.08 水沢】全1R見送り（ケン）で軍資金¥1,000を完全温存",
+            "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+            "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
             "balance": 1000,
             "peak_balance": 1000,
             "multiplier": 1.0,
             "races_bet": 0,
-            "races_skipped": 0,
+            "races_skipped": 1,
             "hits": 0,
             "timeline": [],
             "latest_race_id": "202636120801"
@@ -6003,16 +6017,16 @@
         "track": "水沢",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "発走待機中",
-        "headline": "⏳【2026.12.08 水沢】本日の1万円チャレンジ待機中（全12R予定・¥1,000スタート）",
-        "lead": "本日（2026.12.08）の水沢（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥10,000を目指します。",
-        "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+        "tone_badge": "全見送り",
+        "headline": "🛡️【2026.12.08 水沢】全1R見送り（ケン）で軍資金¥1,000を完全温存",
+        "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+        "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
         "balance": 1000,
         "peak_balance": 1000,
         "multiplier": 1.0,
         "races_bet": 0,
-        "races_skipped": 0,
+        "races_skipped": 1,
         "hits": 0,
         "timeline": [],
         "latest_race_id": "202636120801"
@@ -152921,7 +152935,7 @@
           "kinryo": "56.0",
           "jockey": "山本政聡",
           "horse_weight": "512 (+1) 1.2 1",
-          "odds": 1.1,
+          "odds": 1.2,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 94.53,
@@ -152977,7 +152991,8 @@
               "passing": "9-9",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 3,
@@ -152987,8 +153002,8 @@
           "kinryo": "56.0",
           "jockey": "鈴木祐",
           "horse_weight": "479 (-1) 40.5 6",
-          "odds": 48.2,
-          "pop_rank": 6,
+          "odds": 134.3,
+          "pop_rank": 8,
           "mark": "",
           "ai_score": 5.36,
           "ai_index": 35.0,
@@ -153043,7 +153058,8 @@
               "passing": "11-11-12-12",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "8"
         },
         {
           "waku": 4,
@@ -153053,8 +153069,8 @@
           "kinryo": "56.0",
           "jockey": "岩本怜",
           "horse_weight": "521 (+3) 48.1 7",
-          "odds": 62.6,
-          "pop_rank": 8,
+          "odds": 61.8,
+          "pop_rank": 5,
           "mark": "",
           "ai_score": 4.74,
           "ai_index": 35.0,
@@ -153109,7 +153125,8 @@
               "passing": "6-6-3-3",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "5"
         },
         {
           "waku": 5,
@@ -153119,7 +153136,7 @@
           "kinryo": "54.0",
           "jockey": "村上忍",
           "horse_weight": "474 (+3) 4.2 2",
-          "odds": 4.6,
+          "odds": 3.8,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 37.61,
@@ -153175,7 +153192,8 @@
               "passing": "3-5",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -153185,8 +153203,8 @@
           "kinryo": "56.0",
           "jockey": "小林凌",
           "horse_weight": "470 (+3) 38.3 5",
-          "odds": 36.8,
-          "pop_rank": 5,
+          "odds": 120.0,
+          "pop_rank": 7,
           "mark": "",
           "ai_score": 8.96,
           "ai_index": 35.0,
@@ -153241,7 +153259,8 @@
               "passing": "9-6",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "6"
         },
         {
           "waku": 7,
@@ -153251,7 +153270,7 @@
           "kinryo": "53.0",
           "jockey": "坂井瑛音",
           "horse_weight": "480 (-1) 17.8 4",
-          "odds": 19.7,
+          "odds": 11.0,
           "pop_rank": 3,
           "mark": "△",
           "ai_score": 10.03,
@@ -153307,7 +153326,8 @@
               "passing": "4-5",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -153317,7 +153337,7 @@
           "kinryo": "54.0",
           "jockey": "菅原辰徳",
           "horse_weight": "477 (+6) 17.3 3",
-          "odds": 23.2,
+          "odds": 38.1,
           "pop_rank": 4,
           "mark": "▲",
           "ai_score": 9.37,
@@ -153373,7 +153393,8 @@
               "passing": "2-3",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "4"
         },
         {
           "waku": 8,
@@ -153383,8 +153404,8 @@
           "kinryo": "54.0",
           "jockey": "山本聡紀",
           "horse_weight": "461 (-1) 59.1 8",
-          "odds": 58.7,
-          "pop_rank": 7,
+          "odds": 118.9,
+          "pop_rank": 6,
           "mark": "",
           "ai_score": 2.54,
           "ai_index": 35.0,
@@ -153439,7 +153460,8 @@
               "passing": "11-11",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "7"
         },
         {
           "waku": 8,
@@ -153449,7 +153471,7 @@
           "kinryo": "56.0",
           "jockey": "阿部英俊",
           "horse_weight": "505 (+1) 98.5 9",
-          "odds": 110.5,
+          "odds": 303.1,
           "pop_rank": 9,
           "mark": "",
           "ai_score": 1.86,
@@ -153505,7 +153527,8 @@
               "passing": "9-10",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "9"
         }
       ],
       "has_full_runners": true,
@@ -153520,10 +153543,25 @@
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "02",
+        "05",
+        "07"
+      ],
+      "finish_positions": {
+        "02": "1",
+        "05": "2",
+        "07": "3",
+        "08": "4",
+        "04": "5",
+        "06": "6",
+        "09": "7",
+        "03": "8",
+        "10": "9",
+        "01": "取消"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
