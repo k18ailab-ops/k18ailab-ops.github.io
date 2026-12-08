@@ -204,6 +204,30 @@
     .fd-other-pay { font-size: 12px; font-weight: 800; color: var(--text-sub); }
     .fd-other-pay.gold { color: #b45309; }
 
+    .fd-cnt-group {
+      display: inline-flex;
+      gap: 3px;
+      background: #f1f5f9;
+      padding: 2px;
+      border-radius: 8px;
+    }
+    .fd-cnt-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .fd-cnt-btn.active {
+      background: var(--ink);
+      color: #fde68a;
+    }
+    .fd-cnt-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
     @media (max-width: 860px) {
       .fd-payout-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -286,7 +310,103 @@
         throw new Error('データの読み込みに失敗しました');
       }
 
-      function renderDetail(data, targetId) {
+      let currentData = null;
+      let baseTicket = null;
+      let currentMode = 'auto'; // 'auto' | number | 'custom'
+      let customCounts = [1, 1, 1, 1, 1];
+
+      function computeCountsForBudget(g, budget) {
+        const legs = g.legs || [];
+        if (budget === 'auto') {
+          return legs.map((lg) => Math.max(1, Number(lg.pick_count || (lg.picks || []).length || 1)));
+        }
+        const maxPts = Math.max(1, Math.min(500, parseInt(budget, 10) || 36));
+        const candsList = legs.map((lg) => (Array.isArray(lg.candidates) && lg.candidates.length ? lg.candidates : lg.picks || []).slice(0, 5));
+        const counts = candsList.map((c) => (c.length > 0 ? 1 : 0));
+        const prod = (arr) => arr.reduce((a, b) => a * Math.max(1, b), 1);
+        const sumProb = (cands, k) => {
+          let s = 0;
+          for (let i = 0; i < Math.min(k, cands.length); i++) s += Math.max(0.01, Number(cands[i].prob || 0.08));
+          return Math.min(0.96, Math.max(0.02, s));
+        };
+        while (true) {
+          const curPts = prod(counts);
+          let bestIdx = -1;
+          let bestScore = -1;
+          for (let i = 0; i < legs.length; i++) {
+            const c = counts[i];
+            if (c >= candsList[i].length || c >= 5) continue;
+            if ((curPts / Math.max(1, c)) * (c + 1) > maxPts) continue;
+            const gain = Math.log(sumProb(candsList[i], c + 1) / sumProb(candsList[i], c)) / Math.log((c + 1) / Math.max(1, c));
+            if (gain > bestScore) {
+              bestScore = gain;
+              bestIdx = i;
+            }
+          }
+          if (bestIdx === -1) break;
+          counts[bestIdx] += 1;
+        }
+        return counts;
+      }
+
+      function buildTicketFromCounts(g, counts) {
+        const legs = g.legs || [];
+        let combProb = 1.0;
+        let settledLegs = 0;
+        let hitLegs = 0;
+        const newLegs = legs.map((lg, i) => {
+          const cands = (Array.isArray(lg.candidates) && lg.candidates.length ? lg.candidates : lg.picks || []).slice(0, 5);
+          const k = Math.max(1, Math.min(cands.length || 1, counts[i] || 1));
+          const chosen = cands.slice(0, k);
+          let sp = 0;
+          chosen.forEach((h) => (sp += Math.max(0.01, Number(h.prob || 0.08))));
+          combProb *= Math.min(0.96, Math.max(0.02, sp));
+          const chosenNums = chosen.map((h) => String(h.num).padStart(2, '0'));
+          let isHit = false;
+          if (lg.settled && lg.winner) {
+            settledLegs += 1;
+            isHit = chosenNums.includes(String(lg.winner).padStart(2, '0'));
+            if (isHit) hitLegs += 1;
+          }
+          return { ...lg, picks: chosen, pick_count: k, hit: isHit, max_cands: cands.length || 1 };
+        });
+        const pts = newLegs.reduce((a, lg) => a * Math.max(1, lg.pick_count), 1);
+        const cost = pts * 100;
+        const allSettled = settledLegs === 5;
+        let status = 'pending';
+        let statusLabel = '発走待ち';
+        if (allSettled && hitLegs === 5) {
+          status = 'perfect';
+          statusLabel = '🏆 5重勝 完全的中！';
+        } else if (settledLegs > 0 && hitLegs < settledLegs) {
+          status = 'missed';
+          statusLabel = `終了（${hitLegs}/5R的中）`;
+        } else if (settledLegs > 0) {
+          status = 'alive';
+          statusLabel = `🔥 ${hitLegs}/5R突破中！`;
+        }
+        const isOff = g.official_launched === true;
+        const actualRet = isOff && status === 'perfect' ? Number(g.official_payout || 0) : 0;
+        const profit = isOff && allSettled ? actualRet - cost : null;
+        const roiPct = isOff && allSettled && cost > 0 ? Math.round((actualRet / cost) * 1000) / 10 : null;
+        return {
+          ...g,
+          points: pts,
+          cost,
+          est_hit_prob_pct: Math.round(combProb * 10000) / 100,
+          settled_legs: settledLegs,
+          hit_legs: hitLegs,
+          status,
+          status_label: statusLabel,
+          actual_return: actualRet,
+          profit,
+          roi_pct: roiPct,
+          legs: newLegs,
+        };
+      }
+
+      function renderDetail(data, targetId, initialPts) {
+        currentData = data;
         const fg = data.five_race_games || {};
         const allGames = [...(fg.win5 || []), ...(fg.loto5 || [])];
         allGames.sort((a, b) => (b.ymd || '').localeCompare(a.ymd || '') || (a.game_type || '').localeCompare(b.game_type || ''));
@@ -299,7 +419,19 @@
           return;
         }
 
-        let g = allGames.find((x) => x.ticket_id === targetId) || allGames[0];
+        baseTicket = allGames.find((x) => x.ticket_id === targetId) || allGames[0];
+        if (initialPts && initialPts !== 'auto' && Number.isFinite(parseInt(initialPts, 10))) {
+          currentMode = Math.max(1, Math.min(500, parseInt(initialPts, 10)));
+        } else {
+          currentMode = 'auto';
+        }
+        customCounts = computeCountsForBudget(baseTicket, currentMode);
+        renderCurrentTicket(allGames);
+      }
+
+      function renderCurrentTicket(allGames) {
+        const data = currentData;
+        const g = currentMode === 'auto' ? buildTicketFromCounts(baseTicket, computeCountsForBudget(baseTicket, 'auto')) : buildTicketFromCounts(baseTicket, customCounts);
         const unit = g.game_type === 'WIN5' ? '票' : '口';
         const typeCls = g.game_type === 'WIN5' ? 'jra' : 'nar';
         const isOfficial = g.official_launched === true;
@@ -311,7 +443,6 @@
           srcNote.textContent = g.payout_source ? `公式配当データ元：${g.payout_source}` : '';
         }
 
-        // 公式払戻金＆当選口数（外れていても必ず明記）
         let officialPayDisp = '確定待ち';
         let officialPaySub = '全5レース確定後に自動取得します';
         let ticketsDisp = '—';
@@ -346,7 +477,6 @@
           ? `投資 ${fmtYen(g.cost)}（${g.points}点） / 回収率 ${Number(g.roi_pct || 0).toFixed(1)}%`
           : `投資想定 ${fmtYen(g.cost)}（${g.points}点）`;
 
-        // 発売金額・発売口数・キャリーオーバー・的中馬番のメタストリップ
         const metaItems = [];
         if (g.winning_combo) {
           metaItems.push(`<span>公式的中馬番：<strong>${esc(g.winning_combo)}</strong></span>`);
@@ -363,14 +493,13 @@
         }
         metaItems.push(`<span>理論的中率：<strong>${Number(g.est_hit_prob_pct || 0).toFixed(1)}%</strong></span>`);
 
-        // レースごとの馬名解決用マップ
         const raceById = {};
         (data.races || []).forEach((r) => {
           raceById[r.race_id] = r;
         });
 
         const rowsHtml = (g.legs || [])
-          .map((lg) => {
+          .map((lg, idx) => {
             const rowCls = lg.settled ? (lg.hit ? 'hit' : 'miss') : 'pending';
             const picksHtml = (lg.picks || [])
               .map((p) => {
@@ -380,7 +509,6 @@
               })
               .join('');
 
-            // 1着馬名もレースデータから取得
             let winnerName = '';
             const fullRace = raceById[lg.race_id];
             if (fullRace && lg.winner) {
@@ -394,6 +522,11 @@
                 : `<span class="fd-result-pill miss">✕ 不的中｜1着 ${esc(lg.winner || '-')} ${esc(winnerName)}</span>`
               : `<span class="fd-result-pill pending">発走前（${esc(lg.post_time || '-')}）</span>`;
 
+            const maxC = Math.min(5, lg.max_cands || 1);
+            const cntBtns = [1, 2, 3, 4, 5]
+              .map((n) => `<button type="button" class="fd-cnt-btn ${lg.pick_count === n ? 'active' : ''}" data-leg-idx="${idx}" data-leg-cnt="${n}" ${n > maxC ? 'disabled' : ''}>${n}頭</button>`)
+              .join('');
+
             return `
               <tr class="${rowCls}">
                 <td><span class="fd-leg-badge">${lg.leg_no}R目</span></td>
@@ -402,6 +535,7 @@
                   <div style="font-size:11.5px;color:var(--text-muted);">${esc(lg.post_time || '')}発走</div>
                 </td>
                 <td><strong>${esc(lg.race_name)}</strong></td>
+                <td><div class="fd-cnt-group">${cntBtns}</div></td>
                 <td><div class="fd-picks-inline">${picksHtml}</div></td>
                 <td>${resHtml}</td>
               </tr>
@@ -409,8 +543,32 @@
           })
           .join('');
 
+        const presets = [
+          { v: 'auto', lbl: 'AI自動', sub: '' },
+          { v: 4, lbl: '4点', sub: '¥400' },
+          { v: 8, lbl: '8点', sub: '¥800' },
+          { v: 16, lbl: '16点', sub: '¥1,600' },
+          { v: 36, lbl: '36点', sub: '¥3,600' },
+          { v: 72, lbl: '72点', sub: '¥7,200' },
+          { v: 108, lbl: '108点', sub: '¥10,800' },
+        ];
+        const presetHtml = presets
+          .map((p) => `<button type="button" class="five-budget-btn ${String(currentMode) === String(p.v) ? 'active' : ''}" data-fd-budget="${p.v}">${p.lbl}${p.sub ? `<span>${p.sub}</span>` : ''}</button>`)
+          .join('');
+
         document.title = `${g.date_disp} ${g.label} 払戻＆詳細｜競馬AIラボ`;
         document.getElementById('fdMain').innerHTML = `
+          <div class="five-budget-bar" role="group" aria-label="点数上限のカスタマイズ">
+            <span class="five-budget-lbl">点数シミュレーション:</span>
+            <div class="five-budget-btns">${presetHtml}</div>
+            <div class="five-budget-custom">
+              <label for="fdBudgetInput">自由指定</label>
+              <input type="number" id="fdBudgetInput" min="1" max="500" step="1" placeholder="例: 24" value="${typeof currentMode === 'number' ? currentMode : ''}" />
+              <span>点</span>
+              <button type="button" id="fdBudgetApply" class="five-budget-apply">適用</button>
+            </div>
+          </div>
+
           <section class="fd-hero ${isPerfect ? 'perfect' : ''}">
             <div class="fd-hero-top">
               <div>
@@ -420,7 +578,7 @@
                   <span class="fg-status ${esc(g.status)}">${esc(g.status_label)}</span>
                 </div>
                 <h1 class="fd-hero-title">${esc(g.label)}</h1>
-                <div class="fd-hero-sub">AIフォーメーション ${g.points}点（投資 ${fmtYen(g.cost)}）｜的中レース ${g.hit_legs}/${g.settled_legs || 5}R</div>
+                <div class="fd-hero-sub">フォーメーション ${g.legs.map((x) => x.pick_count).join(' × ')} ＝ <strong>${g.points}点（投資 ${fmtYen(g.cost)}）</strong>｜的中レース ${g.hit_legs}/${g.settled_legs || 5}R</div>
               </div>
             </div>
 
@@ -452,7 +610,7 @@
             </div>
           </section>
 
-          <h2 class="fd-section-title">🎯 対象5レース AI選出馬＆着順内訳</h2>
+          <h2 class="fd-section-title">🎯 対象5レース AI選出馬＆頭数カスタム（1R〜5Rごとに自由調整可能）</h2>
           <div class="fd-legs-table-wrap">
             <table class="fd-legs-table">
               <thead>
@@ -460,6 +618,7 @@
                   <th>順</th>
                   <th>競馬場・R</th>
                   <th>レース名</th>
+                  <th>選出頭数</th>
                   <th>AI選出馬（フォーメーション）</th>
                   <th>1着結果・判定</th>
                 </tr>
@@ -468,6 +627,33 @@
             </table>
           </div>
         `;
+
+        // 予算プリセット・自由入力・各R頭数調整のイベント登録
+        document.querySelectorAll('[data-fd-budget]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const v = btn.dataset.fdBudget;
+            currentMode = v === 'auto' ? 'auto' : Math.max(1, Math.min(500, parseInt(v, 10)));
+            customCounts = computeCountsForBudget(baseTicket, currentMode);
+            renderCurrentTicket(allGames);
+          });
+        });
+        document.getElementById('fdBudgetApply')?.addEventListener('click', () => {
+          const n = parseInt(document.getElementById('fdBudgetInput')?.value || '', 10);
+          if (!Number.isFinite(n) || n < 1) return;
+          currentMode = Math.min(500, n);
+          customCounts = computeCountsForBudget(baseTicket, currentMode);
+          renderCurrentTicket(allGames);
+        });
+        document.querySelectorAll('.fd-cnt-btn[data-leg-idx]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = parseInt(btn.dataset.legIdx, 10);
+            const cnt = parseInt(btn.dataset.legCnt, 10);
+            if (!Number.isFinite(idx) || !Number.isFinite(cnt)) return;
+            currentMode = 'custom';
+            customCounts[idx] = cnt;
+            renderCurrentTicket(allGames);
+          });
+        });
 
         // 他の開催回一覧
         document.getElementById('fdOtherList').innerHTML = allGames
@@ -504,7 +690,7 @@
       loadData()
         .then((data) => {
           const params = new URLSearchParams(window.location.search);
-          renderDetail(data, params.get('id') || '');
+          renderDetail(data, params.get('id') || '', params.get('pts') || 'auto');
         })
         .catch((err) => {
           document.getElementById('fdMain').innerHTML = `<div class="empty-box">読み込みエラー: ${esc(err.message)}</div>`;

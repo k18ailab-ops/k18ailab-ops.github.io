@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.08 12:01 JST",
+  "generated_at": "2026.12.08 12:02 JST",
   "summary": {
     "total_races": 197,
     "settled_races": 196,
@@ -5447,6 +5447,43 @@ window.K18_DATA = {
                 "odds": 4.6
               }
             ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "エアトベーレ",
+                "mark": "◎",
+                "odds": 4.6,
+                "prob": 0.55
+              },
+              {
+                "num": "16",
+                "name": "チャーリー",
+                "mark": "○",
+                "odds": 3.1,
+                "prob": 0.4845
+              },
+              {
+                "num": "03",
+                "name": "リフレックス",
+                "mark": "▲",
+                "odds": 4.9,
+                "prob": 0.4745
+              },
+              {
+                "num": "13",
+                "name": "チギリ",
+                "mark": "",
+                "odds": 29.2,
+                "prob": 0.18
+              },
+              {
+                "num": "10",
+                "name": "リアライズグリント",
+                "mark": "",
+                "odds": 4.7,
+                "prob": 0.1555
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "04",
@@ -5465,6 +5502,43 @@ window.K18_DATA = {
                 "name": "ストップザタイム",
                 "mark": "◎",
                 "odds": 4.3
+              }
+            ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "ストップザタイム",
+                "mark": "◎",
+                "odds": 4.3,
+                "prob": 0.55
+              },
+              {
+                "num": "05",
+                "name": "デイジー",
+                "mark": "○",
+                "odds": 8.3,
+                "prob": 0.4427
+              },
+              {
+                "num": "10",
+                "name": "ミッキースターダム",
+                "mark": "▲",
+                "odds": 16.4,
+                "prob": 0.3755
+              },
+              {
+                "num": "04",
+                "name": "アンダーザライト",
+                "mark": "△",
+                "odds": 6.0,
+                "prob": 0.3555
+              },
+              {
+                "num": "03",
+                "name": "クールデイトナ",
+                "mark": "",
+                "odds": 4.1,
+                "prob": 0.1709
               }
             ],
             "pick_count": 1,
@@ -5487,6 +5561,43 @@ window.K18_DATA = {
                 "odds": 52.5
               }
             ],
+            "candidates": [
+              {
+                "num": "15",
+                "name": "グランフォーブル",
+                "mark": "◎",
+                "odds": 52.5,
+                "prob": 0.55
+              },
+              {
+                "num": "06",
+                "name": "ファムエレガンテ",
+                "mark": "○",
+                "odds": 3.5,
+                "prob": 0.4709
+              },
+              {
+                "num": "03",
+                "name": "メイショウホウレン",
+                "mark": "▲",
+                "odds": 5.6,
+                "prob": 0.3845
+              },
+              {
+                "num": "08",
+                "name": "エンヤラヴフェイス",
+                "mark": "",
+                "odds": 19.1,
+                "prob": 0.3618
+              },
+              {
+                "num": "07",
+                "name": "エコロエイト",
+                "mark": "",
+                "odds": 48.3,
+                "prob": 0.3582
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "09",
@@ -5507,6 +5618,43 @@ window.K18_DATA = {
                 "odds": 5.8
               }
             ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "ヒシアイラ",
+                "mark": "◎",
+                "odds": 5.8,
+                "prob": 0.55
+              },
+              {
+                "num": "04",
+                "name": "レッドエヴァンス",
+                "mark": "○",
+                "odds": 4.6,
+                "prob": 0.5027
+              },
+              {
+                "num": "10",
+                "name": "ロジケープ",
+                "mark": "",
+                "odds": 4.0,
+                "prob": 0.4982
+              },
+              {
+                "num": "07",
+                "name": "カウスリップ",
+                "mark": "▲",
+                "odds": 13.6,
+                "prob": 0.4873
+              },
+              {
+                "num": "12",
+                "name": "メイショウヨゾラ",
+                "mark": "△",
+                "odds": 20.0,
+                "prob": 0.4555
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "01",
@@ -5525,6 +5673,43 @@ window.K18_DATA = {
                 "name": "ミッキーファイト",
                 "mark": "◎",
                 "odds": 1.9
+              }
+            ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "ミッキーファイト",
+                "mark": "◎",
+                "odds": 1.9,
+                "prob": 0.55
+              },
+              {
+                "num": "15",
+                "name": "ルヴァレドクール",
+                "mark": "○",
+                "odds": 64.6,
+                "prob": 0.5127
+              },
+              {
+                "num": "05",
+                "name": "シルバーレシオ",
+                "mark": "△",
+                "odds": 7.6,
+                "prob": 0.4282
+              },
+              {
+                "num": "16",
+                "name": "ムルソー",
+                "mark": "▲",
+                "odds": 17.7,
+                "prob": 0.3936
+              },
+              {
+                "num": "13",
+                "name": "ダブルハートボンド",
+                "mark": "",
+                "odds": 6.1,
+                "prob": 0.3509
               }
             ],
             "pick_count": 1,
@@ -5570,6 +5755,7 @@ window.K18_DATA = {
             "race_name": "六連星賞(B)",
             "post_time": "18:05",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5583,6 +5769,7 @@ window.K18_DATA = {
             "race_name": "B4組",
             "post_time": "18:35",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5596,6 +5783,7 @@ window.K18_DATA = {
             "race_name": "木枯らし特別(A)",
             "post_time": "19:10",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5609,6 +5797,7 @@ window.K18_DATA = {
             "race_name": "大雪特別(A)",
             "post_time": "19:50",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5622,6 +5811,7 @@ window.K18_DATA = {
             "race_name": "金シャチ最終戦(C)",
             "post_time": "20:30",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5659,6 +5849,7 @@ window.K18_DATA = {
             "race_name": "C1四組",
             "post_time": "14:35",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5672,6 +5863,7 @@ window.K18_DATA = {
             "race_name": "C1三組",
             "post_time": "15:15",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5685,6 +5877,7 @@ window.K18_DATA = {
             "race_name": "C1二組",
             "post_time": "15:50",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5698,6 +5891,7 @@ window.K18_DATA = {
             "race_name": "ジニア賞(C1)",
             "post_time": "16:25",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5711,6 +5905,7 @@ window.K18_DATA = {
             "race_name": "北上川大賞典 重賞",
             "post_time": "17:00",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5748,6 +5943,7 @@ window.K18_DATA = {
             "race_name": "天秤ひなみ7thA...(C2)",
             "post_time": "18:10",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5761,6 +5957,7 @@ window.K18_DATA = {
             "race_name": "B14",
             "post_time": "18:45",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5774,6 +5971,7 @@ window.K18_DATA = {
             "race_name": "B13",
             "post_time": "19:20",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5787,6 +5985,7 @@ window.K18_DATA = {
             "race_name": "お家でネット投票!...(A2)",
             "post_time": "20:00",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5800,6 +5999,7 @@ window.K18_DATA = {
             "race_name": "金沢競馬で目指せ初...(C2)",
             "post_time": "20:40",
             "picks": [],
+            "candidates": [],
             "pick_count": 1,
             "settled": false,
             "winner": null,
@@ -5850,6 +6050,43 @@ window.K18_DATA = {
                 "odds": 4.9
               }
             ],
+            "candidates": [
+              {
+                "num": "08",
+                "name": "エクセレンプライム",
+                "mark": "◎",
+                "odds": 2.9,
+                "prob": 0.3588
+              },
+              {
+                "num": "10",
+                "name": "アーバンキング",
+                "mark": "○",
+                "odds": 4.9,
+                "prob": 0.2032
+              },
+              {
+                "num": "02",
+                "name": "ルクスソレイユ",
+                "mark": "▲",
+                "odds": 4.5,
+                "prob": 0.1125
+              },
+              {
+                "num": "07",
+                "name": "イソダ",
+                "mark": "△",
+                "odds": 8.4,
+                "prob": 0.0758
+              },
+              {
+                "num": "01",
+                "name": "クロームボーイ",
+                "mark": "",
+                "odds": 6.5,
+                "prob": 0.054
+              }
+            ],
             "pick_count": 2,
             "settled": true,
             "winner": "10",
@@ -5880,6 +6117,43 @@ window.K18_DATA = {
                 "name": "コンジャンクション",
                 "mark": "▲",
                 "odds": 4.5
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "アーチーテソーロ",
+                "mark": "◎",
+                "odds": 2.5,
+                "prob": 0.2768
+              },
+              {
+                "num": "11",
+                "name": "ニシノガウェイン",
+                "mark": "○",
+                "odds": 5.2,
+                "prob": 0.2203
+              },
+              {
+                "num": "02",
+                "name": "コンジャンクション",
+                "mark": "▲",
+                "odds": 4.5,
+                "prob": 0.1526
+              },
+              {
+                "num": "04",
+                "name": "マナスカイ",
+                "mark": "△",
+                "odds": 6.3,
+                "prob": 0.1137
+              },
+              {
+                "num": "10",
+                "name": "ウインクルキセキ",
+                "mark": "",
+                "odds": 11.5,
+                "prob": 0.0964
               }
             ],
             "pick_count": 3,
@@ -5914,6 +6188,43 @@ window.K18_DATA = {
                 "odds": 5.6
               }
             ],
+            "candidates": [
+              {
+                "num": "08",
+                "name": "ライジングハース",
+                "mark": "◎",
+                "odds": 3.3,
+                "prob": 0.279
+              },
+              {
+                "num": "07",
+                "name": "ブルーストレイル",
+                "mark": "○",
+                "odds": 3.0,
+                "prob": 0.2346
+              },
+              {
+                "num": "06",
+                "name": "ジーティーレイナ",
+                "mark": "▲",
+                "odds": 5.6,
+                "prob": 0.1619
+              },
+              {
+                "num": "05",
+                "name": "ブラーブデシジョン",
+                "mark": "△",
+                "odds": 3.9,
+                "prob": 0.1299
+              },
+              {
+                "num": "09",
+                "name": "シトリンテソーロ",
+                "mark": "",
+                "odds": 11.6,
+                "prob": 0.0841
+              }
+            ],
             "pick_count": 3,
             "settled": true,
             "winner": "08",
@@ -5934,6 +6245,43 @@ window.K18_DATA = {
                 "odds": 1.5
               }
             ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "ラブミーテキーラ",
+                "mark": "◎",
+                "odds": 1.5,
+                "prob": 0.5664
+              },
+              {
+                "num": "01",
+                "name": "ニシノリンダ",
+                "mark": "○",
+                "odds": 7.0,
+                "prob": 0.1069
+              },
+              {
+                "num": "06",
+                "name": "フリーホースパーク",
+                "mark": "▲",
+                "odds": 7.0,
+                "prob": 0.1
+              },
+              {
+                "num": "05",
+                "name": "カルテメトレス",
+                "mark": "△",
+                "odds": 6.1,
+                "prob": 0.0732
+              },
+              {
+                "num": "07",
+                "name": "ミフネ",
+                "mark": "",
+                "odds": 16.4,
+                "prob": 0.0451
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "11",
@@ -5952,6 +6300,43 @@ window.K18_DATA = {
                 "name": "グリュイエール",
                 "mark": "◎",
                 "odds": 1.9
+              }
+            ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "グリュイエール",
+                "mark": "◎",
+                "odds": 1.9,
+                "prob": 0.7397
+              },
+              {
+                "num": "14",
+                "name": "アッシュグレイス",
+                "mark": "▲",
+                "odds": 4.5,
+                "prob": 0.0728
+              },
+              {
+                "num": "04",
+                "name": "カズシ",
+                "mark": "○",
+                "odds": 2.8,
+                "prob": 0.0761
+              },
+              {
+                "num": "06",
+                "name": "ベラジオケンシロウ",
+                "mark": "△",
+                "odds": 20.5,
+                "prob": 0.0266
+              },
+              {
+                "num": "09",
+                "name": "クーレスト",
+                "mark": "",
+                "odds": 36.5,
+                "prob": 0.0145
               }
             ],
             "pick_count": 1,
@@ -6003,6 +6388,43 @@ window.K18_DATA = {
                 "odds": 1.1
               }
             ],
+            "candidates": [
+              {
+                "num": "12",
+                "name": "ペプチドマッハ",
+                "mark": "◎",
+                "odds": 1.1,
+                "prob": 0.8476
+              },
+              {
+                "num": "08",
+                "name": "ワイルドカイザー",
+                "mark": "○",
+                "odds": 8.9,
+                "prob": 0.0345
+              },
+              {
+                "num": "09",
+                "name": "ケイズシャーロット",
+                "mark": "▲",
+                "odds": 22.4,
+                "prob": 0.0297
+              },
+              {
+                "num": "04",
+                "name": "エコロガルダ",
+                "mark": "△",
+                "odds": 10.4,
+                "prob": 0.0253
+              },
+              {
+                "num": "05",
+                "name": "ルミナスレイナ",
+                "mark": "",
+                "odds": 42.2,
+                "prob": 0.0094
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "12",
@@ -6021,6 +6443,43 @@ window.K18_DATA = {
                 "name": "パー",
                 "mark": "◎",
                 "odds": 5.8
+              }
+            ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "パー",
+                "mark": "◎",
+                "odds": 5.8,
+                "prob": 0.5224
+              },
+              {
+                "num": "03",
+                "name": "アドゥールグロー",
+                "mark": "○",
+                "odds": 1.9,
+                "prob": 0.213
+              },
+              {
+                "num": "02",
+                "name": "キングオブザナイル",
+                "mark": "▲",
+                "odds": 8.5,
+                "prob": 0.1459
+              },
+              {
+                "num": "04",
+                "name": "アカツキロットリー",
+                "mark": "△",
+                "odds": 15.7,
+                "prob": 0.027
+              },
+              {
+                "num": "06",
+                "name": "ミヤイグアス",
+                "mark": "",
+                "odds": 18.4,
+                "prob": 0.024
               }
             ],
             "pick_count": 1,
@@ -6049,6 +6508,43 @@ window.K18_DATA = {
                 "odds": 3.9
               }
             ],
+            "candidates": [
+              {
+                "num": "08",
+                "name": "トリスティ",
+                "mark": "◎",
+                "odds": 2.8,
+                "prob": 0.3056
+              },
+              {
+                "num": "10",
+                "name": "ベラケンタウロス",
+                "mark": "○",
+                "odds": 3.9,
+                "prob": 0.2558
+              },
+              {
+                "num": "09",
+                "name": "イズルード",
+                "mark": "▲",
+                "odds": 3.3,
+                "prob": 0.1534
+              },
+              {
+                "num": "11",
+                "name": "ミラクルカイザー",
+                "mark": "△",
+                "odds": 8.4,
+                "prob": 0.0954
+              },
+              {
+                "num": "01",
+                "name": "アールオブケント",
+                "mark": "",
+                "odds": 14.3,
+                "prob": 0.0574
+              }
+            ],
             "pick_count": 2,
             "settled": true,
             "winner": "09",
@@ -6067,6 +6563,43 @@ window.K18_DATA = {
                 "name": "ヨッシーリオ",
                 "mark": "◎",
                 "odds": 1.1
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "ヨッシーリオ",
+                "mark": "◎",
+                "odds": 1.1,
+                "prob": 0.7071
+              },
+              {
+                "num": "01",
+                "name": "カトレアノクターン",
+                "mark": "○",
+                "odds": 6.3,
+                "prob": 0.1012
+              },
+              {
+                "num": "05",
+                "name": "マイネルモンテュス",
+                "mark": "▲",
+                "odds": 10.9,
+                "prob": 0.079
+              },
+              {
+                "num": "07",
+                "name": "グランドネビュラ",
+                "mark": "",
+                "odds": 29.7,
+                "prob": 0.0278
+              },
+              {
+                "num": "02",
+                "name": "シヴァールバーニ",
+                "mark": "",
+                "odds": 25.3,
+                "prob": 0.0232
               }
             ],
             "pick_count": 1,
@@ -6099,6 +6632,43 @@ window.K18_DATA = {
                 "name": "ニシキエバー",
                 "mark": "▲",
                 "odds": 5.7
+              }
+            ],
+            "candidates": [
+              {
+                "num": "06",
+                "name": "コスモゼーリエ",
+                "mark": "◎",
+                "odds": 4.0,
+                "prob": 0.1735
+              },
+              {
+                "num": "09",
+                "name": "アオゾラランチ",
+                "mark": "○",
+                "odds": 5.7,
+                "prob": 0.1291
+              },
+              {
+                "num": "07",
+                "name": "ニシキエバー",
+                "mark": "▲",
+                "odds": 5.7,
+                "prob": 0.1219
+              },
+              {
+                "num": "12",
+                "name": "ダゴベルト",
+                "mark": "",
+                "odds": 6.0,
+                "prob": 0.0877
+              },
+              {
+                "num": "05",
+                "name": "プリヴィマーク",
+                "mark": "△",
+                "odds": 9.0,
+                "prob": 0.0985
               }
             ],
             "pick_count": 3,
@@ -6145,6 +6715,43 @@ window.K18_DATA = {
                 "odds": 1.4
               }
             ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "ポデローサ",
+                "mark": "◎",
+                "odds": 1.4,
+                "prob": 0.5036
+              },
+              {
+                "num": "04",
+                "name": "ステキナココロ",
+                "mark": "○",
+                "odds": 4.7,
+                "prob": 0.1973
+              },
+              {
+                "num": "05",
+                "name": "シャラ",
+                "mark": "▲",
+                "odds": 9.7,
+                "prob": 0.0636
+              },
+              {
+                "num": "06",
+                "name": "メイショウミザオ",
+                "mark": "△",
+                "odds": 10.2,
+                "prob": 0.0478
+              },
+              {
+                "num": "07",
+                "name": "タカマキシックス",
+                "mark": "",
+                "odds": 16.9,
+                "prob": 0.0352
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "03",
@@ -6163,6 +6770,43 @@ window.K18_DATA = {
                 "name": "リュウノハイル",
                 "mark": "◎",
                 "odds": 1.5
+              }
+            ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "リュウノハイル",
+                "mark": "◎",
+                "odds": 1.5,
+                "prob": 0.4463
+              },
+              {
+                "num": "09",
+                "name": "ゴールドクロス",
+                "mark": "○",
+                "odds": 4.3,
+                "prob": 0.1822
+              },
+              {
+                "num": "06",
+                "name": "タナキーボー",
+                "mark": "▲",
+                "odds": 8.6,
+                "prob": 0.1096
+              },
+              {
+                "num": "05",
+                "name": "ニューウォーク",
+                "mark": "△",
+                "odds": 10.1,
+                "prob": 0.0755
+              },
+              {
+                "num": "02",
+                "name": "アイノヴァルキリー",
+                "mark": "",
+                "odds": 12.7,
+                "prob": 0.0625
               }
             ],
             "pick_count": 1,
@@ -6197,6 +6841,43 @@ window.K18_DATA = {
                 "odds": 11.0
               }
             ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "ミキノヒストリー",
+                "mark": "◎",
+                "odds": 4.4,
+                "prob": 0.2673
+              },
+              {
+                "num": "10",
+                "name": "アステローペ",
+                "mark": "○",
+                "odds": 2.0,
+                "prob": 0.2355
+              },
+              {
+                "num": "06",
+                "name": "ゴッドヴァレー",
+                "mark": "▲",
+                "odds": 11.0,
+                "prob": 0.1341
+              },
+              {
+                "num": "02",
+                "name": "リュウノメディナ",
+                "mark": "△",
+                "odds": 7.9,
+                "prob": 0.0738
+              },
+              {
+                "num": "12",
+                "name": "ボルドーネセバル",
+                "mark": "",
+                "odds": 4.8,
+                "prob": 0.0723
+              }
+            ],
             "pick_count": 3,
             "settled": true,
             "winner": "06",
@@ -6217,6 +6898,43 @@ window.K18_DATA = {
                 "odds": 1.7
               }
             ],
+            "candidates": [
+              {
+                "num": "02",
+                "name": "ブラックストーム",
+                "mark": "◎",
+                "odds": 1.7,
+                "prob": 0.4067
+              },
+              {
+                "num": "06",
+                "name": "コパノマロン",
+                "mark": "○",
+                "odds": 5.7,
+                "prob": 0.1264
+              },
+              {
+                "num": "04",
+                "name": "サンエイコンドル",
+                "mark": "▲",
+                "odds": 5.8,
+                "prob": 0.1147
+              },
+              {
+                "num": "08",
+                "name": "ファイナルキング",
+                "mark": "△",
+                "odds": 8.7,
+                "prob": 0.114
+              },
+              {
+                "num": "09",
+                "name": "アポロプラネット",
+                "mark": "",
+                "odds": 4.8,
+                "prob": 0.1045
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "09",
@@ -6235,6 +6953,43 @@ window.K18_DATA = {
                 "name": "スプラウティング",
                 "mark": "◎",
                 "odds": 1.8
+              }
+            ],
+            "candidates": [
+              {
+                "num": "10",
+                "name": "スプラウティング",
+                "mark": "◎",
+                "odds": 1.8,
+                "prob": 0.5711
+              },
+              {
+                "num": "06",
+                "name": "クリナッチ",
+                "mark": "○",
+                "odds": 3.3,
+                "prob": 0.2521
+              },
+              {
+                "num": "07",
+                "name": "バトルバーリライ",
+                "mark": "▲",
+                "odds": 7.6,
+                "prob": 0.0439
+              },
+              {
+                "num": "03",
+                "name": "ナヴォーナ",
+                "mark": "",
+                "odds": 18.5,
+                "prob": 0.0247
+              },
+              {
+                "num": "08",
+                "name": "ヴァトレニ",
+                "mark": "△",
+                "odds": 28.6,
+                "prob": 0.03
               }
             ],
             "pick_count": 1,
@@ -6286,6 +7041,43 @@ window.K18_DATA = {
                 "odds": 99.9
               }
             ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "スマイルブロッケン",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "01",
+                "name": "レミギノテソーロ",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.4155
+              },
+              {
+                "num": "02",
+                "name": "オールニッポン",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.3182
+              },
+              {
+                "num": "06",
+                "name": "スティルザワン",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.1836
+              },
+              {
+                "num": "04",
+                "name": "ムタビリス",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.0791
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": null,
@@ -6304,6 +7096,43 @@ window.K18_DATA = {
                 "name": "エイシンクァンタム",
                 "mark": "◎",
                 "odds": 99.9
+              }
+            ],
+            "candidates": [
+              {
+                "num": "08",
+                "name": "エイシンクァンタム",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "06",
+                "name": "オンリーラヴ",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.4773
+              },
+              {
+                "num": "01",
+                "name": "アナザーヴィータ",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.1791
+              },
+              {
+                "num": "05",
+                "name": "ラグアイリータ",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.1182
+              },
+              {
+                "num": "04",
+                "name": "モズオラージュ",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.0855
               }
             ],
             "pick_count": 1,
@@ -6326,6 +7155,43 @@ window.K18_DATA = {
                 "odds": 99.9
               }
             ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "ウイントールキン",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "05",
+                "name": "デッドフレイ",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "06",
+                "name": "セプトラム",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.4327
+              },
+              {
+                "num": "02",
+                "name": "クチャモザクワジャ",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.0518
+              },
+              {
+                "num": "08",
+                "name": "ソイジャガー",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.05
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": null,
@@ -6346,6 +7212,43 @@ window.K18_DATA = {
                 "odds": 99.9
               }
             ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "フラクタル",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "01",
+                "name": "タケノオーカン",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.2064
+              },
+              {
+                "num": "06",
+                "name": "ニフェーデービル",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.19
+              },
+              {
+                "num": "05",
+                "name": "レクエルド",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.14
+              },
+              {
+                "num": "09",
+                "name": "サムシンググレート",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.05
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": null,
@@ -6364,6 +7267,43 @@ window.K18_DATA = {
                 "name": "テイエムスワーブ",
                 "mark": "◎",
                 "odds": 99.9
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "テイエムスワーブ",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "11",
+                "name": "シエルルビー",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.05
+              },
+              {
+                "num": "07",
+                "name": "エイシンコラソン",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.05
+              },
+              {
+                "num": "12",
+                "name": "ケイツーコルーニ",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.05
+              },
+              {
+                "num": "01",
+                "name": "ビーチボール",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.05
               }
             ],
             "pick_count": 1,
@@ -6410,6 +7350,43 @@ window.K18_DATA = {
                 "odds": 99.9
               }
             ],
+            "candidates": [
+              {
+                "num": "04",
+                "name": "デルマタカチホ",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "06",
+                "name": "ワンダーミューズ",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.4427
+              },
+              {
+                "num": "02",
+                "name": "ブラストビート",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.3536
+              },
+              {
+                "num": "07",
+                "name": "スリーキズナヒメ",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.3291
+              },
+              {
+                "num": "09",
+                "name": "スズカローズキング",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.27
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": null,
@@ -6428,6 +7405,43 @@ window.K18_DATA = {
                 "name": "クスダマ",
                 "mark": "◎",
                 "odds": 99.9
+              }
+            ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "クスダマ",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "07",
+                "name": "エクセスリターン",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.5145
+              },
+              {
+                "num": "01",
+                "name": "リーチアディール",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.3545
+              },
+              {
+                "num": "05",
+                "name": "サーブルミラージュ",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.3173
+              },
+              {
+                "num": "04",
+                "name": "ストーミーデイ",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.3018
               }
             ],
             "pick_count": 1,
@@ -6450,6 +7464,43 @@ window.K18_DATA = {
                 "odds": 99.9
               }
             ],
+            "candidates": [
+              {
+                "num": "07",
+                "name": "ゴーマックス",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "04",
+                "name": "ネオブレイブ",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.3236
+              },
+              {
+                "num": "06",
+                "name": "ビステル",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.3073
+              },
+              {
+                "num": "01",
+                "name": "スカイライト",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.2891
+              },
+              {
+                "num": "03",
+                "name": "ミズワリヲクダサイ",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.1682
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": null,
@@ -6470,6 +7521,43 @@ window.K18_DATA = {
                 "odds": 99.9
               }
             ],
+            "candidates": [
+              {
+                "num": "01",
+                "name": "コロンバージュ",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "10",
+                "name": "ロードインファイト",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.4836
+              },
+              {
+                "num": "02",
+                "name": "ミシェラドラータ",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.2936
+              },
+              {
+                "num": "05",
+                "name": "グッドウッドガイ",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.1018
+              },
+              {
+                "num": "09",
+                "name": "ニクソンテソーロ",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.08
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": null,
@@ -6488,6 +7576,43 @@ window.K18_DATA = {
                 "name": "ダノンオンザビート",
                 "mark": "◎",
                 "odds": 99.9
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "ダノンオンザビート",
+                "mark": "◎",
+                "odds": 99.9,
+                "prob": 0.55
+              },
+              {
+                "num": "03",
+                "name": "ベンガルボダイジュ",
+                "mark": "○",
+                "odds": 99.9,
+                "prob": 0.5027
+              },
+              {
+                "num": "05",
+                "name": "ヤマメナイト",
+                "mark": "",
+                "odds": 99.9,
+                "prob": 0.47
+              },
+              {
+                "num": "11",
+                "name": "ユイノナナフシギ",
+                "mark": "▲",
+                "odds": 99.9,
+                "prob": 0.4318
+              },
+              {
+                "num": "04",
+                "name": "シデレウス",
+                "mark": "△",
+                "odds": 99.9,
+                "prob": 0.4245
               }
             ],
             "pick_count": 1,
@@ -6534,6 +7659,43 @@ window.K18_DATA = {
                 "odds": 1.3
               }
             ],
+            "candidates": [
+              {
+                "num": "01",
+                "name": "ジュンヴァッテッド",
+                "mark": "◎",
+                "odds": 1.3,
+                "prob": 0.6998
+              },
+              {
+                "num": "04",
+                "name": "アイビーハルイチ",
+                "mark": "○",
+                "odds": 10.0,
+                "prob": 0.0628
+              },
+              {
+                "num": "09",
+                "name": "テーオーシーザー",
+                "mark": "▲",
+                "odds": 5.2,
+                "prob": 0.0544
+              },
+              {
+                "num": "07",
+                "name": "レレリオーナ",
+                "mark": "△",
+                "odds": 29.5,
+                "prob": 0.0344
+              },
+              {
+                "num": "05",
+                "name": "トーアアグネス",
+                "mark": "",
+                "odds": 18.0,
+                "prob": 0.0315
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "09",
@@ -6558,6 +7720,43 @@ window.K18_DATA = {
                 "name": "セイブルーアイ",
                 "mark": "○",
                 "odds": 1.3
+              }
+            ],
+            "candidates": [
+              {
+                "num": "01",
+                "name": "タートルインメイ",
+                "mark": "◎",
+                "odds": 3.2,
+                "prob": 0.3825
+              },
+              {
+                "num": "09",
+                "name": "セイブルーアイ",
+                "mark": "○",
+                "odds": 1.3,
+                "prob": 0.312
+              },
+              {
+                "num": "06",
+                "name": "シーザサンライズ",
+                "mark": "△",
+                "odds": 17.0,
+                "prob": 0.056
+              },
+              {
+                "num": "08",
+                "name": "アニラ",
+                "mark": "▲",
+                "odds": 94.9,
+                "prob": 0.0744
+              },
+              {
+                "num": "05",
+                "name": "ヒロニャン",
+                "mark": "",
+                "odds": 141.1,
+                "prob": 0.0402
               }
             ],
             "pick_count": 2,
@@ -6592,6 +7791,43 @@ window.K18_DATA = {
                 "odds": 14.2
               }
             ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "イージスバローズ",
+                "mark": "◎",
+                "odds": 10.3,
+                "prob": 0.2108
+              },
+              {
+                "num": "02",
+                "name": "リヴァイデント",
+                "mark": "○",
+                "odds": 2.6,
+                "prob": 0.1819
+              },
+              {
+                "num": "07",
+                "name": "ジャズダンス",
+                "mark": "▲",
+                "odds": 14.2,
+                "prob": 0.1742
+              },
+              {
+                "num": "01",
+                "name": "ミスファントム",
+                "mark": "△",
+                "odds": 13.5,
+                "prob": 0.1302
+              },
+              {
+                "num": "10",
+                "name": "ワイズポーシャ",
+                "mark": "",
+                "odds": 2.7,
+                "prob": 0.1169
+              }
+            ],
             "pick_count": 3,
             "settled": true,
             "winner": "02",
@@ -6612,6 +7848,43 @@ window.K18_DATA = {
                 "odds": 1.0
               }
             ],
+            "candidates": [
+              {
+                "num": "02",
+                "name": "アックアヴィリーレ",
+                "mark": "◎",
+                "odds": 1.0,
+                "prob": 0.818
+              },
+              {
+                "num": "06",
+                "name": "ヤマニンレセディ",
+                "mark": "○",
+                "odds": 4.6,
+                "prob": 0.0782
+              },
+              {
+                "num": "05",
+                "name": "チャールストン",
+                "mark": "△",
+                "odds": 32.5,
+                "prob": 0.0281
+              },
+              {
+                "num": "01",
+                "name": "ニルアドミラリ",
+                "mark": "▲",
+                "odds": 24.5,
+                "prob": 0.0328
+              },
+              {
+                "num": "03",
+                "name": "シンティリオ",
+                "mark": "",
+                "odds": 59.1,
+                "prob": 0.0245
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "06",
@@ -6630,6 +7903,43 @@ window.K18_DATA = {
                 "name": "オメガストリーム",
                 "mark": "◎",
                 "odds": 1.4
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "オメガストリーム",
+                "mark": "◎",
+                "odds": 1.4,
+                "prob": 0.4837
+              },
+              {
+                "num": "05",
+                "name": "グラデュエール",
+                "mark": "○",
+                "odds": 3.5,
+                "prob": 0.207
+              },
+              {
+                "num": "03",
+                "name": "キタノガイヤール",
+                "mark": "▲",
+                "odds": 12.5,
+                "prob": 0.0594
+              },
+              {
+                "num": "08",
+                "name": "レディホークダイヤ",
+                "mark": "△",
+                "odds": 19.8,
+                "prob": 0.046
+              },
+              {
+                "num": "10",
+                "name": "トルマリンテソーロ",
+                "mark": "",
+                "odds": 31.9,
+                "prob": 0.0333
               }
             ],
             "pick_count": 1,
@@ -6681,6 +7991,43 @@ window.K18_DATA = {
                 "odds": 1.6
               }
             ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "マイネルジェロディ",
+                "mark": "◎",
+                "odds": 1.6,
+                "prob": 0.421
+              },
+              {
+                "num": "08",
+                "name": "バスターコール",
+                "mark": "○",
+                "odds": 3.1,
+                "prob": 0.1844
+              },
+              {
+                "num": "07",
+                "name": "プレシャスメノウ",
+                "mark": "▲",
+                "odds": 6.6,
+                "prob": 0.1476
+              },
+              {
+                "num": "05",
+                "name": "グランマイース",
+                "mark": "△",
+                "odds": 12.0,
+                "prob": 0.121
+              },
+              {
+                "num": "09",
+                "name": "タイキエクセロン",
+                "mark": "",
+                "odds": 16.9,
+                "prob": 0.0578
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "08",
@@ -6711,6 +8058,43 @@ window.K18_DATA = {
                 "name": "ベンダバリラビア",
                 "mark": "○",
                 "odds": 2.0
+              }
+            ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "ドテライヤツ",
+                "mark": "◎",
+                "odds": 10.8,
+                "prob": 0.2285
+              },
+              {
+                "num": "07",
+                "name": "スリーローズ",
+                "mark": "▲",
+                "odds": 2.8,
+                "prob": 0.2028
+              },
+              {
+                "num": "09",
+                "name": "ベンダバリラビア",
+                "mark": "○",
+                "odds": 2.0,
+                "prob": 0.2045
+              },
+              {
+                "num": "08",
+                "name": "ボンジュールゼン",
+                "mark": "△",
+                "odds": 7.0,
+                "prob": 0.1464
+              },
+              {
+                "num": "06",
+                "name": "ヴィアダクト",
+                "mark": "",
+                "odds": 25.4,
+                "prob": 0.0753
               }
             ],
             "pick_count": 3,
@@ -6745,6 +8129,43 @@ window.K18_DATA = {
                 "odds": 5.7
               }
             ],
+            "candidates": [
+              {
+                "num": "06",
+                "name": "ガラパゴス",
+                "mark": "◎",
+                "odds": 2.7,
+                "prob": 0.2202
+              },
+              {
+                "num": "01",
+                "name": "プロテア",
+                "mark": "○",
+                "odds": 5.4,
+                "prob": 0.2173
+              },
+              {
+                "num": "09",
+                "name": "マイネルフォーコン",
+                "mark": "▲",
+                "odds": 5.7,
+                "prob": 0.1688
+              },
+              {
+                "num": "03",
+                "name": "ブラッティーキッド",
+                "mark": "△",
+                "odds": 8.6,
+                "prob": 0.1219
+              },
+              {
+                "num": "10",
+                "name": "トップアメリカン",
+                "mark": "",
+                "odds": 8.6,
+                "prob": 0.0704
+              }
+            ],
             "pick_count": 3,
             "settled": true,
             "winner": "06",
@@ -6765,6 +8186,43 @@ window.K18_DATA = {
                 "odds": 1.9
               }
             ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "メイショウジェンマ",
+                "mark": "◎",
+                "odds": 1.9,
+                "prob": 0.4511
+              },
+              {
+                "num": "07",
+                "name": "トサノシュジンコウ",
+                "mark": "○",
+                "odds": 2.7,
+                "prob": 0.2589
+              },
+              {
+                "num": "09",
+                "name": "リコーシーウルフ",
+                "mark": "▲",
+                "odds": 8.9,
+                "prob": 0.0895
+              },
+              {
+                "num": "08",
+                "name": "カレンワッツアップ",
+                "mark": "△",
+                "odds": 8.6,
+                "prob": 0.0694
+              },
+              {
+                "num": "06",
+                "name": "カールスバート",
+                "mark": "",
+                "odds": 24.5,
+                "prob": 0.033
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "03",
@@ -6783,6 +8241,43 @@ window.K18_DATA = {
                 "name": "ウォーターレモン",
                 "mark": "◎",
                 "odds": 2.6
+              }
+            ],
+            "candidates": [
+              {
+                "num": "12",
+                "name": "ウォーターレモン",
+                "mark": "◎",
+                "odds": 2.6,
+                "prob": 0.3153
+              },
+              {
+                "num": "02",
+                "name": "シンデレラスマイル",
+                "mark": "○",
+                "odds": 6.7,
+                "prob": 0.1458
+              },
+              {
+                "num": "05",
+                "name": "ノーブルラン",
+                "mark": "▲",
+                "odds": 6.6,
+                "prob": 0.1428
+              },
+              {
+                "num": "06",
+                "name": "ゲンパチレオニダス",
+                "mark": "△",
+                "odds": 8.9,
+                "prob": 0.1103
+              },
+              {
+                "num": "01",
+                "name": "コスモシーウルフ",
+                "mark": "",
+                "odds": 12.1,
+                "prob": 0.0693
               }
             ],
             "pick_count": 1,
@@ -6829,6 +8324,43 @@ window.K18_DATA = {
                 "odds": 1.2
               }
             ],
+            "candidates": [
+              {
+                "num": "06",
+                "name": "ニネンエフグミ",
+                "mark": "◎",
+                "odds": 1.2,
+                "prob": 0.55
+              },
+              {
+                "num": "09",
+                "name": "ママトモ",
+                "mark": "○",
+                "odds": 16.6,
+                "prob": 0.05
+              },
+              {
+                "num": "08",
+                "name": "クオンタムゲート",
+                "mark": "",
+                "odds": 40.1,
+                "prob": 0.05
+              },
+              {
+                "num": "03",
+                "name": "テンクウワールド",
+                "mark": "▲",
+                "odds": 88.1,
+                "prob": 0.05
+              },
+              {
+                "num": "02",
+                "name": "シナモンショコラ",
+                "mark": "",
+                "odds": 15.0,
+                "prob": 0.05
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "06",
@@ -6847,6 +8379,43 @@ window.K18_DATA = {
                 "name": "エイシンキーンラン",
                 "mark": "◎",
                 "odds": 2.3
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "エイシンキーンラン",
+                "mark": "◎",
+                "odds": 2.3,
+                "prob": 0.4381
+              },
+              {
+                "num": "05",
+                "name": "マカホウ",
+                "mark": "○",
+                "odds": 2.3,
+                "prob": 0.1945
+              },
+              {
+                "num": "02",
+                "name": "カフジミモレット",
+                "mark": "▲",
+                "odds": 4.1,
+                "prob": 0.1677
+              },
+              {
+                "num": "04",
+                "name": "ワンダーブレス",
+                "mark": "",
+                "odds": 17.2,
+                "prob": 0.0588
+              },
+              {
+                "num": "08",
+                "name": "シンショク",
+                "mark": "△",
+                "odds": 13.5,
+                "prob": 0.0696
               }
             ],
             "pick_count": 1,
@@ -6875,6 +8444,43 @@ window.K18_DATA = {
                 "odds": 5.1
               }
             ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "アティラン",
+                "mark": "◎",
+                "odds": 1.6,
+                "prob": 0.3383
+              },
+              {
+                "num": "08",
+                "name": "ボンヌーヴェル",
+                "mark": "○",
+                "odds": 5.1,
+                "prob": 0.213
+              },
+              {
+                "num": "09",
+                "name": "オキョンピー",
+                "mark": "▲",
+                "odds": 6.7,
+                "prob": 0.1227
+              },
+              {
+                "num": "02",
+                "name": "ヤマタケボニータ",
+                "mark": "",
+                "odds": 7.1,
+                "prob": 0.0939
+              },
+              {
+                "num": "04",
+                "name": "シタベッド",
+                "mark": "△",
+                "odds": 28.8,
+                "prob": 0.0968
+              }
+            ],
             "pick_count": 2,
             "settled": true,
             "winner": "02",
@@ -6895,6 +8501,43 @@ window.K18_DATA = {
                 "odds": 1.1
               }
             ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "エイシンリガーズ",
+                "mark": "◎",
+                "odds": 1.1,
+                "prob": 0.7685
+              },
+              {
+                "num": "02",
+                "name": "アンノドミニ",
+                "mark": "○",
+                "odds": 12.8,
+                "prob": 0.0519
+              },
+              {
+                "num": "03",
+                "name": "ミルトプライム",
+                "mark": "△",
+                "odds": 7.8,
+                "prob": 0.0363
+              },
+              {
+                "num": "10",
+                "name": "シアージスト",
+                "mark": "▲",
+                "odds": 31.0,
+                "prob": 0.0465
+              },
+              {
+                "num": "07",
+                "name": "オーケン",
+                "mark": "",
+                "odds": 14.7,
+                "prob": 0.0333
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "11",
@@ -6913,6 +8556,43 @@ window.K18_DATA = {
                 "name": "シャオシンユン",
                 "mark": "◎",
                 "odds": 3.7
+              }
+            ],
+            "candidates": [
+              {
+                "num": "08",
+                "name": "シャオシンユン",
+                "mark": "◎",
+                "odds": 3.7,
+                "prob": 0.6272
+              },
+              {
+                "num": "05",
+                "name": "アースインハマー",
+                "mark": "○",
+                "odds": 2.0,
+                "prob": 0.2288
+              },
+              {
+                "num": "10",
+                "name": "ゼウスシルエット",
+                "mark": "▲",
+                "odds": 4.6,
+                "prob": 0.0547
+              },
+              {
+                "num": "11",
+                "name": "ヴォメロ",
+                "mark": "△",
+                "odds": 20.2,
+                "prob": 0.0266
+              },
+              {
+                "num": "02",
+                "name": "パズー",
+                "mark": "",
+                "odds": 6.3,
+                "prob": 0.0242
               }
             ],
             "pick_count": 1,
@@ -6964,6 +8644,43 @@ window.K18_DATA = {
                 "odds": 1.7
               }
             ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "ポルタシャーンス",
+                "mark": "◎",
+                "odds": 1.7,
+                "prob": 0.55
+              },
+              {
+                "num": "05",
+                "name": "ドールズ",
+                "mark": "○",
+                "odds": 3.6,
+                "prob": 0.2873
+              },
+              {
+                "num": "07",
+                "name": "トーセンシーギリヤ",
+                "mark": "▲",
+                "odds": 3.0,
+                "prob": 0.2245
+              },
+              {
+                "num": "11",
+                "name": "ハッピーノリクン",
+                "mark": "△",
+                "odds": 55.7,
+                "prob": 0.0836
+              },
+              {
+                "num": "06",
+                "name": "リモート",
+                "mark": "",
+                "odds": 153.7,
+                "prob": 0.05
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "05",
@@ -6990,6 +8707,43 @@ window.K18_DATA = {
                 "odds": 2.0
               }
             ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "タイセイフリーデン",
+                "mark": "◎",
+                "odds": 2.1,
+                "prob": 0.3518
+              },
+              {
+                "num": "09",
+                "name": "マルリンモンロー",
+                "mark": "○",
+                "odds": 2.0,
+                "prob": 0.3126
+              },
+              {
+                "num": "01",
+                "name": "カサナルキセキ",
+                "mark": "▲",
+                "odds": 6.7,
+                "prob": 0.1384
+              },
+              {
+                "num": "02",
+                "name": "デルマレッドスター",
+                "mark": "△",
+                "odds": 22.6,
+                "prob": 0.073
+              },
+              {
+                "num": "06",
+                "name": "イクアンロー",
+                "mark": "",
+                "odds": 36.9,
+                "prob": 0.0319
+              }
+            ],
             "pick_count": 2,
             "settled": true,
             "winner": "06",
@@ -7008,6 +8762,43 @@ window.K18_DATA = {
                 "name": "エイシンピストン",
                 "mark": "◎",
                 "odds": 1.7
+              }
+            ],
+            "candidates": [
+              {
+                "num": "04",
+                "name": "エイシンピストン",
+                "mark": "◎",
+                "odds": 1.7,
+                "prob": 0.6111
+              },
+              {
+                "num": "09",
+                "name": "リュクスレオン",
+                "mark": "▲",
+                "odds": 10.3,
+                "prob": 0.0859
+              },
+              {
+                "num": "06",
+                "name": "ミランミラン",
+                "mark": "○",
+                "odds": 3.0,
+                "prob": 0.0874
+              },
+              {
+                "num": "01",
+                "name": "ジャスパーバローズ",
+                "mark": "△",
+                "odds": 14.4,
+                "prob": 0.0789
+              },
+              {
+                "num": "08",
+                "name": "バックパック",
+                "mark": "",
+                "odds": 26.9,
+                "prob": 0.0319
               }
             ],
             "pick_count": 1,
@@ -7036,6 +8827,43 @@ window.K18_DATA = {
                 "odds": 3.1
               }
             ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "アップショウグン",
+                "mark": "◎",
+                "odds": 1.6,
+                "prob": 0.4191
+              },
+              {
+                "num": "12",
+                "name": "タロ",
+                "mark": "○",
+                "odds": 3.1,
+                "prob": 0.3197
+              },
+              {
+                "num": "02",
+                "name": "ダグフォース",
+                "mark": "▲",
+                "odds": 9.6,
+                "prob": 0.1193
+              },
+              {
+                "num": "09",
+                "name": "フレスコバルディ",
+                "mark": "△",
+                "odds": 41.8,
+                "prob": 0.0375
+              },
+              {
+                "num": "08",
+                "name": "ザイツィンガー",
+                "mark": "",
+                "odds": 9.8,
+                "prob": 0.0322
+              }
+            ],
             "pick_count": 2,
             "settled": true,
             "winner": "12",
@@ -7054,6 +8882,43 @@ window.K18_DATA = {
                 "name": "ベルシエル",
                 "mark": "◎",
                 "odds": 1.6
+              }
+            ],
+            "candidates": [
+              {
+                "num": "07",
+                "name": "ベルシエル",
+                "mark": "◎",
+                "odds": 1.6,
+                "prob": 0.4821
+              },
+              {
+                "num": "02",
+                "name": "スマートアシェル",
+                "mark": "○",
+                "odds": 12.3,
+                "prob": 0.1111
+              },
+              {
+                "num": "01",
+                "name": "キセキタイム",
+                "mark": "▲",
+                "odds": 8.5,
+                "prob": 0.1046
+              },
+              {
+                "num": "05",
+                "name": "マジョリー",
+                "mark": "△",
+                "odds": 11.7,
+                "prob": 0.0682
+              },
+              {
+                "num": "03",
+                "name": "カーボナード",
+                "mark": "",
+                "odds": 6.8,
+                "prob": 0.0621
               }
             ],
             "pick_count": 1,
@@ -7105,6 +8970,36 @@ window.K18_DATA = {
                 "odds": 1.6
               }
             ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "レディーダイヤ",
+                "mark": "◎",
+                "odds": 1.6,
+                "prob": 0.4864
+              },
+              {
+                "num": "07",
+                "name": "アンジュメルシー",
+                "mark": "○",
+                "odds": 2.3,
+                "prob": 0.4
+              },
+              {
+                "num": "06",
+                "name": "ニッポンセーラ",
+                "mark": "▲",
+                "odds": 18.8,
+                "prob": 0.3409
+              },
+              {
+                "num": "04",
+                "name": "ガミラスブイン",
+                "mark": "△",
+                "odds": 37.9,
+                "prob": 0.2818
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "05",
@@ -7123,6 +9018,36 @@ window.K18_DATA = {
                 "name": "アサカラヴラヴ",
                 "mark": "◎",
                 "odds": 2.6
+              }
+            ],
+            "candidates": [
+              {
+                "num": "01",
+                "name": "アサカラヴラヴ",
+                "mark": "◎",
+                "odds": 2.6,
+                "prob": 0.4864
+              },
+              {
+                "num": "09",
+                "name": "アングラー",
+                "mark": "○",
+                "odds": 4.5,
+                "prob": 0.4
+              },
+              {
+                "num": "05",
+                "name": "ベラジオアブロード",
+                "mark": "▲",
+                "odds": 10.5,
+                "prob": 0.3409
+              },
+              {
+                "num": "06",
+                "name": "タマモキャロル",
+                "mark": "△",
+                "odds": 17.2,
+                "prob": 0.2818
               }
             ],
             "pick_count": 1,
@@ -7145,6 +9070,36 @@ window.K18_DATA = {
                 "odds": 2.3
               }
             ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "コパノジャマイカ",
+                "mark": "◎",
+                "odds": 2.3,
+                "prob": 0.4864
+              },
+              {
+                "num": "06",
+                "name": "スマイルトークン",
+                "mark": "○",
+                "odds": 3.4,
+                "prob": 0.4
+              },
+              {
+                "num": "01",
+                "name": "モーモーインパクト",
+                "mark": "▲",
+                "odds": 6.1,
+                "prob": 0.3409
+              },
+              {
+                "num": "02",
+                "name": "スマートウェイン",
+                "mark": "△",
+                "odds": 9.2,
+                "prob": 0.2818
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "05",
@@ -7165,6 +9120,36 @@ window.K18_DATA = {
                 "odds": 6.0
               }
             ],
+            "candidates": [
+              {
+                "num": "01",
+                "name": "スマルト",
+                "mark": "◎",
+                "odds": 6.0,
+                "prob": 0.4864
+              },
+              {
+                "num": "08",
+                "name": "リネアベルタ",
+                "mark": "○",
+                "odds": 3.1,
+                "prob": 0.4
+              },
+              {
+                "num": "03",
+                "name": "シャークリュウセイ",
+                "mark": "▲",
+                "odds": 7.7,
+                "prob": 0.3409
+              },
+              {
+                "num": "06",
+                "name": "マインドユアリズム",
+                "mark": "△",
+                "odds": 28.1,
+                "prob": 0.2818
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "03",
@@ -7183,6 +9168,36 @@ window.K18_DATA = {
                 "name": "クレスコユウシャ",
                 "mark": "◎",
                 "odds": 1.6
+              }
+            ],
+            "candidates": [
+              {
+                "num": "03",
+                "name": "クレスコユウシャ",
+                "mark": "◎",
+                "odds": 1.6,
+                "prob": 0.4864
+              },
+              {
+                "num": "02",
+                "name": "アンブロジアーナ",
+                "mark": "○",
+                "odds": 5.0,
+                "prob": 0.4
+              },
+              {
+                "num": "08",
+                "name": "エコロヴァイス",
+                "mark": "▲",
+                "odds": 9.9,
+                "prob": 0.3409
+              },
+              {
+                "num": "01",
+                "name": "タンバブショウ",
+                "mark": "△",
+                "odds": 14.8,
+                "prob": 0.2818
               }
             ],
             "pick_count": 1,
@@ -7234,6 +9249,36 @@ window.K18_DATA = {
                 "odds": 1.0
               }
             ],
+            "candidates": [
+              {
+                "num": "06",
+                "name": "ビロングトゥミー",
+                "mark": "◎",
+                "odds": 1.0,
+                "prob": 0.4864
+              },
+              {
+                "num": "10",
+                "name": "エスポワールドロワ",
+                "mark": "○",
+                "odds": 17.9,
+                "prob": 0.4
+              },
+              {
+                "num": "07",
+                "name": "グレートジーンズ",
+                "mark": "▲",
+                "odds": 37.1,
+                "prob": 0.3409
+              },
+              {
+                "num": "09",
+                "name": "リアルカイザー",
+                "mark": "△",
+                "odds": 46.5,
+                "prob": 0.2818
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "06",
@@ -7252,6 +9297,36 @@ window.K18_DATA = {
                 "name": "サイモンカーチス",
                 "mark": "◎",
                 "odds": 3.4
+              }
+            ],
+            "candidates": [
+              {
+                "num": "10",
+                "name": "サイモンカーチス",
+                "mark": "◎",
+                "odds": 3.4,
+                "prob": 0.4864
+              },
+              {
+                "num": "01",
+                "name": "クロイゼルング",
+                "mark": "○",
+                "odds": 2.0,
+                "prob": 0.4
+              },
+              {
+                "num": "09",
+                "name": "メイショウイタマエ",
+                "mark": "▲",
+                "odds": 19.6,
+                "prob": 0.3409
+              },
+              {
+                "num": "08",
+                "name": "ナデシコザクラ",
+                "mark": "△",
+                "odds": 5.1,
+                "prob": 0.2818
               }
             ],
             "pick_count": 1,
@@ -7274,6 +9349,36 @@ window.K18_DATA = {
                 "odds": 16.3
               }
             ],
+            "candidates": [
+              {
+                "num": "02",
+                "name": "エイシンジャンブル",
+                "mark": "◎",
+                "odds": 16.3,
+                "prob": 0.4864
+              },
+              {
+                "num": "07",
+                "name": "マルカベント",
+                "mark": "○",
+                "odds": 1.0,
+                "prob": 0.4
+              },
+              {
+                "num": "03",
+                "name": "グッドロマンス",
+                "mark": "▲",
+                "odds": 17.9,
+                "prob": 0.3409
+              },
+              {
+                "num": "05",
+                "name": "ハイエストランク",
+                "mark": "△",
+                "odds": 33.4,
+                "prob": 0.2818
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "07",
@@ -7294,6 +9399,36 @@ window.K18_DATA = {
                 "odds": 4.4
               }
             ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "ニホンピロペリー",
+                "mark": "◎",
+                "odds": 4.4,
+                "prob": 0.4864
+              },
+              {
+                "num": "05",
+                "name": "アンクロワヤブル",
+                "mark": "○",
+                "odds": 2.5,
+                "prob": 0.4
+              },
+              {
+                "num": "03",
+                "name": "カツノサンキュウ",
+                "mark": "▲",
+                "odds": 5.5,
+                "prob": 0.3409
+              },
+              {
+                "num": "06",
+                "name": "クレイジーリッチ",
+                "mark": "△",
+                "odds": 6.1,
+                "prob": 0.2818
+              }
+            ],
             "pick_count": 1,
             "settled": true,
             "winner": "09",
@@ -7312,6 +9447,36 @@ window.K18_DATA = {
                 "name": "テーオーベリー",
                 "mark": "◎",
                 "odds": 1.4
+              }
+            ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "テーオーベリー",
+                "mark": "◎",
+                "odds": 1.4,
+                "prob": 0.4864
+              },
+              {
+                "num": "06",
+                "name": "オンベイト",
+                "mark": "○",
+                "odds": 3.8,
+                "prob": 0.4
+              },
+              {
+                "num": "04",
+                "name": "ナインシンフォニー",
+                "mark": "▲",
+                "odds": 10.8,
+                "prob": 0.3409
+              },
+              {
+                "num": "01",
+                "name": "カンヒザクラ",
+                "mark": "△",
+                "odds": 36.1,
+                "prob": 0.2818
               }
             ],
             "pick_count": 1,
