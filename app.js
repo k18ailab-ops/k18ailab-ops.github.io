@@ -375,7 +375,7 @@
     if (r.upcoming) {
       return `<div class="empty-box" style="padding:44px 20px;">
         <div style="font-size:16px;font-weight:900;color:#0b1220;margin-bottom:6px;">🕒 ${esc(r.track)} ${esc(r.race_num)}（${esc(r.post_time || '')}発走予定）</div>
-        <div>発走15分前に最新オッズを取得し、<strong>LightGBM AI指数・SPAIA風フル馬柱・EV買い目</strong>を自動で公開します。</div>
+        <div>発走15分前に最新オッズを取得し、<strong>LightGBM AI指数・新聞型フル馬柱・EV買い目</strong>を自動で公開します。</div>
       </div>`;
     }
     if (!runners || runners.length === 0) {
@@ -711,7 +711,7 @@
       </div>
 
       <div class="view-tabs" role="tablist">
-        <button type="button" class="view-tab ${state.viewTab === 'umabashira' ? 'active' : ''}" data-vtab="umabashira">出馬表・馬柱（SPAIA風）</button>
+        <button type="button" class="view-tab ${state.viewTab === 'umabashira' ? 'active' : ''}" data-vtab="umabashira">出馬表・AI馬柱</button>
         <button type="button" class="view-tab ${state.viewTab === 'prediction' ? 'active' : ''}" data-vtab="prediction">AI予想・買い目・結果検証</button>
       </div>
 
