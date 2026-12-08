@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.08 11:27 JST",
+  "generated_at": "2026.12.08 11:49 JST",
   "summary": {
     "total_races": 196,
-    "settled_races": 195,
+    "settled_races": 196,
     "bet_races": 110,
-    "skipped_races": 85,
-    "pending_races": 1,
+    "skipped_races": 86,
+    "pending_races": 0,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 40.9,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 38,
-      "skipped": 85,
+      "skipped": 86,
       "hits": 23,
       "hit_rate": 60.5,
       "invest": 26000,
@@ -1332,6 +1332,12 @@ window.K18_DATA = {
       "cum_roi": 98.5,
       "cum_profit": -1050,
       "tooltip": "#195 2026.12.08 (火) 水沢2R｜累積回収率 98.5%（収支 -1,050円）"
+    },
+    {
+      "label": "水沢3R",
+      "cum_roi": 98.5,
+      "cum_profit": -1050,
+      "tooltip": "#196 2026.12.08 (火) 水沢3R｜累積回収率 98.5%（収支 -1,050円）"
     }
   ],
   "daily_series": [
@@ -1381,7 +1387,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 98.5,
       "cum_profit": -1050,
-      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/2R的中）"
+      "tooltip": "12/08｜単日 0.0% / 累積 98.5%（0/3R的中）"
     }
   ],
   "track_stats": [
@@ -1442,7 +1448,7 @@ window.K18_DATA = {
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 14,
+      "races": 15,
       "hits": 1,
       "invest": 3000,
       "return": 500,
@@ -1509,9 +1515,9 @@ window.K18_DATA = {
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 3000,
-      "total_profit": 0,
-      "total_multiplier": 1.0
+      "total_balance": 2400,
+      "total_profit": -600,
+      "total_multiplier": 0.8
     },
     "tracks": [
       {
@@ -1539,29 +1545,6 @@ window.K18_DATA = {
       },
       {
         "ymd": "20261208",
-        "track": "水沢",
-        "category": "NAR",
-        "init_balance": 1000,
-        "target_balance": 10000,
-        "balance": 1000,
-        "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 0,
-        "races_skipped": 2,
-        "races_scheduled": 12,
-        "hits": 0,
-        "total_stake": 0,
-        "total_return": 0,
-        "cleared_at": null,
-        "history": [],
-        "latest_race_id": "202636120802",
-        "progress_pct": 10.0,
-        "multiplier": 1.0,
-        "profit": 0,
-        "recent": []
-      },
-      {
-        "ymd": "20261208",
         "track": "金沢",
         "category": "NAR",
         "init_balance": 1000,
@@ -1582,6 +1565,59 @@ window.K18_DATA = {
         "multiplier": 1.0,
         "profit": 0,
         "recent": []
+      },
+      {
+        "ymd": "20261208",
+        "track": "水沢",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 10000,
+        "balance": 400,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 1,
+        "races_skipped": 2,
+        "races_scheduled": 12,
+        "hits": 0,
+        "total_stake": 600,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202636120803",
+            "race_num": "3R",
+            "race_name": "C2七組",
+            "label": "3R C2七組",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "挑単勝 12（不的中）"
+            ]
+          }
+        ],
+        "latest_race_id": "202636120803",
+        "progress_pct": 4.0,
+        "multiplier": 0.4,
+        "profit": -600,
+        "recent": [
+          {
+            "race_id": "202636120803",
+            "race_num": "3R",
+            "race_name": "C2七組",
+            "label": "3R C2七組",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "挑単勝 12（不的中）"
+            ]
+          }
+        ]
       }
     ],
     "days": [
@@ -1594,9 +1630,9 @@ window.K18_DATA = {
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 3000,
-          "total_profit": 0,
-          "total_multiplier": 1.0
+          "total_balance": 2400,
+          "total_profit": -600,
+          "total_multiplier": 0.8
         },
         "tracks": [
           {
@@ -1624,29 +1660,6 @@ window.K18_DATA = {
           },
           {
             "ymd": "20261208",
-            "track": "水沢",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 10000,
-            "balance": 1000,
-            "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 0,
-            "races_skipped": 2,
-            "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 0,
-            "total_return": 0,
-            "cleared_at": null,
-            "history": [],
-            "latest_race_id": "202636120802",
-            "progress_pct": 10.0,
-            "multiplier": 1.0,
-            "profit": 0,
-            "recent": []
-          },
-          {
-            "ymd": "20261208",
             "track": "金沢",
             "category": "NAR",
             "init_balance": 1000,
@@ -1667,6 +1680,59 @@ window.K18_DATA = {
             "multiplier": 1.0,
             "profit": 0,
             "recent": []
+          },
+          {
+            "ymd": "20261208",
+            "track": "水沢",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 10000,
+            "balance": 400,
+            "peak_balance": 1000,
+            "status": "active",
+            "races_bet": 1,
+            "races_skipped": 2,
+            "races_scheduled": 12,
+            "hits": 0,
+            "total_stake": 600,
+            "total_return": 0,
+            "cleared_at": null,
+            "history": [
+              {
+                "race_id": "202636120803",
+                "race_num": "3R",
+                "race_name": "C2七組",
+                "label": "3R C2七組",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "挑単勝 12（不的中）"
+                ]
+              }
+            ],
+            "latest_race_id": "202636120803",
+            "progress_pct": 4.0,
+            "multiplier": 0.4,
+            "profit": -600,
+            "recent": [
+              {
+                "race_id": "202636120803",
+                "race_num": "3R",
+                "race_name": "C2七組",
+                "label": "3R C2七組",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "挑単勝 12（不的中）"
+                ]
+              }
+            ]
           }
         ],
         "reviews": [
@@ -1693,26 +1759,6 @@ window.K18_DATA = {
           {
             "ymd": "20261208",
             "date_disp": "2026.12.08",
-            "track": "水沢",
-            "category": "NAR",
-            "status": "active",
-            "tone_badge": "全見送り",
-            "headline": "🛡️【2026.12.08 水沢】全2R見送り（ケン）で軍資金¥1,000を完全温存",
-            "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全2Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
-            "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
-            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1000,
-            "peak_balance": 1000,
-            "multiplier": 1.0,
-            "races_bet": 0,
-            "races_skipped": 2,
-            "hits": 0,
-            "timeline": [],
-            "latest_race_id": "202636120802"
-          },
-          {
-            "ymd": "20261208",
-            "date_disp": "2026.12.08",
             "track": "金沢",
             "category": "NAR",
             "status": "active",
@@ -1729,6 +1775,41 @@ window.K18_DATA = {
             "hits": 0,
             "timeline": [],
             "latest_race_id": "202646120801"
+          },
+          {
+            "ymd": "20261208",
+            "date_disp": "2026.12.08",
+            "track": "水沢",
+            "category": "NAR",
+            "status": "active",
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦1R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 3R C2七組（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+            "balance": 400,
+            "peak_balance": 1000,
+            "multiplier": 0.4,
+            "races_bet": 1,
+            "races_skipped": 2,
+            "hits": 0,
+            "timeline": [
+              {
+                "race_id": "202636120803",
+                "race_num": "3R",
+                "race_name": "C2七組",
+                "label": "3R C2七組",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "挑単勝 12（不的中）"
+                ]
+              }
+            ],
+            "latest_race_id": "202636120803"
           }
         ]
       },
@@ -5281,26 +5362,6 @@ window.K18_DATA = {
       {
         "ymd": "20261208",
         "date_disp": "2026.12.08",
-        "track": "水沢",
-        "category": "NAR",
-        "status": "active",
-        "tone_badge": "全見送り",
-        "headline": "🛡️【2026.12.08 水沢】全2R見送り（ケン）で軍資金¥1,000を完全温存",
-        "lead": "本日の水沢（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.1のEVフィルタが全2Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
-        "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
-        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1000,
-        "peak_balance": 1000,
-        "multiplier": 1.0,
-        "races_bet": 0,
-        "races_skipped": 2,
-        "hits": 0,
-        "timeline": [],
-        "latest_race_id": "202636120802"
-      },
-      {
-        "ymd": "20261208",
-        "date_disp": "2026.12.08",
         "track": "金沢",
         "category": "NAR",
         "status": "active",
@@ -5317,6 +5378,41 @@ window.K18_DATA = {
         "hits": 0,
         "timeline": [],
         "latest_race_id": "202646120801"
+      },
+      {
+        "ymd": "20261208",
+        "date_disp": "2026.12.08",
+        "track": "水沢",
+        "category": "NAR",
+        "status": "active",
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.08 水沢】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦1R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 3R C2七組（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+        "balance": 400,
+        "peak_balance": 1000,
+        "multiplier": 0.4,
+        "races_bet": 1,
+        "races_skipped": 2,
+        "hits": 0,
+        "timeline": [
+          {
+            "race_id": "202636120803",
+            "race_num": "3R",
+            "race_name": "C2七組",
+            "label": "3R C2七組",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "挑単勝 12（不的中）"
+            ]
+          }
+        ],
+        "latest_race_id": "202636120803"
       }
     ]
   },
@@ -153856,7 +153952,7 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "小林凌",
           "horse_weight": "506 (-1) 3.2 2",
-          "odds": 3.1,
+          "odds": 2.7,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 35.15,
@@ -153912,7 +154008,8 @@ window.K18_DATA = {
               "passing": "4-4-6-6",
               "jra": true
             }
-          ]
+          ],
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -154054,7 +154151,7 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "高橋悠里",
           "horse_weight": "436 (0) 6.4 3",
-          "odds": 7.7,
+          "odds": 5.7,
           "pop_rank": 3,
           "mark": "▲",
           "ai_score": 20.03,
@@ -154110,7 +154207,8 @@ window.K18_DATA = {
               "passing": "9-8",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -154582,7 +154680,7 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "望月洵輝",
           "horse_weight": "453 (+1) 2.0 1",
-          "odds": 2.0,
+          "odds": 2.6,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 65.7,
@@ -154638,7 +154736,8 @@ window.K18_DATA = {
               "passing": "3-3",
               "jra": false
             }
-          ]
+          ],
+          "finish_pos": "2"
         }
       ],
       "has_full_runners": true,
@@ -154653,10 +154752,18 @@ window.K18_DATA = {
         "sanrenpuku": [],
         "sanrentan": []
       },
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "01",
+        "12",
+        "04"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "12": "2",
+        "04": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
