@@ -703,19 +703,22 @@
 
     const cp = r.challenge_pick || {};
     let challengeBannerHtml = '';
+    const chResTxt =
+      r.settled && cp.stake
+        ? ` → ${cp.return > 0 ? `🎯 払戻 ${fmtYen(cp.return)}` : '不的中（払戻 ¥0）'}（残高 ${fmtYen(cp.balance_after)}）`
+        : '';
     if (cp.mode === 'challenge_only') {
       challengeBannerHtml = `
         <div class="race-ch-banner is-challenge-only">
-          <span class="race-ch-tag">🔥 1万円チャレンジ AI最適買い</span>
-          <strong>${esc(cp.label)}</strong>
-          <span class="race-ch-note">（通常予想は見送り ¥0 ／ チャレンジは残高60%複利でAI最適券種を選択）</span>
+          <span class="race-ch-tag">🔥 1万円チャレンジ 買い目</span>
+          <strong>${esc(cp.label)}${esc(chResTxt)}</strong>
+          <span class="race-ch-note">（通常予想は見送り ¥0 ／ チャレンジ専用で参戦）</span>
         </div>`;
     } else if (cp.mode === 'normal') {
       challengeBannerHtml = `
         <div class="race-ch-banner is-normal">
           <span class="race-ch-tag">🔥 1万円チャレンジ対象</span>
-          <strong>${esc(cp.label)}</strong>
-          <span class="race-ch-note">（通常予想・1万円チャレンジの両方で参戦）</span>
+          <strong>${esc(cp.label)}${esc(chResTxt)}</strong>
         </div>`;
     } else if (cp.mode === 'skip' && !r.upcoming) {
       challengeBannerHtml = `
