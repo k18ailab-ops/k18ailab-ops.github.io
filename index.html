@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261208114914" />
+  <link rel="stylesheet" href="./style.css?v=20261208120143" />
 </head>
 <body>
   <!-- プレミアム・スリムヘッダー -->
@@ -134,7 +134,25 @@
             <button type="button" class="five-tab" data-five-tab="LOTO5">地方 LOTO5</button>
           </div>
         </div>
-        <p class="challenge-rule-note">AI勝率差から1強レースは1〜2頭絞り・混戦レースは3頭広げで最大36点（¥3,600）以内に自動最適化。JRA公式WIN5・オッズパーク公式LOTO5の払戻金・的中票数・累計収支も自動取得して反映します。</p>
+        <p class="challenge-rule-note">AI勝率差から買い目を自動最適化。お好みの<strong>点数上限（予算）</strong>を選ぶと、各レースの選出頭数・理論的中率・収支をリアルタイムで再計算します。</p>
+        <div class="five-budget-bar" id="fiveBudgetBar" role="group" aria-label="WIN5・LOTO5の点数上限設定">
+          <span class="five-budget-lbl">点数上限（予算）:</span>
+          <div class="five-budget-btns">
+            <button type="button" class="five-budget-btn active" data-five-budget="auto">AI自動</button>
+            <button type="button" class="five-budget-btn" data-five-budget="4">4点<span>¥400</span></button>
+            <button type="button" class="five-budget-btn" data-five-budget="8">8点<span>¥800</span></button>
+            <button type="button" class="five-budget-btn" data-five-budget="16">16点<span>¥1,600</span></button>
+            <button type="button" class="five-budget-btn" data-five-budget="36">36点<span>¥3,600</span></button>
+            <button type="button" class="five-budget-btn" data-five-budget="72">72点<span>¥7,200</span></button>
+            <button type="button" class="five-budget-btn" data-five-budget="108">108点<span>¥10,800</span></button>
+          </div>
+          <div class="five-budget-custom">
+            <label for="fiveBudgetInput">自由指定</label>
+            <input type="number" id="fiveBudgetInput" min="1" max="500" step="1" placeholder="例: 24" />
+            <span>点</span>
+            <button type="button" id="fiveBudgetApply" class="five-budget-apply">適用</button>
+          </div>
+        </div>
         <div class="five-summary-bar" id="fiveSummaryBar">
           <!-- JS描画 -->
         </div>
@@ -349,7 +367,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261208114914"></script>
-  <script src="./app.js?v=20261208114914"></script>
+  <script src="./data.js?v=20261208120143"></script>
+  <script src="./app.js?v=20261208120143"></script>
 </body>
 </html>

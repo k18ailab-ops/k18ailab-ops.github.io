@@ -1205,14 +1205,157 @@
   }
 
   let activeFiveTab = 'WIN5';
+  let activeFiveBudget = (() => {
+    try {
+      const saved = localStorage.getItem('k18_five_budget');
+      if (!saved || saved === 'auto') return 'auto';
+      const n = parseInt(saved, 10);
+      return Number.isFinite(n) && n >= 1 && n <= 500 ? n : 'auto';
+    } catch {
+      return 'auto';
+    }
+  })();
+
+  function recomputeFiveTicket(g, budget) {
+    if (budget === 'auto' || !g || !Array.isArray(g.legs) || g.legs.length !== 5) {
+      return g;
+    }
+    const maxPts = Math.max(1, Math.min(500, parseInt(budget, 10) || 36));
+    const legs = g.legs;
+    const candsList = legs.map((lg) => {
+      const cands = Array.isArray(lg.candidates) && lg.candidates.length ? lg.candidates : lg.picks || [];
+      return cands.slice(0, 5);
+    });
+    const counts = candsList.map((c) => (c.length > 0 ? 1 : 0));
+
+    const prod = (arr) => arr.reduce((a, b) => a * Math.max(1, b), 1);
+    const sumProb = (cands, k) => {
+      let s = 0;
+      for (let i = 0; i < Math.min(k, cands.length); i++) {
+        s += Math.max(0.01, Number(cands[i].prob || 0.08));
+      }
+      return Math.min(0.96, Math.max(0.02, s));
+    };
+
+    // 対数確率効率（1点あたり的中率の伸び）が最大のレースへ1頭ずつ貪欲配分
+    while (true) {
+      const curPts = prod(counts);
+      let bestIdx = -1;
+      let bestScore = -1;
+      for (let i = 0; i < 5; i++) {
+        const c = counts[i];
+        const maxC = candsList[i].length;
+        if (c >= maxC || c >= 5) continue;
+        const nextPts = (curPts / Math.max(1, c)) * (c + 1);
+        if (nextPts > maxPts) continue;
+        const pCur = sumProb(candsList[i], c);
+        const pNext = sumProb(candsList[i], c + 1);
+        const gain = Math.log(pNext / pCur) / Math.log((c + 1) / Math.max(1, c));
+        if (gain > bestScore) {
+          bestScore = gain;
+          bestIdx = i;
+        }
+      }
+      if (bestIdx === -1) break;
+      counts[bestIdx] += 1;
+    }
+
+    let combProb = 1.0;
+    let settledLegs = 0;
+    let hitLegs = 0;
+    const newLegs = legs.map((lg, i) => {
+      const chosen = candsList[i].slice(0, counts[i]);
+      combProb *= sumProb(candsList[i], counts[i]);
+      const chosenNums = chosen.map((h) => String(h.num).padStart(2, '0'));
+      let isHit = false;
+      if (lg.settled && lg.winner) {
+        settledLegs += 1;
+        isHit = chosenNums.includes(String(lg.winner).padStart(2, '0'));
+        if (isHit) hitLegs += 1;
+      }
+      return {
+        ...lg,
+        picks: chosen,
+        pick_count: counts[i],
+        hit: isHit,
+      };
+    });
+
+    const pts = prod(counts);
+    const cost = pts * 100;
+    const allSettled = settledLegs === 5;
+    let status = 'pending';
+    let statusLabel = '発走待ち';
+    if (allSettled && hitLegs === 5) {
+      status = 'perfect';
+      statusLabel = '🏆 5重勝 完全的中！';
+    } else if (settledLegs > 0 && hitLegs < settledLegs) {
+      status = 'missed';
+      statusLabel = `終了（${hitLegs}/5R的中）`;
+    } else if (settledLegs > 0) {
+      status = 'alive';
+      statusLabel = `🔥 ${hitLegs}/5R突破中！`;
+    }
+
+    const officialLaunched = g.official_launched;
+    const officialPayout = Number(g.official_payout || 0);
+    const actualReturn = officialLaunched === true && status === 'perfect' ? officialPayout : 0;
+    const profit = officialLaunched === true && allSettled ? actualReturn - cost : null;
+    const roiPct = officialLaunched === true && allSettled && cost > 0 ? Math.round((actualReturn / cost) * 1000) / 10 : null;
+
+    return {
+      ...g,
+      points: pts,
+      cost,
+      est_hit_prob_pct: Math.round(combProb * 10000) / 100,
+      settled_legs: settledLegs,
+      hit_legs: hitLegs,
+      status,
+      status_label: statusLabel,
+      actual_return: actualReturn,
+      profit,
+      roi_pct: roiPct,
+      legs: newLegs,
+    };
+  }
+
+  function summarizeFiveList(list) {
+    const settledOff = list.filter((g) => g.settled_legs === 5 && g.official_launched === true);
+    const totalCost = settledOff.reduce((s, g) => s + Number(g.cost || 0), 0);
+    const totalReturn = settledOff.reduce((s, g) => s + Number(g.actual_return || 0), 0);
+    const perfectHits = settledOff.filter((g) => g.status === 'perfect').length;
+    return {
+      total_games: settledOff.length,
+      perfect_hits: perfectHits,
+      total_cost: totalCost,
+      total_return: totalReturn,
+      profit: totalReturn - totalCost,
+      roi_pct: totalCost > 0 ? Math.round((totalReturn / totalCost) * 1000) / 10 : 0.0,
+    };
+  }
+
+  function syncFiveBudgetUI() {
+    document.querySelectorAll('.five-budget-btn').forEach((btn) => {
+      const val = btn.dataset.fiveBudget;
+      btn.classList.toggle('active', String(activeFiveBudget) === String(val));
+    });
+    const inp = document.getElementById('fiveBudgetInput');
+    if (inp) {
+      inp.value = activeFiveBudget === 'auto' ? '' : String(activeFiveBudget);
+    }
+  }
 
   function renderFiveRaceGames(fg) {
     const el = document.getElementById('fiveGamesList');
     const sumEl = document.getElementById('fiveSummaryBar');
     if (!el) return;
+    syncFiveBudgetUI();
     const isWin5 = activeFiveTab === 'WIN5';
-    const list = fg ? (isWin5 ? fg.win5 : fg.loto5) || [] : [];
-    const sum = fg ? (isWin5 ? fg.win5_summary : fg.loto5_summary) || null : null;
+    const rawList = fg ? (isWin5 ? fg.win5 : fg.loto5) || [] : [];
+    const list = rawList.map((g) => recomputeFiveTicket(g, activeFiveBudget));
+    const sum = activeFiveBudget === 'auto'
+      ? (fg ? (isWin5 ? fg.win5_summary : fg.loto5_summary) || null : null)
+      : summarizeFiveList(list);
 
     if (sumEl) {
       if (sum && sum.total_games > 0) {
@@ -1338,7 +1481,8 @@
           `;
         }
 
-        const detailHref = `five_detail.html?id=${encodeURIComponent(g.ticket_id || '')}`;
+        const ptsQuery = activeFiveBudget === 'auto' ? '' : `&pts=${encodeURIComponent(activeFiveBudget)}`;
+        const detailHref = `five_detail.html?id=${encodeURIComponent(g.ticket_id || '')}${ptsQuery}`;
 
         return `
           <div class="fg-card card ${stCls}">
@@ -1395,6 +1539,35 @@
           activeFiveTab = btn.dataset.fiveTab;
           renderFiveRaceGames(state.data.five_race_games);
         });
+      });
+
+      const applyFiveBudget = (val) => {
+        if (val === 'auto') {
+          activeFiveBudget = 'auto';
+        } else {
+          const n = parseInt(val, 10);
+          if (!Number.isFinite(n) || n < 1) return;
+          activeFiveBudget = Math.min(500, n);
+        }
+        try {
+          localStorage.setItem('k18_five_budget', String(activeFiveBudget));
+        } catch {}
+        renderFiveRaceGames(state.data.five_race_games);
+      };
+
+      document.querySelectorAll('.five-budget-btn').forEach((btn) => {
+        btn.addEventListener('click', () => applyFiveBudget(btn.dataset.fiveBudget));
+      });
+      document.getElementById('fiveBudgetApply')?.addEventListener('click', () => {
+        const v = document.getElementById('fiveBudgetInput')?.value;
+        if (v) applyFiveBudget(v);
+      });
+      document.getElementById('fiveBudgetInput')?.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const v = e.target.value;
+          if (v) applyFiveBudget(v);
+        }
       });
       renderSelector();
       renderRaceDetail();
