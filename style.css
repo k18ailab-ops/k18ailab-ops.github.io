@@ -2027,7 +2027,7 @@ body {
   .fg-legs-grid { grid-template-columns: 1fr; }
 }
 
-/* === レース詳細 1万円チャレンジ判定バナー === */
+/* === レース詳細 5,000円チャレンジ判定バナー === */
 .race-ch-banner {
   display: flex;
   align-items: center;
