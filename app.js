@@ -309,9 +309,10 @@
           : cpMode === 'challenge_only'
           ? '🔥挑AI'
           : r.post_time || '予想中';
+        const cr = r.confidence_rank || { rank: '見', cls: 'skip' };
         return `
           <button type="button" class="${cls}" data-rid="${esc(r.race_id)}">
-            <span class="rn-top">${esc(r.race_num)}${r.is_main ? '★' : ''}</span>
+            <span class="rn-top"><span class="rank-pill r-${esc(cr.cls)}">${esc(cr.rank)}</span> ${esc(r.race_num)}${r.is_main ? '★' : ''}</span>
             <span class="rn-sub">${esc(sub)}</span>
           </button>`;
       })
@@ -662,14 +663,69 @@
            </div>`
         : '<div class="partial-note">印の個別コメントは未記録の初期レースです。</div>';
 
+    function checkTicketHit(btype, numsStr, top3) {
+      if (!r.settled || !Array.isArray(top3) || top3.length < 2) return false;
+      const pad = (x) => String(x || '').replace(/[^\d]/g, '').padStart(2, '0');
+      const w1 = pad(top3[0]);
+      const w2 = pad(top3[1]);
+      const w3 = top3.length >= 3 ? pad(top3[2]) : '';
+      const top2Set = new Set([w1, w2]);
+      const top3Set = new Set([w1, w2, w3].filter((x) => x && x !== '00'));
+
+      // 流し表記（例: 10-01,08 / 10-01-08,05 / ◎10）を個別組み合わせへ展開
+      const clean = String(numsStr || '').replace(/[◎○▲△☆]/g, '').trim();
+      const segs = clean.split('-').map((sg) => sg.split(',').map(pad).filter((x) => x && x !== '00'));
+
+      if (btype === '単勝') {
+        return (segs[0] || []).includes(w1);
+      }
+      if (btype === '馬連' && segs.length === 2) {
+        for (const a of segs[0]) {
+          for (const b of segs[1]) {
+            if (a !== b && top2Set.has(a) && top2Set.has(b)) return true;
+          }
+        }
+        return false;
+      }
+      if (btype === '馬単' && segs.length === 2) {
+        for (const a of segs[0]) {
+          for (const b of segs[1]) {
+            if (a === w1 && b === w2) return true;
+          }
+        }
+        return false;
+      }
+      if (btype === 'ワイド' && segs.length === 2) {
+        for (const a of segs[0]) {
+          for (const b of segs[1]) {
+            if (a !== b && top3Set.has(a) && top3Set.has(b)) return true;
+          }
+        }
+        return false;
+      }
+      if (btype === '3連複' && segs.length === 3 && top3Set.size === 3) {
+        for (const a of segs[0]) {
+          for (const b of segs[1]) {
+            for (const c of segs[2]) {
+              const s3 = new Set([a, b, c]);
+              if (s3.size === 3 && top3Set.has(a) && top3Set.has(b) && top3Set.has(c)) return true;
+            }
+          }
+        }
+        return false;
+      }
+      if (btype === '3連単' && segs.length === 3) {
+        return (segs[0] || []).includes(w1) && (segs[1] || []).includes(w2) && (segs[2] || []).includes(w3);
+      }
+      return false;
+    }
+
     function renderTicketCardsFromText(rawText, hitsArr, isRef) {
       const s = String(rawText || '').trim();
       if (!s || s === '未記録') return `<div class="bet-text">${esc(s || '未記録')}</div>`;
-      // 「見送り」「先行公開」など買い目チケットが無いメッセージ系
       if (!/(単勝|馬連|馬単|ワイド|3連複|3連単|枠連)/.test(s)) {
         return `<div class="bet-text">${esc(s)}</div>`;
       }
-      // 先頭の【...】見出しや「合計 ¥XXX｜」を抽出
       let headerNote = '';
       let body = s;
       const pipeIdx = body.indexOf('｜');
@@ -694,12 +750,14 @@
         const yen = m[3] || m[4] || (isRef ? '参考' : '');
         const clsMap = { 単勝: 'tan', 馬連: 'uma', 馬単: 'uma', ワイド: 'wide', '3連複': 'san', '3連単': 'san', 枠連: 'waku' };
         const tCls = clsMap[btype] || 'tan';
-        const isHit = !isRef && hitJoined && hitJoined.includes(btype) && hitJoined.includes(nums.replace(/^◎/, ''));
+        const isHit =
+          checkTicketHit(btype, nums, r.top3) ||
+          (!isRef && hitJoined && hitJoined.includes(btype) && hitJoined.includes(nums.replace(/^◎/, '')));
         cards.push(`
           <div class="bt-card ${tCls} ${isHit ? 'is-hit' : ''} ${isRef ? 'is-ref' : ''}">
             <div class="bt-card-top">
               <span class="bt-type ${tCls}">${esc(btype)}</span>
-              ${isHit ? '<span class="bt-hit-badge">🎯 的中</span>' : yen ? `<span class="bt-yen">${esc(yen)}</span>` : ''}
+              ${isHit ? `<span class="bt-hit-badge">🎯 的中${yen && yen !== '参考' ? ' ' + esc(yen) : ''}</span>` : yen ? `<span class="bt-yen">${esc(yen)}</span>` : ''}
             </div>
             <div class="bt-nums">${esc(nums)}</div>
           </div>
@@ -792,12 +850,14 @@
         </div>`;
     }
 
+    const crHead = r.confidence_rank || { rank: '見', label: '見送り', cls: 'skip' };
     card.innerHTML = `
       <div class="race-head">
         <div>
           <div class="race-head-tags">
             <span class="tag-cat ${r.category === 'NAR' ? 'nar' : ''}">${catLabel}</span>
             <span class="tag-rnum">${esc(r.track)} ${esc(r.race_num)}</span>
+            <span class="rank-badge-lg r-${esc(crHead.cls)}">予想度 ${esc(crHead.label)}</span>
             <span class="tag-date">${esc(r.date)}${r.post_time ? ` / ${esc(r.post_time)}発走` : ''}</span>
           </div>
           <h2 class="race-main-title">${esc(r.race_name)}</h2>
@@ -1727,9 +1787,10 @@
                 } else if (!r.upcoming) {
                   badge = `<span class="ov-st live">予想公開</span>`;
                 }
+                const cr = r.confidence_rank || { rank: '見', cls: 'skip' };
                 return `
                   <button type="button" class="ov-row ${isAct}" data-ov-rid="${esc(r.race_id)}">
-                    <span class="ov-rnum">${esc(r.race_num)}</span>
+                    <span class="ov-rnum"><span class="rank-pill r-${esc(cr.cls)}">${esc(cr.rank)}</span> ${esc(r.race_num)}</span>
                     <span class="ov-time">${esc(r.post_time || '')}</span>
                     <span class="ov-name">${esc(r.race_name)}</span>
                     <span class="ov-pick">${esc(honmei)}</span>

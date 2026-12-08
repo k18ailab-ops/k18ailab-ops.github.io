@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.09 02:20 JST",
+  "generated_at": "2026.12.09 02:27 JST",
   "summary": {
     "total_races": 234,
     "settled_races": 228,
@@ -9705,6 +9705,11 @@
         "return": 350,
         "balance_before": 1000,
         "balance_after": 750
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -10073,6 +10078,11 @@
         "return": 280,
         "balance_before": 1000,
         "balance_after": 680
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -10420,6 +10430,11 @@
         "return": 630,
         "balance_before": 750,
         "balance_after": 980
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -10757,6 +10772,11 @@
         "return": 300,
         "balance_before": 680,
         "balance_after": 580
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -11126,6 +11146,11 @@
         "return": 360,
         "balance_before": 980,
         "balance_after": 740
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -11492,6 +11517,11 @@
         "return": 0,
         "balance_before": 580,
         "balance_after": 280
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -11863,6 +11893,11 @@
         "return": 340,
         "balance_before": 740,
         "balance_after": 680
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -12231,6 +12266,11 @@
         "return": 0,
         "balance_before": 280,
         "balance_after": 80
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -12600,6 +12640,11 @@
         "return": 1020,
         "balance_before": 680,
         "balance_after": 1300
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -12968,6 +13013,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -13337,6 +13387,11 @@
         "return": 520,
         "balance_before": 1300,
         "balance_after": 1020
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -13700,6 +13755,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -14068,6 +14128,11 @@
         "return": 330,
         "balance_before": 1020,
         "balance_after": 750
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -14429,6 +14494,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -14797,6 +14867,11 @@
         "return": 0,
         "balance_before": 750,
         "balance_after": 350
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -15162,6 +15237,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -15530,6 +15610,11 @@
         "return": 130,
         "balance_before": 350,
         "balance_after": 180
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -15894,6 +15979,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -16260,6 +16350,11 @@
         "return": 30,
         "balance_before": 180,
         "balance_after": 110
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -16626,6 +16721,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -17306,6 +17406,11 @@
         "return": 250,
         "balance_before": 1000,
         "balance_after": 650
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -18054,6 +18159,11 @@
         "return": 14060,
         "balance_before": 1000,
         "balance_after": 14460
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -18801,6 +18911,11 @@
         "return": 340,
         "balance_before": 650,
         "balance_after": 590
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -19605,6 +19720,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -20479,6 +20599,11 @@
         "return": 0,
         "balance_before": 590,
         "balance_after": 190
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -21221,6 +21346,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -22095,6 +22225,11 @@
         "return": 0,
         "balance_before": 190,
         "balance_after": 90
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -22840,6 +22975,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -23500,6 +23640,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -24306,6 +24451,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -24926,6 +25076,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -25641,6 +25796,11 @@
             "est_odds": 3.960599999999999
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -26396,6 +26556,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -27170,6 +27335,11 @@
             "est_odds": 1.5
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -28061,6 +28231,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -28952,6 +29127,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -29719,6 +29899,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -30638,6 +30823,11 @@
             "est_odds": 7.1484
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -31454,6 +31644,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -32060,6 +32255,11 @@
         "return": 340,
         "balance_before": 1000,
         "balance_after": 740
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -32812,6 +33012,11 @@
         "return": 510,
         "balance_before": 1000,
         "balance_after": 910
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -33735,6 +33940,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -34377,6 +34587,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -35435,6 +35650,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -36195,6 +36415,11 @@
         "return": 260,
         "balance_before": 740,
         "balance_after": 600
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -36839,6 +37064,11 @@
         "return": 0,
         "balance_before": 910,
         "balance_after": 410
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -37526,6 +37756,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -38314,6 +38549,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -39508,6 +39748,11 @@
         "return": 0,
         "balance_before": 100,
         "balance_after": 0
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -40066,6 +40311,11 @@
         "return": 0,
         "balance_before": 600,
         "balance_after": 200
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -41013,6 +41263,11 @@
         "return": 1480,
         "balance_before": 410,
         "balance_after": 1590
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -41836,6 +42091,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -42557,6 +42817,11 @@
         "return": 0,
         "balance_before": 100,
         "balance_after": 0
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -43195,6 +43460,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -43637,6 +43907,11 @@
         "return": 100,
         "balance_before": 200,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -44251,6 +44526,11 @@
         "return": 0,
         "balance_before": 1590,
         "balance_after": 590
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -45029,6 +45309,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -45852,6 +46137,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -46808,6 +47098,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -47124,6 +47419,11 @@
         "return": 70,
         "balance_before": 100,
         "balance_after": 70
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -47490,6 +47790,11 @@
         "return": 0,
         "balance_before": 590,
         "balance_after": 190
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -48209,6 +48514,11 @@
         "return": 0,
         "balance_before": 100,
         "balance_after": 0
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -49128,6 +49438,11 @@
             "est_odds": 5.2038
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -50182,6 +50497,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -50518,6 +50838,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -50936,6 +51261,11 @@
         "return": 0,
         "balance_before": 190,
         "balance_after": 90
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -51623,6 +51953,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -52533,6 +52868,11 @@
             "est_odds": 2.7056
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -53587,6 +53927,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -54505,6 +54850,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -55697,6 +56047,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -56588,6 +56943,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -57207,6 +57567,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -58533,6 +58898,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -59024,6 +59394,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -60010,6 +60385,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -60901,6 +61281,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -61724,6 +62109,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -62240,6 +62630,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -63430,6 +63825,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -64017,6 +64417,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -64716,6 +65121,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -65483,6 +65893,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -66673,6 +67088,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -67795,6 +68215,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -68648,6 +69073,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -69490,6 +69920,11 @@
             "est_odds": 4.284800000000001
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -70275,6 +70710,11 @@
             "est_odds": 11.634840000000002
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -71193,6 +71633,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -72519,6 +72964,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -73641,6 +74091,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -74260,6 +74715,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -74880,6 +75340,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -76206,6 +76671,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -77240,6 +77710,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -78430,6 +78905,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -79457,6 +79937,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -80378,6 +80863,11 @@
             "est_odds": 16.096080000000004
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -80992,6 +81482,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -81966,6 +82461,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -82620,6 +83120,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -83403,6 +83908,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -84012,6 +84522,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -84706,6 +85221,11 @@
         "return": 310,
         "balance_before": 400,
         "balance_after": 410
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -85524,6 +86044,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -86446,6 +86971,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -87303,6 +87833,11 @@
         "return": 610,
         "balance_before": 1000,
         "balance_after": 1010
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -88126,6 +88661,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -88972,6 +89512,11 @@
         "return": 330,
         "balance_before": 410,
         "balance_after": 440
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -89750,6 +90295,11 @@
         "return": 0,
         "balance_before": 100,
         "balance_after": 0
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -90606,6 +91156,11 @@
         "return": 980,
         "balance_before": 100,
         "balance_after": 980
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -91361,6 +91916,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -92184,6 +92744,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -92750,6 +93315,11 @@
         "return": 210,
         "balance_before": 440,
         "balance_after": 350
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -93536,6 +94106,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -94506,6 +95081,11 @@
         "return": 0,
         "balance_before": 980,
         "balance_after": 380
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -95334,6 +95914,11 @@
         "return": 0,
         "balance_before": 1010,
         "balance_after": 410
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -95912,6 +96497,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -96304,6 +96894,11 @@
         "return": 0,
         "balance_before": 350,
         "balance_after": 50
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -96718,6 +97313,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -97058,6 +97658,11 @@
         "return": 0,
         "balance_before": 380,
         "balance_after": 80
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -97947,6 +98552,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -98711,6 +99321,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -99125,6 +99740,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -99487,6 +100107,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -100473,6 +101098,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -101296,6 +101926,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -102175,6 +102810,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -102655,6 +103295,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -103304,6 +103949,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -104474,6 +105124,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -105221,6 +105876,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -105846,6 +106506,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -106764,6 +107429,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -107954,6 +108624,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -108807,6 +109482,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -109564,6 +110244,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -110321,6 +111006,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -110970,6 +111660,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -112026,6 +112721,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -113352,6 +114052,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -113911,6 +114616,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -114602,6 +115312,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -115386,6 +116101,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -116576,6 +117296,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -117494,6 +118219,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -118185,6 +118915,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -118810,6 +119545,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -120000,6 +120740,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -121190,6 +121935,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -122380,6 +123130,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -123203,6 +123958,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -124224,6 +124984,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -125482,6 +126247,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -126604,6 +127374,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -127798,6 +128573,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -128687,6 +129467,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -129260,6 +130045,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -130009,6 +130799,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -130720,6 +131515,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -131321,6 +132121,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -132108,6 +132913,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -132809,6 +133619,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -133616,6 +134431,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -134423,6 +135243,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -135319,6 +136144,11 @@
         "return": 450,
         "balance_before": 1000,
         "balance_after": 850
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -136116,6 +136946,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -136889,6 +137724,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -137648,6 +138488,11 @@
         "return": 1290,
         "balance_before": 850,
         "balance_after": 1640
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -138455,6 +139300,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -139262,6 +140112,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -140003,6 +140858,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -140810,6 +141670,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -141651,6 +142516,11 @@
         "return": 310,
         "balance_before": 400,
         "balance_after": 410
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -142490,6 +143360,11 @@
         "return": 0,
         "balance_before": 1640,
         "balance_after": 640
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -143231,6 +144106,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -144120,6 +145000,11 @@
         "return": 0,
         "balance_before": 410,
         "balance_after": 110
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -144927,6 +145812,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -145668,6 +146558,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -146521,6 +147416,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -147294,6 +148194,11 @@
         "return": 0,
         "balance_before": 640,
         "balance_after": 240
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -148167,6 +149072,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -149072,6 +149982,11 @@
         "return": 0,
         "balance_before": 110,
         "balance_after": 10
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -149913,6 +150828,11 @@
         "return": 0,
         "balance_before": 240,
         "balance_after": 40
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -150802,6 +151722,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -151639,6 +152564,11 @@
             "est_odds": 5.045040000000001
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -152410,6 +153340,11 @@
             "est_odds": 7.7616
           }
         ]
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -153085,6 +154020,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -153760,6 +154700,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -154567,6 +155512,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -155260,6 +156210,11 @@
         "return": 50,
         "balance_before": 100,
         "balance_after": 50
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -156133,6 +157088,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -157138,6 +158098,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -157826,6 +158791,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -158568,6 +159538,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -159112,6 +160087,11 @@
         "return": 0,
         "balance_before": 1000,
         "balance_after": 400
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -159787,6 +160767,11 @@
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -160529,6 +161514,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -161073,6 +162063,11 @@
         "return": 0,
         "balance_before": 400,
         "balance_after": 100
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -161978,6 +162973,11 @@
         "return": 580,
         "balance_before": 1000,
         "balance_after": 980
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -162776,6 +163776,11 @@
         "return": 0,
         "balance_before": 100,
         "balance_after": 0
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -163320,6 +164325,11 @@
         "return": 0,
         "balance_before": 100,
         "balance_after": 0
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -164225,6 +165235,11 @@
         "return": 1100,
         "balance_before": 980,
         "balance_after": 1480
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -165029,6 +166044,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -165635,6 +166655,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -166542,6 +167567,11 @@
         "return": 0,
         "balance_before": 1480,
         "balance_after": 580
+      },
+      "confidence_rank": {
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -167346,6 +168376,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -167952,6 +168987,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -168709,6 +169749,11 @@
         "return": 0,
         "balance_before": 580,
         "balance_after": 280
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -169513,6 +170558,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -170119,6 +171169,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -171024,6 +172079,11 @@
         "return": 0,
         "balance_before": 280,
         "balance_after": 80
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（チャレンジ強）",
+        "cls": "a"
       }
     },
     {
@@ -171752,6 +172812,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -172424,6 +173489,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -173294,6 +174364,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -174032,6 +175107,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -174704,6 +175784,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -175574,6 +176659,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -176389,6 +177479,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -177193,6 +178288,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -177997,6 +179097,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -178669,6 +179774,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -179473,6 +180583,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -180277,6 +181392,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -181081,6 +182201,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -181819,6 +182944,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "S",
+        "label": "S（激アツ勝負）",
+        "cls": "s"
       }
     },
     {
@@ -182557,6 +183687,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -183427,6 +184562,11 @@
         "strategy": "通常EVハイブリッド",
         "label": "通常予想と同じ買い目で勝負（残高60%複利）",
         "tickets": []
+      },
+      "confidence_rank": {
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
@@ -184214,6 +185354,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "先行公開",
+        "cls": "pre"
       }
     },
     {
@@ -184935,6 +186080,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "先行公開",
+        "cls": "pre"
       }
     },
     {
@@ -184967,6 +186117,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -185754,6 +186909,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "先行公開",
+        "cls": "pre"
       }
     },
     {
@@ -186257,6 +187417,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "先行公開",
+        "cls": "pre"
       }
     },
     {
@@ -186289,6 +187454,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -186944,6 +188114,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "先行公開",
+        "cls": "pre"
       }
     },
     {
@@ -187797,6 +188972,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "先行公開",
+        "cls": "pre"
       }
     },
     {
@@ -187829,6 +189009,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -187861,6 +189046,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -187893,6 +189083,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -187925,6 +189120,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -187957,6 +189157,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -187989,6 +189194,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188021,6 +189231,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188053,6 +189268,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188085,6 +189305,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188117,6 +189342,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188149,6 +189379,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188181,6 +189416,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188213,6 +189453,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188245,6 +189490,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188277,6 +189527,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188309,6 +189564,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188341,6 +189601,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188373,6 +189638,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188405,6 +189675,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188437,6 +189712,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188469,6 +189749,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188501,6 +189786,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188533,6 +189823,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188565,6 +189860,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188597,6 +189897,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188629,6 +189934,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188661,6 +189971,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     },
     {
@@ -188693,6 +190008,11 @@
       "challenge_pick": {
         "mode": "pending",
         "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     }
   ]
