@@ -3,28 +3,28 @@
   "summary": {
     "total_races": 264,
     "settled_races": 235,
-    "bet_races": 141,
-    "skipped_races": 94,
+    "bet_races": 139,
+    "skipped_races": 96,
     "pending_races": 29,
     "hits": 45,
     "plus_races": 20,
-    "hit_rate": 31.9,
-    "invest": 88200,
+    "hit_rate": 32.4,
+    "invest": 87000,
     "return": 68150,
-    "profit": -20050,
-    "roi": 77.3,
+    "profit": -18850,
+    "roi": 78.3,
     "tansho_roi": 76.8,
     "tansho_hits": 13
   },
   "today_summary": {
-    "ymd": "20261209",
-    "label": "12/09",
-    "is_today": true,
-    "races": 2,
+    "ymd": "20261208",
+    "label": "12/08",
+    "is_today": false,
+    "races": 29,
     "hits": 0,
-    "invest": 1200,
+    "invest": 17800,
     "return": 0,
-    "profit": -1200,
+    "profit": -17800,
     "roi": 0.0
   },
   "top_hits": [
@@ -152,14 +152,14 @@
       "roi": 89.8
     },
     "NAR": {
-      "races": 69,
-      "skipped": 94,
+      "races": 67,
+      "skipped": 96,
       "hits": 23,
-      "hit_rate": 33.3,
-      "invest": 45000,
+      "hit_rate": 34.3,
+      "invest": 43800,
       "return": 29340,
-      "profit": -15660,
-      "roi": 65.2
+      "profit": -14460,
+      "roi": 67.0
     }
   },
   "race_series": [
@@ -1533,45 +1533,45 @@
     },
     {
       "label": "水沢1R",
-      "cum_roi": 77.8,
-      "cum_profit": -19450,
-      "tooltip": "#229 2026.12.09 (水) 水沢1R｜累積回収率 77.8%（収支 -19,450円）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "#229 2026.12.09 (水) 水沢1R｜累積回収率 78.3%（収支 -18,850円）"
     },
     {
       "label": "園田1R",
-      "cum_roi": 77.3,
-      "cum_profit": -20050,
-      "tooltip": "#230 2026.12.09 (水) 園田1R｜累積回収率 77.3%（収支 -20,050円）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "#230 2026.12.09 (水) 園田1R｜累積回収率 78.3%（収支 -18,850円）"
     },
     {
       "label": "水沢2R",
-      "cum_roi": 77.3,
-      "cum_profit": -20050,
-      "tooltip": "#231 2026.12.09 (水) 水沢2R｜累積回収率 77.3%（収支 -20,050円）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "#231 2026.12.09 (水) 水沢2R｜累積回収率 78.3%（収支 -18,850円）"
     },
     {
       "label": "園田2R",
-      "cum_roi": 77.3,
-      "cum_profit": -20050,
-      "tooltip": "#232 2026.12.09 (水) 園田2R｜累積回収率 77.3%（収支 -20,050円）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "#232 2026.12.09 (水) 園田2R｜累積回収率 78.3%（収支 -18,850円）"
     },
     {
       "label": "園田3R",
-      "cum_roi": 77.3,
-      "cum_profit": -20050,
-      "tooltip": "#233 2026.12.09 (水) 園田3R｜累積回収率 77.3%（収支 -20,050円）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "#233 2026.12.09 (水) 園田3R｜累積回収率 78.3%（収支 -18,850円）"
     },
     {
       "label": "水沢3R",
-      "cum_roi": 77.3,
-      "cum_profit": -20050,
-      "tooltip": "#234 2026.12.09 (水) 水沢3R｜累積回収率 77.3%（収支 -20,050円）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "#234 2026.12.09 (水) 水沢3R｜累積回収率 78.3%（収支 -18,850円）"
     },
     {
       "label": "園田4R",
-      "cum_roi": 77.3,
-      "cum_profit": -20050,
-      "tooltip": "#235 2026.12.09 (水) 園田4R｜累積回収率 77.3%（収支 -20,050円）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "#235 2026.12.09 (水) 園田4R｜累積回収率 78.3%（収支 -18,850円）"
     }
   ],
   "daily_series": [
@@ -1627,9 +1627,9 @@
       "ymd": "20261209",
       "label": "12/09",
       "day_roi": 0.0,
-      "cum_roi": 77.3,
-      "cum_profit": -20050,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.3%（0/7R的中）"
+      "cum_roi": 78.3,
+      "cum_profit": -18850,
+      "tooltip": "12/09｜単日 0.0% / 累積 78.3%（0/7R的中）"
     }
   ],
   "track_stats": [
@@ -1674,9 +1674,9 @@
       "category": "NAR",
       "races": 23,
       "hits": 9,
-      "invest": 9600,
+      "invest": 9000,
       "return": 6460,
-      "roi": 67.3
+      "roi": 71.8
     },
     {
       "name": "阪神",
@@ -1692,9 +1692,9 @@
       "category": "NAR",
       "races": 27,
       "hits": 1,
-      "invest": 7600,
+      "invest": 7000,
       "return": 500,
-      "roi": 6.6
+      "roi": 7.1
     },
     {
       "name": "高知",
@@ -1766,9 +1766,9 @@
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 1500,
-      "total_profit": -1500,
-      "total_multiplier": 0.5
+      "total_balance": 2580,
+      "total_profit": -420,
+      "total_multiplier": 0.86
     },
     "tracks": [
       {
@@ -1800,48 +1800,22 @@
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 400,
+        "balance": 1000,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 1,
-        "races_skipped": 3,
+        "races_bet": 0,
+        "races_skipped": 4,
         "races_scheduled": 12,
         "hits": 0,
-        "total_stake": 600,
+        "total_stake": 0,
         "total_return": 0,
         "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202650120901",
-            "race_num": "1R",
-            "race_name": "C3三",
-            "label": "1R C3三",
-            "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
-          }
-        ],
+        "history": [],
         "latest_race_id": "202650120904",
-        "progress_pct": 8.0,
-        "multiplier": 0.4,
-        "profit": -600,
-        "recent": [
-          {
-            "race_id": "202650120901",
-            "race_num": "1R",
-            "race_name": "C3三",
-            "label": "1R C3三",
-            "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
-          }
-        ]
+        "progress_pct": 20.0,
+        "multiplier": 1.0,
+        "profit": 0,
+        "recent": []
       },
       {
         "ymd": "20261209",
@@ -1849,15 +1823,15 @@
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 100,
-        "peak_balance": 1000,
+        "balance": 580,
+        "peak_balance": 1480,
         "status": "active",
         "races_bet": 2,
         "races_skipped": 1,
         "races_scheduled": 12,
-        "hits": 0,
-        "total_stake": 900,
-        "total_return": 0,
+        "hits": 1,
+        "total_stake": 1500,
+        "total_return": 1080,
         "cleared_at": null,
         "history": [
           {
@@ -1866,21 +1840,23 @@
             "race_name": "C2四組",
             "label": "1R C2四組",
             "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
+            "return": 1080,
+            "delta": 480,
+            "balance": 1480,
+            "hit": true,
+            "hits_detail": [
+              "ワイド 10-11（¥300→¥1,080）"
+            ]
           },
           {
             "race_id": "202636120902",
             "race_num": "2R",
             "race_name": "C2三組",
             "label": "2R C2三組",
-            "stake": 300,
+            "stake": 900,
             "return": 0,
-            "delta": -300,
-            "balance": 100,
+            "delta": -900,
+            "balance": 580,
             "hit": false,
             "hits_detail": [
               "1強ハイブリッド（不的中）"
@@ -1888,9 +1864,9 @@
           }
         ],
         "latest_race_id": "202636120903",
-        "progress_pct": 2.0,
-        "multiplier": 0.1,
-        "profit": -900,
+        "progress_pct": 11.6,
+        "multiplier": 0.58,
+        "profit": -420,
         "recent": [
           {
             "race_id": "202636120901",
@@ -1898,21 +1874,23 @@
             "race_name": "C2四組",
             "label": "1R C2四組",
             "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
+            "return": 1080,
+            "delta": 480,
+            "balance": 1480,
+            "hit": true,
+            "hits_detail": [
+              "ワイド 10-11（¥300→¥1,080）"
+            ]
           },
           {
             "race_id": "202636120902",
             "race_num": "2R",
             "race_name": "C2三組",
             "label": "2R C2三組",
-            "stake": 300,
+            "stake": 900,
             "return": 0,
-            "delta": -300,
-            "balance": 100,
+            "delta": -900,
+            "balance": 580,
             "hit": false,
             "hits_detail": [
               "1強ハイブリッド（不的中）"
@@ -1931,9 +1909,9 @@
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 1500,
-          "total_profit": -1500,
-          "total_multiplier": 0.5
+          "total_balance": 2580,
+          "total_profit": -420,
+          "total_multiplier": 0.86
         },
         "tracks": [
           {
@@ -1965,48 +1943,22 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 400,
+            "balance": 1000,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 1,
-            "races_skipped": 3,
+            "races_bet": 0,
+            "races_skipped": 4,
             "races_scheduled": 12,
             "hits": 0,
-            "total_stake": 600,
+            "total_stake": 0,
             "total_return": 0,
             "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202650120901",
-                "race_num": "1R",
-                "race_name": "C3三",
-                "label": "1R C3三",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
+            "history": [],
             "latest_race_id": "202650120904",
-            "progress_pct": 8.0,
-            "multiplier": 0.4,
-            "profit": -600,
-            "recent": [
-              {
-                "race_id": "202650120901",
-                "race_num": "1R",
-                "race_name": "C3三",
-                "label": "1R C3三",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
-              }
-            ]
+            "progress_pct": 20.0,
+            "multiplier": 1.0,
+            "profit": 0,
+            "recent": []
           },
           {
             "ymd": "20261209",
@@ -2014,15 +1966,15 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 100,
-            "peak_balance": 1000,
+            "balance": 580,
+            "peak_balance": 1480,
             "status": "active",
             "races_bet": 2,
             "races_skipped": 1,
             "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 900,
-            "total_return": 0,
+            "hits": 1,
+            "total_stake": 1500,
+            "total_return": 1080,
             "cleared_at": null,
             "history": [
               {
@@ -2031,21 +1983,23 @@
                 "race_name": "C2四組",
                 "label": "1R C2四組",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
+                "return": 1080,
+                "delta": 480,
+                "balance": 1480,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 10-11（¥300→¥1,080）"
+                ]
               },
               {
                 "race_id": "202636120902",
                 "race_num": "2R",
                 "race_name": "C2三組",
                 "label": "2R C2三組",
-                "stake": 300,
+                "stake": 900,
                 "return": 0,
-                "delta": -300,
-                "balance": 100,
+                "delta": -900,
+                "balance": 580,
                 "hit": false,
                 "hits_detail": [
                   "1強ハイブリッド（不的中）"
@@ -2053,9 +2007,9 @@
               }
             ],
             "latest_race_id": "202636120903",
-            "progress_pct": 2.0,
-            "multiplier": 0.1,
-            "profit": -900,
+            "progress_pct": 11.6,
+            "multiplier": 0.58,
+            "profit": -420,
             "recent": [
               {
                 "race_id": "202636120901",
@@ -2063,21 +2017,23 @@
                 "race_name": "C2四組",
                 "label": "1R C2四組",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
+                "return": 1080,
+                "delta": 480,
+                "balance": 1480,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 10-11（¥300→¥1,080）"
+                ]
               },
               {
                 "race_id": "202636120902",
                 "race_num": "2R",
                 "race_name": "C2三組",
                 "label": "2R C2三組",
-                "stake": 300,
+                "stake": 900,
                 "return": 0,
-                "delta": -300,
-                "balance": 100,
+                "delta": -900,
+                "balance": 580,
                 "hit": false,
                 "hits_detail": [
                   "1強ハイブリッド（不的中）"
@@ -2113,31 +2069,18 @@
             "track": "園田",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-            "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り3R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C3三（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 400,
+            "tone_badge": "全見送り",
+            "headline": "🛡️【2026.12.09 園田】全4R見送り（ケン）で軍資金¥1,000を完全温存",
+            "lead": "本日の園田（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.2のEVフィルタが全4Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+            "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 1000,
             "peak_balance": 1000,
-            "multiplier": 0.4,
-            "races_bet": 1,
-            "races_skipped": 3,
+            "multiplier": 1.0,
+            "races_bet": 0,
+            "races_skipped": 4,
             "hits": 0,
-            "timeline": [
-              {
-                "race_id": "202650120901",
-                "race_num": "1R",
-                "race_name": "C3三",
-                "label": "1R C3三",
-                "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
+            "timeline": [],
             "latest_race_id": "202650120904"
           },
           {
@@ -2147,16 +2090,16 @@
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥100（0.10倍・最高¥1,000）",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦2R（的中0R・見送り1R）で残高¥100（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 2R C2三組（賭¥300）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 100,
-            "peak_balance": 1000,
-            "multiplier": 0.1,
+            "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥580（0.58倍・最高¥1,480）",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦2R（的中1R・見送り1R）で残高¥580（最高¥1,480）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "勝負のハイライトは 1R C2四組。賭け金¥600に対し払戻¥1,080（収支+480円）を叩き出し、残高を¥1,480まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 580,
+            "peak_balance": 1480,
+            "multiplier": 0.58,
             "races_bet": 2,
             "races_skipped": 1,
-            "hits": 0,
+            "hits": 1,
             "timeline": [
               {
                 "race_id": "202636120901",
@@ -2164,21 +2107,23 @@
                 "race_name": "C2四組",
                 "label": "1R C2四組",
                 "stake": 600,
-                "return": 0,
-                "delta": -600,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
+                "return": 1080,
+                "delta": 480,
+                "balance": 1480,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 10-11（¥300→¥1,080）"
+                ]
               },
               {
                 "race_id": "202636120902",
                 "race_num": "2R",
                 "race_name": "C2三組",
                 "label": "2R C2三組",
-                "stake": 300,
+                "stake": 900,
                 "return": 0,
-                "delta": -300,
-                "balance": 100,
+                "delta": -900,
+                "balance": 580,
                 "hit": false,
                 "hits_detail": [
                   "1強ハイブリッド（不的中）"
@@ -6305,31 +6250,18 @@
         "track": "園田",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-        "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り3R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C3三（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 400,
+        "tone_badge": "全見送り",
+        "headline": "🛡️【2026.12.09 園田】全4R見送り（ケン）で軍資金¥1,000を完全温存",
+        "lead": "本日の園田（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、LightGBM v2.2のEVフィルタが全4Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+        "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
+        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+        "balance": 1000,
         "peak_balance": 1000,
-        "multiplier": 0.4,
-        "races_bet": 1,
-        "races_skipped": 3,
+        "multiplier": 1.0,
+        "races_bet": 0,
+        "races_skipped": 4,
         "hits": 0,
-        "timeline": [
-          {
-            "race_id": "202650120901",
-            "race_num": "1R",
-            "race_name": "C3三",
-            "label": "1R C3三",
-            "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
-          }
-        ],
+        "timeline": [],
         "latest_race_id": "202650120904"
       },
       {
@@ -6339,16 +6271,16 @@
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥100（0.10倍・最高¥1,000）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦2R（的中0R・見送り1R）で残高¥100（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 2R C2三組（賭¥300）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 100,
-        "peak_balance": 1000,
-        "multiplier": 0.1,
+        "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥580（0.58倍・最高¥1,480）",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦2R（的中1R・見送り1R）で残高¥580（最高¥1,480）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "勝負のハイライトは 1R C2四組。賭け金¥600に対し払戻¥1,080（収支+480円）を叩き出し、残高を¥1,480まで押し上げました。",
+        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+        "balance": 580,
+        "peak_balance": 1480,
+        "multiplier": 0.58,
         "races_bet": 2,
         "races_skipped": 1,
-        "hits": 0,
+        "hits": 1,
         "timeline": [
           {
             "race_id": "202636120901",
@@ -6356,21 +6288,23 @@
             "race_name": "C2四組",
             "label": "1R C2四組",
             "stake": 600,
-            "return": 0,
-            "delta": -600,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
+            "return": 1080,
+            "delta": 480,
+            "balance": 1480,
+            "hit": true,
+            "hits_detail": [
+              "ワイド 10-11（¥300→¥1,080）"
+            ]
           },
           {
             "race_id": "202636120902",
             "race_num": "2R",
             "race_name": "C2三組",
             "label": "2R C2三組",
-            "stake": 300,
+            "stake": 900,
             "return": 0,
-            "delta": -300,
-            "balance": 100,
+            "delta": -900,
+            "balance": 580,
             "hit": false,
             "hits_detail": [
               "1強ハイブリッド（不的中）"
@@ -186572,32 +186506,86 @@
       ],
       "settled": true,
       "cancelled": false,
-      "top3": [],
+      "top3": [
+        "11",
+        "10",
+        "07"
+      ],
       "finish_positions": {
         "11": "1",
         "10": "2",
         "07": "3"
       },
-      "invest": 600,
+      "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "11": 160
+        },
+        "fukusho": {
+          "11": 130,
+          "10": 180,
+          "07": 720
+        },
+        "wakuren": {
+          "08-08": 810
+        },
+        "wakutan": {},
+        "umaren": {
+          "10-11": 820
+        },
+        "wide": {
+          "10-11": 360,
+          "07-11": 930,
+          "07-10": 3150
+        },
+        "umatan": {
+          "11-10": 1120
+        },
+        "sanrenpuku": {
+          "07-10-11": 5190
+        },
+        "sanrentan": {
+          "11-10-07": 11890
+        }
+      },
+      "tansho_payout": {
+        "11": 160
+      },
       "challenge_pick": {
-        "mode": "normal",
-        "strategy": "通常EVハイブリッド",
-        "label": "合計 ¥600（残高¥1,000から投資｜通常予想と同じ買い目）",
-        "tickets": [],
+        "mode": "challenge_only",
+        "strategy": "中穴EV＋ワイド保険",
+        "label": "【中穴EV＋ワイド保険】合計 ¥600｜単勝 10：¥300 ／ ワイド 10-11：¥300",
+        "tickets": [
+          {
+            "type": "tansho",
+            "nums": [
+              "10"
+            ],
+            "weight": 0.5,
+            "odds": 6.3
+          },
+          {
+            "type": "wide",
+            "nums": [
+              "10",
+              "11"
+            ],
+            "weight": 0.5,
+            "est_odds": 1.6128
+          }
+        ],
         "stake": 600,
-        "return": 0,
+        "return": 1080,
         "balance_before": 1000,
-        "balance_after": 400
+        "balance_after": 1480
       },
       "confidence_rank": {
-        "rank": "A",
-        "label": "A（勝負レース）",
-        "cls": "a"
+        "rank": "B",
+        "label": "B（チャレンジ枠）",
+        "cls": "b"
       }
     },
     {
@@ -187338,32 +187326,63 @@
       ],
       "settled": true,
       "cancelled": false,
-      "top3": [],
+      "top3": [
+        "09",
+        "03",
+        "10"
+      ],
       "finish_positions": {
         "09": "1",
         "03": "2",
         "10": "3"
       },
-      "invest": 600,
+      "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "09": 100
+        },
+        "fukusho": {
+          "09": 100,
+          "03": 380,
+          "10": 270
+        },
+        "wakuren": {
+          "03-08": 1120
+        },
+        "wakutan": {},
+        "umaren": {
+          "03-09": 1280
+        },
+        "wide": {
+          "03-09": 420,
+          "09-10": 210,
+          "03-10": 1330
+        },
+        "umatan": {
+          "09-03": 1540
+        },
+        "sanrenpuku": {
+          "03-09-10": 1520
+        },
+        "sanrentan": {
+          "09-03-10": 5730
+        }
+      },
+      "tansho_payout": {
+        "09": 100
+      },
       "challenge_pick": {
-        "mode": "normal",
-        "strategy": "通常EVハイブリッド",
-        "label": "合計 ¥600（残高¥1,000から投資｜通常予想と同じ買い目）",
-        "tickets": [],
-        "stake": 600,
-        "return": 0,
-        "balance_before": 1000,
-        "balance_after": 400
+        "mode": "skip",
+        "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
+        "tickets": []
       },
       "confidence_rank": {
-        "rank": "S",
-        "label": "S（激アツ勝負）",
-        "cls": "s"
+        "rank": "見",
+        "label": "見送り",
+        "cls": "skip"
       }
     },
     {
@@ -189628,7 +189647,7 @@
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
-        "label": "【1強ハイブリッド】合計 ¥300｜単勝 04：¥100 ／ 馬連 04-10：¥100 ／ 馬連 01-04：¥100",
+        "label": "【1強ハイブリッド】合計 ¥900｜単勝 04：¥400 ／ 馬連 04-10：¥300 ／ 馬連 01-04：¥200",
         "tickets": [
           {
             "type": "tansho",
@@ -189657,10 +189676,10 @@
             "est_odds": 10.2312
           }
         ],
-        "stake": 300,
+        "stake": 900,
         "return": 0,
-        "balance_before": 400,
-        "balance_after": 100
+        "balance_before": 1480,
+        "balance_after": 580
       },
       "confidence_rank": {
         "rank": "A",
@@ -196725,7 +196744,7 @@
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
-        "label": "【1強ハイブリッド】合計 ¥100｜単勝 01：¥100",
+        "label": "【1強ハイブリッド】合計 ¥300｜単勝 01：¥100 ／ 馬連 01-03：¥100 ／ 馬連 01-07：¥100",
         "tickets": [
           {
             "type": "tansho",
@@ -196754,8 +196773,8 @@
             "est_odds": 7.854000000000001
           }
         ],
-        "stake": 100,
-        "balance_before": 100
+        "stake": 300,
+        "balance_before": 580
       },
       "confidence_rank": {
         "rank": "A",
@@ -198813,10 +198832,10 @@
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
-        "label": "合計 ¥300（残高¥400から投資｜通常予想と同じ買い目）",
+        "label": "合計 ¥600（残高¥1,000から投資｜通常予想と同じ買い目）",
         "tickets": [],
-        "stake": 300,
-        "balance_before": 400
+        "stake": 600,
+        "balance_before": 1000
       },
       "confidence_rank": {
         "rank": "S",
