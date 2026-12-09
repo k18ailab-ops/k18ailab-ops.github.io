@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.09 14:28 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 243,
+    "settled_races": 244,
     "bet_races": 140,
-    "skipped_races": 103,
-    "pending_races": 21,
+    "skipped_races": 104,
+    "pending_races": 20,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 103,
+      "skipped": 104,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1620,6 +1620,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#243 2026.12.09 (水) 名古屋1R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "園田8R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#244 2026.12.09 (水) 園田8R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1677,7 +1683,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/15R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/16R的中）"
     }
   ],
   "track_stats": [
@@ -1720,7 +1726,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 26,
+      "races": 27,
       "hits": 9,
       "invest": 10000,
       "return": 6460,
@@ -2097,7 +2103,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202650120907",
+        "latest_race_id": "202650120908",
         "progress_pct": 0.0,
         "multiplier": 0.0,
         "profit": -1000,
@@ -2438,7 +2444,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202650120907",
+            "latest_race_id": "202650120908",
             "progress_pct": 0.0,
             "multiplier": 0.0,
             "profit": -1000,
@@ -2673,7 +2679,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202650120907"
+            "latest_race_id": "202650120908"
           }
         ]
       },
@@ -6953,7 +6959,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202650120907"
+        "latest_race_id": "202650120908"
       }
     ]
   },
@@ -7283,10 +7289,10 @@ window.K18_DATA = {
         "points": 2,
         "cost": 200,
         "est_hit_prob_pct": 2.95,
-        "settled_legs": 0,
+        "settled_legs": 1,
         "hit_legs": 0,
-        "status": "pending",
-        "status_label": "発走待ち",
+        "status": "missed",
+        "status_label": "終了（0/5R的中）",
         "legs": [
           {
             "leg_no": 1,
@@ -7315,21 +7321,21 @@ window.K18_DATA = {
                 "num": "01",
                 "name": "チヨ",
                 "mark": "○",
-                "odds": 2.7,
+                "odds": 2.5,
                 "prob": 0.2043
               },
               {
                 "num": "06",
                 "name": "クレイズシネマ",
                 "mark": "▲",
-                "odds": 5.6,
+                "odds": 6.1,
                 "prob": 0.1677
               },
               {
                 "num": "07",
                 "name": "メイショウジンソウ",
                 "mark": "△",
-                "odds": 7.5,
+                "odds": 8.2,
                 "prob": 0.0885
               },
               {
@@ -7341,8 +7347,8 @@ window.K18_DATA = {
               }
             ],
             "pick_count": 1,
-            "settled": false,
-            "winner": null,
+            "settled": true,
+            "winner": "07",
             "hit": false
           },
           {
@@ -211038,7 +211044,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "下原理",
           "horse_weight": "478 (-1) 3.4 2",
-          "odds": 2.7,
+          "odds": 2.5,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 34.74,
@@ -211095,7 +211101,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "3"
         },
         {
           "waku": 2,
@@ -211373,7 +211380,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "小牧太",
           "horse_weight": "512 (-8) 4.7 3",
-          "odds": 5.6,
+          "odds": 6.1,
           "pop_rank": 3,
           "mark": "▲",
           "ai_score": 28.93,
@@ -211430,7 +211437,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -211440,7 +211448,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "川原正一",
           "horse_weight": "483 (-7) 14.8 5",
-          "odds": 7.5,
+          "odds": 8.2,
           "pop_rank": 4,
           "mark": "△",
           "ai_score": 18.03,
@@ -211497,7 +211505,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -211798,16 +211807,54 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "07",
+        "06",
+        "01"
+      ],
+      "finish_positions": {
+        "07": "1",
+        "06": "2",
+        "01": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "07": 820
+        },
+        "fukusho": {
+          "07": 220,
+          "06": 170,
+          "01": 130
+        },
+        "wakuren": {},
+        "wakutan": {},
+        "umaren": {
+          "06-07": 2390
+        },
+        "wide": {
+          "06-07": 500,
+          "01-07": 590,
+          "01-06": 260
+        },
+        "umatan": {
+          "07-06": 3800
+        },
+        "sanrenpuku": {
+          "01-06-07": 1630
+        },
+        "sanrentan": {
+          "07-06-01": 11860
+        }
+      },
+      "tansho_payout": {
+        "07": 820
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
