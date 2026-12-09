@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261209181438" />
+  <link rel="stylesheet" href="./style.css?v=20261209181605" />
 </head>
 <body class="portal-body">
   <!-- ポータル 2段ヘッダー（1段目：ブランド＆SNS / 2段目：ブルーメインタブバー） -->
@@ -22,7 +22,7 @@
           <img src="./k18_icon.png?v=20261209" alt="K18 競馬AIラボ" width="42" height="42" class="portal-brand-icon" />
           <div class="portal-brand-text">
             <strong>競馬AIラボ <span class="portal-k18-badge">K18</span></strong>
-            <span>JRA中央全10場 × 地方オッズパーク平地9場｜LightGBM v2.2</span>
+            <span>JRA中央全10場 × 地方オッズパーク平地9場｜LightGBM v2.3</span>
           </div>
         </a>
         <div class="portal-top-right">
@@ -265,7 +265,7 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-eyebrow">LIGHTGBM v2.2 ANALYTICS</span>
+            <span class="section-eyebrow">LIGHTGBM v2.3 ANALYTICS</span>
             <h2>🤖 AIモデル分析 ＆ 回収率ダッシュボード</h2>
           </div>
         </div>
@@ -273,12 +273,12 @@
         <!-- AIモデル概要カード -->
         <div class="ai-model-banner card">
           <div class="ai-model-left">
-            <span class="ai-model-pill">LightGBM v2.2 3-Model Ensemble</span>
+            <span class="ai-model-pill">LightGBM v2.3 8-Model Ensemble</span>
             <h3>勝率・複勝率・オッズ非依存実力の3モデル＋期待値(EV)フィルタ</h3>
-            <p>過去90日以上のJRA全10場・オッズパーク平地9場データ（75特徴量：走破タイム指数・上がり3F・通過順・脚質・馬場×脚質バイアス・市場オッズ構造・クラス昇降級・騎手/調教師成績・枠/コース適性）から学習。発走15分前の直前オッズと照合し、期待値プラスのレースだけを厳選します。</p>
+            <p>過去90日以上のJRA全10場・オッズパーク平地9場データ（82特徴量：走破タイム指数・上がり3F・通過順・脚質・馬場×脚質バイアス・市場オッズ構造・騎手×調教師勝負ライン・馬体重増減・ローテ）から、JRA/地方専用分離モデル＋LambdaRankランキング学習の8モデル体制で学習。直前オッズとオッズレーダー急落シグナルを照合し、期待値プラスのレースだけを厳選します。</p>
           </div>
           <div class="ai-model-specs">
-            <div><span>学習特徴量</span><strong>75特徴量</strong></div>
+            <div><span>学習特徴量</span><strong>82特徴量</strong></div>
             <div><span>モデル構成</span><strong>Win / Top3 / Ability</strong></div>
             <div><span>自動更新</span><strong>毎日02:30 DB＋週次再学習</strong></div>
             <div><span>検証方針</span><strong>不的中・見送り全公開</strong></div>
@@ -483,7 +483,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>競馬AIラボ（K18）</strong> — LightGBM v2.2 中央JRA全10場＋地方オッズパーク平地9場
+        <strong>競馬AIラボ（K18）</strong> — LightGBM v2.3 中央JRA全10場＋地方オッズパーク平地9場
       </div>
       <div class="footer-note">
         ※本サイトはAI分析結果の公開であり、的中や利益を保証するものではありません。馬券購入は自己責任でお願いします（20歳未満の購入不可）。
@@ -491,7 +491,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261209181438"></script>
-  <script src="./app.js?v=20261209181438"></script>
+  <script src="./data.js?v=20261209181605"></script>
+  <script src="./app.js?v=20261209181605"></script>
 </body>
 </html>
