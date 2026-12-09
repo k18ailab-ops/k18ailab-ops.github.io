@@ -782,6 +782,24 @@ body {
   background: linear-gradient(180deg, #fffbeb 0%, #fff1f2 100%);
   border: 1.5px solid #e11d48;
 }
+.ov-row.is-hit {
+  background: linear-gradient(90deg, #fff1f2 0%, #ffe4e6 100%);
+  border-left: 3px solid #e11d48;
+}
+.ov-row.is-ch-hit {
+  background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%);
+  border-left: 3px solid #f59e0b;
+}
+.ov-st.hit {
+  background: #e11d48;
+  color: #fff;
+  font-weight: 900;
+}
+.ov-st.ch-hit {
+  background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+  color: #fff;
+  font-weight: 900;
+}
 .mini-hit-badge {
   display: inline-flex;
   align-items: center;

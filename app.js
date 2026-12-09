@@ -1869,6 +1869,15 @@
       if (!byTrack[r.track]) byTrack[r.track] = [];
       byTrack[r.track].push(r);
     });
+    const chHitMap = new Map();
+    (((state.data.track_challenge || {}).days) || []).forEach((day) => {
+      (day.tracks || []).forEach((tr) => {
+        (tr.history || []).forEach((h) => {
+          if (h && h.race_id) chHitMap.set(h.race_id, h);
+        });
+      });
+    });
+
     const tracks = Object.keys(byTrack);
     wrap.innerHTML = `
       <div class="day-ov-head">
@@ -1886,12 +1895,18 @@
                 const isAct = r.race_id === state.raceId ? 'active' : '';
                 const honmei = r.picks && r.picks[0] ? `◎${r.picks[0].num} ${(r.picks[0].name || '').slice(0, 6)}` : '';
                 const cpMode = (r.challenge_pick || {}).mode || '';
+                const chInfo = chHitMap.get(r.race_id);
+                const isNormalHit = Boolean(r.settled && !r.cancelled && r.return > 0);
+                const isChHit = Boolean(r.settled && !r.cancelled && !isNormalHit && chInfo && chInfo.hit);
+                const rowHitCls = isNormalHit ? 'is-hit' : isChHit ? 'is-ch-hit' : '';
                 let badge = `<span class="ov-st pending">${esc(r.post_time || '予定')}</span>`;
                 if (r.settled) {
                   if (r.cancelled) badge = `<span class="ov-st skip">中止</span>`;
-                  else if (r.return > 0) badge = `<span class="ov-st hit">🎯 ${fmtYen(r.return)}</span>`;
+                  else if (isNormalHit) badge = `<span class="ov-st hit">🎯 的中 ${fmtYen(r.return)}</span>`;
+                  else if (isChHit) badge = `<span class="ov-st ch-hit">🎯 挑的中 ${fmtYen(chInfo.return)}</span>`;
                   else if (r.invest > 0) badge = `<span class="ov-st miss">確定</span>`;
-                  else if (cpMode === 'challenge_only') badge = `<span class="ov-st ch">🔥挑AI</span>`;
+                  else if (chInfo && chInfo.stake > 0) badge = `<span class="ov-st miss">挑確定</span>`;
+                  else if (cpMode === 'challenge_only') badge = `<span class="ov-st miss">挑確定</span>`;
                   else badge = `<span class="ov-st skip">見送り</span>`;
                 } else if (cpMode === 'challenge_only') {
                   badge = `<span class="ov-st ch">🔥挑AI</span>`;
@@ -1900,7 +1915,7 @@
                 }
                 const cr = r.confidence_rank || { rank: '見', cls: 'skip' };
                 return `
-                  <button type="button" class="ov-row ${isAct}" data-ov-rid="${esc(r.race_id)}">
+                  <button type="button" class="ov-row ${isAct} ${rowHitCls}" data-ov-rid="${esc(r.race_id)}">
                     <span class="ov-rnum"><span class="rank-pill r-${esc(cr.cls)}">${esc(cr.rank)}</span> ${esc(r.race_num)}</span>
                     <span class="ov-time">${esc(r.post_time || '')}</span>
                     <span class="ov-name">${esc(r.race_name)}</span>
