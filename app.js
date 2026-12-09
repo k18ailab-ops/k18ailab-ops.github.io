@@ -2032,6 +2032,58 @@
       }
     }
 
+    const anaEl = document.getElementById('portalAnaGrid');
+    if (anaEl) {
+      const allR = data.races || [];
+      const latestYmd = allR.length ? allR.reduce((m, r) => (r.ymd > m ? r.ymd : m), '') : '';
+      const anaCards = [];
+      allR
+        .filter((r) => r.ymd === latestYmd)
+        .forEach((r) => {
+          (r.runners || []).forEach((h) => {
+            if (h.is_ana_pick) {
+              const hn = String(h.num || '').padStart(2, '0');
+              const finPos = r.finish_positions ? r.finish_positions[hn] : '';
+              anaCards.push({ r, h, hn, finPos });
+            }
+          });
+        });
+      anaCards.sort((a, b) => Number(b.h.ev_abil || 0) - Number(a.h.ev_abil || 0));
+      if (!anaCards.length) {
+        anaEl.innerHTML =
+          '<div class="portal-ana-empty">直近レースの穴馬レーダー待機中（発走前オッズ取得時に「実力1〜3位 × 5番人気以下 × 6〜40倍」の該当馬を自動ピックアップします）</div>';
+      } else {
+        anaEl.innerHTML = anaCards
+          .slice(0, 8)
+          .map(({ r, h, hn, finPos }) => {
+            const isHit = finPos && Number(finPos) <= 3;
+            const resBadge = finPos
+              ? `<span class="ana-res-badge ${isHit ? 'hit' : ''}">${isHit ? '🎯 ' : ''}${esc(finPos)}着</span>`
+              : `<span class="ana-time">${esc(r.post_time || '')}</span>`;
+            const odStr = h.odds && Number(h.odds) < 999 ? `${Number(h.odds).toFixed(1)}倍` : '---';
+            const popStr = h.pop_rank ? `${h.pop_rank}人気` : '';
+            const rsn = (h.ana_reasons || []).slice(0, 2).join('・') || '実力×人気乖離';
+            return `
+              <button type="button" class="portal-ana-card ${isHit ? 'is-hit' : ''}" data-ana-rid="${esc(r.race_id)}">
+                <div class="portal-ana-top">
+                  <span class="ch-cat ${r.category === 'JRA' ? 'jra' : 'nar'}">${esc(r.track)} ${esc(r.race_num)}</span>
+                  ${resBadge}
+                </div>
+                <div class="portal-ana-horse">
+                  <span class="portal-ana-num">${esc(hn)}</span>
+                  <strong>${esc(h.name || '')}</strong>
+                  <span class="portal-ana-odds">${esc(odStr)} <small>${esc(popStr)}</small></span>
+                </div>
+                <div class="portal-ana-rsn">🔥 ${esc(rsn)}</div>
+              </button>`;
+          })
+          .join('');
+        anaEl.querySelectorAll('[data-ana-rid]').forEach((btn) => {
+          btn.addEventListener('click', () => jumpToRace(btn.dataset.anaRid));
+        });
+      }
+    }
+
     const stripEl = document.getElementById('portalTodayRaces');
     if (stripEl) {
       const allR = data.races || [];

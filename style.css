@@ -806,6 +806,107 @@ body {
   font-weight: 900 !important;
   box-shadow: 0 1px 4px rgba(190, 18, 60, 0.28);
 }
+
+/* トップ：本日のAI穴馬ピックアップ */
+.portal-ana-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.portal-ana-empty {
+  grid-column: 1 / -1;
+  font-size: 12.5px;
+  color: #64748b;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.portal-ana-card {
+  border: 1px solid #fecdd3;
+  background: linear-gradient(180deg, #fffbfb 0%, #fff7ed 100%);
+  border-left: 3.5px solid #be123c;
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+}
+.portal-ana-card:hover {
+  transform: translateY(-2px);
+  border-color: #d4af37;
+  box-shadow: 0 4px 12px rgba(190, 18, 60, 0.12);
+}
+.portal-ana-card.is-hit {
+  background: linear-gradient(180deg, #fff1f2 0%, #fef3c7 100%);
+  border: 1.5px solid #e11d48;
+}
+.portal-ana-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: #64748b;
+}
+.portal-ana-horse {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.portal-ana-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: #0b0f19;
+  color: #fde047;
+  font-size: 11px;
+  font-weight: 900;
+}
+.portal-ana-horse strong {
+  font-size: 13.5px;
+  font-weight: 900;
+  color: #0b0f19;
+}
+.portal-ana-odds {
+  margin-left: auto;
+  font-size: 12.5px;
+  font-weight: 900;
+  color: #be123c;
+}
+.portal-ana-odds small {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #64748b;
+}
+.portal-ana-rsn {
+  font-size: 11px;
+  font-weight: 800;
+  color: #92400e;
+}
+.ana-res-badge {
+  padding: 1px 7px;
+  border-radius: 99px;
+  font-size: 10.5px;
+  font-weight: 900;
+  background: #e2e8f0;
+  color: #475569;
+}
+.ana-res-badge.hit {
+  background: #e11d48;
+  color: #fff;
+}
+@media (max-width: 640px) {
+  .portal-ana-grid { grid-template-columns: minmax(0, 1fr); }
+}
 .mini-hit-badge {
   display: inline-flex;
   align-items: center;
