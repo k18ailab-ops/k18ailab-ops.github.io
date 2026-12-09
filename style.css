@@ -2150,18 +2150,18 @@ body {
    ポータル型 2段ヘッダー ＆ ブルーメインタブバー（netkeiba風）
    ========================================================= */
 .portal-body {
-  background: #f3f5f9;
+  background: #f4f5f7;
 }
 .portal-header {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: #ffffff;
-  box-shadow: 0 2px 10px rgba(11, 18, 32, 0.08);
+  background: #0b0f19;
+  box-shadow: 0 4px 16px rgba(11, 15, 25, 0.22);
 }
 .portal-header-top {
-  background: #ffffff;
-  border-bottom: 1px solid #e5e9f0;
+  background: linear-gradient(135deg, #0b0f19 0%, #141b2d 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.28);
 }
 .portal-top-inner {
   display: flex;
@@ -2176,12 +2176,12 @@ body {
   align-items: center;
   gap: 11px;
   text-decoration: none;
-  color: var(--ink);
+  color: #ffffff;
 }
 .portal-brand-icon {
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: 0 0 0 2px rgba(245, 185, 55, 0.75);
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.85), 0 0 12px rgba(212, 175, 55, 0.3);
 }
 .portal-brand-text {
   display: flex;
@@ -2191,25 +2191,26 @@ body {
 .portal-brand-text strong {
   font-size: 19px;
   font-weight: 900;
-  color: #0b1220;
+  color: #ffffff;
   letter-spacing: -0.02em;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
 }
 .portal-k18-badge {
   font-size: 11px;
   font-weight: 900;
-  padding: 2px 7px;
+  padding: 2px 8px;
   border-radius: 6px;
-  background: linear-gradient(135deg, #0b1220 0%, #1e293b 100%);
-  color: #fde047;
-  letter-spacing: 0.05em;
+  background: linear-gradient(135deg, #fde047 0%, #d4af37 100%);
+  color: #0b0f19;
+  letter-spacing: 0.06em;
+  box-shadow: 0 1px 6px rgba(212, 175, 55, 0.4);
 }
 .portal-brand-text span {
   font-size: 11px;
   font-weight: 600;
-  color: #64748b;
+  color: #cbd5e1;
 }
 .portal-top-right {
   display: flex;
@@ -2220,20 +2221,22 @@ body {
 .portal-updated-pill {
   font-size: 11.5px;
   font-weight: 700;
-  color: #475569;
-  background: #f1f5f9;
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   padding: 5px 10px;
   border-radius: 99px;
   transition: background 0.3s, color 0.3s;
 }
 .portal-updated-pill.is-flashed {
-  background: #dcfce7;
-  color: #047857;
+  background: rgba(16, 185, 129, 0.25);
+  color: #6ee7b7;
+  border-color: rgba(16, 185, 129, 0.5);
 }
 .portal-autoreload-btn {
-  border: 1px solid #cbd5e1;
-  background: #f8fafc;
-  color: #64748b;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: #cbd5e1;
   font-family: inherit;
   font-size: 11px;
   font-weight: 800;
@@ -2243,22 +2246,23 @@ body {
   white-space: nowrap;
 }
 .portal-autoreload-btn.active {
-  background: #eff6ff;
-  border-color: #93c5fd;
-  color: #1d4ed8;
+  background: rgba(212, 175, 55, 0.18);
+  border-color: rgba(212, 175, 55, 0.65);
+  color: #fde68a;
 }
 .portal-header-top .sns-x {
-  background: #0f172a;
+  background: rgba(255, 255, 255, 0.12);
   color: #ffffff;
-  border-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.28);
 }
 .portal-header-top .sns-x:hover {
-  background: #1e293b;
+  background: rgba(255, 255, 255, 0.22);
 }
 
-/* ブルー メインタブバー */
+/* 漆黒 × K18ゴールド メインタブバー */
 .portal-nav-bar {
-  background: linear-gradient(90deg, #1b4b9c 0%, #1d57b8 55%, #163e85 100%);
+  background: linear-gradient(90deg, #111827 0%, #1c2436 55%, #0f172a 100%);
+  border-bottom: 2px solid #d4af37;
 }
 .portal-nav-inner {
   display: flex;
@@ -2271,7 +2275,7 @@ body {
 .portal-tab {
   border: none;
   background: transparent;
-  color: #e2ecff;
+  color: #cbd5e1;
   font-family: inherit;
   font-size: 14px;
   font-weight: 800;
@@ -2282,13 +2286,13 @@ body {
   transition: background 0.14s, color 0.14s;
 }
 .portal-tab:hover {
-  background: rgba(255, 255, 255, 0.12);
-  color: #ffffff;
+  background: rgba(212, 175, 55, 0.14);
+  color: #fde68a;
 }
 .portal-tab.active {
   background: #ffffff;
-  color: #163e85;
-  border-top: 3px solid #f59e0b;
+  color: #0b0f19;
+  border-top: 3px solid #d4af37;
   padding-top: 8px;
 }
 
@@ -2349,9 +2353,9 @@ body {
 }
 .portal-notice-link {
   margin-left: auto;
-  border: none;
-  background: #eff6ff;
-  color: #1d4ed8;
+  border: 1px solid #e6c667;
+  background: #fffbeb;
+  color: #92400e;
   font-family: inherit;
   font-size: 12px;
   font-weight: 800;
@@ -2359,7 +2363,7 @@ body {
   border-radius: 8px;
   cursor: pointer;
 }
-.portal-notice-link:hover { background: #dbeafe; }
+.portal-notice-link:hover { background: #fef3c7; }
 
 .portal-box {
   background: #ffffff;
@@ -2375,7 +2379,7 @@ body {
   gap: 10px;
   padding-bottom: 10px;
   margin-bottom: 12px;
-  border-bottom: 2px solid #1d57b8;
+  border-bottom: 2px solid #0f172a;
 }
 .portal-box-head h2 {
   margin: 0;
@@ -2386,7 +2390,7 @@ body {
 .portal-more-link {
   border: none;
   background: transparent;
-  color: #1d57b8;
+  color: #b45309;
   font-family: inherit;
   font-size: 12.5px;
   font-weight: 800;
@@ -2406,7 +2410,7 @@ body {
   padding-bottom: 12px;
   border-bottom: 1px solid #e2e8f0;
 }
-.portal-lead-article:hover .portal-lead-title { color: #1d57b8; }
+.portal-lead-article:hover .portal-lead-title { color: #b45309; }
 .portal-lead-meta {
   display: flex;
   align-items: center;
@@ -2465,7 +2469,7 @@ body {
   font-size: 14px;
   font-weight: 700;
 }
-.portal-news-row:hover { color: #1d57b8; background: #f8fafc; }
+.portal-news-row:hover { color: #b45309; background: #fffbeb; }
 .portal-news-tag {
   font-size: 11px;
   font-weight: 700;
@@ -2532,7 +2536,7 @@ body {
   gap: 4px;
   transition: border-color 0.14s, transform 0.14s;
 }
-.portal-race-mini:hover { border-color: #1d57b8; transform: translateY(-2px); background: #fff; }
+.portal-race-mini:hover { border-color: #d4af37; transform: translateY(-2px); background: #fff; }
 .portal-race-mini-top {
   display: flex;
   justify-content: space-between;
@@ -2551,7 +2555,7 @@ body {
 .portal-race-mini-pick {
   font-size: 11.5px;
   font-weight: 700;
-  color: #1d57b8;
+  color: #92400e;
 }
 
 /* 右サイドバー */
@@ -2716,16 +2720,16 @@ body {
   text-align: left;
   cursor: pointer;
 }
-.ov-row:hover { background: #eff6ff; }
-.ov-row.active { background: #dbeafe; font-weight: 800; }
-.ov-rnum { font-weight: 900; color: #1d57b8; }
+.ov-row:hover { background: #fffbeb; }
+.ov-row.active { background: #fef3c7; font-weight: 800; }
+.ov-rnum { font-weight: 900; color: #0f172a; }
 .ov-time { color: #64748b; font-size: 11px; }
 .ov-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 700; color: #0b1220; }
 .ov-pick { font-size: 11px; font-weight: 700; color: #b45309; white-space: nowrap; }
 .ov-st { font-size: 10.5px; font-weight: 800; padding: 2px 6px; border-radius: 5px; white-space: nowrap; }
 .ov-st.hit { background: #dcfce7; color: #047857; }
 .ov-st.ch { background: #fef3c7; color: #b45309; }
-.ov-st.live { background: #dbeafe; color: #1d4ed8; }
+.ov-st.live { background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; }
 .ov-st.skip, .ov-st.miss { background: #f1f5f9; color: #64748b; }
 .ov-st.pending { background: #f8fafc; color: #94a3b8; }
 
@@ -3116,7 +3120,7 @@ body {
   transition: border-color 0.14s, background 0.14s;
 }
 .rd-race-item:hover { background: #f8fafc; border-color: #93c5fd; }
-.rd-race-item.active { background: #eff6ff; border: 1.5px solid #2563eb; }
+.rd-race-item.active { background: #fffbeb; border: 1.5px solid #d4af37; }
 .rd-race-top {
   display: flex;
   justify-content: space-between;
@@ -3238,8 +3242,8 @@ body {
   cursor: pointer;
 }
 .radar-subtab.active {
-  background: #1d57b8;
-  border-color: #1d57b8;
+  background: #0f172a;
+  border-color: #0f172a;
   color: #ffffff;
 }
 
