@@ -2094,6 +2094,65 @@
         state.ledgerPage = 1;
         renderLedgerTable();
       });
+
+      // 30秒ごとの自動データリロード（タブ・選択レース・スクロール位置を維持したまま最新オッズ・結果を即時反映）
+      let autoReloadEnabled = true;
+      let reloadCountdown = 30;
+      const arBtn = document.getElementById('autoReloadToggle');
+      const updateArBtn = () => {
+        if (!arBtn) return;
+        arBtn.classList.toggle('active', autoReloadEnabled);
+        arBtn.textContent = autoReloadEnabled ? `🔄 自動更新 ${reloadCountdown}秒` : '⏸ 自動更新 OFF';
+      };
+      arBtn?.addEventListener('click', () => {
+        autoReloadEnabled = !autoReloadEnabled;
+        reloadCountdown = 30;
+        updateArBtn();
+      });
+
+      async function silentRefreshData() {
+        try {
+          const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) return;
+          const fresh = await res.json();
+          if (!fresh || !Array.isArray(fresh.races)) return;
+          state.data = fresh;
+          const badge = document.getElementById('lastUpdatedBadge');
+          if (badge) {
+            badge.textContent = `更新: ${fresh.generated_at}`;
+            badge.classList.add('is-flashed');
+            setTimeout(() => badge.classList.remove('is-flashed'), 900);
+          }
+          renderPortalTop(fresh);
+          renderKpis(fresh.summary, fresh.today_summary);
+          renderTrackChallenge(fresh.track_challenge);
+          renderFiveRaceGames(fresh.five_race_games);
+          renderHighlights(fresh.top_hits);
+          renderSelector();
+          renderDayRaceOverview();
+          renderRaceDetail();
+          if (activePortalPanel === 'ai') renderChart();
+          renderCategoryCompare(fresh.category_stats);
+          renderBars('trackStats', fresh.track_stats, true);
+          renderBars('betTypeStats', fresh.bet_type_stats, false);
+          renderLedgerTable();
+        } catch (e) {
+          console.warn('Auto refresh skipped:', e);
+        }
+      }
+
+      setInterval(() => {
+        if (!autoReloadEnabled || document.hidden) return;
+        reloadCountdown -= 1;
+        if (reloadCountdown <= 0) {
+          reloadCountdown = 30;
+          updateArBtn();
+          silentRefreshData();
+        } else {
+          updateArBtn();
+        }
+      }, 1000);
+      updateArBtn();
     } catch (err) {
       console.error(err);
       document.getElementById('raceDetailCard').innerHTML =
