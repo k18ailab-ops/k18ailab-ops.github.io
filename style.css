@@ -1176,10 +1176,10 @@ body {
 .odds-cell { text-align: right; white-space: nowrap; padding-right: 10px !important; }
 .odds-val { font-size: 13px; font-weight: 800; color: var(--accent); }
 .pop-val { display: block; font-size: 10px; color: var(--text-muted); }
-.past-cell { min-width: 112px; vertical-align: top !important; background: #fcfdff; }
-.past-card { display: flex; flex-direction: column; gap: 2px; }
-.past-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
-.past-rank { display: inline-grid; place-items: center; min-width: 22px; height: 20px; padding: 0 5px; border-radius: 4px; font-weight: 900; font-size: 11px; background: #e2e8f0; color: #334155; }
+.past-cell { min-width: 146px; vertical-align: top !important; background: #fcfdff; }
+.past-card { display: flex; flex-direction: column; gap: 4px; }
+.past-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: nowrap; }
+.past-rank { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; flex-shrink: 0; min-width: 34px; height: 20px; padding: 0 6px; border-radius: 4px; font-weight: 900; font-size: 11px; line-height: 1; background: #e2e8f0; color: #334155; }
 .past-rank.r1 { background: #facc15; color: #111; }
 .past-rank.r2 { background: #94a3b8; color: #fff; }
 .past-rank.r3 { background: #d97706; color: #fff; }
