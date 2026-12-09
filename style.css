@@ -800,6 +800,12 @@ body {
   color: #fff;
   font-weight: 900;
 }
+.htag-ana {
+  background: linear-gradient(90deg, #be123c 0%, #d97706 100%) !important;
+  color: #ffffff !important;
+  font-weight: 900 !important;
+  box-shadow: 0 1px 4px rgba(190, 18, 60, 0.28);
+}
 .mini-hit-badge {
   display: inline-flex;
   align-items: center;

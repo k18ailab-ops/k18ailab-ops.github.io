@@ -449,6 +449,7 @@
         const oddsDisp = hasOdds ? `${Number(h.odds).toFixed(1)}倍` : '—';
         const popDisp = hasOdds && h.pop_rank && h.pop_rank < 90 ? `${h.pop_rank}人気` : '';
         const tags = [];
+        if (h.is_ana_pick) tags.push(`<span class="htag htag-ana" title="${esc((h.ana_reasons || []).join(' / '))}">🔥穴AI</span>`);
         if (h.is_jra_drop) tags.push('<span class="htag htag-jra">JRA転入</span>');
         if (h.has_pace) tags.push('<span class="htag htag-pace">先行力◎</span>');
         if (h.has_close) tags.push('<span class="htag htag-close">前走接戦</span>');
@@ -605,6 +606,10 @@
               const aiPct = h.ai_index ? Math.min(100, Math.max(10, Number(h.ai_index))) : 0;
 
               const tags = [];
+              if (h.is_ana_pick) {
+                const anaSub = (h.ana_reasons && h.ana_reasons[0]) ? ` ${esc(h.ana_reasons[0])}` : '';
+                tags.push(`<span class="htag htag-ana" title="${esc((h.ana_reasons || []).join(' / '))}">🔥穴AI${anaSub}</span>`);
+              }
               if (h.is_jra_drop) tags.push('<span class="htag htag-jra">JRA転入</span>');
               if (h.has_pace) tags.push('<span class="htag htag-pace">先行力◎</span>');
               if (h.has_close) tags.push('<span class="htag htag-close">前走接戦</span>');
@@ -2633,7 +2638,7 @@
         <h3>📘 オッズレーダーの見方ガイド</h3>
         <div class="rd-guide-grid">
           <div class="rd-guide-card"><strong>🔥 大口急落（初回比 -12%以上）</strong><p>発売開始〜発走前にかけて単勝オッズが急激に下がっている馬。大口投票や直前気配の良化を示唆します。</p></div>
-          <div class="rd-guide-card"><strong>⭐ 高EV（AI期待値 1.15以上）</strong><p>Hybrid AI v3.0（LightGBM＋CatBoost＋MLP）の予測勝率 × 単勝オッズが 1.15 を超える馬。長期的にプラス収支が期待できる狙い目です。</p></div>
+          <div class="rd-guide-card"><strong>⭐ 高EV（AI期待値 1.15以上）</strong><p>Hybrid AI v3.1（LightGBM＋CatBoost＋MLP＋穴馬レーダー）の予測勝率 × 単勝オッズが 1.15 を超える馬。長期的にプラス収支が期待できる狙い目です。</p></div>
           <div class="rd-guide-card"><strong>💎 AI歪み（AI勝率 − 単勝支持率）</strong><p>プラスが大きいほど「実力の割に人気がない（過小評価）」状態。歪みヒートマップの赤いセルが狙い目です。</p></div>
         </div>
         <h3 style="margin-top:18px;">📊 競馬AIラボ ランク別 実績検証テーブル（全${settledAll.length}確定レース）</h3>
