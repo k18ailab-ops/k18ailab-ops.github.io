@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.09 20:32 JST",
+  "generated_at": "2026.12.09 20:38 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 263,
+    "settled_races": 264,
     "bet_races": 140,
-    "skipped_races": 123,
-    "pending_races": 1,
+    "skipped_races": 124,
+    "pending_races": 0,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 123,
+      "skipped": 124,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1740,6 +1740,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#263 2026.12.09 (水) 名古屋11R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "名古屋12R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#264 2026.12.09 (水) 名古屋12R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1797,7 +1803,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/35R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/36R的中）"
     }
   ],
   "track_stats": [
@@ -1876,7 +1882,7 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 35,
+      "races": 36,
       "hits": 0,
       "invest": 8200,
       "return": 0,
@@ -2426,7 +2432,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202648120911",
+        "latest_race_id": "202648120912",
         "progress_pct": 1.8,
         "multiplier": 0.09,
         "profit": -910,
@@ -3021,7 +3027,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202648120911",
+            "latest_race_id": "202648120912",
             "progress_pct": 1.8,
             "multiplier": 0.09,
             "profit": -910,
@@ -3457,7 +3463,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202648120911"
+            "latest_race_id": "202648120912"
           }
         ]
       },
@@ -9552,7 +9558,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202648120911"
+        "latest_race_id": "202648120912"
       }
     ]
   },
@@ -231934,7 +231940,7 @@ window.K18_DATA = {
           "jockey": "加藤聡一",
           "horse_weight": "466 (+5) 8.6 5",
           "odds": 7.3,
-          "pop_rank": 5,
+          "pop_rank": 4,
           "mark": "",
           "ai_score": 15.35,
           "ai_index": 39.4,
@@ -231990,7 +231996,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 6,
@@ -232001,7 +232008,7 @@ window.K18_DATA = {
           "jockey": "細川智史",
           "horse_weight": "422 (+3) 6.5 3",
           "odds": 4.6,
-          "pop_rank": 3,
+          "pop_rank": 2,
           "mark": "○",
           "ai_score": 23.21,
           "ai_index": 51.9,
@@ -232057,7 +232064,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 7,
@@ -232124,7 +232132,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -233111,16 +233120,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "08",
+        "09",
+        "07"
+      ],
+      "finish_positions": {
+        "08": "1",
+        "09": "2",
+        "07": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "08": 460
+        },
+        "fukusho": {
+          "08": 160,
+          "09": 110,
+          "07": 230
+        },
+        "wakuren": {
+          "06-07": 390
+        },
+        "wakutan": {},
+        "umaren": {
+          "08-09": 510
+        },
+        "wide": {
+          "08-09": 250,
+          "07-08": 690,
+          "07-09": 390
+        },
+        "umatan": {
+          "08-09": 1190
+        },
+        "sanrenpuku": {
+          "07-08-09": 1540
+        },
+        "sanrentan": {
+          "08-09-07": 7950
+        }
+      },
+      "tansho_payout": {
+        "08": 460
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
