@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.09 11:05 JST",
+  "generated_at": "2026.12.09 11:07 JST",
   "summary": {
     "total_races": 264,
     "settled_races": 230,
@@ -2098,9 +2098,9 @@
           "active_tracks": 0,
           "bust_tracks": 3,
           "total_init": 3000,
-          "total_balance": 80,
-          "total_profit": -2920,
-          "total_multiplier": 0.03
+          "total_balance": 30,
+          "total_profit": -2970,
+          "total_multiplier": 0.01
         },
         "tracks": [
           {
@@ -2109,15 +2109,15 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 80,
-            "peak_balance": 1480,
+            "balance": 30,
+            "peak_balance": 2030,
             "status": "bust",
             "races_bet": 5,
             "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 2,
-            "total_stake": 2600,
-            "total_return": 1680,
+            "total_stake": 3300,
+            "total_return": 2330,
             "cleared_at": null,
             "history": [
               {
@@ -2126,12 +2126,12 @@
                 "race_name": "C2七組",
                 "label": "3R C2七組",
                 "stake": 600,
-                "return": 580,
-                "delta": -20,
-                "balance": 980,
+                "return": 800,
+                "delta": 200,
+                "balance": 1200,
                 "hit": true,
                 "hits_detail": [
-                  "馬連 01-12（¥200→¥580）"
+                  "馬連 01-12（¥200→¥800）"
                 ]
               },
               {
@@ -2139,14 +2139,14 @@
                 "race_num": "4R",
                 "race_name": "C2六組",
                 "label": "4R C2六組",
-                "stake": 600,
-                "return": 1100,
-                "delta": 500,
-                "balance": 1480,
+                "stake": 700,
+                "return": 1530,
+                "delta": 830,
+                "balance": 2030,
                 "hit": true,
                 "hits_detail": [
-                  "単勝 10（¥200→¥500）",
-                  "馬連 08-10（¥200→¥600）"
+                  "単勝 10（¥300→¥750）",
+                  "馬連 08-10（¥200→¥780）"
                 ]
               },
               {
@@ -2154,10 +2154,10 @@
                 "race_num": "5R",
                 "race_name": "C2五組",
                 "label": "5R C2五組",
-                "stake": 900,
+                "stake": 1200,
                 "return": 0,
-                "delta": -900,
-                "balance": 580,
+                "delta": -1200,
+                "balance": 830,
                 "hit": false,
                 "hits_detail": [
                   "上位拮抗・馬連＆3連複（不的中）"
@@ -2168,10 +2168,10 @@
                 "race_num": "6R",
                 "race_name": "C2",
                 "label": "6R C2",
-                "stake": 300,
+                "stake": 500,
                 "return": 0,
-                "delta": -300,
-                "balance": 280,
+                "delta": -500,
+                "balance": 330,
                 "hit": false,
                 "hits_detail": []
               },
@@ -2180,10 +2180,10 @@
                 "race_num": "7R",
                 "race_name": "C1五組",
                 "label": "7R C1五組",
-                "stake": 200,
+                "stake": 300,
                 "return": 0,
-                "delta": -200,
-                "balance": 80,
+                "delta": -300,
+                "balance": 30,
                 "hit": false,
                 "hits_detail": [
                   "1強ハイブリッド（不的中）"
@@ -2191,9 +2191,9 @@
               }
             ],
             "latest_race_id": "202636120812",
-            "progress_pct": 1.6,
-            "multiplier": 0.08,
-            "profit": -920,
+            "progress_pct": 0.6,
+            "multiplier": 0.03,
+            "profit": -970,
             "recent": [
               {
                 "race_id": "202636120803",
@@ -2201,12 +2201,12 @@
                 "race_name": "C2七組",
                 "label": "3R C2七組",
                 "stake": 600,
-                "return": 580,
-                "delta": -20,
-                "balance": 980,
+                "return": 800,
+                "delta": 200,
+                "balance": 1200,
                 "hit": true,
                 "hits_detail": [
-                  "馬連 01-12（¥200→¥580）"
+                  "馬連 01-12（¥200→¥800）"
                 ]
               },
               {
@@ -2214,14 +2214,14 @@
                 "race_num": "4R",
                 "race_name": "C2六組",
                 "label": "4R C2六組",
-                "stake": 600,
-                "return": 1100,
-                "delta": 500,
-                "balance": 1480,
+                "stake": 700,
+                "return": 1530,
+                "delta": 830,
+                "balance": 2030,
                 "hit": true,
                 "hits_detail": [
-                  "単勝 10（¥200→¥500）",
-                  "馬連 08-10（¥200→¥600）"
+                  "単勝 10（¥300→¥750）",
+                  "馬連 08-10（¥200→¥780）"
                 ]
               },
               {
@@ -2229,10 +2229,10 @@
                 "race_num": "5R",
                 "race_name": "C2五組",
                 "label": "5R C2五組",
-                "stake": 900,
+                "stake": 1200,
                 "return": 0,
-                "delta": -900,
-                "balance": 580,
+                "delta": -1200,
+                "balance": 830,
                 "hit": false,
                 "hits_detail": [
                   "上位拮抗・馬連＆3連複（不的中）"
@@ -2243,10 +2243,10 @@
                 "race_num": "6R",
                 "race_name": "C2",
                 "label": "6R C2",
-                "stake": 300,
+                "stake": 500,
                 "return": 0,
-                "delta": -300,
-                "balance": 280,
+                "delta": -500,
+                "balance": 330,
                 "hit": false,
                 "hits_detail": []
               },
@@ -2255,10 +2255,10 @@
                 "race_num": "7R",
                 "race_name": "C1五組",
                 "label": "7R C1五組",
-                "stake": 200,
+                "stake": 300,
                 "return": 0,
-                "delta": -200,
-                "balance": 80,
+                "delta": -300,
+                "balance": 30,
                 "hit": false,
                 "hits_detail": [
                   "1強ハイブリッド（不的中）"
@@ -2469,13 +2469,13 @@
             "category": "NAR",
             "status": "bust",
             "tone_badge": "資金尽き",
-            "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥1,480からの敗因検証",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,480）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-            "highlight": "勝負のハイライトは 4R C2六組。賭け金¥600に対し払戻¥1,100（収支+500円）を叩き出し、残高を¥1,480まで押し上げました。",
-            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 80,
-            "peak_balance": 1480,
-            "multiplier": 0.08,
+            "headline": "📝【2026.12.08 水沢】厳しく資金尽き（¥0）｜最高¥2,030からの敗因検証",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥2,030）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "勝負のハイライトは 4R C2六組。賭け金¥700に対し払戻¥1,530（収支+830円）を叩き出し、残高を¥2,030まで押し上げました。",
+            "takeaway": "一時¥2,030まで伸ばした後の後半で失速。大きく伸ばした後の利益確保・レース厳選が今後の鍵です。",
+            "balance": 30,
+            "peak_balance": 2030,
+            "multiplier": 0.03,
             "races_bet": 5,
             "races_skipped": 2,
             "hits": 2,
@@ -2486,12 +2486,12 @@
                 "race_name": "C2七組",
                 "label": "3R C2七組",
                 "stake": 600,
-                "return": 580,
-                "delta": -20,
-                "balance": 980,
+                "return": 800,
+                "delta": 200,
+                "balance": 1200,
                 "hit": true,
                 "hits_detail": [
-                  "馬連 01-12（¥200→¥580）"
+                  "馬連 01-12（¥200→¥800）"
                 ]
               },
               {
@@ -2499,14 +2499,14 @@
                 "race_num": "4R",
                 "race_name": "C2六組",
                 "label": "4R C2六組",
-                "stake": 600,
-                "return": 1100,
-                "delta": 500,
-                "balance": 1480,
+                "stake": 700,
+                "return": 1530,
+                "delta": 830,
+                "balance": 2030,
                 "hit": true,
                 "hits_detail": [
-                  "単勝 10（¥200→¥500）",
-                  "馬連 08-10（¥200→¥600）"
+                  "単勝 10（¥300→¥750）",
+                  "馬連 08-10（¥200→¥780）"
                 ]
               },
               {
@@ -2514,10 +2514,10 @@
                 "race_num": "5R",
                 "race_name": "C2五組",
                 "label": "5R C2五組",
-                "stake": 900,
+                "stake": 1200,
                 "return": 0,
-                "delta": -900,
-                "balance": 580,
+                "delta": -1200,
+                "balance": 830,
                 "hit": false,
                 "hits_detail": [
                   "上位拮抗・馬連＆3連複（不的中）"
@@ -2528,10 +2528,10 @@
                 "race_num": "6R",
                 "race_name": "C2",
                 "label": "6R C2",
-                "stake": 300,
+                "stake": 500,
                 "return": 0,
-                "delta": -300,
-                "balance": 280,
+                "delta": -500,
+                "balance": 330,
                 "hit": false,
                 "hits_detail": []
               },
@@ -2540,10 +2540,10 @@
                 "race_num": "7R",
                 "race_name": "C1五組",
                 "label": "7R C1五組",
-                "stake": 200,
+                "stake": 300,
                 "return": 0,
-                "delta": -200,
-                "balance": 80,
+                "delta": -300,
+                "balance": 30,
                 "hit": false,
                 "hits_detail": [
                   "1強ハイブリッド（不的中）"
@@ -159611,8 +159611,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "02": 120
+        },
+        "fukusho": {
+          "02": 100,
+          "05": 100,
+          "07": 110
+        },
+        "wakuren": {
+          "02-05": 180
+        },
+        "wakutan": {},
+        "umaren": {
+          "02-05": 150
+        },
+        "wide": {
+          "02-05": 120,
+          "02-07": 130,
+          "05-07": 180
+        },
+        "umatan": {
+          "02-05": 220
+        },
+        "sanrenpuku": {
+          "02-05-07": 280
+        },
+        "sanrentan": {
+          "02-05-07": 490
+        }
+      },
+      "tansho_payout": {
+        "02": 120
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
@@ -161590,8 +161622,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "10": 140
+        },
+        "fukusho": {
+          "10": 100,
+          "08": 140,
+          "02": 110
+        },
+        "wakuren": {
+          "07-08": 330
+        },
+        "wakutan": {},
+        "umaren": {
+          "08-10": 350
+        },
+        "wide": {
+          "08-10": 170,
+          "02-10": 110,
+          "02-08": 290
+        },
+        "umatan": {
+          "10-08": 580
+        },
+        "sanrenpuku": {
+          "02-08-10": 380
+        },
+        "sanrentan": {
+          "10-08-02": 1290
+        }
+      },
+      "tansho_payout": {
+        "10": 140
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
@@ -163767,8 +163831,40 @@
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "01": 270
+        },
+        "fukusho": {
+          "01": 120,
+          "12": 120,
+          "04": 130
+        },
+        "wakuren": {
+          "01-08": 440
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-12": 400
+        },
+        "wide": {
+          "01-12": 200,
+          "01-04": 250,
+          "04-12": 190
+        },
+        "umatan": {
+          "01-12": 700
+        },
+        "sanrenpuku": {
+          "01-04-12": 490
+        },
+        "sanrentan": {
+          "01-12-04": 2010
+        }
+      },
+      "tansho_payout": {
+        "01": 270
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
@@ -163802,9 +163898,9 @@
           }
         ],
         "stake": 600,
-        "return": 580,
+        "return": 800,
         "balance_before": 1000,
-        "balance_after": 980
+        "balance_after": 1200
       },
       "confidence_rank": {
         "rank": "A",
@@ -166032,12 +166128,44 @@
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "10": 250
+        },
+        "fukusho": {
+          "10": 100,
+          "08": 110,
+          "01": 100
+        },
+        "wakuren": {
+          "06-07": 300
+        },
+        "wakutan": {},
+        "umaren": {
+          "08-10": 390
+        },
+        "wide": {
+          "08-10": 170,
+          "01-10": 150,
+          "01-08": 150
+        },
+        "umatan": {
+          "10-08": 700
+        },
+        "sanrenpuku": {
+          "01-08-10": 210
+        },
+        "sanrentan": {
+          "10-08-01": 1340
+        }
+      },
+      "tansho_payout": {
+        "10": 250
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
-        "label": "【1強ハイブリッド】合計 ¥600｜単勝 10：¥200 ／ 馬連 01-10：¥200 ／ 馬連 08-10：¥200",
+        "label": "【1強ハイブリッド】合計 ¥700｜単勝 10：¥300 ／ 馬連 01-10：¥200 ／ 馬連 08-10：¥200",
         "tickets": [
           {
             "type": "tansho",
@@ -166066,10 +166194,10 @@
             "est_odds": 3.045
           }
         ],
-        "stake": 600,
-        "return": 1100,
-        "balance_before": 980,
-        "balance_after": 1480
+        "stake": 700,
+        "return": 1530,
+        "balance_before": 1200,
+        "balance_after": 2030
       },
       "confidence_rank": {
         "rank": "A",
@@ -168365,12 +168493,44 @@
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "10": 2410
+        },
+        "fukusho": {
+          "10": 340,
+          "04": 180,
+          "09": 2120
+        },
+        "wakuren": {
+          "04-07": 2420
+        },
+        "wakutan": {},
+        "umaren": {
+          "04-10": 2880
+        },
+        "wide": {
+          "04-10": 930,
+          "09-10": 11000,
+          "04-09": 4240
+        },
+        "umatan": {
+          "10-04": 8010
+        },
+        "sanrenpuku": {
+          "04-09-10": 32300
+        },
+        "sanrentan": {
+          "10-04-09": 308190
+        }
+      },
+      "tansho_payout": {
+        "10": 2410
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "上位拮抗・馬連＆3連複",
-        "label": "【上位拮抗・馬連＆3連複】合計 ¥900｜馬連 04-12：¥300 ／ 馬連 03-12：¥300 ／ 3連複 03-04-12：¥300",
+        "label": "【上位拮抗・馬連＆3連複】合計 ¥1,200｜馬連 04-12：¥400 ／ 馬連 03-12：¥400 ／ 3連複 03-04-12：¥400",
         "tickets": [
           {
             "type": "umaren",
@@ -168401,10 +168561,10 @@
             "est_odds": 8.48232
           }
         ],
-        "stake": 900,
+        "stake": 1200,
         "return": 0,
-        "balance_before": 1480,
-        "balance_after": 580
+        "balance_before": 2030,
+        "balance_after": 830
       },
       "confidence_rank": {
         "rank": "B",
@@ -170579,17 +170739,49 @@
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "07": 530
+        },
+        "fukusho": {
+          "07": 190,
+          "09": 220,
+          "04": 260
+        },
+        "wakuren": {
+          "07-08": 750
+        },
+        "wakutan": {},
+        "umaren": {
+          "07-09": 1680
+        },
+        "wide": {
+          "07-09": 690,
+          "04-07": 920,
+          "04-09": 640
+        },
+        "umatan": {
+          "07-09": 3690
+        },
+        "sanrenpuku": {
+          "04-07-09": 3410
+        },
+        "sanrentan": {
+          "07-09-04": 21340
+        }
+      },
+      "tansho_payout": {
+        "07": 530
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
-        "label": "合計 ¥300（残高¥580から投資｜通常予想と同じ買い目）",
+        "label": "合計 ¥500（残高¥830から投資｜通常予想と同じ買い目）",
         "tickets": [],
-        "stake": 300,
+        "stake": 500,
         "return": 0,
-        "balance_before": 580,
-        "balance_after": 280
+        "balance_before": 830,
+        "balance_after": 330
       },
       "confidence_rank": {
         "rank": "S",
@@ -172885,12 +173077,44 @@
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "05": 1410
+        },
+        "fukusho": {
+          "05": 390,
+          "02": 140,
+          "06": 1950
+        },
+        "wakuren": {
+          "02-05": 1760
+        },
+        "wakutan": {},
+        "umaren": {
+          "02-05": 2300
+        },
+        "wide": {
+          "02-05": 890,
+          "05-06": 9000,
+          "02-06": 5080
+        },
+        "umatan": {
+          "05-02": 5680
+        },
+        "sanrenpuku": {
+          "02-05-06": 38970
+        },
+        "sanrentan": {
+          "05-02-06": 165180
+        }
+      },
+      "tansho_payout": {
+        "05": 1410
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
-        "label": "【1強ハイブリッド】合計 ¥200｜単勝 02：¥100 ／ 馬連 02-03：¥100",
+        "label": "【1強ハイブリッド】合計 ¥300｜単勝 02：¥100 ／ 馬連 02-03：¥100 ／ 馬連 02-09：¥100",
         "tickets": [
           {
             "type": "tansho",
@@ -172919,10 +173143,10 @@
             "est_odds": 7.207199999999999
           }
         ],
-        "stake": 200,
+        "stake": 300,
         "return": 0,
-        "balance_before": 280,
-        "balance_after": 80
+        "balance_before": 330,
+        "balance_after": 30
       },
       "confidence_rank": {
         "rank": "A",

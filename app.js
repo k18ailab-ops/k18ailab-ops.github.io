@@ -720,6 +720,91 @@
       return false;
     }
 
+    // 馬番→馬名マップ（カードや払戻表に馬名を添えるため）
+    const nameByNum = {};
+    (r.runners || []).forEach((h) => {
+      const k = String(h.num || '').padStart(2, '0');
+      if (k && h.name) nameByNum[k] = h.name;
+    });
+    (r.picks || []).forEach((p) => {
+      const k = String(p.num || '').padStart(2, '0');
+      if (k && p.name && !nameByNum[k]) nameByNum[k] = p.name;
+    });
+
+    function resolveHorseNamesForTicket(btype, numsStr) {
+      if (btype === '枠連' || btype === '枠単') return '';
+      const clean = String(numsStr || '').replace(/[◎○▲△☆]/g, '').trim();
+      const segs = clean.split('-').map((sg) =>
+        sg
+          .split(',')
+          .map((x) => String(x || '').replace(/[^\d]/g, '').padStart(2, '0'))
+          .filter((x) => x && x !== '00')
+      );
+      const shortName = (num, maxLen) => {
+        const nm = nameByNum[num];
+        if (!nm) return '';
+        return nm.length > maxLen ? nm.slice(0, maxLen) + '…' : nm;
+      };
+      if (btype === '単勝') {
+        return shortName((segs[0] || [])[0], 11);
+      }
+      if (segs.length === 2) {
+        const left = (segs[0] || []).map((n) => shortName(n, 7)).filter(Boolean).join(',');
+        const right = (segs[1] || []).map((n) => shortName(n, 6)).filter(Boolean).join('・');
+        if (left && right) return `${left} × ${right}`;
+      }
+      if (segs.length === 3) {
+        const flat = [...new Set(segs.flat())].map((n) => shortName(n, 5)).filter(Boolean);
+        if (flat.length) return flat.join('・');
+      }
+      return '';
+    }
+
+    function renderOfficialPayoutTable(payouts) {
+      if (!payouts || typeof payouts !== 'object') return '';
+      const defs = [
+        { key: 'tansho', label: '単勝', cls: 'tan', ordered: false, isSingle: true },
+        { key: 'fukusho', label: '複勝', cls: 'fuku', ordered: false, isSingle: true },
+        { key: 'wakuren', label: '枠連', cls: 'waku', ordered: false, isWaku: true },
+        { key: 'wakutan', label: '枠単', cls: 'waku', ordered: true, isWaku: true },
+        { key: 'umaren', label: '馬連', cls: 'uma', ordered: false },
+        { key: 'umatan', label: '馬単', cls: 'uma', ordered: true },
+        { key: 'wide', label: 'ワイド', cls: 'wide', ordered: false },
+        { key: 'sanrenpuku', label: '3連複', cls: 'san', ordered: false },
+        { key: 'sanrentan', label: '3連単', cls: 'san', ordered: true },
+      ];
+      const rows = [];
+      for (const d of defs) {
+        const mp = payouts[d.key];
+        if (!mp || typeof mp !== 'object') continue;
+        const entries = Object.entries(mp).filter(([, v]) => Number(v) > 0);
+        if (!entries.length) continue;
+        entries.forEach(([combo, yen], idx) => {
+          const dispCombo = d.ordered ? combo.replace(/-/g, '→') : combo;
+          let nmHint = '';
+          if (d.isSingle) {
+            const nm = nameByNum[String(combo).padStart(2, '0')];
+            if (nm) nmHint = `<span class="po-hname">${esc(nm)}</span>`;
+          }
+          rows.push(`
+            <tr>
+              ${idx === 0 ? `<th rowspan="${entries.length}" class="po-th ${d.cls}">${esc(d.label)}</th>` : ''}
+              <td class="po-combo"><strong>${esc(dispCombo)}</strong>${nmHint}</td>
+              <td class="po-yen">${Number(yen).toLocaleString('ja-JP')}円</td>
+            </tr>
+          `);
+        });
+      }
+      if (!rows.length) return '';
+      return `
+        <div class="payout-table-box">
+          <div class="payout-table-head">💰 公式払戻金一覧（100円あたり）</div>
+          <table class="payout-table">
+            <tbody>${rows.join('')}</tbody>
+          </table>
+        </div>`;
+    }
+
     function renderTicketCardsFromText(rawText, hitsArr, isRef) {
       const s = String(rawText || '').trim();
       if (!s || s === '未記録') return `<div class="bet-text">${esc(s || '未記録')}</div>`;
@@ -753,6 +838,7 @@
         const isHit =
           checkTicketHit(btype, nums, r.top3) ||
           (!isRef && hitJoined && hitJoined.includes(btype) && hitJoined.includes(nums.replace(/^◎/, '')));
+        const hNames = resolveHorseNamesForTicket(btype, nums);
         cards.push(`
           <div class="bt-card ${tCls} ${isHit ? 'is-hit' : ''} ${isRef ? 'is-ref' : ''}">
             <div class="bt-card-top">
@@ -760,6 +846,7 @@
               ${isHit ? `<span class="bt-hit-badge">🎯 的中${yen && yen !== '参考' ? ' ' + esc(yen) : ''}</span>` : yen ? `<span class="bt-yen">${esc(yen)}</span>` : ''}
             </div>
             <div class="bt-nums">${esc(nums)}</div>
+            ${hNames ? `<div class="bt-hnames">${esc(hNames)}</div>` : ''}
           </div>
         `);
       }
@@ -792,23 +879,26 @@
           <div class="ref-formation-note">※期待値(EV)基準未達または先行公開中のため公式馬券購入は見送り（¥0）です。AI印の参考としてご覧ください。</div>
         </div>`;
     }
+    const payoutTableHtml = r.settled && !r.cancelled ? renderOfficialPayoutTable(r.payouts) : '';
     const resultBlock = r.settled
       ? r.cancelled
         ? '<div style="font-size:13px;color:#64748b;">悪天候等により開催中止（全額返還）となりました。</div>'
         : r.invest === 0
         ? `
           <div class="result-summary-line">
-            <span>確定着順：${(r.top3 || []).map((n) => `<strong>${esc(n)}</strong>`).join(' → ')}</span>
+            <span>確定着順：${(r.top3 || []).map((n) => `<strong>${esc(n)}</strong>${nameByNum[String(n).padStart(2, '0')] ? `<small class="res-hname"> ${esc(nameByNum[String(n).padStart(2, '0')].slice(0, 6))}</small>` : ''}`).join(' → ')}</span>
             <span style="color:#64748b;">見送り（投資 ¥0）</span>
           </div>
-          <div style="margin-top:8px;font-size:12px;color:#64748b;">期待値基準未達のため参戦見送り（収支±¥0）</div>
+          <div style="margin-top:6px;font-size:12px;color:#64748b;">期待値基準未達のため参戦見送り（収支±¥0）</div>
+          ${payoutTableHtml}
         `
         : `
           <div class="result-summary-line">
-            <span>確定着順：${(r.top3 || []).map((n) => `<strong>${esc(n)}</strong>`).join(' → ')}</span>
+            <span>確定着順：${(r.top3 || []).map((n) => `<strong>${esc(n)}</strong>${nameByNum[String(n).padStart(2, '0')] ? `<small class="res-hname"> ${esc(nameByNum[String(n).padStart(2, '0')].slice(0, 6))}</small>` : ''}`).join(' → ')}</span>
             <span>払戻 ${fmtYen(r.return)} <span class="${profit >= 0 ? 'pos-txt' : 'neg-txt'}">(${fmtProfit(profit)})</span></span>
           </div>
-          ${r.hits && r.hits.length ? `<div class="hit-list">✅ ${esc(r.hits.join(' ／ '))}</div>` : '<div style="margin-top:8px;font-size:12px;color:#64748b;">不的中（払戻 ¥0）</div>'}
+          ${r.hits && r.hits.length ? `<div class="hit-list">✅ ${esc(r.hits.join(' ／ '))}</div>` : '<div style="margin-top:6px;font-size:12px;color:#64748b;">不的中（払戻 ¥0）</div>'}
+          ${payoutTableHtml}
         `
       : '<div style="font-size:13px;color:#64748b;">確定待ち（発走後に公式払戻金から自動精算されます）</div>';
 

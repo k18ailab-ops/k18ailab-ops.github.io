@@ -2821,6 +2821,81 @@ body {
   color: #0b1220;
   letter-spacing: 0.03em;
 }
+.bt-hnames {
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.res-hname {
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+}
+
+/* 公式払戻金一覧テーブル（全券種） */
+.payout-table-box {
+  margin-top: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.payout-table-head {
+  background: linear-gradient(90deg, #1b4b9c 0%, #163e85 100%);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 7px 12px;
+}
+.payout-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.payout-table th,
+.payout-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 7px 10px;
+}
+.payout-table tr:last-child th,
+.payout-table tr:last-child td {
+  border-bottom: none;
+}
+.payout-table .po-th {
+  width: 68px;
+  text-align: center;
+  font-weight: 900;
+  font-size: 12px;
+  background: #f1f5f9;
+  color: #1e293b;
+  border-right: 1px solid #e2e8f0;
+}
+.payout-table .po-th.tan { border-left: 4px solid #e11d48; }
+.payout-table .po-th.fuku { border-left: 4px solid #f59e0b; }
+.payout-table .po-th.waku { border-left: 4px solid #d97706; }
+.payout-table .po-th.uma { border-left: 4px solid #2563eb; }
+.payout-table .po-th.wide { border-left: 4px solid #059669; }
+.payout-table .po-th.san { border-left: 4px solid #7c3aed; }
+.payout-table .po-combo {
+  text-align: left;
+  color: #0b1220;
+}
+.payout-table .po-hname {
+  margin-left: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #64748b;
+}
+.payout-table .po-yen {
+  text-align: right;
+  font-weight: 900;
+  color: #0b1220;
+  white-space: nowrap;
+}
 
 /* 出馬表（横一覧＆縦新聞馬柱）の視認性・余白強化 */
 .umabashira-wrap {
