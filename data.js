@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.09 15:30 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 248,
+    "settled_races": 249,
     "bet_races": 140,
-    "skipped_races": 108,
-    "pending_races": 16,
+    "skipped_races": 109,
+    "pending_races": 15,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 108,
+      "skipped": 109,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1650,6 +1650,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#248 2026.12.09 (水) 水沢9R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "名古屋3R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#249 2026.12.09 (水) 名古屋3R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1707,7 +1713,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/20R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/21R的中）"
     }
   ],
   "track_stats": [
@@ -1786,7 +1792,7 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 26,
+      "races": 27,
       "hits": 0,
       "invest": 8200,
       "return": 0,
@@ -1844,9 +1850,9 @@ window.K18_DATA = {
       "active_tracks": 2,
       "bust_tracks": 1,
       "total_init": 3000,
-      "total_balance": 670,
-      "total_profit": -2330,
-      "total_multiplier": 0.22
+      "total_balance": 790,
+      "total_profit": -2210,
+      "total_multiplier": 0.26
     },
     "tracks": [
       {
@@ -1855,15 +1861,15 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 400,
+        "balance": 520,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 1,
+        "races_bet": 2,
         "races_skipped": 1,
         "races_scheduled": 12,
-        "hits": 0,
-        "total_stake": 600,
-        "total_return": 0,
+        "hits": 1,
+        "total_stake": 900,
+        "total_return": 420,
         "cleared_at": null,
         "history": [
           {
@@ -1879,12 +1885,26 @@ window.K18_DATA = {
             "hits_detail": [
               "上位拮抗・馬連＆3連複（不的中）"
             ]
+          },
+          {
+            "race_id": "202648120903",
+            "race_num": "3R",
+            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+            "label": "3R 名古屋チャレンジカッ",
+            "stake": 300,
+            "return": 420,
+            "delta": 120,
+            "balance": 520,
+            "hit": true,
+            "hits_detail": [
+              "馬連 08-09（¥100→¥420）"
+            ]
           }
         ],
-        "latest_race_id": "202648120902",
-        "progress_pct": 8.0,
-        "multiplier": 0.4,
-        "profit": -600,
+        "latest_race_id": "202648120903",
+        "progress_pct": 10.4,
+        "multiplier": 0.52,
+        "profit": -480,
         "recent": [
           {
             "race_id": "202648120901",
@@ -1898,6 +1918,20 @@ window.K18_DATA = {
             "hit": false,
             "hits_detail": [
               "上位拮抗・馬連＆3連複（不的中）"
+            ]
+          },
+          {
+            "race_id": "202648120903",
+            "race_num": "3R",
+            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+            "label": "3R 名古屋チャレンジカッ",
+            "stake": 300,
+            "return": 420,
+            "delta": 120,
+            "balance": 520,
+            "hit": true,
+            "hits_detail": [
+              "馬連 08-09（¥100→¥420）"
             ]
           }
         ]
@@ -2213,9 +2247,9 @@ window.K18_DATA = {
           "active_tracks": 2,
           "bust_tracks": 1,
           "total_init": 3000,
-          "total_balance": 670,
-          "total_profit": -2330,
-          "total_multiplier": 0.22
+          "total_balance": 790,
+          "total_profit": -2210,
+          "total_multiplier": 0.26
         },
         "tracks": [
           {
@@ -2224,15 +2258,15 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 400,
+            "balance": 520,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 1,
+            "races_bet": 2,
             "races_skipped": 1,
             "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 600,
-            "total_return": 0,
+            "hits": 1,
+            "total_stake": 900,
+            "total_return": 420,
             "cleared_at": null,
             "history": [
               {
@@ -2248,12 +2282,26 @@ window.K18_DATA = {
                 "hits_detail": [
                   "上位拮抗・馬連＆3連複（不的中）"
                 ]
+              },
+              {
+                "race_id": "202648120903",
+                "race_num": "3R",
+                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+                "label": "3R 名古屋チャレンジカッ",
+                "stake": 300,
+                "return": 420,
+                "delta": 120,
+                "balance": 520,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 08-09（¥100→¥420）"
+                ]
               }
             ],
-            "latest_race_id": "202648120902",
-            "progress_pct": 8.0,
-            "multiplier": 0.4,
-            "profit": -600,
+            "latest_race_id": "202648120903",
+            "progress_pct": 10.4,
+            "multiplier": 0.52,
+            "profit": -480,
             "recent": [
               {
                 "race_id": "202648120901",
@@ -2267,6 +2315,20 @@ window.K18_DATA = {
                 "hit": false,
                 "hits_detail": [
                   "上位拮抗・馬連＆3連複（不的中）"
+                ]
+              },
+              {
+                "race_id": "202648120903",
+                "race_num": "3R",
+                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+                "label": "3R 名古屋チャレンジカッ",
+                "stake": 300,
+                "return": 420,
+                "delta": 120,
+                "balance": 520,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 08-09（¥100→¥420）"
                 ]
               }
             ]
@@ -2580,16 +2642,16 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C17組（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 400,
+            "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥520（0.52倍・最高¥1,000）",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦2R（的中1R・見送り1R）で残高¥520（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "勝負のハイライトは 3R 名古屋チャレンジカップ ランチュウ賞(2歳)。賭け金¥300に対し払戻¥420（収支+120円）を叩き出し、残高を¥520まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 520,
             "peak_balance": 1000,
-            "multiplier": 0.4,
-            "races_bet": 1,
+            "multiplier": 0.52,
+            "races_bet": 2,
             "races_skipped": 1,
-            "hits": 0,
+            "hits": 1,
             "timeline": [
               {
                 "race_id": "202648120901",
@@ -2604,9 +2666,23 @@ window.K18_DATA = {
                 "hits_detail": [
                   "上位拮抗・馬連＆3連複（不的中）"
                 ]
+              },
+              {
+                "race_id": "202648120903",
+                "race_num": "3R",
+                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+                "label": "3R 名古屋チャレンジカッ",
+                "stake": 300,
+                "return": 420,
+                "delta": 120,
+                "balance": 520,
+                "hit": true,
+                "hits_detail": [
+                  "馬連 08-09（¥100→¥420）"
+                ]
               }
             ],
-            "latest_race_id": "202648120902"
+            "latest_race_id": "202648120903"
           },
           {
             "ymd": "20261209",
@@ -6874,16 +6950,16 @@ window.K18_DATA = {
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C17組（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 400,
+        "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥520（0.52倍・最高¥1,000）",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦2R（的中1R・見送り1R）で残高¥520（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "勝負のハイライトは 3R 名古屋チャレンジカップ ランチュウ賞(2歳)。賭け金¥300に対し払戻¥420（収支+120円）を叩き出し、残高を¥520まで押し上げました。",
+        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+        "balance": 520,
         "peak_balance": 1000,
-        "multiplier": 0.4,
-        "races_bet": 1,
+        "multiplier": 0.52,
+        "races_bet": 2,
         "races_skipped": 1,
-        "hits": 0,
+        "hits": 1,
         "timeline": [
           {
             "race_id": "202648120901",
@@ -6898,9 +6974,23 @@ window.K18_DATA = {
             "hits_detail": [
               "上位拮抗・馬連＆3連複（不的中）"
             ]
+          },
+          {
+            "race_id": "202648120903",
+            "race_num": "3R",
+            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+            "label": "3R 名古屋チャレンジカッ",
+            "stake": 300,
+            "return": 420,
+            "delta": 120,
+            "balance": 520,
+            "hit": true,
+            "hits_detail": [
+              "馬連 08-09（¥100→¥420）"
+            ]
           }
         ],
-        "latest_race_id": "202648120902"
+        "latest_race_id": "202648120903"
       },
       {
         "ymd": "20261209",
@@ -194392,7 +194482,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 4,
@@ -194561,7 +194652,7 @@ window.K18_DATA = {
           "jockey": "古川吉洋",
           "horse_weight": "467 (-5) 2.8 1",
           "odds": 2.9,
-          "pop_rank": 1,
+          "pop_rank": 2,
           "mark": "◎",
           "ai_score": 51.25,
           "ai_index": 97.0,
@@ -194597,7 +194688,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -194608,7 +194700,7 @@ window.K18_DATA = {
           "jockey": "石田拓郎",
           "horse_weight": "438 (-8) 4.6 3",
           "odds": 2.7,
-          "pop_rank": 3,
+          "pop_rank": 1,
           "mark": "▲",
           "ai_score": 22.76,
           "ai_index": 51.4,
@@ -194664,7 +194756,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         }
       ],
       "has_full_runners": true,
@@ -194916,16 +195009,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "09",
+        "08",
+        "03"
+      ],
+      "finish_positions": {
+        "09": "1",
+        "08": "2",
+        "03": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "09": 270
+        },
+        "fukusho": {
+          "09": 120,
+          "08": 110,
+          "03": 200
+        },
+        "wakuren": {
+          "08-08": 230
+        },
+        "wakutan": {},
+        "umaren": {
+          "08-09": 420
+        },
+        "wide": {
+          "08-09": 190,
+          "03-09": 290,
+          "03-08": 250
+        },
+        "umatan": {
+          "09-08": 930
+        },
+        "sanrenpuku": {
+          "03-08-09": 950
+        },
+        "sanrentan": {
+          "09-08-03": 4040
+        }
+      },
+      "tansho_payout": {
+        "09": 270
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "上位拮抗・馬連＆3連複",
@@ -194961,7 +195094,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 300,
-        "balance_before": 400
+        "return": 420,
+        "balance_before": 400,
+        "balance_after": 520
       },
       "confidence_rank": {
         "rank": "B",
