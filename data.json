@@ -2,10 +2,10 @@
   "generated_at": "2026.12.09 16:16 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 252,
+    "settled_races": 253,
     "bet_races": 140,
-    "skipped_races": 112,
-    "pending_races": 12,
+    "skipped_races": 113,
+    "pending_races": 11,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 68,
-      "skipped": 112,
+      "skipped": 113,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1674,6 +1674,12 @@
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#252 2026.12.09 (水) 名古屋4R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "園田11R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#253 2026.12.09 (水) 園田11R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1731,7 +1737,7 @@
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/24R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/25R的中）"
     }
   ],
   "track_stats": [
@@ -1774,7 +1780,7 @@
     {
       "name": "園田",
       "category": "NAR",
-      "races": 29,
+      "races": 30,
       "hits": 9,
       "invest": 10000,
       "return": 6460,
@@ -2251,7 +2257,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650120910",
+        "latest_race_id": "202650120911",
         "progress_pct": 0.0,
         "multiplier": 0.0,
         "profit": -1000,
@@ -2692,7 +2698,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650120910",
+            "latest_race_id": "202650120911",
             "progress_pct": 0.0,
             "multiplier": 0.0,
             "profit": -1000,
@@ -2984,7 +2990,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650120910"
+            "latest_race_id": "202650120911"
           }
         ]
       },
@@ -7321,7 +7327,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650120910"
+        "latest_race_id": "202650120911"
       }
     ]
   },
@@ -7651,7 +7657,7 @@
         "points": 1,
         "cost": 100,
         "est_hit_prob_pct": 2.16,
-        "settled_legs": 3,
+        "settled_legs": 4,
         "hit_legs": 0,
         "status": "missed",
         "status_label": "終了（0/5R的中）",
@@ -7880,8 +7886,8 @@
               }
             ],
             "pick_count": 1,
-            "settled": false,
-            "winner": null,
+            "settled": true,
+            "winner": "06",
             "hit": false
           },
           {
@@ -221255,7 +221261,8 @@
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "1"
         },
         {
           "waku": 6,
@@ -221467,7 +221474,7 @@
           "jockey": "吉村智洋",
           "horse_weight": "521 (-1) 6.8 4",
           "odds": 8.5,
-          "pop_rank": 3,
+          "pop_rank": 4,
           "mark": "▲",
           "ai_score": 22.37,
           "ai_index": 46.2,
@@ -221523,7 +221530,8 @@
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 8,
@@ -221590,7 +221598,8 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "2"
         }
       ],
       "has_full_runners": true,
@@ -221938,16 +221947,56 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "06",
+        "11",
+        "10"
+      ],
+      "finish_positions": {
+        "06": "1",
+        "11": "2",
+        "10": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "06": 980
+        },
+        "fukusho": {
+          "06": 230,
+          "11": 120,
+          "10": 170
+        },
+        "wakuren": {
+          "06-08": 750
+        },
+        "wakutan": {},
+        "umaren": {
+          "06-11": 1060
+        },
+        "wide": {
+          "06-11": 330,
+          "06-10": 690,
+          "10-11": 280
+        },
+        "umatan": {
+          "06-11": 3270
+        },
+        "sanrenpuku": {
+          "06-10-11": 1740
+        },
+        "sanrentan": {
+          "06-11-10": 14020
+        }
+      },
+      "tansho_payout": {
+        "06": 980
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
