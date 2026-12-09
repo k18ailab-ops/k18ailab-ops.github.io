@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.09 03:35 JST",
+  "generated_at": "2026.12.09 09:47 JST",
   "summary": {
     "total_races": 264,
     "settled_races": 228,
@@ -9896,35 +9896,43 @@ window.K18_DATA = {
     "note_articles": [
       {
         "badge": "朝イチnote",
-        "date": "2026.12.08(火)",
-        "title": "【2026.12.08(火) 競馬AIラボ】本日の注目3レース＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
-        "summary": "水沢11R ◎08コスモスミッチー ／ 名古屋11R ◎07アーマードトラック ／ 金沢11R ◎06テーオーニュートン",
-        "image": "./note_morning_cover.png",
-        "url": "https://note.com/k18ailab"
+        "date": "2026.12.09 09:03",
+        "title": "【2026.12.09(水) 競馬AIラボ】本日の注目3レース（◎最高AI勝率53.1%）＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
+        "summary": "おはようございます！競馬AIラボ（LightGBM v2.1）による 2026.12.09(水) の「朝の注目3レース」速報です。 朝時点の出馬表・過去レースDB（持ちタイム・コース適性・騎手/調教師成績・先行力）をも…",
+        "image": "https://assets.st-note.com/production/uploads/images/346870016/rectangle_large_type_2_e9ad26383ed8e535dff7802202efa856.png?width=800",
+        "url": "https://note.com/k18ailab/n/ncbaa1a240c13"
       },
       {
         "badge": "夜検証note",
-        "date": "2026.12.08",
-        "title": "【2026.12.08 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/29R）｜LightGBM全成績",
-        "summary": "投資¥17,800 → 払戻¥0（回収率0.0%・的中0/29R）。不的中・見送りも含めた全成績を正直公開。",
-        "image": "./note_daily_cover.png",
-        "url": "https://note.com/k18ailab"
+        "date": "2026.12.09 00:01",
+        "title": "【2026.12.08 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/27R）｜通算226R・通算回収率79.4%",
+        "summary": "競馬AIラボ（LightGBM v2.1）による 2026.12.08 の全予想・確定結果レポートです。 的中レースだけを切り抜かず、 不的中・見送り（ケン）も含めた全レースの成績を正直に公開 しています。 1. 本日…",
+        "image": "https://assets.st-note.com/production/uploads/images/346761088/rectangle_large_type_2_a6592cb77899b63b2a8c9121c115b86a.png?width=800",
+        "url": "https://note.com/k18ailab/n/n447f9739d0f3"
       },
       {
-        "badge": "固定記事・SNS",
-        "date": "2026.12.08",
-        "title": "【新企画＆SNS告知】各競馬場「¥1,000→¥5,000」チャレンジ＆公式Instagram・Xのご案内",
-        "summary": "毎日リセット制チャレンジ・WIN5/LOTO5公式払戻・無料AI馬柱の見方と、公式Instagram(@k18ailab)・X(@K18AILab)をご案内。",
-        "image": "./promo_challenge_x.png",
+        "badge": "お知らせ",
+        "date": "2026.12.08 10:16",
+        "title": "【新企画＆SNS告知】各競馬場「¥1,000→¥5,000」5,000円チャレンジ始動！公式Instagram・Xも公開中",
+        "summary": "いつも「競馬AIラボ（K18）」をご覧いただきありがとうございます！ このたび公式HPおよび公式Instagram・Xにて、新企画 「各競馬場 軍資金¥1,000 → ¥5,000 毎日リセット5,000円チャレンジ」…",
+        "image": "https://assets.st-note.com/production/uploads/images/346792986/rectangle_large_type_2_decb2c7c619bdf13490944503c1ac065.png?width=800",
         "url": "https://note.com/k18ailab/n/n4553b1dcc6e2"
       },
       {
-        "badge": "万馬券回顧",
-        "date": "2026.12.04",
-        "title": "【万馬券的中】単勝32.1倍×19.5倍をAIが抜擢！笠松4Rで投資600円→払戻14,060円（回収率2,343%）",
-        "summary": "LightGBM v2.1 の期待値（EV）フィルタが中穴2頭を抜擢したロジック回顧レポート。",
-        "image": "./k18_note_header.png",
-        "url": "https://note.com/k18ailab/n/nbac9557aafd7"
+        "badge": "朝イチnote",
+        "date": "2026.12.08 09:00",
+        "title": "【2026.12.08(火) 競馬AIラボ】本日の注目3レース＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
+        "summary": "おはようございます！競馬AIラボ（LightGBM v2.1）による 2026.12.08(火) の「朝の注目3レース」速報です。 朝時点の出馬表・過去レースDB（持ちタイム・コース適性・騎手/調教師成績・先行力）をも…",
+        "image": "https://assets.st-note.com/production/uploads/images/346403102/rectangle_large_type_2_33034f3269ba5095ea7159bd342349c9.png?width=800",
+        "url": "https://note.com/k18ailab/n/n25dff537998c"
+      },
+      {
+        "badge": "夜検証note",
+        "date": "2026.12.07 21:02",
+        "title": "【2026.12.07 競馬AIラボ】全レース正直検証レポート 本日回収率61.6%（的中2/5R）｜LightGBM全成績",
+        "summary": "競馬AIラボ（LightGBM v2.1）による 2026.12.07 の全予想・確定結果レポートです。 的中レースだけを切り抜かず、 不的中・見送り（ケン）も含めた全レースの成績を正直に公開 しています。",
+        "image": "https://assets.st-note.com/production/uploads/images/346403556/rectangle_large_type_2_ab5793dd7d39237b2faf4927f92f53ff.png?width=800",
+        "url": "https://note.com/k18ailab/n/n62baefe1fe31"
       }
     ],
     "payout_flash": [
