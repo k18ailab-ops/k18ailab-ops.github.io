@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261209105538" />
+  <link rel="stylesheet" href="./style.css?v=20261209105710" />
 </head>
 <body class="portal-body">
   <!-- ポータル 2段ヘッダー（1段目：ブランド＆SNS / 2段目：ブルーメインタブバー） -->
@@ -42,6 +42,7 @@
       <div class="container portal-nav-inner">
         <button type="button" class="portal-tab active" data-panel-tab="top">トップ</button>
         <button type="button" class="portal-tab" data-panel-tab="races">レース</button>
+        <button type="button" class="portal-tab" data-panel-tab="radar">📡 オッズレーダー</button>
         <button type="button" class="portal-tab" data-panel-tab="ai">AI</button>
         <button type="button" class="portal-tab" data-panel-tab="challenge">5,000円挑戦</button>
         <button type="button" class="portal-tab" data-panel-tab="win5">WIN5 / LOTO5</button>
@@ -187,6 +188,72 @@
 
         <div class="race-detail-card card" id="raceDetailCard">
           <div class="loading-box">レースデータを読み込み中です...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 2.5: 📡 オッズレーダー（時系列オッズ監視・異常検知・歪みヒートマップ）
+         ========================================================= -->
+    <section class="portal-panel" data-panel="radar" id="odds-radar">
+      <div class="container">
+        <div class="section-header" style="margin-bottom:12px;">
+          <div>
+            <span class="section-eyebrow">REALTIME ODDS RADAR &amp; ANOMALY MONITOR</span>
+            <h2>📡 時系列オッズレーダー（急落検知・歪み・ヒートマップ）</h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <div class="challenge-controls">
+              <label for="radarDateSelect">開催日</label>
+              <select id="radarDateSelect"></select>
+            </div>
+            <div class="challenge-controls">
+              <label for="radarSortSelect">並び</label>
+              <select id="radarSortSelect">
+                <option value="pop">人気順</option>
+                <option value="drop">オッズ急落順</option>
+                <option value="ev">AI期待値(EV)順</option>
+                <option value="num">馬番順</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="radar-layout">
+          <!-- 左サイド：開催レース一覧（急落・EVバッジ付き） -->
+          <aside class="radar-sidebar card">
+            <div class="radar-side-head">
+              <strong>全レース一覧</strong>
+              <span id="radarSideCount">0R</span>
+            </div>
+            <div class="radar-race-list" id="radarRaceList">
+              <!-- JS描画 -->
+            </div>
+          </aside>
+
+          <!-- 右メイン：オッズレーダー本体 -->
+          <div class="radar-main">
+            <div class="radar-head-card card" id="radarRaceHeader">
+              <!-- JS描画（レース名・条件・スナップショット数） -->
+            </div>
+
+            <!-- 異常オッズ・高EVピックアップ アラートカード（最大4枚） -->
+            <div class="radar-alert-grid" id="radarAlertGrid">
+              <!-- JS描画 -->
+            </div>
+
+            <!-- 4サブタブ切替 -->
+            <div class="radar-subtabs" role="tablist">
+              <button type="button" class="radar-subtab active" data-radar-tab="board">📊 総合ボード</button>
+              <button type="button" class="radar-subtab" data-radar-tab="chart">📈 時系列チャート</button>
+              <button type="button" class="radar-subtab" data-radar-tab="heatmap">🔥 歪みヒートマップ</button>
+              <button type="button" class="radar-subtab" data-radar-tab="guide">📘 見方ガイド＆検証データ</button>
+            </div>
+
+            <div class="radar-view-box card" id="radarViewBody">
+              <!-- JS描画 -->
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -424,7 +491,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261209105538"></script>
-  <script src="./app.js?v=20261209105538"></script>
+  <script src="./data.js?v=20261209105710"></script>
+  <script src="./app.js?v=20261209105710"></script>
 </body>
 </html>
