@@ -2,10 +2,10 @@
   "generated_at": "2026.12.09 16:36 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 253,
+    "settled_races": 254,
     "bet_races": 140,
-    "skipped_races": 113,
-    "pending_races": 11,
+    "skipped_races": 114,
+    "pending_races": 10,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 68,
-      "skipped": 113,
+      "skipped": 114,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1680,6 +1680,12 @@
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#253 2026.12.09 (水) 園田11R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "水沢11R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#254 2026.12.09 (水) 水沢11R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1737,7 +1743,7 @@
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/25R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/26R的中）"
     }
   ],
   "track_stats": [
@@ -1798,7 +1804,7 @@
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 34,
+      "races": 35,
       "hits": 1,
       "invest": 7000,
       "return": 500,
@@ -1889,7 +1895,7 @@
         "peak_balance": 3590,
         "status": "active",
         "races_bet": 9,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 4,
         "total_stake": 5300,
@@ -2025,7 +2031,7 @@
             ]
           }
         ],
-        "latest_race_id": "202636120910",
+        "latest_race_id": "202636120911",
         "progress_pct": 13.6,
         "multiplier": 0.68,
         "profit": -320,
@@ -2384,7 +2390,7 @@
             "peak_balance": 3590,
             "status": "active",
             "races_bet": 9,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 4,
             "total_stake": 5300,
@@ -2520,7 +2526,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202636120910",
+            "latest_race_id": "202636120911",
             "progress_pct": 13.6,
             "multiplier": 0.68,
             "profit": -320,
@@ -2863,14 +2869,14 @@
             "status": "active",
             "tone_badge": "マイナス終了",
             "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥680（0.68倍・最高¥3,590）",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦9R（的中4R・見送り1R）で残高¥680（最高¥3,590）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦9R（的中4R・見送り2R）で残高¥680（最高¥3,590）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 5R C1。賭け金¥800に対し払戻¥2,220（収支+1,420円）を叩き出し、残高を¥3,590まで押し上げました。",
             "takeaway": "一時¥3,590まで伸ばした後の後半で失速。大きく伸ばした後の利益確保・レース厳選が今後の鍵です。",
             "balance": 680,
             "peak_balance": 3590,
             "multiplier": 0.68,
             "races_bet": 9,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "hits": 4,
             "timeline": [
               {
@@ -3002,7 +3008,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202636120910"
+            "latest_race_id": "202636120911"
           },
           {
             "ymd": "20261209",
@@ -8901,14 +8907,14 @@
         "status": "active",
         "tone_badge": "マイナス終了",
         "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥680（0.68倍・最高¥3,590）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦9R（的中4R・見送り1R）で残高¥680（最高¥3,590）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦9R（的中4R・見送り2R）で残高¥680（最高¥3,590）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 5R C1。賭け金¥800に対し払戻¥2,220（収支+1,420円）を叩き出し、残高を¥3,590まで押し上げました。",
         "takeaway": "一時¥3,590まで伸ばした後の後半で失速。大きく伸ばした後の利益確保・レース厳選が今後の鍵です。",
         "balance": 680,
         "peak_balance": 3590,
         "multiplier": 0.68,
         "races_bet": 9,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "hits": 4,
         "timeline": [
           {
@@ -9040,7 +9046,7 @@
             ]
           }
         ],
-        "latest_race_id": "202636120910"
+        "latest_race_id": "202636120911"
       },
       {
         "ymd": "20261209",
@@ -9817,7 +9823,7 @@
         "points": 4,
         "cost": 400,
         "est_hit_prob_pct": 2.13,
-        "settled_legs": 3,
+        "settled_legs": 4,
         "hit_legs": 1,
         "status": "missed",
         "status_label": "終了（1/5R的中）",
@@ -10052,8 +10058,8 @@
               }
             ],
             "pick_count": 2,
-            "settled": false,
-            "winner": null,
+            "settled": true,
+            "winner": "04",
             "hit": false
           },
           {
@@ -224672,7 +224678,7 @@
           "jockey": "阿部英俊",
           "horse_weight": "457 (-5) 17.5 8",
           "odds": 17.4,
-          "pop_rank": 10,
+          "pop_rank": 6,
           "mark": "",
           "ai_score": 7.54,
           "ai_index": 35.0,
@@ -224728,7 +224734,8 @@
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "3"
         },
         {
           "waku": 2,
@@ -224873,7 +224880,7 @@
           "jockey": "坂井瑛音",
           "horse_weight": "556 (+1) 6.3 3",
           "odds": 5.6,
-          "pop_rank": 4,
+          "pop_rank": 3,
           "mark": "▲",
           "ai_score": 18.95,
           "ai_index": 57.3,
@@ -224929,7 +224936,8 @@
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "1"
         },
         {
           "waku": 5,
@@ -225063,7 +225071,8 @@
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -225803,16 +225812,56 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "04",
+        "06",
+        "01"
+      ],
+      "finish_positions": {
+        "04": "1",
+        "06": "2",
+        "01": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "04": 560
+        },
+        "fukusho": {
+          "04": 180,
+          "06": 180,
+          "01": 310
+        },
+        "wakuren": {
+          "04-05": 480
+        },
+        "wakutan": {},
+        "umaren": {
+          "04-06": 1030
+        },
+        "wide": {
+          "04-06": 480,
+          "01-04": 1530,
+          "01-06": 770
+        },
+        "umatan": {
+          "04-06": 2710
+        },
+        "sanrenpuku": {
+          "01-04-06": 2580
+        },
+        "sanrentan": {
+          "04-06-01": 14230
+        }
+      },
+      "tansho_payout": {
+        "04": 560
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
