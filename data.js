@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.09 21:16 JST",
+  "generated_at": "2026.12.10 00:00 JST",
   "summary": {
     "total_races": 264,
     "settled_races": 264,
@@ -19,7 +19,7 @@ window.K18_DATA = {
   "today_summary": {
     "ymd": "20261209",
     "label": "12/09",
-    "is_today": true,
+    "is_today": false,
     "races": 1,
     "hits": 0,
     "invest": 1000,
@@ -1933,599 +1933,170 @@ window.K18_DATA = {
     "init_per_track": 1000,
     "target_per_track": 5000,
     "total_cleared_count": 1,
-    "latest_ymd": "20261209",
+    "latest_ymd": "20261210",
     "summary": {
-      "total_tracks": 3,
+      "total_tracks": 2,
       "cleared_tracks": 0,
       "active_tracks": 2,
-      "bust_tracks": 1,
-      "total_init": 3000,
-      "total_balance": 1220,
-      "total_profit": -1780,
-      "total_multiplier": 0.41
+      "bust_tracks": 0,
+      "total_init": 2000,
+      "total_balance": 2000,
+      "total_profit": 0,
+      "total_multiplier": 1.0
     },
     "tracks": [
       {
-        "ymd": "20261209",
-        "track": "水沢",
-        "category": "NAR",
-        "init_balance": 1000,
-        "target_balance": 5000,
-        "balance": 680,
-        "peak_balance": 3590,
-        "status": "active",
-        "races_bet": 9,
-        "races_skipped": 3,
-        "races_scheduled": 12,
-        "hits": 4,
-        "total_stake": 5300,
-        "total_return": 4980,
-        "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202636120901",
-            "race_num": "1R",
-            "race_name": "C2四組",
-            "label": "1R C2四組",
-            "stake": 400,
-            "return": 720,
-            "delta": 320,
-            "balance": 1320,
-            "hit": true,
-            "hits_detail": [
-              "ワイド 10-11（¥200→¥720）"
-            ]
-          },
-          {
-            "race_id": "202636120902",
-            "race_num": "2R",
-            "race_name": "C2三組",
-            "label": "2R C2三組",
-            "stake": 500,
-            "return": 0,
-            "delta": -500,
-            "balance": 820,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120904",
-            "race_num": "4R",
-            "race_name": "C2一組",
-            "label": "4R C2一組",
-            "stake": 300,
-            "return": 1650,
-            "delta": 1350,
-            "balance": 2170,
-            "hit": true,
-            "hits_detail": [
-              "単勝 01（¥100→¥210）",
-              "馬連 01-03（¥100→¥300）",
-              "3連複 01-03-07（¥100→¥1,140）"
-            ]
-          },
-          {
-            "race_id": "202636120905",
-            "race_num": "5R",
-            "race_name": "C1",
-            "label": "5R C1",
-            "stake": 800,
-            "return": 2220,
-            "delta": 1420,
-            "balance": 3590,
-            "hit": true,
-            "hits_detail": [
-              "馬連 05-09（¥300→¥2,220）"
-            ]
-          },
-          {
-            "race_id": "202636120906",
-            "race_num": "6R",
-            "race_name": "C1",
-            "label": "6R C1",
-            "stake": 1300,
-            "return": 0,
-            "delta": -1300,
-            "balance": 2290,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120907",
-            "race_num": "7R",
-            "race_name": "C1",
-            "label": "7R C1",
-            "stake": 800,
-            "return": 0,
-            "delta": -800,
-            "balance": 1490,
-            "hit": false,
-            "hits_detail": [
-              "堅実複勝ころがし（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120908",
-            "race_num": "8R",
-            "race_name": "C1",
-            "label": "8R C1",
-            "stake": 500,
-            "return": 0,
-            "delta": -500,
-            "balance": 990,
-            "hit": false,
-            "hits_detail": [
-              "中穴EV＋ワイド保険（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120909",
-            "race_num": "9R",
-            "race_name": "C1",
-            "label": "9R C1",
-            "stake": 300,
-            "return": 390,
-            "delta": 90,
-            "balance": 1080,
-            "hit": true,
-            "hits_detail": [
-              "複勝 01（¥300→¥390）"
-            ]
-          },
-          {
-            "race_id": "202636120910",
-            "race_num": "10R",
-            "race_name": "C1",
-            "label": "10R C1",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 680,
-            "hit": false,
-            "hits_detail": [
-              "中穴EV＋ワイド保険（不的中）"
-            ]
-          }
-        ],
-        "latest_race_id": "202636120912",
-        "progress_pct": 13.6,
-        "multiplier": 0.68,
-        "profit": -320,
-        "recent": [
-          {
-            "race_id": "202636120905",
-            "race_num": "5R",
-            "race_name": "C1",
-            "label": "5R C1",
-            "stake": 800,
-            "return": 2220,
-            "delta": 1420,
-            "balance": 3590,
-            "hit": true,
-            "hits_detail": [
-              "馬連 05-09（¥300→¥2,220）"
-            ]
-          },
-          {
-            "race_id": "202636120906",
-            "race_num": "6R",
-            "race_name": "C1",
-            "label": "6R C1",
-            "stake": 1300,
-            "return": 0,
-            "delta": -1300,
-            "balance": 2290,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120907",
-            "race_num": "7R",
-            "race_name": "C1",
-            "label": "7R C1",
-            "stake": 800,
-            "return": 0,
-            "delta": -800,
-            "balance": 1490,
-            "hit": false,
-            "hits_detail": [
-              "堅実複勝ころがし（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120908",
-            "race_num": "8R",
-            "race_name": "C1",
-            "label": "8R C1",
-            "stake": 500,
-            "return": 0,
-            "delta": -500,
-            "balance": 990,
-            "hit": false,
-            "hits_detail": [
-              "中穴EV＋ワイド保険（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120909",
-            "race_num": "9R",
-            "race_name": "C1",
-            "label": "9R C1",
-            "stake": 300,
-            "return": 390,
-            "delta": 90,
-            "balance": 1080,
-            "hit": true,
-            "hits_detail": [
-              "複勝 01（¥300→¥390）"
-            ]
-          },
-          {
-            "race_id": "202636120910",
-            "race_num": "10R",
-            "race_name": "C1",
-            "label": "10R C1",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 680,
-            "hit": false,
-            "hits_detail": [
-              "中穴EV＋ワイド保険（不的中）"
-            ]
-          }
-        ]
-      },
-      {
-        "ymd": "20261209",
-        "track": "園田",
-        "category": "NAR",
-        "init_balance": 1000,
-        "target_balance": 5000,
-        "balance": 450,
-        "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 4,
-        "races_skipped": 8,
-        "races_scheduled": 12,
-        "hits": 1,
-        "total_stake": 1000,
-        "total_return": 450,
-        "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202650120905",
-            "race_num": "5R",
-            "race_name": "HUKドリームチャレンジC3",
-            "label": "5R HUKドリームチャレ",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202650120906",
-            "race_num": "6R",
-            "race_name": "C3一",
-            "label": "6R C3一",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202650120907",
-            "race_num": "7R",
-            "race_name": "C2二",
-            "label": "7R C2二",
-            "stake": 200,
-            "return": 450,
-            "delta": 250,
-            "balance": 650,
-            "hit": true,
-            "hits_detail": [
-              "3連複 01-07-09（¥100→¥450）"
-            ]
-          },
-          {
-            "race_id": "202650120909",
-            "race_num": "9R",
-            "race_name": "C2一",
-            "label": "9R C2一",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 450,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          }
-        ],
-        "latest_race_id": "202650120912",
-        "progress_pct": 9.0,
-        "multiplier": 0.45,
-        "profit": -550,
-        "recent": [
-          {
-            "race_id": "202650120905",
-            "race_num": "5R",
-            "race_name": "HUKドリームチャレンジC3",
-            "label": "5R HUKドリームチャレ",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202650120906",
-            "race_num": "6R",
-            "race_name": "C3一",
-            "label": "6R C3一",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202650120907",
-            "race_num": "7R",
-            "race_name": "C2二",
-            "label": "7R C2二",
-            "stake": 200,
-            "return": 450,
-            "delta": 250,
-            "balance": 650,
-            "hit": true,
-            "hits_detail": [
-              "3連複 01-07-09（¥100→¥450）"
-            ]
-          },
-          {
-            "race_id": "202650120909",
-            "race_num": "9R",
-            "race_name": "C2一",
-            "label": "9R C2一",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 450,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          }
-        ]
-      },
-      {
-        "ymd": "20261209",
+        "ymd": "20261210",
         "track": "名古屋",
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 90,
+        "balance": 1000,
         "peak_balance": 1000,
-        "status": "bust",
-        "races_bet": 7,
-        "races_skipped": 3,
+        "status": "active",
+        "races_bet": 0,
+        "races_skipped": 0,
         "races_scheduled": 12,
-        "hits": 2,
-        "total_stake": 1600,
-        "total_return": 690,
+        "hits": 0,
+        "total_stake": 0,
+        "total_return": 0,
         "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202648120901",
-            "race_num": "1R",
-            "race_name": "C17組",
-            "label": "1R C17組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120903",
-            "race_num": "3R",
-            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-            "label": "3R 名古屋チャレンジカッ",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120904",
-            "race_num": "4R",
-            "race_name": "道宏&亜実 結婚お祝い記念(C)",
-            "label": "4R 道宏&亜実 結婚お祝",
-            "stake": 200,
-            "return": 220,
-            "delta": 20,
-            "balance": 420,
-            "hit": true,
-            "hits_detail": [
-              "単勝 10（¥100→¥220）"
-            ]
-          },
-          {
-            "race_id": "202648120906",
-            "race_num": "6R",
-            "race_name": "C14組",
-            "label": "6R C14組",
-            "stake": 200,
-            "return": 470,
-            "delta": 270,
-            "balance": 690,
-            "hit": true,
-            "hits_detail": [
-              "単勝 02（¥100→¥270）",
-              "馬連 02-06（¥100→¥200）"
-            ]
-          },
-          {
-            "race_id": "202648120907",
-            "race_num": "7R",
-            "race_name": "C13組",
-            "label": "7R C13組",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 490,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120908",
-            "race_num": "8R",
-            "race_name": "B7組",
-            "label": "8R B7組",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 290,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120910",
-            "race_num": "10R",
-            "race_name": "孟冬特別(A)",
-            "label": "10R 孟冬特別(A)",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 90,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          }
-        ],
-        "latest_race_id": "202648120912",
-        "progress_pct": 1.8,
-        "multiplier": 0.09,
-        "profit": -910,
-        "recent": [
-          {
-            "race_id": "202648120903",
-            "race_num": "3R",
-            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-            "label": "3R 名古屋チャレンジカッ",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120904",
-            "race_num": "4R",
-            "race_name": "道宏&亜実 結婚お祝い記念(C)",
-            "label": "4R 道宏&亜実 結婚お祝",
-            "stake": 200,
-            "return": 220,
-            "delta": 20,
-            "balance": 420,
-            "hit": true,
-            "hits_detail": [
-              "単勝 10（¥100→¥220）"
-            ]
-          },
-          {
-            "race_id": "202648120906",
-            "race_num": "6R",
-            "race_name": "C14組",
-            "label": "6R C14組",
-            "stake": 200,
-            "return": 470,
-            "delta": 270,
-            "balance": 690,
-            "hit": true,
-            "hits_detail": [
-              "単勝 02（¥100→¥270）",
-              "馬連 02-06（¥100→¥200）"
-            ]
-          },
-          {
-            "race_id": "202648120907",
-            "race_num": "7R",
-            "race_name": "C13組",
-            "label": "7R C13組",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 490,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120908",
-            "race_num": "8R",
-            "race_name": "B7組",
-            "label": "8R B7組",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 290,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120910",
-            "race_num": "10R",
-            "race_name": "孟冬特別(A)",
-            "label": "10R 孟冬特別(A)",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 90,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          }
-        ]
+        "history": [],
+        "latest_race_id": "202648121001",
+        "progress_pct": 20.0,
+        "multiplier": 1.0,
+        "profit": 0,
+        "recent": []
+      },
+      {
+        "ymd": "20261210",
+        "track": "園田",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 5000,
+        "balance": 1000,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 0,
+        "races_skipped": 0,
+        "races_scheduled": 12,
+        "hits": 0,
+        "total_stake": 0,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [],
+        "latest_race_id": "202650121001",
+        "progress_pct": 20.0,
+        "multiplier": 1.0,
+        "profit": 0,
+        "recent": []
       }
     ],
     "days": [
+      {
+        "ymd": "20261210",
+        "date_disp": "2026.12.10",
+        "summary": {
+          "total_tracks": 2,
+          "cleared_tracks": 0,
+          "active_tracks": 2,
+          "bust_tracks": 0,
+          "total_init": 2000,
+          "total_balance": 2000,
+          "total_profit": 0,
+          "total_multiplier": 1.0
+        },
+        "tracks": [
+          {
+            "ymd": "20261210",
+            "track": "名古屋",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 5000,
+            "balance": 1000,
+            "peak_balance": 1000,
+            "status": "active",
+            "races_bet": 0,
+            "races_skipped": 0,
+            "races_scheduled": 12,
+            "hits": 0,
+            "total_stake": 0,
+            "total_return": 0,
+            "cleared_at": null,
+            "history": [],
+            "latest_race_id": "202648121001",
+            "progress_pct": 20.0,
+            "multiplier": 1.0,
+            "profit": 0,
+            "recent": []
+          },
+          {
+            "ymd": "20261210",
+            "track": "園田",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 5000,
+            "balance": 1000,
+            "peak_balance": 1000,
+            "status": "active",
+            "races_bet": 0,
+            "races_skipped": 0,
+            "races_scheduled": 12,
+            "hits": 0,
+            "total_stake": 0,
+            "total_return": 0,
+            "cleared_at": null,
+            "history": [],
+            "latest_race_id": "202650121001",
+            "progress_pct": 20.0,
+            "multiplier": 1.0,
+            "profit": 0,
+            "recent": []
+          }
+        ],
+        "reviews": [
+          {
+            "ymd": "20261210",
+            "date_disp": "2026.12.10",
+            "track": "名古屋",
+            "category": "NAR",
+            "status": "active",
+            "tone_badge": "発走待機中",
+            "headline": "⏳【2026.12.10 名古屋】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
+            "lead": "本日（2026.12.10）の名古屋（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
+            "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 1000,
+            "peak_balance": 1000,
+            "multiplier": 1.0,
+            "races_bet": 0,
+            "races_skipped": 0,
+            "hits": 0,
+            "timeline": [],
+            "latest_race_id": "202648121001"
+          },
+          {
+            "ymd": "20261210",
+            "date_disp": "2026.12.10",
+            "track": "園田",
+            "category": "NAR",
+            "status": "active",
+            "tone_badge": "発走待機中",
+            "headline": "⏳【2026.12.10 園田】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
+            "lead": "本日（2026.12.10）の園田（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
+            "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 1000,
+            "peak_balance": 1000,
+            "multiplier": 1.0,
+            "races_bet": 0,
+            "races_skipped": 0,
+            "hits": 0,
+            "timeline": [],
+            "latest_race_id": "202650121001"
+          }
+        ]
+      },
       {
         "ymd": "20261209",
         "date_disp": "2026.12.09",
@@ -9217,348 +8788,44 @@ window.K18_DATA = {
     ],
     "latest_reviews": [
       {
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
-        "track": "水沢",
+        "ymd": "20261210",
+        "date_disp": "2026.12.10",
+        "track": "名古屋",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥680（0.68倍・最高¥3,590）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦9R（的中4R・見送り3R）で残高¥680（最高¥3,590）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "勝負のハイライトは 5R C1。賭け金¥800に対し払戻¥2,220（収支+1,420円）を叩き出し、残高を¥3,590まで押し上げました。",
-        "takeaway": "一時¥3,590まで伸ばした後の後半で失速。大きく伸ばした後の利益確保・レース厳選が今後の鍵です。",
-        "balance": 680,
-        "peak_balance": 3590,
-        "multiplier": 0.68,
-        "races_bet": 9,
-        "races_skipped": 3,
-        "hits": 4,
-        "timeline": [
-          {
-            "race_id": "202636120901",
-            "race_num": "1R",
-            "race_name": "C2四組",
-            "label": "1R C2四組",
-            "stake": 400,
-            "return": 720,
-            "delta": 320,
-            "balance": 1320,
-            "hit": true,
-            "hits_detail": [
-              "ワイド 10-11（¥200→¥720）"
-            ]
-          },
-          {
-            "race_id": "202636120902",
-            "race_num": "2R",
-            "race_name": "C2三組",
-            "label": "2R C2三組",
-            "stake": 500,
-            "return": 0,
-            "delta": -500,
-            "balance": 820,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120904",
-            "race_num": "4R",
-            "race_name": "C2一組",
-            "label": "4R C2一組",
-            "stake": 300,
-            "return": 1650,
-            "delta": 1350,
-            "balance": 2170,
-            "hit": true,
-            "hits_detail": [
-              "単勝 01（¥100→¥210）",
-              "馬連 01-03（¥100→¥300）",
-              "3連複 01-03-07（¥100→¥1,140）"
-            ]
-          },
-          {
-            "race_id": "202636120905",
-            "race_num": "5R",
-            "race_name": "C1",
-            "label": "5R C1",
-            "stake": 800,
-            "return": 2220,
-            "delta": 1420,
-            "balance": 3590,
-            "hit": true,
-            "hits_detail": [
-              "馬連 05-09（¥300→¥2,220）"
-            ]
-          },
-          {
-            "race_id": "202636120906",
-            "race_num": "6R",
-            "race_name": "C1",
-            "label": "6R C1",
-            "stake": 1300,
-            "return": 0,
-            "delta": -1300,
-            "balance": 2290,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120907",
-            "race_num": "7R",
-            "race_name": "C1",
-            "label": "7R C1",
-            "stake": 800,
-            "return": 0,
-            "delta": -800,
-            "balance": 1490,
-            "hit": false,
-            "hits_detail": [
-              "堅実複勝ころがし（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120908",
-            "race_num": "8R",
-            "race_name": "C1",
-            "label": "8R C1",
-            "stake": 500,
-            "return": 0,
-            "delta": -500,
-            "balance": 990,
-            "hit": false,
-            "hits_detail": [
-              "中穴EV＋ワイド保険（不的中）"
-            ]
-          },
-          {
-            "race_id": "202636120909",
-            "race_num": "9R",
-            "race_name": "C1",
-            "label": "9R C1",
-            "stake": 300,
-            "return": 390,
-            "delta": 90,
-            "balance": 1080,
-            "hit": true,
-            "hits_detail": [
-              "複勝 01（¥300→¥390）"
-            ]
-          },
-          {
-            "race_id": "202636120910",
-            "race_num": "10R",
-            "race_name": "C1",
-            "label": "10R C1",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 680,
-            "hit": false,
-            "hits_detail": [
-              "中穴EV＋ワイド保険（不的中）"
-            ]
-          }
-        ],
-        "latest_race_id": "202636120912"
+        "tone_badge": "発走待機中",
+        "headline": "⏳【2026.12.10 名古屋】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
+        "lead": "本日（2026.12.10）の名古屋（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
+        "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+        "balance": 1000,
+        "peak_balance": 1000,
+        "multiplier": 1.0,
+        "races_bet": 0,
+        "races_skipped": 0,
+        "hits": 0,
+        "timeline": [],
+        "latest_race_id": "202648121001"
       },
       {
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
+        "ymd": "20261210",
+        "date_disp": "2026.12.10",
         "track": "園田",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥450（0.45倍・最高¥1,000）",
-        "lead": "本日の園田（地方(オッズパーク)）は参戦4R（的中1R・見送り8R）で残高¥450（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "勝負のハイライトは 7R C2二。賭け金¥200に対し払戻¥450（収支+250円）を叩き出し、残高を¥650まで押し上げました。",
+        "tone_badge": "発走待機中",
+        "headline": "⏳【2026.12.10 園田】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
+        "lead": "本日（2026.12.10）の園田（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
+        "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 450,
+        "balance": 1000,
         "peak_balance": 1000,
-        "multiplier": 0.45,
-        "races_bet": 4,
-        "races_skipped": 8,
-        "hits": 1,
-        "timeline": [
-          {
-            "race_id": "202650120905",
-            "race_num": "5R",
-            "race_name": "HUKドリームチャレンジC3",
-            "label": "5R HUKドリームチャレ",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202650120906",
-            "race_num": "6R",
-            "race_name": "C3一",
-            "label": "6R C3一",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202650120907",
-            "race_num": "7R",
-            "race_name": "C2二",
-            "label": "7R C2二",
-            "stake": 200,
-            "return": 450,
-            "delta": 250,
-            "balance": 650,
-            "hit": true,
-            "hits_detail": [
-              "3連複 01-07-09（¥100→¥450）"
-            ]
-          },
-          {
-            "race_id": "202650120909",
-            "race_num": "9R",
-            "race_name": "C2一",
-            "label": "9R C2一",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 450,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          }
-        ],
-        "latest_race_id": "202650120912"
-      },
-      {
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
-        "track": "名古屋",
-        "category": "NAR",
-        "status": "bust",
-        "tone_badge": "資金尽き",
-        "headline": "📝【2026.12.09 名古屋】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦7R（的中2R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
-        "highlight": "勝負のハイライトは 6R C14組。賭け金¥200に対し払戻¥470（収支+270円）を叩き出し、残高を¥690まで押し上げました。",
-        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 90,
-        "peak_balance": 1000,
-        "multiplier": 0.09,
-        "races_bet": 7,
-        "races_skipped": 3,
-        "hits": 2,
-        "timeline": [
-          {
-            "race_id": "202648120901",
-            "race_num": "1R",
-            "race_name": "C17組",
-            "label": "1R C17組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120903",
-            "race_num": "3R",
-            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-            "label": "3R 名古屋チャレンジカッ",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120904",
-            "race_num": "4R",
-            "race_name": "道宏&亜実 結婚お祝い記念(C)",
-            "label": "4R 道宏&亜実 結婚お祝",
-            "stake": 200,
-            "return": 220,
-            "delta": 20,
-            "balance": 420,
-            "hit": true,
-            "hits_detail": [
-              "単勝 10（¥100→¥220）"
-            ]
-          },
-          {
-            "race_id": "202648120906",
-            "race_num": "6R",
-            "race_name": "C14組",
-            "label": "6R C14組",
-            "stake": 200,
-            "return": 470,
-            "delta": 270,
-            "balance": 690,
-            "hit": true,
-            "hits_detail": [
-              "単勝 02（¥100→¥270）",
-              "馬連 02-06（¥100→¥200）"
-            ]
-          },
-          {
-            "race_id": "202648120907",
-            "race_num": "7R",
-            "race_name": "C13組",
-            "label": "7R C13組",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 490,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120908",
-            "race_num": "8R",
-            "race_name": "B7組",
-            "label": "8R B7組",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 290,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120910",
-            "race_num": "10R",
-            "race_name": "孟冬特別(A)",
-            "label": "10R 孟冬特別(A)",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 90,
-            "hit": false,
-            "hits_detail": [
-              "1強・単勝＆3連複（不的中）"
-            ]
-          }
-        ],
-        "latest_race_id": "202648120912"
+        "multiplier": 1.0,
+        "races_bet": 0,
+        "races_skipped": 0,
+        "hits": 0,
+        "timeline": [],
+        "latest_race_id": "202650121001"
       }
     ]
   },
@@ -9879,6 +9146,100 @@ window.K18_DATA = {
       }
     ],
     "loto5": [
+      {
+        "ticket_id": "LOTO5_20261210_園田",
+        "game_type": "LOTO5",
+        "ymd": "20261210",
+        "date_disp": "2026.12.10",
+        "label": "園田 LOTO5（8R〜12R）",
+        "points": 1,
+        "cost": 100,
+        "est_hit_prob_pct": 0.0,
+        "settled_legs": 0,
+        "hit_legs": 0,
+        "status": "pending",
+        "status_label": "発走待ち",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202650121008",
+            "track": "園田",
+            "race_num": "8R",
+            "race_name": "C2",
+            "post_time": "14:20",
+            "picks": [],
+            "candidates": [],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202650121009",
+            "track": "園田",
+            "race_num": "9R",
+            "race_name": "C2",
+            "post_time": "14:55",
+            "picks": [],
+            "candidates": [],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202650121010",
+            "track": "園田",
+            "race_num": "10R",
+            "race_name": "JAみのり 酒米の...(C2)",
+            "post_time": "15:30",
+            "picks": [],
+            "candidates": [],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202650121011",
+            "track": "園田",
+            "race_num": "11R",
+            "race_name": "兵庫馬事畜産特別A...(A2B1)",
+            "post_time": "16:05",
+            "picks": [],
+            "candidates": [],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202650121012",
+            "track": "園田",
+            "race_num": "12R",
+            "race_name": "C1",
+            "post_time": "16:40",
+            "picks": [],
+            "candidates": [],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          }
+        ],
+        "track": "園田",
+        "official_launched": null,
+        "official_payout": null,
+        "winning_tickets": null,
+        "carryover_next": 0,
+        "actual_return": 0,
+        "profit": null,
+        "roi_pct": null
+      },
       {
         "ticket_id": "LOTO5_20261209_園田",
         "game_type": "LOTO5",
@@ -233179,6 +232540,894 @@ window.K18_DATA = {
         "rank": "見",
         "label": "見送り",
         "cls": "skip"
+      }
+    },
+    {
+      "race_id": "202650121001",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "1R",
+      "race_num_int": 1,
+      "race_name": "C3三",
+      "course": "発走予定 10:40（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "10:40",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121001",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "1R",
+      "race_num_int": 1,
+      "race_name": "C12組",
+      "course": "発走予定 14:05（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "14:05",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121002",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "2R",
+      "race_num_int": 2,
+      "race_name": "ステップアップ20...(2歳)",
+      "course": "発走予定 11:10（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "11:10",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121002",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "2R",
+      "race_num_int": 2,
+      "race_name": "C11組",
+      "course": "発走予定 14:40（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "14:40",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121003",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "3R",
+      "race_num_int": 3,
+      "race_name": "C2二",
+      "course": "発走予定 11:40（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "11:40",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121003",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "3R",
+      "race_num_int": 3,
+      "race_name": "C10組",
+      "course": "発走予定 15:20（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "15:20",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121004",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "4R",
+      "race_num_int": 4,
+      "race_name": "ベータ賞C3二",
+      "course": "発走予定 12:10（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "12:10",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121004",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "4R",
+      "race_num_int": 4,
+      "race_name": "C9組",
+      "course": "発走予定 15:55（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "15:55",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121005",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "5R",
+      "race_num_int": 5,
+      "race_name": "クルサ賞C3",
+      "course": "発走予定 12:40（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "12:40",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121005",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "5R",
+      "race_num_int": 5,
+      "race_name": "C8組",
+      "course": "発走予定 16:30（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "16:30",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121006",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "6R",
+      "race_num_int": 6,
+      "race_name": "2歳未勝利",
+      "course": "発走予定 13:10（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "13:10",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121006",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "6R",
+      "race_num_int": 6,
+      "race_name": "坂口寛知同期の絆☆...(C)",
+      "course": "発走予定 17:05（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "17:05",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121007",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "7R",
+      "race_num_int": 7,
+      "race_name": "C3一",
+      "course": "発走予定 13:45（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "13:45",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121007",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "7R",
+      "race_num_int": 7,
+      "race_name": "敦盛賞(C)",
+      "course": "発走予定 17:40（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "17:40",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121008",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "8R",
+      "race_num_int": 8,
+      "race_name": "C2",
+      "course": "発走予定 14:20（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "14:20",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121008",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "8R",
+      "race_num_int": 8,
+      "race_name": "B9組",
+      "course": "発走予定 18:15（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "18:15",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121009",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "9R",
+      "race_num_int": 9,
+      "race_name": "C2",
+      "course": "発走予定 14:55（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "14:55",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121009",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "9R",
+      "race_num_int": 9,
+      "race_name": "B8組",
+      "course": "発走予定 18:45（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "18:45",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121010",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "10R",
+      "race_num_int": 10,
+      "race_name": "JAみのり 酒米の...(C2)",
+      "course": "発走予定 15:30（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "15:30",
+      "is_main": false,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121010",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "10R",
+      "race_num_int": 10,
+      "race_name": "桜錦特別(A)",
+      "course": "発走予定 19:25（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "19:25",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121011",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "11R",
+      "race_num_int": 11,
+      "race_name": "兵庫馬事畜産特別A...(A2B1)",
+      "course": "発走予定 16:05（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "16:05",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121011",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "11R",
+      "race_num_int": 11,
+      "race_name": "弥富記念(OP) OP",
+      "course": "発走予定 20:00（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "20:00",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202650121012",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "12R",
+      "race_num_int": 12,
+      "race_name": "C1",
+      "course": "発走予定 16:40（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "16:40",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
+      }
+    },
+    {
+      "race_id": "202648121012",
+      "ymd": "20261210",
+      "date": "2026.12.10 (木)",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "12R",
+      "race_num_int": 12,
+      "race_name": "金シャチ最終戦(C)",
+      "course": "発走予定 20:35（発走15分前に馬柱・AI予想を自動公開）",
+      "post_time": "20:35",
+      "is_main": true,
+      "upcoming": true,
+      "picks": [],
+      "runners": [],
+      "has_full_runners": false,
+      "bet_plan": "",
+      "bet_plan_fallback": "",
+      "bets": {},
+      "settled": false,
+      "cancelled": false,
+      "top3": [],
+      "finish_positions": {},
+      "invest": 0,
+      "return": 0,
+      "hit": false,
+      "hits": [],
+      "challenge_pick": {
+        "mode": "pending",
+        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+      },
+      "confidence_rank": {
+        "rank": "予",
+        "label": "発走前",
+        "cls": "pre"
       }
     }
   ]
