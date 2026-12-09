@@ -10299,6 +10299,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -10674,6 +10675,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -11027,6 +11029,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -11369,6 +11372,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -11741,6 +11745,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -12115,6 +12120,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -12486,6 +12492,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -12862,6 +12869,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -13235,6 +13243,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -13609,6 +13618,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -13982,6 +13992,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -14356,6 +14367,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -14724,6 +14736,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -15097,6 +15110,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -15463,6 +15477,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -15836,6 +15851,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -16206,6 +16222,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -16579,6 +16596,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -16948,6 +16966,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -17319,6 +17338,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -18000,6 +18020,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -18753,6 +18774,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -19506,6 +19528,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -20321,6 +20344,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -21195,6 +21219,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -21948,6 +21973,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -22821,6 +22847,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -23574,6 +23601,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -24241,6 +24269,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -25050,6 +25079,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -25680,6 +25710,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -26372,6 +26403,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -27159,6 +27191,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -27919,6 +27952,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -28832,6 +28866,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -29728,6 +29763,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -30501,6 +30537,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -31396,6 +31433,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -32237,6 +32275,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -32850,6 +32889,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -33605,6 +33645,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -34509,6 +34550,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -35169,6 +35211,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -36244,6 +36287,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -37007,6 +37051,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -37661,6 +37706,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -38360,6 +38406,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -39119,6 +39166,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -40340,6 +40388,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -40910,6 +40959,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -41852,6 +41902,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -42693,6 +42744,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -43387,6 +43439,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -44060,6 +44113,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -44505,6 +44559,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -45123,6 +45178,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -45889,6 +45945,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -46739,6 +46796,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -47692,6 +47750,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -48017,6 +48076,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -48388,6 +48448,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -49086,6 +49147,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -50011,6 +50073,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -51095,6 +51158,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -51441,6 +51505,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -51857,6 +51922,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -52557,6 +52623,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -53450,6 +53517,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -54525,6 +54593,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -55450,6 +55519,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -56641,6 +56711,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -57544,6 +57615,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -58172,6 +58244,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -59492,6 +59565,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -59996,6 +60070,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -60984,6 +61059,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -61882,6 +61958,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -62711,6 +62788,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -63234,6 +63312,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -64421,6 +64500,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -65017,6 +65097,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -65724,6 +65805,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -66495,6 +66577,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -67684,6 +67767,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -68812,6 +68896,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -69671,6 +69756,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -70503,6 +70589,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -71283,6 +71370,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -72233,6 +72321,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -73558,6 +73647,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -74688,6 +74778,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -75320,6 +75411,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -75944,6 +76036,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -77265,6 +77358,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -78308,6 +78402,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -79501,6 +79596,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -80536,6 +80632,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -81434,6 +81531,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -82079,6 +82177,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -83053,6 +83152,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -83717,6 +83817,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -84510,6 +84611,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -85127,6 +85229,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -85815,6 +85918,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -86638,6 +86742,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -87567,6 +87672,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -88401,6 +88507,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -89263,6 +89370,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -90102,6 +90210,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -90889,6 +90998,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -91751,6 +91861,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -92519,6 +92630,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -93346,6 +93458,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -93910,6 +94023,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -94704,6 +94818,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -95671,6 +95786,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -96500,6 +96616,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -97115,6 +97232,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -97491,6 +97609,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -97913,6 +98032,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -98257,6 +98377,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -99169,6 +99290,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -99905,6 +100027,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -100340,6 +100463,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -100709,6 +100833,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -101697,6 +101822,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -102543,6 +102669,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -103427,6 +103554,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -103898,6 +104026,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -104550,6 +104679,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -105720,6 +105850,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -106493,6 +106624,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -107123,6 +107255,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -108029,6 +108162,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -109220,6 +109354,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -110080,6 +110215,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -110861,6 +110997,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -111623,6 +111760,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -112261,6 +112399,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -113317,6 +113456,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -114646,6 +114786,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -115233,6 +115374,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -115929,6 +116071,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -116701,6 +116844,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -117892,6 +118036,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -118819,6 +118964,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -119532,6 +119678,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -120162,6 +120309,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -121336,6 +121484,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -122531,6 +122680,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -123726,6 +123876,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -124575,6 +124726,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -125601,6 +125753,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -126842,6 +126995,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -127971,6 +128125,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -129165,6 +129320,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -130084,6 +130240,7 @@ window.K18_DATA = {
         ]
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": true,
       "top3": [],
@@ -130655,6 +130812,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -131377,6 +131535,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -132125,6 +132284,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -132726,6 +132886,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -133523,6 +133684,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -134229,6 +134391,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -135041,6 +135204,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -135853,6 +136017,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -136731,6 +136896,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -137556,6 +137722,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -138334,6 +138501,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -139091,6 +139259,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -139910,6 +140079,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -140722,6 +140892,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -141468,6 +141639,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -142280,6 +142452,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -143092,6 +143265,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -143938,6 +144112,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -144716,6 +144891,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -145605,6 +145781,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -146422,6 +146599,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -147168,6 +147346,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -148026,6 +148205,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -148772,6 +148952,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -149682,6 +149863,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -150560,6 +150742,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -151404,6 +151587,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -152327,6 +152511,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -153144,6 +153329,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -153920,6 +154106,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -154630,6 +154817,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -155310,6 +155498,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -156122,6 +156311,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -156813,6 +157003,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -157698,6 +157889,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -158708,6 +158900,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -159394,6 +159587,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -160147,6 +160341,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -160696,6 +160891,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -161377,6 +161573,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -162123,6 +162320,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -162672,6 +162870,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -163551,6 +163750,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -164385,6 +164585,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -164934,6 +165135,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -165813,6 +166015,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -166657,6 +166860,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -167268,6 +167472,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -168143,6 +168348,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -168989,6 +169195,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -169600,6 +169807,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -170354,6 +170562,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -171171,6 +171380,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -171782,6 +171992,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -172657,6 +172868,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [
@@ -173425,6 +173637,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -174102,6 +174315,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -174977,6 +175191,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -175720,6 +175935,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -176397,6 +176613,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -177272,6 +177489,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -178092,6 +178310,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -178901,6 +179120,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -179710,6 +179930,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -180387,6 +180608,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -181196,6 +181418,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -182005,6 +182228,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -182814,6 +183038,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -183557,6 +183782,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -184300,6 +184526,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -185175,6 +185402,7 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -185984,6 +186212,26 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 14.5,
+            "02": 84.1,
+            "03": 5.3,
+            "04": 17.2,
+            "05": 15.7,
+            "06": 5.1,
+            "07": 49.7,
+            "08": 27.0,
+            "09": 29.1,
+            "10": 6.3,
+            "11": 1.6
+          },
+          "pop": {},
+          "fuku": {}
+        }
+      ],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -186731,6 +186979,25 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 83.7,
+            "02": 41.8,
+            "03": 56.5,
+            "04": 76.1,
+            "05": 13.5,
+            "06": 14.4,
+            "07": 59.8,
+            "08": 13.0,
+            "09": 1.0,
+            "10": 15.1
+          },
+          "pop": {},
+          "fuku": {}
+        }
+      ],
       "settled": true,
       "cancelled": false,
       "top3": [],
@@ -187548,6 +187815,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 23.0,
+            "02": 2.2,
+            "03": 19.7,
+            "04": 69.2,
+            "05": 34.6,
+            "06": 7.6,
+            "07": 5.3,
+            "08": 23.0,
+            "09": 19.7,
+            "10": 46.1,
+            "11": 4.1
+          },
+          "pop": {
+            "01": 7,
+            "02": 1,
+            "03": 5,
+            "04": 11,
+            "05": 9,
+            "06": 4,
+            "07": 3,
+            "08": 8,
+            "09": 6,
+            "10": 10,
+            "11": 2
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -188363,6 +188662,38 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 4.9,
+            "02": 15.0,
+            "03": 61.6,
+            "04": 2.5,
+            "05": 27.7,
+            "06": 73.4,
+            "07": 18.3,
+            "08": 164.4,
+            "09": 31.6,
+            "10": 3.1,
+            "11": 8.4
+          },
+          "pop": {
+            "01": 3,
+            "02": 5,
+            "03": 9,
+            "04": 1,
+            "05": 7,
+            "06": 10,
+            "07": 6,
+            "08": 11,
+            "09": 8,
+            "10": 2,
+            "11": 4
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -188921,6 +189252,30 @@ window.K18_DATA = {
         "sanrentan": []
       },
       "preliminary": false,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 73.8,
+            "02": 2.9,
+            "03": 26.9,
+            "04": 4.1,
+            "05": 5.8,
+            "06": 2.9,
+            "07": 9.0
+          },
+          "pop": {
+            "01": 7,
+            "02": 1,
+            "03": 6,
+            "04": 3,
+            "05": 4,
+            "06": 2,
+            "07": 5
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -189555,6 +189910,34 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 17.2,
+            "02": 8.6,
+            "03": 3.1,
+            "04": 8.6,
+            "05": 17.2,
+            "06": 6.8,
+            "07": 6.8,
+            "08": 17.2,
+            "09": 4.3
+          },
+          "pop": {
+            "01": 7,
+            "02": 5,
+            "03": 1,
+            "04": 6,
+            "05": 8,
+            "06": 3,
+            "07": 4,
+            "08": 9,
+            "09": 2
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -190228,6 +190611,34 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 2.5,
+            "02": 21.1,
+            "03": 26.0,
+            "04": 48.3,
+            "05": 67.6,
+            "06": 10.2,
+            "07": 17.8,
+            "08": 2.1,
+            "09": 9.6
+          },
+          "pop": {
+            "01": 2,
+            "02": 6,
+            "03": 7,
+            "04": 8,
+            "05": 9,
+            "06": 4,
+            "07": 5,
+            "08": 1,
+            "09": 3
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -191102,6 +191513,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 57.2,
+            "02": 50.8,
+            "03": 91.5,
+            "04": 57.2,
+            "05": 1.0,
+            "06": 91.5,
+            "07": 228.8,
+            "08": 24.0,
+            "09": 16.9,
+            "10": 152.5,
+            "11": 45.7,
+            "12": 35.2
+          },
+          "pop": {
+            "01": 7,
+            "02": 6,
+            "03": 9,
+            "04": 8,
+            "05": 1,
+            "06": 10,
+            "07": 12,
+            "08": 3,
+            "09": 2,
+            "10": 11,
+            "11": 5,
+            "12": 4
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -191645,6 +192090,34 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 84.8,
+            "02": 5.4,
+            "03": 5.3,
+            "04": 14.1,
+            "05": 2.8,
+            "06": 16.9,
+            "07": 169.6,
+            "08": 5.4,
+            "09": 4.9
+          },
+          "pop": {
+            "01": 8,
+            "02": 4,
+            "03": 3,
+            "04": 6,
+            "05": 1,
+            "06": 7,
+            "07": 9,
+            "08": 5,
+            "09": 2
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -192452,6 +192925,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 5.6,
+            "02": 15.2,
+            "03": 6.7,
+            "04": 39.3,
+            "05": 45.8,
+            "06": 14.4,
+            "07": 3.3,
+            "08": 14.4,
+            "09": 5.3,
+            "10": 11.4,
+            "11": 9.4
+          },
+          "pop": {
+            "01": 3,
+            "02": 9,
+            "03": 4,
+            "04": 10,
+            "05": 11,
+            "06": 7,
+            "07": 1,
+            "08": 8,
+            "09": 2,
+            "10": 6,
+            "11": 5
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -193326,6 +193831,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 2.2,
+            "02": 22.5,
+            "03": 9.2,
+            "04": 40.6,
+            "05": 29.0,
+            "06": 14.5,
+            "07": 67.7,
+            "08": 8.4,
+            "09": 5.8,
+            "10": 9.6,
+            "11": 11.2,
+            "12": 40.6
+          },
+          "pop": {
+            "01": 1,
+            "02": 8,
+            "03": 4,
+            "04": 10,
+            "05": 9,
+            "06": 7,
+            "07": 12,
+            "08": 3,
+            "09": 2,
+            "10": 5,
+            "11": 6,
+            "12": 11
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -194133,6 +194672,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 18.4,
+            "02": 55.2,
+            "03": 55.2,
+            "04": 2.5,
+            "05": 55.2,
+            "06": 18.4,
+            "07": 27.6,
+            "08": 27.6,
+            "09": 18.4,
+            "10": 3.6,
+            "11": 3.4
+          },
+          "pop": {
+            "01": 4,
+            "02": 9,
+            "03": 10,
+            "04": 1,
+            "05": 11,
+            "06": 5,
+            "07": 7,
+            "08": 8,
+            "09": 6,
+            "10": 3,
+            "11": 2
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -195007,6 +195578,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 22.7,
+            "02": 45.4,
+            "03": 45.4,
+            "04": 12.9,
+            "05": 7.8,
+            "06": 11.3,
+            "07": 11.3,
+            "08": 8.6,
+            "09": 72.0,
+            "10": 2.1,
+            "11": 11.3,
+            "12": 8.6
+          },
+          "pop": {
+            "01": 9,
+            "02": 10,
+            "03": 11,
+            "04": 8,
+            "05": 2,
+            "06": 5,
+            "07": 6,
+            "08": 3,
+            "09": 12,
+            "10": 1,
+            "11": 7,
+            "12": 4
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -195747,6 +196352,36 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 9.9,
+            "02": 89.6,
+            "03": 44.8,
+            "04": 11.2,
+            "05": 6.4,
+            "06": 44.8,
+            "07": 7.4,
+            "08": 4.4,
+            "09": 2.7,
+            "10": 8.1
+          },
+          "pop": {
+            "01": 6,
+            "02": 10,
+            "03": 8,
+            "04": 7,
+            "05": 3,
+            "06": 9,
+            "07": 4,
+            "08": 2,
+            "09": 1,
+            "10": 5
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -196553,6 +197188,37 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 16.9,
+            "02": 189.3,
+            "03": 84.8,
+            "04": 28.2,
+            "05": 5.6,
+            "06": 1.3,
+            "07": 84.8,
+            "08": 84.8,
+            "09": 42.4,
+            "10": 28.2,
+            "11": 6.5
+          },
+          "pop": {
+            "01": 4,
+            "03": 8,
+            "04": 5,
+            "05": 2,
+            "06": 1,
+            "07": 9,
+            "08": 10,
+            "09": 7,
+            "10": 6,
+            "11": 3
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -197360,6 +198026,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 96.8,
+            "02": 8.0,
+            "03": 4.7,
+            "04": 2.8,
+            "05": 12.9,
+            "06": 16.1,
+            "07": 4.5,
+            "08": 193.6,
+            "09": 24.2,
+            "10": 27.6,
+            "11": 9.6
+          },
+          "pop": {
+            "01": 10,
+            "02": 4,
+            "03": 3,
+            "04": 1,
+            "05": 6,
+            "06": 7,
+            "07": 2,
+            "08": 11,
+            "09": 8,
+            "10": 9,
+            "11": 5
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -198100,6 +198798,36 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 4.7,
+            "02": 3.7,
+            "03": 12.5,
+            "04": 12.5,
+            "05": 75.2,
+            "06": 12.5,
+            "07": 25.0,
+            "08": 5.0,
+            "09": 25.0,
+            "10": 4.1
+          },
+          "pop": {
+            "01": 3,
+            "02": 1,
+            "03": 5,
+            "04": 6,
+            "05": 10,
+            "06": 7,
+            "07": 8,
+            "08": 4,
+            "09": 9,
+            "10": 2
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -198906,6 +199634,37 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 3.1,
+            "02": 37.6,
+            "03": 259.4,
+            "04": 18.8,
+            "05": 37.6,
+            "06": 7.5,
+            "07": 2.8,
+            "08": 12.5,
+            "09": 12.5,
+            "10": 12.5,
+            "11": 9.4
+          },
+          "pop": {
+            "01": 2,
+            "02": 9,
+            "04": 8,
+            "05": 10,
+            "06": 3,
+            "07": 1,
+            "08": 5,
+            "09": 6,
+            "10": 7,
+            "11": 4
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -199636,6 +200395,36 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 7.3,
+            "02": 6.9,
+            "03": 10.7,
+            "04": 17.4,
+            "05": 27.8,
+            "06": 3.2,
+            "07": 4.9,
+            "08": 34.8,
+            "09": 6.0,
+            "10": 12.6
+          },
+          "pop": {
+            "01": 5,
+            "02": 4,
+            "03": 6,
+            "04": 8,
+            "05": 9,
+            "06": 1,
+            "07": 2,
+            "08": 10,
+            "09": 3,
+            "10": 7
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -200510,6 +201299,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 17.4,
+            "02": 4.6,
+            "03": 13.9,
+            "04": 5.3,
+            "05": 34.8,
+            "06": 5.8,
+            "07": 69.6,
+            "08": 9.9,
+            "09": 13.9,
+            "10": 5.8,
+            "11": 17.4,
+            "12": 9.9
+          },
+          "pop": {
+            "01": 9,
+            "02": 1,
+            "03": 7,
+            "04": 2,
+            "05": 11,
+            "06": 3,
+            "07": 12,
+            "08": 5,
+            "09": 8,
+            "10": 4,
+            "11": 10,
+            "12": 6
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -201381,6 +202204,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 8.8,
+            "02": 8.8,
+            "03": 385.1,
+            "04": 8.8,
+            "05": 2.6,
+            "06": 3.5,
+            "07": 8.8,
+            "08": 17.6,
+            "09": 17.6,
+            "10": 17.6,
+            "11": 4.4,
+            "12": 8.8
+          },
+          "pop": {
+            "01": 3,
+            "02": 4,
+            "04": 5,
+            "06": 1,
+            "07": 6,
+            "08": 8,
+            "09": 9,
+            "10": 10,
+            "11": 2,
+            "12": 7
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -201987,6 +202842,32 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 4.4,
+            "02": 10.1,
+            "03": 111.2,
+            "04": 27.8,
+            "05": 2.9,
+            "06": 2.7,
+            "07": 10.1,
+            "08": 13.9
+          },
+          "pop": {
+            "01": 3,
+            "02": 4,
+            "03": 8,
+            "04": 7,
+            "05": 2,
+            "06": 1,
+            "07": 5,
+            "08": 6
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -202858,6 +203739,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 15.8,
+            "02": 7.1,
+            "03": 5.2,
+            "04": 15.8,
+            "05": 31.6,
+            "06": 5.2,
+            "07": 5.7,
+            "08": 21.0,
+            "09": 4.2,
+            "10": 84.0,
+            "11": 4.5,
+            "12": 31.6
+          },
+          "pop": {
+            "01": 6,
+            "03": 3,
+            "04": 7,
+            "05": 9,
+            "06": 4,
+            "07": 5,
+            "08": 8,
+            "09": 1,
+            "11": 2,
+            "12": 10
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -203598,6 +204511,36 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 9.0,
+            "02": 13.6,
+            "03": 27.2,
+            "04": 13.6,
+            "05": 9.0,
+            "06": 2.0,
+            "07": 27.2,
+            "08": 6.8,
+            "09": 9.0,
+            "10": 13.6
+          },
+          "pop": {
+            "01": 3,
+            "02": 6,
+            "03": 9,
+            "04": 7,
+            "05": 4,
+            "06": 1,
+            "07": 10,
+            "08": 2,
+            "09": 5,
+            "10": 8
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -204338,6 +205281,36 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 7.0,
+            "02": 3.1,
+            "03": 119.2,
+            "04": 14.9,
+            "05": 3.6,
+            "06": 7.0,
+            "07": 39.7,
+            "08": 6.2,
+            "09": 9.9,
+            "10": 119.2
+          },
+          "pop": {
+            "01": 4,
+            "02": 1,
+            "03": 9,
+            "04": 7,
+            "05": 2,
+            "06": 5,
+            "07": 8,
+            "08": 3,
+            "09": 6,
+            "10": 10
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -205211,6 +206184,39 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 2.6,
+            "02": 29.2,
+            "03": 29.2,
+            "04": 11.6,
+            "05": 68.0,
+            "06": 58.4,
+            "07": 58.4,
+            "08": 3.0,
+            "09": 11.6,
+            "10": 58.4,
+            "11": 4.4,
+            "12": 29.2
+          },
+          "pop": {
+            "01": 1,
+            "02": 6,
+            "03": 7,
+            "04": 4,
+            "06": 9,
+            "07": 10,
+            "08": 2,
+            "09": 5,
+            "10": 11,
+            "11": 3,
+            "12": 8
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -206017,6 +207023,37 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 15.2,
+            "02": 15.2,
+            "03": 127.3,
+            "04": 10.1,
+            "05": 1.9,
+            "06": 7.6,
+            "07": 30.4,
+            "08": 30.4,
+            "09": 7.6,
+            "10": 30.4,
+            "11": 7.6
+          },
+          "pop": {
+            "01": 6,
+            "02": 7,
+            "04": 5,
+            "05": 1,
+            "06": 2,
+            "07": 8,
+            "08": 9,
+            "09": 3,
+            "10": 10,
+            "11": 4
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -206801,6 +207838,36 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 12.8,
+            "02": 31.2,
+            "03": 70.8,
+            "04": 47.2,
+            "05": 23.6,
+            "06": 8.8,
+            "07": 7.5,
+            "08": 47.2,
+            "09": 8.8,
+            "10": 1.3,
+            "11": 10.8
+          },
+          "pop": {
+            "01": 5,
+            "03": 9,
+            "04": 7,
+            "05": 6,
+            "06": 2,
+            "08": 8,
+            "09": 3,
+            "10": 1,
+            "11": 4
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -207675,6 +208742,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 12.4,
+            "02": 5.2,
+            "03": 12.4,
+            "04": 4.4,
+            "05": 62.4,
+            "06": 20.8,
+            "07": 31.2,
+            "08": 5.6,
+            "09": 20.8,
+            "10": 62.4,
+            "11": 20.8,
+            "12": 3.4
+          },
+          "pop": {
+            "01": 5,
+            "02": 3,
+            "03": 6,
+            "04": 2,
+            "05": 11,
+            "06": 7,
+            "07": 10,
+            "08": 4,
+            "09": 8,
+            "10": 12,
+            "11": 9,
+            "12": 1
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -208482,6 +209583,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 37.6,
+            "02": 7.5,
+            "03": 75.2,
+            "04": 25.0,
+            "06": 3.1,
+            "07": 6.8,
+            "08": 37.6,
+            "09": 25.0,
+            "10": 6.2,
+            "11": 7.5,
+            "12": 4.7
+          },
+          "pop": {
+            "01": 9,
+            "02": 5,
+            "03": 11,
+            "04": 7,
+            "06": 1,
+            "07": 4,
+            "08": 10,
+            "09": 8,
+            "10": 3,
+            "11": 6,
+            "12": 2
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -209289,6 +210422,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 246.5,
+            "02": 23.8,
+            "03": 369.8,
+            "04": 211.3,
+            "05": 46.2,
+            "06": 4.4,
+            "07": 295.8,
+            "08": 3.3,
+            "09": 5.2,
+            "10": 11.2,
+            "11": 2.7
+          },
+          "pop": {
+            "01": 9,
+            "02": 6,
+            "03": 11,
+            "04": 8,
+            "05": 7,
+            "06": 3,
+            "07": 10,
+            "08": 2,
+            "09": 4,
+            "10": 5,
+            "11": 1
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -210163,6 +211328,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 25.0,
+            "02": 6.8,
+            "03": 9.4,
+            "04": 12.5,
+            "05": 10.7,
+            "06": 9.4,
+            "07": 75.2,
+            "08": 25.0,
+            "09": 4.4,
+            "10": 37.6,
+            "11": 5.3,
+            "12": 5.3
+          },
+          "pop": {
+            "01": 9,
+            "02": 4,
+            "03": 5,
+            "04": 8,
+            "05": 7,
+            "06": 6,
+            "07": 12,
+            "08": 10,
+            "09": 1,
+            "10": 11,
+            "11": 2,
+            "12": 3
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -211035,6 +212234,38 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 16.8,
+            "02": 33.6,
+            "03": 37.3,
+            "04": 8.4,
+            "05": 126.7,
+            "06": 2.8,
+            "07": 33.6,
+            "08": 8.4,
+            "09": 4.2,
+            "10": 33.6,
+            "11": 6.7,
+            "12": 8.4
+          },
+          "pop": {
+            "01": 7,
+            "02": 8,
+            "04": 4,
+            "06": 1,
+            "07": 9,
+            "08": 5,
+            "09": 2,
+            "10": 10,
+            "11": 3,
+            "12": 6
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -211909,6 +213140,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 6.6,
+            "02": 31.2,
+            "03": 18.7,
+            "04": 15.6,
+            "05": 6.2,
+            "06": 5.8,
+            "07": 9.3,
+            "08": 11.7,
+            "09": 6.2,
+            "10": 4.6,
+            "11": 23.4,
+            "12": 93.6
+          },
+          "pop": {
+            "01": 5,
+            "02": 11,
+            "03": 9,
+            "04": 8,
+            "05": 3,
+            "06": 2,
+            "07": 6,
+            "08": 7,
+            "09": 4,
+            "10": 1,
+            "11": 10,
+            "12": 12
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -212783,6 +214048,40 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 42.4,
+            "02": 21.2,
+            "03": 14.1,
+            "04": 12.1,
+            "05": 84.8,
+            "06": 4.9,
+            "07": 6.5,
+            "08": 16.9,
+            "09": 9.4,
+            "10": 14.1,
+            "11": 7.7,
+            "12": 3.3
+          },
+          "pop": {
+            "01": 11,
+            "02": 10,
+            "03": 7,
+            "04": 6,
+            "05": 12,
+            "06": 2,
+            "07": 3,
+            "08": 9,
+            "09": 5,
+            "10": 8,
+            "11": 4,
+            "12": 1
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -213656,6 +214955,39 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
+      "odds_history": [
+        {
+          "ts": "10:57",
+          "odds": {
+            "01": 18.2,
+            "02": 72.8,
+            "03": 15.0,
+            "04": 24.2,
+            "05": 72.8,
+            "06": 9.1,
+            "07": 36.4,
+            "08": 4.2,
+            "09": 2.0,
+            "10": 72.8,
+            "11": 18.2,
+            "12": 5.2
+          },
+          "pop": {
+            "01": 5,
+            "02": 9,
+            "04": 7,
+            "05": 10,
+            "06": 4,
+            "07": 8,
+            "08": 2,
+            "09": 1,
+            "10": 11,
+            "11": 6,
+            "12": 3
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],

@@ -1697,7 +1697,7 @@
   let activePortalPanel = 'top';
 
   function switchPortalPanel(panelName, scrollTop = true) {
-    const valid = ['top', 'races', 'ai', 'challenge', 'win5', 'reviews'];
+    const valid = ['top', 'races', 'radar', 'ai', 'challenge', 'win5', 'reviews'];
     const target = valid.includes(panelName) ? panelName : 'top';
     activePortalPanel = target;
     document.querySelectorAll('.portal-panel').forEach((sec) => {
@@ -1709,6 +1709,9 @@
     if (target === 'ai' && state.data) {
       renderChart();
     }
+    if (target === 'radar' && state.data) {
+      renderOddsRadar();
+    }
     if (scrollTop) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -1718,6 +1721,7 @@
     const h = (window.location.hash || '').replace('#', '').toLowerCase();
     if (!h || h === 'top' || h === 'panel-top') return 'top';
     if (h === 'races' || h === 'race-viewer') return 'races';
+    if (h === 'radar' || h === 'odds-radar') return 'radar';
     if (h === 'ai' || h === 'performance' || h === 'highlights' || h === 'history-table') return 'ai';
     if (h === 'challenge' || h === 'track-challenge') return 'challenge';
     if (h === 'win5' || h === 'win5-loto5') return 'win5';
@@ -1976,6 +1980,546 @@
     }
   }
 
+  // =========================================================
+  // 📡 時系列オッズレーダー（総合ボード・時系列チャート・歪みヒートマップ・ガイド）
+  // =========================================================
+  const radarState = {
+    ymd: '',
+    raceId: '',
+    subTab: 'board', // 'board' | 'chart' | 'heatmap' | 'guide'
+    sortBy: 'pop',
+    selectedHorseNum: '',
+    hmMode: 'umaren',
+  };
+
+  const RADAR_COLORS = ['#e11d48', '#2563eb', '#059669', '#d97706', '#7c3aed', '#0891b2', '#db2777', '#4f46e5'];
+
+  function analyzeRadarRace(r) {
+    const runners = r.runners || [];
+    const hist = Array.isArray(r.odds_history) ? r.odds_history : [];
+    const rows = runners.map((h) => {
+      const num = String(h.num || '').padStart(2, '0');
+      const curOdds = h.odds !== null && h.odds !== undefined ? Number(h.odds) : null;
+      const curPop = h.pop !== null && h.pop !== undefined ? Number(h.pop) : 99;
+      const series = [];
+      hist.forEach((snap) => {
+        const ov = (snap.odds || {})[num];
+        if (ov !== null && ov !== undefined && Number(ov) > 0) {
+          series.push({
+            ts: snap.ts,
+            odds: Number(ov),
+            fuku: (snap.fuku || {})[num] ? Number(snap.fuku[num]) : null,
+          });
+        }
+      });
+      if (!series.length && curOdds && curOdds > 0) {
+        series.push({ ts: '最新', odds: curOdds, fuku: null });
+      }
+      const firstOdds = series.length ? series[0].odds : curOdds;
+      const lastOdds = curOdds || (series.length ? series[series.length - 1].odds : null);
+      const dropPct = firstOdds && lastOdds && firstOdds > 0 ? ((lastOdds - firstOdds) / firstOdds) * 100.0 : 0.0;
+      const prevOdds = series.length >= 2 ? series[series.length - 2].odds : firstOdds;
+      const stepPct = prevOdds && lastOdds && prevOdds > 0 ? ((lastOdds - prevOdds) / prevOdds) * 100.0 : 0.0;
+      const supportPct = lastOdds && lastOdds > 0 ? Math.min(95, (80.0 / lastOdds)) : 0.0;
+      const aiProbPct =
+        h.pred_win_prob !== null && h.pred_win_prob !== undefined
+          ? Number(h.pred_win_prob) * 100.0
+          : Math.max(3, Math.min(55, ((Number(h.ai_index) || 50) - 35) / 1.1));
+      const ev = lastOdds && lastOdds > 0 ? (aiProbPct / 100.0) * lastOdds : 0.0;
+      const yugami = aiProbPct - supportPct; // プラス＝市場よりAIが高評価（過小評価・旨味）
+      const flags = [];
+      if (dropPct <= -12.0) flags.push({ lbl: '🔥大口急落', cls: 'drop' });
+      else if (dropPct <= -5.0) flags.push({ lbl: '⚡支持増', cls: 'up' });
+      if (ev >= 1.15 && lastOdds && lastOdds <= 25) flags.push({ lbl: '⭐高EV', cls: 'ev' });
+      if (yugami >= 6.0) flags.push({ lbl: '💎過小評価', cls: 'yugami' });
+
+      return {
+        num,
+        waku: Number(h.waku) || 1,
+        name: h.name || '',
+        jockey: h.jockey || '',
+        mark: h.mark || '',
+        aiRank: Number(h.ai_rank) || 99,
+        aiIndex: Number(h.ai_index) || 50,
+        aiProbPct,
+        odds: lastOdds,
+        firstOdds,
+        pop: curPop,
+        dropPct,
+        stepPct,
+        supportPct,
+        ev,
+        yugami,
+        series,
+        flags,
+      };
+    });
+    return { rows, hist };
+  }
+
+  function renderMiniSparkline(series, dropPct) {
+    if (!series || series.length < 2) {
+      return '<span class="rd-spark-wait">蓄積中</span>';
+    }
+    const vals = series.map((s) => s.odds);
+    const minV = Math.min(...vals);
+    const maxV = Math.max(...vals);
+    const span = Math.max(0.1, maxV - minV);
+    const W = 84;
+    const H = 26;
+    const pts = vals
+      .map((v, i) => {
+        const x = 4 + (i / (vals.length - 1)) * (W - 8);
+        // オッズ低下（人気上昇）ほど上に描画
+        const y = 4 + ((v - minV) / span) * (H - 8);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      })
+      .join(' ');
+    const stroke = dropPct <= -5 ? '#e11d48' : dropPct >= 5 ? '#2563eb' : '#64748b';
+    return `<svg class="rd-spark" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><polyline fill="none" stroke="${stroke}" stroke-width="2" points="${pts}" /></svg>`;
+  }
+
+  function renderOddsRadar() {
+    if (!state.data) return;
+    const allRaces = (state.data.races || []).filter((r) => (r.runners || []).length >= 3);
+    if (!allRaces.length) return;
+
+    const dates = Array.from(new Set(allRaces.map((r) => r.ymd))).sort().reverse();
+    if (!radarState.ymd || !dates.includes(radarState.ymd)) {
+      radarState.ymd = dates[0];
+    }
+
+    const dSel = document.getElementById('radarDateSelect');
+    if (dSel) {
+      dSel.innerHTML = dates
+        .map((ym) => `<option value="${esc(ym)}">${esc(`${ym.slice(0, 4)}.${ym.slice(4, 6)}.${ym.slice(6, 8)}`)}</option>`)
+        .join('');
+      dSel.value = radarState.ymd;
+    }
+
+    const dayRaces = allRaces
+      .filter((r) => r.ymd === radarState.ymd)
+      .sort((a, b) => (a.post_time || '99:99').localeCompare(b.post_time || '99:99') || (a.race_num_int || 0) - (b.race_num_int || 0));
+
+    if (!radarState.raceId || !dayRaces.some((r) => r.race_id === radarState.raceId)) {
+      // 未確定の一番近いレースを優先選択
+      const upcomingOrLive = dayRaces.find((r) => !r.settled);
+      radarState.raceId = (upcomingOrLive || dayRaces[0])?.race_id || '';
+    }
+
+    const cntEl = document.getElementById('radarSideCount');
+    if (cntEl) cntEl.textContent = `${dayRaces.length}R`;
+
+    // 左サイドバー描画
+    const listEl = document.getElementById('radarRaceList');
+    if (listEl) {
+      listEl.innerHTML = dayRaces
+        .map((r) => {
+          const isAct = r.race_id === radarState.raceId ? 'active' : '';
+          const cr = r.confidence_rank || { rank: '見', cls: 'skip' };
+          const snaps = (r.odds_history || []).length;
+          return `
+            <button type="button" class="rd-race-item ${isAct}" data-rd-rid="${esc(r.race_id)}">
+              <div class="rd-race-top">
+                <span><span class="rank-pill r-${esc(cr.cls)}">${esc(cr.rank)}</span> <strong>${esc(r.track)} ${esc(r.race_num)}</strong></span>
+                <span class="rd-time">${esc(r.post_time || '')}</span>
+              </div>
+              <div class="rd-race-name">${esc(r.race_name)}</div>
+              <div class="rd-race-meta">
+                <span>${r.settled ? '確定済' : '監視中'}</span>
+                <span>推移 ${snaps}点</span>
+              </div>
+            </button>`;
+        })
+        .join('');
+      listEl.querySelectorAll('[data-rd-rid]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          radarState.raceId = btn.dataset.rdRid;
+          radarState.selectedHorseNum = '';
+          renderOddsRadar();
+        });
+      });
+    }
+
+    const r = dayRaces.find((x) => x.race_id === radarState.raceId);
+    if (!r) return;
+    const { rows, hist } = analyzeRadarRace(r);
+
+    // レースヘッダー描画
+    const headEl = document.getElementById('radarRaceHeader');
+    if (headEl) {
+      const cr = r.confidence_rank || { rank: '見', label: '見送り', cls: 'skip' };
+      headEl.innerHTML = `
+        <div class="rd-head-row">
+          <div>
+            <div class="race-head-tags">
+              <span class="ch-cat ${r.category === 'JRA' ? 'jra' : 'nar'}">${r.category === 'JRA' ? '中央 JRA' : '地方 OP'}</span>
+              <span class="tag-rnum">${esc(r.track)} ${esc(r.race_num)}</span>
+              <span class="rank-badge-lg r-${esc(cr.cls)}">予想度 ${esc(cr.label)}</span>
+              <span class="tag-date">${esc(r.date)} ${esc(r.post_time || '')}発走</span>
+            </div>
+            <h3 class="rd-title">${esc(r.race_name)}</h3>
+          </div>
+          <div class="rd-head-stats">
+            <div><span>出走頭数</span><strong>${rows.length}頭</strong></div>
+            <div><span>時系列点数</span><strong>${hist.length}スナップショット</strong></div>
+            <button type="button" class="five-budget-apply" data-rd-to-board="${esc(r.race_id)}">馬柱を見る →</button>
+          </div>
+        </div>
+      `;
+      headEl.querySelector('[data-rd-to-board]')?.addEventListener('click', () => jumpToRace(r.race_id));
+    }
+
+    // 上部アラートカード（急落 or 高EV 上位4頭）
+    const alertEl = document.getElementById('radarAlertGrid');
+    if (alertEl) {
+      const scored = [...rows]
+        .filter((x) => x.odds && x.odds > 0)
+        .sort((a, b) => (a.dropPct <= -10 ? -1 : 0) - (b.dropPct <= -10 ? -1 : 0) || b.ev - a.ev || a.dropPct - b.dropPct)
+        .slice(0, 4);
+      alertEl.innerHTML = scored
+        .map((h) => {
+          const isDrop = h.dropPct <= -10;
+          const isEv = h.ev >= 1.1;
+          const cardCls = isDrop ? 'is-drop' : isEv ? 'is-ev' : '';
+          const dropStr = h.dropPct !== 0 ? `${h.dropPct > 0 ? '+' : ''}${h.dropPct.toFixed(1)}%` : '変化なし';
+          return `
+            <div class="rd-alert-card ${cardCls}" data-rd-hnum="${esc(h.num)}">
+              <div class="rd-alert-top">
+                <span class="sp-waku-num sp-waku-${Math.min(8, Math.max(1, h.waku))}" style="padding:2px 6px;border-radius:5px;">${esc(h.num)}</span>
+                <strong class="rd-alert-name">${esc(h.name)}</strong>
+                <span class="rd-alert-ev">EV ${h.ev.toFixed(2)}</span>
+              </div>
+              <div class="rd-alert-mid">
+                <span>単勝 <strong>${h.odds.toFixed(1)}倍</strong>（${h.pop < 99 ? h.pop + '人気' : '-'}）</span>
+                <span class="${h.dropPct < 0 ? 'neg' : 'pos'}">推移 ${esc(dropStr)}</span>
+              </div>
+              <div class="rd-alert-foot">
+                <span>AI勝率 ${h.aiProbPct.toFixed(1)}% vs 支持 ${h.supportPct.toFixed(1)}%</span>
+                <span>${h.flags.map((f) => f.lbl).join(' ') || '監視中'}</span>
+              </div>
+            </div>`;
+        })
+        .join('');
+      alertEl.querySelectorAll('[data-rd-hnum]').forEach((card) => {
+        card.addEventListener('click', () => {
+          radarState.subTab = 'board';
+          radarState.selectedHorseNum = card.dataset.rdHnum;
+          renderOddsRadar();
+        });
+      });
+    }
+
+    // サブタブ active 同期
+    document.querySelectorAll('.radar-subtab').forEach((b) => {
+      b.classList.toggle('active', b.dataset.radarTab === radarState.subTab);
+    });
+
+    const bodyEl = document.getElementById('radarViewBody');
+    if (!bodyEl) return;
+
+    // サブタブ①：総合ボード
+    if (radarState.subTab === 'board') {
+      const sorted = [...rows].sort((a, b) => {
+        if (radarState.sortBy === 'drop') return a.dropPct - b.dropPct || a.pop - b.pop;
+        if (radarState.sortBy === 'ev') return b.ev - a.ev;
+        if (radarState.sortBy === 'num') return Number(a.num) - Number(b.num);
+        return a.pop - b.pop || (a.odds || 999) - (b.odds || 999);
+      });
+      const selHorse = sorted.find((x) => x.num === radarState.selectedHorseNum) || null;
+      const snapDetailHtml = selHorse
+        ? `
+          <div class="rd-snap-panel">
+            <div class="rd-snap-head">
+              <strong>📌 ${esc(selHorse.num)} ${esc(selHorse.name)} 過去スナップショット推移（${selHorse.series.length}点）</strong>
+              <button type="button" class="portal-mini-link" id="rdCloseSnap">閉じる ✕</button>
+            </div>
+            <div class="table-scroll">
+              <table class="rd-snap-table">
+                <thead><tr><th>時刻</th>${selHorse.series.map((s) => `<th>${esc(s.ts)}</th>`).join('')}</tr></thead>
+                <tbody>
+                  <tr><td>単勝オッズ</td>${selHorse.series.map((s) => `<td><strong>${s.odds.toFixed(1)}</strong></td>`).join('')}</tr>
+                  <tr><td>支持率(%)</td>${selHorse.series.map((s) => `<td>${Math.min(95, 80 / s.odds).toFixed(1)}%</td>`).join('')}</tr>
+                  <tr><td>複勝下限</td>${selHorse.series.map((s) => `<td>${s.fuku ? s.fuku.toFixed(1) : '—'}</td>`).join('')}</tr>
+                </tbody>
+              </table>
+            </div>
+          </div>`
+        : '<div class="rd-snap-hint">💡 馬の行をクリックすると、時刻ごとのオッズ推移スナップショット詳細が表示されます。</div>';
+
+      bodyEl.innerHTML = `
+        <div class="table-scroll">
+          <table class="rd-board-table">
+            <thead>
+              <tr>
+                <th>枠/番</th>
+                <th style="text-align:left;">馬名・騎手</th>
+                <th>AI印</th>
+                <th>AI勝率</th>
+                <th>AI期待値</th>
+                <th>単勝</th>
+                <th>推移ミニグラフ</th>
+                <th>初回比</th>
+                <th>単勝支持率</th>
+                <th>AI歪み</th>
+                <th>検知フラグ</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${sorted
+                .map((h) => {
+                  const isSel = h.num === radarState.selectedHorseNum ? 'is-selected' : '';
+                  const dropCls = h.dropPct <= -10 ? 'drop-strong' : h.dropPct < 0 ? 'drop' : h.dropPct > 5 ? 'rise' : '';
+                  const yugCls = h.yugami >= 5 ? 'yug-plus' : h.yugami <= -8 ? 'yug-minus' : '';
+                  return `
+                    <tr class="rd-row ${isSel}" data-rd-row="${esc(h.num)}">
+                      <td><span class="sp-waku-num sp-waku-${Math.min(8, Math.max(1, h.waku))}" style="padding:2px 7px;border-radius:5px;font-weight:900;">${esc(h.num)}</span></td>
+                      <td style="text-align:left;"><strong>${esc(h.name)}</strong><div style="font-size:11px;color:#64748b;">${esc(h.jockey)} / ${h.pop < 99 ? h.pop + '人気' : '-'}</div></td>
+                      <td><strong>${esc(h.mark || '—')}</strong></td>
+                      <td><strong>${h.aiProbPct.toFixed(1)}%</strong></td>
+                      <td><strong class="${h.ev >= 1.1 ? 'pos-txt' : ''}">${h.ev.toFixed(2)}</strong></td>
+                      <td><strong>${h.odds ? h.odds.toFixed(1) : '—'}</strong></td>
+                      <td>${renderMiniSparkline(h.series, h.dropPct)}</td>
+                      <td class="${dropCls}">${h.dropPct !== 0 ? (h.dropPct > 0 ? '+' : '') + h.dropPct.toFixed(1) + '%' : '0.0%'}</td>
+                      <td>${h.supportPct.toFixed(1)}%</td>
+                      <td class="${yugCls}">${h.yugami >= 0 ? '+' : ''}${h.yugami.toFixed(1)}%</td>
+                      <td>${h.flags.map((f) => `<span class="rd-flag ${f.cls}">${esc(f.lbl)}</span>`).join(' ') || '<span style="color:#94a3b8;">—</span>'}</td>
+                    </tr>`;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+        ${snapDetailHtml}
+      `;
+      bodyEl.querySelectorAll('tr[data-rd-row]').forEach((tr) => {
+        tr.addEventListener('click', () => {
+          const n = tr.dataset.rdRow;
+          radarState.selectedHorseNum = radarState.selectedHorseNum === n ? '' : n;
+          renderOddsRadar();
+        });
+      });
+      document.getElementById('rdCloseSnap')?.addEventListener('click', () => {
+        radarState.selectedHorseNum = '';
+        renderOddsRadar();
+      });
+      return;
+    }
+
+    // サブタブ②：時系列チャート（対数スケール・オッズ低下ほど上に描画）
+    if (radarState.subTab === 'chart') {
+      const top8 = [...rows]
+        .filter((h) => h.odds && h.odds > 0)
+        .sort((a, b) => a.pop - b.pop || a.odds - b.odds)
+        .slice(0, 8);
+      const timestamps = hist.length ? hist.map((x) => x.ts) : ['現在'];
+      const W = 740;
+      const H = 310;
+      const padL = 52;
+      const padR = 20;
+      const padT = 22;
+      const padB = 34;
+      const allOdds = [];
+      top8.forEach((h) => h.series.forEach((s) => allOdds.push(s.odds)));
+      const minLog = Math.log(Math.max(1.1, Math.min(...(allOdds.length ? allOdds : [1.5])) * 0.85));
+      const maxLog = Math.log(Math.max(10.0, Math.max(...(allOdds.length ? allOdds : [20.0])) * 1.15));
+      const yFor = (od) => padT + ((Math.log(Math.max(1.0, od)) - minLog) / Math.max(0.1, maxLog - minLog)) * (H - padT - padB);
+      const xFor = (idx, total) => (total <= 1 ? (padL + W - padR) / 2 : padL + (idx / (total - 1)) * (W - padL - padR));
+
+      const yTicks = [1.5, 2, 3, 5, 10, 20, 50].filter((v) => Math.log(v) >= minLog && Math.log(v) <= maxLog);
+      const gridSvg = yTicks
+        .map((v) => {
+          const y = yFor(v);
+          return `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="#e2e8f0" stroke-dasharray="3,3" />
+                  <text x="${padL - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="11" fill="#64748b">${v}倍</text>`;
+        })
+        .join('');
+
+      const linesSvg = top8
+        .map((h, hi) => {
+          const col = RADAR_COLORS[hi % RADAR_COLORS.length];
+          const pts = h.series
+            .map((s, si) => `${xFor(si, h.series.length).toFixed(1)},${yFor(s.odds).toFixed(1)}`)
+            .join(' ');
+          const dots = h.series
+            .map((s, si) => `<circle cx="${xFor(si, h.series.length).toFixed(1)}" cy="${yFor(s.odds).toFixed(1)}" r="3.5" fill="${col}"><title>${esc(h.num)} ${esc(h.name)} (${s.ts}): ${s.odds}倍</title></circle>`)
+            .join('');
+          return `${h.series.length >= 2 ? `<polyline fill="none" stroke="${col}" stroke-width="2.4" points="${pts}" />` : ''}${dots}`;
+        })
+        .join('');
+
+      const xLabels = timestamps
+        .filter((_, idx) => timestamps.length <= 8 || idx % Math.ceil(timestamps.length / 8) === 0 || idx === timestamps.length - 1)
+        .map((ts, idx, arr) => `<text x="${xFor(idx, arr.length).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="11" fill="#64748b">${esc(ts)}</text>`)
+        .join('');
+
+      bodyEl.innerHTML = `
+        <div class="rd-chart-note">▲ 上に行くほど単勝オッズが下がって（人気急上昇して）います（対数スケール／上位8頭）</div>
+        <div class="rd-chart-layout">
+          <div class="rd-chart-svg-wrap">
+            <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;">
+              ${gridSvg}
+              ${linesSvg}
+              ${xLabels}
+            </svg>
+          </div>
+          <div class="rd-chart-legend">
+            ${top8
+              .map((h, hi) => {
+                const col = RADAR_COLORS[hi % RADAR_COLORS.length];
+                return `
+                  <div class="rd-leg-row">
+                    <i style="background:${col};"></i>
+                    <span class="rd-leg-num">${esc(h.num)}</span>
+                    <span class="rd-leg-name">${esc(h.name.slice(0, 8))}</span>
+                    <strong>${h.odds.toFixed(1)}倍</strong>
+                  </div>`;
+              })
+              .join('')}
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    // サブタブ③：歪みヒートマップ（馬連・ワイド AI理論期待値マトリクス＋異常集中TOP8）
+    if (radarState.subTab === 'heatmap') {
+      const topN = [...rows]
+        .filter((h) => h.odds && h.odds > 0)
+        .sort((a, b) => a.pop - b.pop || a.odds - b.odds)
+        .slice(0, 12);
+      const combos = [];
+      const mat = {};
+      for (let i = 0; i < topN.length; i++) {
+        for (let j = i + 1; j < topN.length; j++) {
+          const a = topN[i];
+          const b = topN[j];
+          // Harville近似のAI理論連対確率 vs 市場オッズ近似から「歪み倍率（AI優位度）」を算出
+          const pA = a.aiProbPct / 100.0;
+          const pB = b.aiProbPct / 100.0;
+          const mA = a.supportPct / 100.0;
+          const mB = b.supportPct / 100.0;
+          const aiPair = pA * (pB / Math.max(0.15, 1 - pA)) + pB * (pA / Math.max(0.15, 1 - pB));
+          const mktPair = mA * (mB / Math.max(0.15, 1 - mA)) + mB * (mA / Math.max(0.15, 1 - mB));
+          const umarenRatio = mktPair > 0 ? Math.min(3.5, Math.max(0.3, aiPair / mktPair)) : 1.0;
+          const estUmaOdds = Math.max(1.8, a.odds * b.odds * 0.42);
+          const estWideOdds = Math.max(1.2, a.odds * b.odds * 0.16);
+          const key = `${a.num}-${b.num}`;
+          mat[key] = { ratio: umarenRatio, estUmaOdds, estWideOdds };
+          combos.push({
+            key,
+            a,
+            b,
+            ratio: umarenRatio,
+            estUmaOdds,
+            estWideOdds,
+          });
+        }
+      }
+      combos.sort((x, y) => y.ratio - x.ratio);
+
+      const cellStyle = (val) => {
+        if (val >= 1.35) return 'background:#fecaca;color:#991b1b;font-weight:900;';
+        if (val >= 1.15) return 'background:#fee2e2;color:#b91c1c;font-weight:800;';
+        if (val <= 0.75) return 'background:#dbeafe;color:#1e40af;';
+        if (val <= 0.90) return 'background:#eff6ff;color:#1d4ed8;';
+        return 'background:#f8fafc;color:#475569;';
+      };
+
+      const hmHead = topN.map((h) => `<th><span class="sp-waku-num sp-waku-${Math.min(8, Math.max(1, h.waku))}" style="padding:1px 5px;border-radius:4px;">${esc(h.num)}</span></th>`).join('');
+      const hmRows = topN
+        .map((a, i) => {
+          const cells = topN
+            .map((b, j) => {
+              if (i === j) return '<td class="hm-diag">—</td>';
+              const lo = i < j ? a : b;
+              const hi = i < j ? b : a;
+              const info = mat[`${lo.num}-${hi.num}`];
+              if (!info) return '<td>-</td>';
+              return `<td style="${cellStyle(info.ratio)}" title="${lo.num}-${hi.num} AI優位度 ${info.ratio.toFixed(2)}倍 / 想定馬連 ${info.estUmaOdds.toFixed(1)}倍">${info.ratio.toFixed(2)}</td>`;
+            })
+            .join('');
+          return `<tr><th>${esc(a.num)} ${esc(a.name.slice(0, 6))}</th>${cells}</tr>`;
+        })
+        .join('');
+
+      bodyEl.innerHTML = `
+        <div class="rd-hm-layout">
+          <div class="rd-hm-left">
+            <div class="rd-chart-note">🔥 赤いセルほど「市場オッズに対してAI評価が圧倒的に高い（過小評価・旨味大）」組み合わせ（数値＝AI優位倍率）</div>
+            <div class="table-scroll">
+              <table class="rd-hm-table">
+                <thead><tr><th>馬番 / 相手</th>${hmHead}</tr></thead>
+                <tbody>${hmRows}</tbody>
+              </table>
+            </div>
+          </div>
+          <div class="rd-hm-right">
+            <div class="rd-side-head" style="margin-bottom:8px;"><strong>🔥 歪み高EVランキング TOP8</strong></div>
+            <div class="rd-rank-list">
+              ${combos
+                .slice(0, 8)
+                .map(
+                  (c, idx) => `
+                <div class="rd-rank-item">
+                  <div class="rd-rank-top">
+                    <span class="bt-type uma">馬連 ${esc(c.key)}</span>
+                    <strong class="rd-rank-ratio">${c.ratio.toFixed(2)}x</strong>
+                  </div>
+                  <div class="rd-rank-names">${esc(c.a.name.slice(0, 7))} × ${esc(c.b.name.slice(0, 7))}</div>
+                  <div class="rd-rank-sub">想定馬連 ${c.estUmaOdds.toFixed(1)}倍 ／ 想定ワイド ${c.estWideOdds.toFixed(1)}倍</div>
+                </div>`
+                )
+                .join('')}
+            </div>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    // サブタブ④：見方ガイド＆過去検証データ
+    const settledAll = (state.data.races || []).filter((x) => x.settled && !x.cancelled);
+    const byRank = { S: { n: 0, hit: 0, inv: 0, ret: 0 }, A: { n: 0, hit: 0, inv: 0, ret: 0 }, B: { n: 0, hit: 0, inv: 0, ret: 0 }, 見: { n: 0, hit: 0, inv: 0, ret: 0 } };
+    settledAll.forEach((x) => {
+      const rk = (x.confidence_rank || {}).rank || '見';
+      if (!byRank[rk]) return;
+      byRank[rk].n += 1;
+      if (x.hit) byRank[rk].hit += 1;
+      byRank[rk].inv += Number(x.invest || 0);
+      byRank[rk].ret += Number(x.return || 0);
+    });
+
+    bodyEl.innerHTML = `
+      <div class="rd-guide-wrap">
+        <h3>📘 オッズレーダーの見方ガイド</h3>
+        <div class="rd-guide-grid">
+          <div class="rd-guide-card"><strong>🔥 大口急落（初回比 -12%以上）</strong><p>発売開始〜発走前にかけて単勝オッズが急激に下がっている馬。大口投票や直前気配の良化を示唆します。</p></div>
+          <div class="rd-guide-card"><strong>⭐ 高EV（AI期待値 1.15以上）</strong><p>LightGBM v2.1 の予測勝率 × 単勝オッズが 1.15 を超える馬。長期的にプラス収支が期待できる狙い目です。</p></div>
+          <div class="rd-guide-card"><strong>💎 AI歪み（AI勝率 − 単勝支持率）</strong><p>プラスが大きいほど「実力の割に人気がない（過小評価）」状態。歪みヒートマップの赤いセルが狙い目です。</p></div>
+        </div>
+        <h3 style="margin-top:18px;">📊 競馬AIラボ ランク別 実績検証テーブル（全${settledAll.length}確定レース）</h3>
+        <div class="table-scroll">
+          <table class="rd-board-table">
+            <thead>
+              <tr><th>予想度ランク</th><th>レース数</th><th>的中数</th><th>的中率</th><th>総投資</th><th>総払戻</th><th>回収率</th></tr>
+            </thead>
+            <tbody>
+              ${['S', 'A', 'B', '見']
+                .map((rk) => {
+                  const st = byRank[rk];
+                  const hr = st.n > 0 ? ((st.hit / st.n) * 100).toFixed(1) + '%' : '—';
+                  const roi = st.inv > 0 ? ((st.ret / st.inv) * 100).toFixed(1) + '%' : '見送り';
+                  return `<tr><td><strong>${rk}ランク</strong></td><td>${st.n}R</td><td>${st.hit}R</td><td>${hr}</td><td>${fmtYen(st.inv)}</td><td>${fmtYen(st.ret)}</td><td><strong>${roi}</strong></td></tr>`;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+  }
+
   async function init() {
     try {
       state.data = await loadData();
@@ -2095,6 +2639,24 @@
         renderLedgerTable();
       });
 
+      // オッズレーダー イベント登録
+      document.getElementById('radarDateSelect')?.addEventListener('change', (e) => {
+        radarState.ymd = e.target.value;
+        radarState.raceId = '';
+        radarState.selectedHorseNum = '';
+        renderOddsRadar();
+      });
+      document.getElementById('radarSortSelect')?.addEventListener('change', (e) => {
+        radarState.sortBy = e.target.value;
+        renderOddsRadar();
+      });
+      document.querySelectorAll('.radar-subtab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          radarState.subTab = btn.dataset.radarTab;
+          renderOddsRadar();
+        });
+      });
+
       // 30秒ごとの自動データリロード（タブ・選択レース・スクロール位置を維持したまま最新オッズ・結果を即時反映）
       let autoReloadEnabled = true;
       let reloadCountdown = 30;
@@ -2132,6 +2694,7 @@
           renderDayRaceOverview();
           renderRaceDetail();
           if (activePortalPanel === 'ai') renderChart();
+          if (activePortalPanel === 'radar') renderOddsRadar();
           renderCategoryCompare(fresh.category_stats);
           renderBars('trackStats', fresh.track_stats, true);
           renderBars('betTypeStats', fresh.bet_type_stats, false);
