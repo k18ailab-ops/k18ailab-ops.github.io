@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.09 13:18 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 238,
+    "settled_races": 239,
     "bet_races": 140,
-    "skipped_races": 98,
-    "pending_races": 26,
+    "skipped_races": 99,
+    "pending_races": 25,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 98,
+      "skipped": 99,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1590,6 +1590,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#238 2026.12.09 (水) 水沢5R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "園田6R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#239 2026.12.09 (水) 園田6R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1647,7 +1653,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/10R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/11R的中）"
     }
   ],
   "track_stats": [
@@ -1690,7 +1696,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 24,
+      "races": 25,
       "hits": 9,
       "invest": 10000,
       "return": 6460,
@@ -1784,9 +1790,9 @@ window.K18_DATA = {
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 3170,
-      "total_profit": 170,
-      "total_multiplier": 1.06
+      "total_balance": 2870,
+      "total_profit": -130,
+      "total_multiplier": 0.96
     },
     "tracks": [
       {
@@ -1957,14 +1963,14 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 400,
+        "balance": 100,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 1,
+        "races_bet": 2,
         "races_skipped": 4,
         "races_scheduled": 12,
         "hits": 0,
-        "total_stake": 600,
+        "total_stake": 900,
         "total_return": 0,
         "cleared_at": null,
         "history": [
@@ -1979,12 +1985,26 @@ window.K18_DATA = {
             "balance": 400,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202650120906",
+            "race_num": "6R",
+            "race_name": "C3一",
+            "label": "6R C3一",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 100,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202650120905",
-        "progress_pct": 8.0,
-        "multiplier": 0.4,
-        "profit": -600,
+        "latest_race_id": "202650120906",
+        "progress_pct": 2.0,
+        "multiplier": 0.1,
+        "profit": -900,
         "recent": [
           {
             "race_id": "202650120905",
@@ -1997,6 +2017,20 @@ window.K18_DATA = {
             "balance": 400,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202650120906",
+            "race_num": "6R",
+            "race_name": "C3一",
+            "label": "6R C3一",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 100,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ]
       }
@@ -2011,9 +2045,9 @@ window.K18_DATA = {
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 3170,
-          "total_profit": 170,
-          "total_multiplier": 1.06
+          "total_balance": 2870,
+          "total_profit": -130,
+          "total_multiplier": 0.96
         },
         "tracks": [
           {
@@ -2184,14 +2218,14 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 400,
+            "balance": 100,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 1,
+            "races_bet": 2,
             "races_skipped": 4,
             "races_scheduled": 12,
             "hits": 0,
-            "total_stake": 600,
+            "total_stake": 900,
             "total_return": 0,
             "cleared_at": null,
             "history": [
@@ -2206,12 +2240,26 @@ window.K18_DATA = {
                 "balance": 400,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202650120906",
+                "race_num": "6R",
+                "race_name": "C3一",
+                "label": "6R C3一",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202650120905",
-            "progress_pct": 8.0,
-            "multiplier": 0.4,
-            "profit": -600,
+            "latest_race_id": "202650120906",
+            "progress_pct": 2.0,
+            "multiplier": 0.1,
+            "profit": -900,
             "recent": [
               {
                 "race_id": "202650120905",
@@ -2224,6 +2272,20 @@ window.K18_DATA = {
                 "balance": 400,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202650120906",
+                "race_num": "6R",
+                "race_name": "C3一",
+                "label": "6R C3一",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ]
           }
@@ -2334,14 +2396,14 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-            "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り4R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 5R HUKドリームチャレンジC3（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥100（0.10倍・最高¥1,000）",
+            "lead": "本日の園田（地方(オッズパーク)）は参戦2R（的中0R・見送り4R）で残高¥100（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 6R C3一（賭¥300）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
             "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 400,
+            "balance": 100,
             "peak_balance": 1000,
-            "multiplier": 0.4,
-            "races_bet": 1,
+            "multiplier": 0.1,
+            "races_bet": 2,
             "races_skipped": 4,
             "hits": 0,
             "timeline": [
@@ -2356,9 +2418,23 @@ window.K18_DATA = {
                 "balance": 400,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202650120906",
+                "race_num": "6R",
+                "race_name": "C3一",
+                "label": "6R C3一",
+                "stake": 300,
+                "return": 0,
+                "delta": -300,
+                "balance": 100,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202650120905"
+            "latest_race_id": "202650120906"
           }
         ]
       },
@@ -6557,14 +6633,14 @@ window.K18_DATA = {
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-        "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り4R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 5R HUKドリームチャレンジC3（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥100（0.10倍・最高¥1,000）",
+        "lead": "本日の園田（地方(オッズパーク)）は参戦2R（的中0R・見送り4R）で残高¥100（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 6R C3一（賭¥300）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
         "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 400,
+        "balance": 100,
         "peak_balance": 1000,
-        "multiplier": 0.4,
-        "races_bet": 1,
+        "multiplier": 0.1,
+        "races_bet": 2,
         "races_skipped": 4,
         "hits": 0,
         "timeline": [
@@ -6579,9 +6655,23 @@ window.K18_DATA = {
             "balance": 400,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202650120906",
+            "race_num": "6R",
+            "race_name": "C3一",
+            "label": "6R C3一",
+            "stake": 300,
+            "return": 0,
+            "delta": -300,
+            "balance": 100,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202650120905"
+        "latest_race_id": "202650120906"
       }
     ]
   },
@@ -203282,7 +203372,7 @@ window.K18_DATA = {
           "jockey": "吉村智洋",
           "horse_weight": "516 (+18) 1.8 1",
           "odds": 3.0,
-          "pop_rank": 1,
+          "pop_rank": 2,
           "mark": "◎",
           "ai_score": 63.25,
           "ai_index": 97.0,
@@ -203338,7 +203428,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -203415,8 +203506,8 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "南部楓馬",
           "horse_weight": "522 (-3) 22.2 6",
-          "odds": 13.8,
-          "pop_rank": 6,
+          "odds": 13.4,
+          "pop_rank": 4,
           "mark": "",
           "ai_score": 7.24,
           "ai_index": 35.0,
@@ -203472,7 +203563,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 8,
@@ -203482,7 +203574,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "杉浦健太",
           "horse_weight": "500 (-5) 18.5 5",
-          "odds": 16.2,
+          "odds": 16.8,
           "pop_rank": 5,
           "mark": "",
           "ai_score": 9.7,
@@ -203539,7 +203631,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -203894,16 +203987,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "10",
+        "07",
+        "09"
+      ],
+      "finish_positions": {
+        "10": "1",
+        "07": "2",
+        "09": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "10": 1680
+        },
+        "fukusho": {
+          "10": 260,
+          "07": 120,
+          "09": 190
+        },
+        "wakuren": {
+          "06-08": 890
+        },
+        "wakutan": {},
+        "umaren": {
+          "07-10": 2130
+        },
+        "wide": {
+          "07-10": 690,
+          "09-10": 810,
+          "07-09": 460
+        },
+        "umatan": {
+          "10-07": 6740
+        },
+        "sanrenpuku": {
+          "07-09-10": 3250
+        },
+        "sanrentan": {
+          "10-07-09": 22530
+        }
+      },
+      "tansho_payout": {
+        "10": 1680
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
@@ -203937,7 +204070,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 300,
-        "balance_before": 400
+        "return": 0,
+        "balance_before": 400,
+        "balance_after": 100
       },
       "confidence_rank": {
         "rank": "A",
