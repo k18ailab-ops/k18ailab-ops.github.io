@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.09 16:04 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 251,
+    "settled_races": 252,
     "bet_races": 140,
-    "skipped_races": 111,
-    "pending_races": 13,
+    "skipped_races": 112,
+    "pending_races": 12,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 111,
+      "skipped": 112,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1668,6 +1668,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#251 2026.12.09 (水) 水沢10R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "名古屋4R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#252 2026.12.09 (水) 名古屋4R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1725,7 +1731,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/23R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/24R的中）"
     }
   ],
   "track_stats": [
@@ -1804,7 +1810,7 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 27,
+      "races": 28,
       "hits": 0,
       "invest": 8200,
       "return": 0,
@@ -1862,9 +1868,9 @@ window.K18_DATA = {
       "active_tracks": 1,
       "bust_tracks": 2,
       "total_init": 3000,
-      "total_balance": 590,
-      "total_profit": -2410,
-      "total_multiplier": 0.2
+      "total_balance": 1090,
+      "total_profit": -1910,
+      "total_multiplier": 0.36
     },
     "tracks": [
       {
@@ -1873,15 +1879,15 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 520,
-        "peak_balance": 1000,
+        "balance": 1020,
+        "peak_balance": 1020,
         "status": "active",
-        "races_bet": 2,
+        "races_bet": 3,
         "races_skipped": 1,
         "races_scheduled": 12,
-        "hits": 1,
-        "total_stake": 900,
-        "total_return": 420,
+        "hits": 2,
+        "total_stake": 1200,
+        "total_return": 1220,
         "cleared_at": null,
         "history": [
           {
@@ -1911,12 +1917,27 @@ window.K18_DATA = {
             "hits_detail": [
               "馬連 08-09（¥100→¥420）"
             ]
+          },
+          {
+            "race_id": "202648120904",
+            "race_num": "4R",
+            "race_name": "道宏&亜実 結婚お祝い記念(C)",
+            "label": "4R 道宏&亜実 結婚お祝",
+            "stake": 300,
+            "return": 800,
+            "delta": 500,
+            "balance": 1020,
+            "hit": true,
+            "hits_detail": [
+              "単勝 10（¥100→¥220）",
+              "馬連 04-10（¥100→¥580）"
+            ]
           }
         ],
-        "latest_race_id": "202648120903",
-        "progress_pct": 10.4,
-        "multiplier": 0.52,
-        "profit": -480,
+        "latest_race_id": "202648120904",
+        "progress_pct": 20.4,
+        "multiplier": 1.02,
+        "profit": 20,
         "recent": [
           {
             "race_id": "202648120901",
@@ -1944,6 +1965,21 @@ window.K18_DATA = {
             "hit": true,
             "hits_detail": [
               "馬連 08-09（¥100→¥420）"
+            ]
+          },
+          {
+            "race_id": "202648120904",
+            "race_num": "4R",
+            "race_name": "道宏&亜実 結婚お祝い記念(C)",
+            "label": "4R 道宏&亜実 結婚お祝",
+            "stake": 300,
+            "return": 800,
+            "delta": 500,
+            "balance": 1020,
+            "hit": true,
+            "hits_detail": [
+              "単勝 10（¥100→¥220）",
+              "馬連 04-10（¥100→¥580）"
             ]
           }
         ]
@@ -2273,9 +2309,9 @@ window.K18_DATA = {
           "active_tracks": 1,
           "bust_tracks": 2,
           "total_init": 3000,
-          "total_balance": 590,
-          "total_profit": -2410,
-          "total_multiplier": 0.2
+          "total_balance": 1090,
+          "total_profit": -1910,
+          "total_multiplier": 0.36
         },
         "tracks": [
           {
@@ -2284,15 +2320,15 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 520,
-            "peak_balance": 1000,
+            "balance": 1020,
+            "peak_balance": 1020,
             "status": "active",
-            "races_bet": 2,
+            "races_bet": 3,
             "races_skipped": 1,
             "races_scheduled": 12,
-            "hits": 1,
-            "total_stake": 900,
-            "total_return": 420,
+            "hits": 2,
+            "total_stake": 1200,
+            "total_return": 1220,
             "cleared_at": null,
             "history": [
               {
@@ -2322,12 +2358,27 @@ window.K18_DATA = {
                 "hits_detail": [
                   "馬連 08-09（¥100→¥420）"
                 ]
+              },
+              {
+                "race_id": "202648120904",
+                "race_num": "4R",
+                "race_name": "道宏&亜実 結婚お祝い記念(C)",
+                "label": "4R 道宏&亜実 結婚お祝",
+                "stake": 300,
+                "return": 800,
+                "delta": 500,
+                "balance": 1020,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 10（¥100→¥220）",
+                  "馬連 04-10（¥100→¥580）"
+                ]
               }
             ],
-            "latest_race_id": "202648120903",
-            "progress_pct": 10.4,
-            "multiplier": 0.52,
-            "profit": -480,
+            "latest_race_id": "202648120904",
+            "progress_pct": 20.4,
+            "multiplier": 1.02,
+            "profit": 20,
             "recent": [
               {
                 "race_id": "202648120901",
@@ -2355,6 +2406,21 @@ window.K18_DATA = {
                 "hit": true,
                 "hits_detail": [
                   "馬連 08-09（¥100→¥420）"
+                ]
+              },
+              {
+                "race_id": "202648120904",
+                "race_num": "4R",
+                "race_name": "道宏&亜実 結婚お祝い記念(C)",
+                "label": "4R 道宏&亜実 結婚お祝",
+                "stake": 300,
+                "return": 800,
+                "delta": 500,
+                "balance": 1020,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 10（¥100→¥220）",
+                  "馬連 04-10（¥100→¥580）"
                 ]
               }
             ]
@@ -2681,17 +2747,17 @@ window.K18_DATA = {
             "track": "名古屋",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥520（0.52倍・最高¥1,000）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦2R（的中1R・見送り1R）で残高¥520（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "勝負のハイライトは 3R 名古屋チャレンジカップ ランチュウ賞(2歳)。賭け金¥300に対し払戻¥420（収支+120円）を叩き出し、残高を¥520まで押し上げました。",
+            "tone_badge": "プラス終了",
+            "headline": "📈【2026.12.09 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,020（1.02倍）",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦3R（的中2R・見送り1R）で、軍資金¥1,000を¥1,020（1.02倍／最高¥1,020）まで伸ばしてプラス圏で終了しました。",
+            "highlight": "勝負のハイライトは 4R 道宏&亜実 結婚お祝い記念(C)。賭け金¥300に対し払戻¥800（収支+500円）を叩き出し、残高を¥1,020まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 520,
-            "peak_balance": 1000,
-            "multiplier": 0.52,
-            "races_bet": 2,
+            "balance": 1020,
+            "peak_balance": 1020,
+            "multiplier": 1.02,
+            "races_bet": 3,
             "races_skipped": 1,
-            "hits": 1,
+            "hits": 2,
             "timeline": [
               {
                 "race_id": "202648120901",
@@ -2720,9 +2786,24 @@ window.K18_DATA = {
                 "hits_detail": [
                   "馬連 08-09（¥100→¥420）"
                 ]
+              },
+              {
+                "race_id": "202648120904",
+                "race_num": "4R",
+                "race_name": "道宏&亜実 結婚お祝い記念(C)",
+                "label": "4R 道宏&亜実 結婚お祝",
+                "stake": 300,
+                "return": 800,
+                "delta": 500,
+                "balance": 1020,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 10（¥100→¥220）",
+                  "馬連 04-10（¥100→¥580）"
+                ]
               }
             ],
-            "latest_race_id": "202648120903"
+            "latest_race_id": "202648120904"
           },
           {
             "ymd": "20261209",
@@ -7003,17 +7084,17 @@ window.K18_DATA = {
         "track": "名古屋",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥520（0.52倍・最高¥1,000）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦2R（的中1R・見送り1R）で残高¥520（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "勝負のハイライトは 3R 名古屋チャレンジカップ ランチュウ賞(2歳)。賭け金¥300に対し払戻¥420（収支+120円）を叩き出し、残高を¥520まで押し上げました。",
+        "tone_badge": "プラス終了",
+        "headline": "📈【2026.12.09 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,020（1.02倍）",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦3R（的中2R・見送り1R）で、軍資金¥1,000を¥1,020（1.02倍／最高¥1,020）まで伸ばしてプラス圏で終了しました。",
+        "highlight": "勝負のハイライトは 4R 道宏&亜実 結婚お祝い記念(C)。賭け金¥300に対し払戻¥800（収支+500円）を叩き出し、残高を¥1,020まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 520,
-        "peak_balance": 1000,
-        "multiplier": 0.52,
-        "races_bet": 2,
+        "balance": 1020,
+        "peak_balance": 1020,
+        "multiplier": 1.02,
+        "races_bet": 3,
         "races_skipped": 1,
-        "hits": 1,
+        "hits": 2,
         "timeline": [
           {
             "race_id": "202648120901",
@@ -7042,9 +7123,24 @@ window.K18_DATA = {
             "hits_detail": [
               "馬連 08-09（¥100→¥420）"
             ]
+          },
+          {
+            "race_id": "202648120904",
+            "race_num": "4R",
+            "race_name": "道宏&亜実 結婚お祝い記念(C)",
+            "label": "4R 道宏&亜実 結婚お祝",
+            "stake": 300,
+            "return": 800,
+            "delta": 500,
+            "balance": 1020,
+            "hit": true,
+            "hits_detail": [
+              "単勝 10（¥100→¥220）",
+              "馬連 04-10（¥100→¥580）"
+            ]
           }
         ],
-        "latest_race_id": "202648120903"
+        "latest_race_id": "202648120904"
       },
       {
         "ymd": "20261209",
@@ -197732,7 +197828,7 @@ window.K18_DATA = {
           "jockey": "丹羽克輝",
           "horse_weight": "515 (-6) 68.8 11",
           "odds": 14.8,
-          "pop_rank": 11,
+          "pop_rank": 5,
           "mark": "",
           "ai_score": 2.37,
           "ai_index": 35.0,
@@ -197788,7 +197884,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "3"
         },
         {
           "waku": 4,
@@ -197855,7 +197952,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "2"
         },
         {
           "waku": 5,
@@ -198257,7 +198355,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -198612,16 +198711,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "10",
+        "04",
+        "03"
+      ],
+      "finish_positions": {
+        "10": "1",
+        "04": "2",
+        "03": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "10": 220
+        },
+        "fukusho": {
+          "10": 100,
+          "04": 160,
+          "03": 300
+        },
+        "wakuren": {
+          "04-08": 570
+        },
+        "wakutan": {},
+        "umaren": {
+          "04-10": 580
+        },
+        "wide": {
+          "04-10": 410,
+          "03-10": 690,
+          "03-04": 1040
+        },
+        "umatan": {
+          "10-04": 730
+        },
+        "sanrenpuku": {
+          "03-04-10": 2490
+        },
+        "sanrentan": {
+          "10-04-03": 9650
+        }
+      },
+      "tansho_payout": {
+        "10": 220
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
@@ -198655,7 +198794,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 300,
-        "balance_before": 520
+        "return": 800,
+        "balance_before": 520,
+        "balance_after": 1020
       },
       "confidence_rank": {
         "rank": "A",
