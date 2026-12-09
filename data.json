@@ -2,10 +2,10 @@
   "generated_at": "2026.12.09 13:34 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 239,
+    "settled_races": 240,
     "bet_races": 140,
-    "skipped_races": 99,
-    "pending_races": 25,
+    "skipped_races": 100,
+    "pending_races": 24,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 68,
-      "skipped": 99,
+      "skipped": 100,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1596,6 +1596,12 @@
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#239 2026.12.09 (水) 園田6R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "水沢6R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#240 2026.12.09 (水) 水沢6R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1653,7 +1659,7 @@
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/11R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/12R的中）"
     }
   ],
   "track_stats": [
@@ -1714,7 +1720,7 @@
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 29,
+      "races": 30,
       "hits": 1,
       "invest": 7000,
       "return": 500,
@@ -1790,25 +1796,48 @@
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 2870,
-      "total_profit": -130,
-      "total_multiplier": 0.96
+      "total_balance": 1770,
+      "total_profit": -1230,
+      "total_multiplier": 0.59
     },
     "tracks": [
+      {
+        "ymd": "20261209",
+        "track": "名古屋",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 5000,
+        "balance": 1000,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 0,
+        "races_skipped": 0,
+        "races_scheduled": 12,
+        "hits": 0,
+        "total_stake": 0,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [],
+        "latest_race_id": "202648120901",
+        "progress_pct": 20.0,
+        "multiplier": 1.0,
+        "profit": 0,
+        "recent": []
+      },
       {
         "ymd": "20261209",
         "track": "水沢",
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 1770,
+        "balance": 670,
         "peak_balance": 1770,
         "status": "active",
-        "races_bet": 4,
+        "races_bet": 5,
         "races_skipped": 1,
         "races_scheduled": 12,
         "hits": 3,
-        "total_stake": 2300,
+        "total_stake": 3400,
         "total_return": 3070,
         "cleared_at": null,
         "history": [
@@ -1868,12 +1897,26 @@
             "hits_detail": [
               "馬連 05-09（¥200→¥1,480）"
             ]
+          },
+          {
+            "race_id": "202636120906",
+            "race_num": "6R",
+            "race_name": "C1",
+            "label": "6R C1",
+            "stake": 1100,
+            "return": 0,
+            "delta": -1100,
+            "balance": 670,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202636120905",
-        "progress_pct": 35.4,
-        "multiplier": 1.77,
-        "profit": 770,
+        "latest_race_id": "202636120906",
+        "progress_pct": 13.4,
+        "multiplier": 0.67,
+        "profit": -330,
         "recent": [
           {
             "race_id": "202636120901",
@@ -1931,31 +1974,22 @@
             "hits_detail": [
               "馬連 05-09（¥200→¥1,480）"
             ]
+          },
+          {
+            "race_id": "202636120906",
+            "race_num": "6R",
+            "race_name": "C1",
+            "label": "6R C1",
+            "stake": 1100,
+            "return": 0,
+            "delta": -1100,
+            "balance": 670,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ]
-      },
-      {
-        "ymd": "20261209",
-        "track": "名古屋",
-        "category": "NAR",
-        "init_balance": 1000,
-        "target_balance": 5000,
-        "balance": 1000,
-        "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 0,
-        "races_skipped": 0,
-        "races_scheduled": 12,
-        "hits": 0,
-        "total_stake": 0,
-        "total_return": 0,
-        "cleared_at": null,
-        "history": [],
-        "latest_race_id": "202648120901",
-        "progress_pct": 20.0,
-        "multiplier": 1.0,
-        "profit": 0,
-        "recent": []
       },
       {
         "ymd": "20261209",
@@ -2045,25 +2079,48 @@
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 2870,
-          "total_profit": -130,
-          "total_multiplier": 0.96
+          "total_balance": 1770,
+          "total_profit": -1230,
+          "total_multiplier": 0.59
         },
         "tracks": [
+          {
+            "ymd": "20261209",
+            "track": "名古屋",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 5000,
+            "balance": 1000,
+            "peak_balance": 1000,
+            "status": "active",
+            "races_bet": 0,
+            "races_skipped": 0,
+            "races_scheduled": 12,
+            "hits": 0,
+            "total_stake": 0,
+            "total_return": 0,
+            "cleared_at": null,
+            "history": [],
+            "latest_race_id": "202648120901",
+            "progress_pct": 20.0,
+            "multiplier": 1.0,
+            "profit": 0,
+            "recent": []
+          },
           {
             "ymd": "20261209",
             "track": "水沢",
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 1770,
+            "balance": 670,
             "peak_balance": 1770,
             "status": "active",
-            "races_bet": 4,
+            "races_bet": 5,
             "races_skipped": 1,
             "races_scheduled": 12,
             "hits": 3,
-            "total_stake": 2300,
+            "total_stake": 3400,
             "total_return": 3070,
             "cleared_at": null,
             "history": [
@@ -2123,12 +2180,26 @@
                 "hits_detail": [
                   "馬連 05-09（¥200→¥1,480）"
                 ]
+              },
+              {
+                "race_id": "202636120906",
+                "race_num": "6R",
+                "race_name": "C1",
+                "label": "6R C1",
+                "stake": 1100,
+                "return": 0,
+                "delta": -1100,
+                "balance": 670,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202636120905",
-            "progress_pct": 35.4,
-            "multiplier": 1.77,
-            "profit": 770,
+            "latest_race_id": "202636120906",
+            "progress_pct": 13.4,
+            "multiplier": 0.67,
+            "profit": -330,
             "recent": [
               {
                 "race_id": "202636120901",
@@ -2186,31 +2257,22 @@
                 "hits_detail": [
                   "馬連 05-09（¥200→¥1,480）"
                 ]
+              },
+              {
+                "race_id": "202636120906",
+                "race_num": "6R",
+                "race_name": "C1",
+                "label": "6R C1",
+                "stake": 1100,
+                "return": 0,
+                "delta": -1100,
+                "balance": 670,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ]
-          },
-          {
-            "ymd": "20261209",
-            "track": "名古屋",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 5000,
-            "balance": 1000,
-            "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 0,
-            "races_skipped": 0,
-            "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 0,
-            "total_return": 0,
-            "cleared_at": null,
-            "history": [],
-            "latest_race_id": "202648120901",
-            "progress_pct": 20.0,
-            "multiplier": 1.0,
-            "profit": 0,
-            "recent": []
           },
           {
             "ymd": "20261209",
@@ -2294,18 +2356,38 @@
           {
             "ymd": "20261209",
             "date_disp": "2026.12.09",
+            "track": "名古屋",
+            "category": "NAR",
+            "status": "active",
+            "tone_badge": "発走待機中",
+            "headline": "⏳【2026.12.09 名古屋】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
+            "lead": "本日（2026.12.09）の名古屋（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
+            "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 1000,
+            "peak_balance": 1000,
+            "multiplier": 1.0,
+            "races_bet": 0,
+            "races_skipped": 0,
+            "hits": 0,
+            "timeline": [],
+            "latest_race_id": "202648120901"
+          },
+          {
+            "ymd": "20261209",
+            "date_disp": "2026.12.09",
             "track": "水沢",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "プラス終了",
-            "headline": "📈【2026.12.09 水沢】プラス収支フィニッシュ！¥1,000 → ¥1,770（1.77倍）",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中3R・見送り1R）で、軍資金¥1,000を¥1,770（1.77倍／最高¥1,770）まで伸ばしてプラス圏で終了しました。",
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥670（0.67倍・最高¥1,770）",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中3R・見送り1R）で残高¥670（最高¥1,770）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 5R C1。賭け金¥500に対し払戻¥1,480（収支+980円）を叩き出し、残高を¥1,770まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1770,
+            "balance": 670,
             "peak_balance": 1770,
-            "multiplier": 1.77,
-            "races_bet": 4,
+            "multiplier": 0.67,
+            "races_bet": 5,
             "races_skipped": 1,
             "hits": 3,
             "timeline": [
@@ -2365,29 +2447,23 @@
                 "hits_detail": [
                   "馬連 05-09（¥200→¥1,480）"
                 ]
+              },
+              {
+                "race_id": "202636120906",
+                "race_num": "6R",
+                "race_name": "C1",
+                "label": "6R C1",
+                "stake": 1100,
+                "return": 0,
+                "delta": -1100,
+                "balance": 670,
+                "hit": false,
+                "hits_detail": [
+                  "1強ハイブリッド（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202636120905"
-          },
-          {
-            "ymd": "20261209",
-            "date_disp": "2026.12.09",
-            "track": "名古屋",
-            "category": "NAR",
-            "status": "active",
-            "tone_badge": "発走待機中",
-            "headline": "⏳【2026.12.09 名古屋】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
-            "lead": "本日（2026.12.09）の名古屋（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
-            "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
-            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1000,
-            "peak_balance": 1000,
-            "multiplier": 1.0,
-            "races_bet": 0,
-            "races_skipped": 0,
-            "hits": 0,
-            "timeline": [],
-            "latest_race_id": "202648120901"
+            "latest_race_id": "202636120906"
           },
           {
             "ymd": "20261209",
@@ -6531,18 +6607,38 @@
       {
         "ymd": "20261209",
         "date_disp": "2026.12.09",
+        "track": "名古屋",
+        "category": "NAR",
+        "status": "active",
+        "tone_badge": "発走待機中",
+        "headline": "⏳【2026.12.09 名古屋】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
+        "lead": "本日（2026.12.09）の名古屋（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
+        "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+        "balance": 1000,
+        "peak_balance": 1000,
+        "multiplier": 1.0,
+        "races_bet": 0,
+        "races_skipped": 0,
+        "hits": 0,
+        "timeline": [],
+        "latest_race_id": "202648120901"
+      },
+      {
+        "ymd": "20261209",
+        "date_disp": "2026.12.09",
         "track": "水沢",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "プラス終了",
-        "headline": "📈【2026.12.09 水沢】プラス収支フィニッシュ！¥1,000 → ¥1,770（1.77倍）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦4R（的中3R・見送り1R）で、軍資金¥1,000を¥1,770（1.77倍／最高¥1,770）まで伸ばしてプラス圏で終了しました。",
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥670（0.67倍・最高¥1,770）",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中3R・見送り1R）で残高¥670（最高¥1,770）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 5R C1。賭け金¥500に対し払戻¥1,480（収支+980円）を叩き出し、残高を¥1,770まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1770,
+        "balance": 670,
         "peak_balance": 1770,
-        "multiplier": 1.77,
-        "races_bet": 4,
+        "multiplier": 0.67,
+        "races_bet": 5,
         "races_skipped": 1,
         "hits": 3,
         "timeline": [
@@ -6602,29 +6698,23 @@
             "hits_detail": [
               "馬連 05-09（¥200→¥1,480）"
             ]
+          },
+          {
+            "race_id": "202636120906",
+            "race_num": "6R",
+            "race_name": "C1",
+            "label": "6R C1",
+            "stake": 1100,
+            "return": 0,
+            "delta": -1100,
+            "balance": 670,
+            "hit": false,
+            "hits_detail": [
+              "1強ハイブリッド（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202636120905"
-      },
-      {
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
-        "track": "名古屋",
-        "category": "NAR",
-        "status": "active",
-        "tone_badge": "発走待機中",
-        "headline": "⏳【2026.12.09 名古屋】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
-        "lead": "本日（2026.12.09）の名古屋（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
-        "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
-        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1000,
-        "peak_balance": 1000,
-        "multiplier": 1.0,
-        "races_bet": 0,
-        "races_skipped": 0,
-        "hits": 0,
-        "timeline": [],
-        "latest_race_id": "202648120901"
+        "latest_race_id": "202636120906"
       },
       {
         "ymd": "20261209",
@@ -204417,7 +204507,7 @@
           "jockey": "斉藤友香",
           "horse_weight": "421 (+5) 7.4 3",
           "odds": 4.4,
-          "pop_rank": 3,
+          "pop_rank": 2,
           "mark": "○",
           "ai_score": 20.4,
           "ai_index": 44.2,
@@ -204473,7 +204563,8 @@
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -204540,7 +204631,8 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "3"
         },
         {
           "waku": 3,
@@ -204685,7 +204777,7 @@
           "jockey": "南郷家全",
           "horse_weight": "431 (+9) 10.6 5",
           "odds": 7.5,
-          "pop_rank": 6,
+          "pop_rank": 4,
           "mark": "▲",
           "ai_score": 16.46,
           "ai_index": 38.6,
@@ -204741,7 +204833,8 @@
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -205374,16 +205467,56 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "01",
+        "05",
+        "02"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "05": "2",
+        "02": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "01": 440
+        },
+        "fukusho": {
+          "01": 180,
+          "05": 230,
+          "02": 110
+        },
+        "wakuren": {
+          "01-05": 4150
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-05": 4790
+        },
+        "wide": {
+          "01-05": 1170,
+          "01-02": 300,
+          "02-05": 300
+        },
+        "umatan": {
+          "01-05": 9610
+        },
+        "sanrenpuku": {
+          "01-02-05": 1920
+        },
+        "sanrentan": {
+          "01-05-02": 21570
+        }
+      },
+      "tansho_payout": {
+        "01": 440
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強ハイブリッド",
@@ -205417,7 +205550,9 @@
           }
         ],
         "stake": 1100,
-        "balance_before": 1770
+        "return": 0,
+        "balance_before": 1770,
+        "balance_after": 670
       },
       "confidence_rank": {
         "rank": "B",
