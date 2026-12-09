@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.09 14:08 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 241,
+    "settled_races": 242,
     "bet_races": 140,
-    "skipped_races": 101,
-    "pending_races": 23,
+    "skipped_races": 102,
+    "pending_races": 22,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 101,
+      "skipped": 102,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1608,6 +1608,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#241 2026.12.09 (水) 園田7R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "水沢7R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#242 2026.12.09 (水) 水沢7R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1665,7 +1671,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/13R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/14R的中）"
     }
   ],
   "track_stats": [
@@ -1726,7 +1732,7 @@ window.K18_DATA = {
     {
       "name": "水沢",
       "category": "NAR",
-      "races": 30,
+      "races": 31,
       "hits": 1,
       "invest": 7000,
       "return": 500,
@@ -1840,7 +1846,7 @@ window.K18_DATA = {
         "peak_balance": 1770,
         "status": "active",
         "races_bet": 5,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 3,
         "total_stake": 3400,
@@ -1919,7 +1925,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202636120906",
+        "latest_race_id": "202636120907",
         "progress_pct": 13.4,
         "multiplier": 0.67,
         "profit": -330,
@@ -2151,7 +2157,7 @@ window.K18_DATA = {
             "peak_balance": 1770,
             "status": "active",
             "races_bet": 5,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 3,
             "total_stake": 3400,
@@ -2230,7 +2236,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202636120906",
+            "latest_race_id": "202636120907",
             "progress_pct": 13.4,
             "multiplier": 0.67,
             "profit": -330,
@@ -2443,14 +2449,14 @@ window.K18_DATA = {
             "status": "active",
             "tone_badge": "マイナス終了",
             "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥670（0.67倍・最高¥1,770）",
-            "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中3R・見送り1R）で残高¥670（最高¥1,770）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中3R・見送り2R）で残高¥670（最高¥1,770）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 5R C1。賭け金¥500に対し払戻¥1,480（収支+980円）を叩き出し、残高を¥1,770まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
             "balance": 670,
             "peak_balance": 1770,
             "multiplier": 0.67,
             "races_bet": 5,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "hits": 3,
             "timeline": [
               {
@@ -2525,7 +2531,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202636120906"
+            "latest_race_id": "202636120907"
           },
           {
             "ymd": "20261209",
@@ -6708,14 +6714,14 @@ window.K18_DATA = {
         "status": "active",
         "tone_badge": "マイナス終了",
         "headline": "📊【2026.12.09 水沢】振り返りレポート｜残高¥670（0.67倍・最高¥1,770）",
-        "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中3R・見送り1R）で残高¥670（最高¥1,770）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "lead": "本日の水沢（地方(オッズパーク)）は参戦5R（的中3R・見送り2R）で残高¥670（最高¥1,770）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 5R C1。賭け金¥500に対し払戻¥1,480（収支+980円）を叩き出し、残高を¥1,770まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
         "balance": 670,
         "peak_balance": 1770,
         "multiplier": 0.67,
         "races_bet": 5,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "hits": 3,
         "timeline": [
           {
@@ -6790,7 +6796,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202636120906"
+        "latest_race_id": "202636120907"
       },
       {
         "ymd": "20261209",
@@ -207975,7 +207981,7 @@ window.K18_DATA = {
           "jockey": "村上忍",
           "horse_weight": "464 (-9) 23.9 6",
           "odds": 41.9,
-          "pop_rank": 6,
+          "pop_rank": 7,
           "mark": "",
           "ai_score": 9.2,
           "ai_index": 35.0,
@@ -208031,7 +208037,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "2"
         },
         {
           "waku": 2,
@@ -208366,7 +208373,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 6,
@@ -208768,7 +208776,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 10
+          "pop": 10,
+          "finish_pos": "3"
         }
       ],
       "has_full_runners": true,
@@ -209074,16 +209083,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "06",
+        "01",
+        "12"
+      ],
+      "finish_positions": {
+        "06": "1",
+        "01": "2",
+        "12": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "06": 220
+        },
+        "fukusho": {
+          "06": 120,
+          "01": 820,
+          "12": 1940
+        },
+        "wakuren": {
+          "01-05": 2810
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-06": 3130
+        },
+        "wide": {
+          "01-06": 850,
+          "06-12": 3700,
+          "01-12": 34310
+        },
+        "umatan": {
+          "06-01": 5970
+        },
+        "sanrenpuku": {
+          "01-06-12": 81500
+        },
+        "sanrentan": {
+          "06-01-12": 131750
+        }
+      },
+      "tansho_payout": {
+        "06": 220
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
