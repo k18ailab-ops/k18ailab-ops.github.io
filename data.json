@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.09 19:57 JST",
+  "generated_at": "2026.12.09 19:59 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 262,
+    "settled_races": 263,
     "bet_races": 140,
-    "skipped_races": 122,
-    "pending_races": 2,
+    "skipped_races": 123,
+    "pending_races": 1,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 68,
-      "skipped": 122,
+      "skipped": 123,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1734,6 +1734,12 @@
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#262 2026.12.09 (水) 名古屋10R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "名古屋11R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#263 2026.12.09 (水) 名古屋11R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1791,7 +1797,7 @@
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/34R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/35R的中）"
     }
   ],
   "track_stats": [
@@ -1870,7 +1876,7 @@
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 34,
+      "races": 35,
       "hits": 0,
       "invest": 8200,
       "return": 0,
@@ -2420,7 +2426,7 @@
             ]
           }
         ],
-        "latest_race_id": "202648120910",
+        "latest_race_id": "202648120911",
         "progress_pct": 1.8,
         "multiplier": 0.09,
         "profit": -910,
@@ -3015,7 +3021,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202648120910",
+            "latest_race_id": "202648120911",
             "progress_pct": 1.8,
             "multiplier": 0.09,
             "profit": -910,
@@ -3451,7 +3457,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202648120910"
+            "latest_race_id": "202648120911"
           }
         ]
       },
@@ -9546,7 +9552,7 @@
             ]
           }
         ],
-        "latest_race_id": "202648120910"
+        "latest_race_id": "202648120911"
       }
     ]
   },
@@ -226463,7 +226469,8 @@
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "2"
         },
         {
           "waku": 2,
@@ -226675,7 +226682,7 @@
           "jockey": "細川智史",
           "horse_weight": "555 (+6) 99.1 11",
           "odds": 125.7,
-          "pop_rank": 11,
+          "pop_rank": 12,
           "mark": "",
           "ai_score": 1.83,
           "ai_index": 35.0,
@@ -226731,7 +226738,8 @@
               "jra": false
             }
           ],
-          "pop": 12
+          "pop": 12,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -226798,7 +226806,8 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 6,
@@ -227986,20 +227995,60 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "06",
+        "01",
+        "05"
+      ],
+      "finish_positions": {
+        "06": "1",
+        "01": "2",
+        "05": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "06": 190
+        },
+        "fukusho": {
+          "06": 120,
+          "01": 220,
+          "05": 2650
+        },
+        "wakuren": {
+          "01-05": 890
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-06": 830
+        },
+        "wide": {
+          "01-06": 350,
+          "05-06": 4580,
+          "01-05": 11730
+        },
+        "umatan": {
+          "06-01": 1230
+        },
+        "sanrenpuku": {
+          "01-05-06": 25620
+        },
+        "sanrentan": {
+          "06-01-05": 68730
+        }
+      },
+      "tansho_payout": {
+        "06": 190
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "上位拮抗・3連複軸",
-        "label": "（本日の名古屋チャレンジ終了済み／参考¥400配分）馬連 06-08：¥100 ／ 3連複 06-08-12：¥200 ／ 3連複 01-06-08：¥100",
+        "label": "【上位拮抗型】馬連 06-08(30%) ＋ 3連複 06-08-12(40%) / 06-08-01(30%)",
         "tickets": [
           {
             "type": "umaren",
