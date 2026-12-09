@@ -428,7 +428,7 @@
     // 3) 馬名・騎手・オッズ行
     const horseRow = runners
       .map((h) => {
-        const hasOdds = h.odds && Number(h.odds) < 99;
+        const hasOdds = h.odds !== null && h.odds !== undefined && Number(h.odds) > 0 && Number(h.odds) !== 99.9 && Number(h.odds) < 9999;
         const oddsDisp = hasOdds ? `${Number(h.odds).toFixed(1)}倍` : '—';
         const popDisp = hasOdds && h.pop_rank && h.pop_rank < 90 ? `${h.pop_rank}人気` : '';
         const tags = [];
@@ -581,7 +581,7 @@
                 .filter(Boolean)
                 .join(' ');
               const waku = Math.min(8, Math.max(1, Number(h.waku) || 1));
-              const hasOdds = h.odds && Number(h.odds) < 99;
+              const hasOdds = h.odds !== null && h.odds !== undefined && Number(h.odds) > 0 && Number(h.odds) !== 99.9 && Number(h.odds) < 9999;
               const oddsDisp = hasOdds ? `${Number(h.odds).toFixed(1)}倍` : '—';
               const popDisp = hasOdds && h.pop_rank && h.pop_rank < 90 ? `${h.pop_rank}人気` : '';
               const aiIdx = h.ai_index ? Number(h.ai_index).toFixed(1) : '—';
