@@ -283,13 +283,28 @@
       });
     });
 
+    // 5,000円チャレンジの的中マップ（race_id -> { hit, return, stake }）
+    const chHitMap = new Map();
+    const tcDays = ((state.data.track_challenge || {}).days) || [];
+    tcDays.forEach((day) => {
+      (day.tracks || []).forEach((tr) => {
+        (tr.history || []).forEach((h) => {
+          if (h && h.race_id) chHitMap.set(h.race_id, h);
+        });
+      });
+    });
+
     const raceBar = document.getElementById('raceNumBar');
     raceBar.innerHTML = trackRaces
       .map((r) => {
+        const chInfo = chHitMap.get(r.race_id);
+        const isNormalHit = Boolean(r.settled && !r.cancelled && r.invest > 0 && r.hit);
+        const isNormalPlus = Boolean(isNormalHit && r.return > r.invest);
+        const isChallengeHit = Boolean(r.settled && !r.cancelled && chInfo && chInfo.hit);
         const cls = [
           'rnum-btn',
           r.race_id === state.raceId ? 'active' : '',
-          r.settled && r.return > r.invest ? 'is-plus' : r.settled && r.hit ? 'is-hit' : '',
+          isNormalPlus ? 'is-plus' : isNormalHit ? 'is-hit' : isChallengeHit ? 'is-ch-hit' : '',
         ]
           .filter(Boolean)
           .join(' ');
@@ -297,14 +312,16 @@
         const sub = r.settled
           ? r.cancelled
             ? '中止'
+            : isNormalPlus
+            ? `🎯 +¥${(r.return - r.invest).toLocaleString()}`
+            : isNormalHit
+            ? `🎯 的中 ¥${Number(r.return || 0).toLocaleString()}`
+            : isChallengeHit
+            ? `🎯 挑的中 ¥${Number(chInfo.return || 0).toLocaleString()}`
             : r.invest === 0
             ? cpMode === 'challenge_only'
               ? '🔥挑AI'
               : '見送り'
-            : r.return > r.invest
-            ? `+¥${(r.return - r.invest).toLocaleString()}`
-            : r.hit
-            ? '的中'
             : '確定'
           : cpMode === 'challenge_only'
           ? '🔥挑AI'
@@ -2003,14 +2020,30 @@
         .filter((r) => r.ymd === latestYmd)
         .sort((a, b) => (b.is_main ? 1 : 0) - (a.is_main ? 1 : 0) || (b.race_num_int || 0) - (a.race_num_int || 0))
         .slice(0, 6);
+      const chHitMap = new Map();
+      (((data.track_challenge || {}).days) || []).forEach((day) => {
+        (day.tracks || []).forEach((tr) => {
+          (tr.history || []).forEach((h) => {
+            if (h && h.race_id) chHitMap.set(h.race_id, h);
+          });
+        });
+      });
       stripEl.innerHTML = latestR
         .map((r) => {
+          const chInfo = chHitMap.get(r.race_id);
+          const isNormalHit = Boolean(r.settled && !r.cancelled && r.invest > 0 && r.hit);
+          const isChallengeHit = Boolean(r.settled && !r.cancelled && chInfo && chInfo.hit);
+          const hitBadge = isNormalHit
+            ? `<span class="mini-hit-badge">🎯 的中 ¥${Number(r.return || 0).toLocaleString()}</span>`
+            : isChallengeHit
+            ? `<span class="mini-hit-badge ch">🎯 挑的中 ¥${Number(chInfo.return || 0).toLocaleString()}</span>`
+            : `<span>${esc(r.post_time || '')}</span>`;
           const honmei = r.picks && r.picks[0] ? `◎${r.picks[0].num} ${r.picks[0].name}` : `${r.post_time || ''}発走予定`;
           return `
-            <button type="button" class="portal-race-mini" data-mini-rid="${esc(r.race_id)}">
+            <button type="button" class="portal-race-mini ${isNormalHit || isChallengeHit ? 'is-hit' : ''}" data-mini-rid="${esc(r.race_id)}">
               <div class="portal-race-mini-top">
                 <span class="ch-cat ${r.category === 'JRA' ? 'jra' : 'nar'}">${esc(r.track)} ${esc(r.race_num)}</span>
-                <span>${esc(r.post_time || '')}</span>
+                ${hitBadge}
               </div>
               <strong class="portal-race-mini-name">${esc(r.race_name)}</strong>
               <span class="portal-race-mini-pick">${esc(honmei)}</span>

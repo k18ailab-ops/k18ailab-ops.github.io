@@ -734,11 +734,67 @@ body {
 }
 
 .rnum-btn.is-plus {
-  border-bottom: 3px solid var(--green);
+  background: linear-gradient(180deg, #fff1f2 0%, #ffe4e6 100%);
+  border: 1.5px solid #e11d48;
+  border-bottom: 3px solid #be123c;
+  box-shadow: 0 2px 8px rgba(225, 29, 72, 0.16);
+}
+.rnum-btn.is-plus .rn-sub {
+  color: #be123c;
+  font-weight: 900;
 }
 
 .rnum-btn.is-hit {
-  border-bottom: 3px solid var(--amber);
+  background: linear-gradient(180deg, #fff1f2 0%, #ffe4e6 100%);
+  border: 1.5px solid #f43f5e;
+  border-bottom: 3px solid #e11d48;
+}
+.rnum-btn.is-hit .rn-sub {
+  color: #be123c;
+  font-weight: 900;
+}
+
+.rnum-btn.is-ch-hit {
+  background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1.5px solid #f59e0b;
+  border-bottom: 3px solid #d97706;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.18);
+}
+.rnum-btn.is-ch-hit .rn-sub {
+  color: #b45309;
+  font-weight: 900;
+}
+
+.rnum-btn.active.is-plus,
+.rnum-btn.active.is-hit,
+.rnum-btn.active.is-ch-hit {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.rnum-btn.active.is-plus .rn-sub,
+.rnum-btn.active.is-hit .rn-sub,
+.rnum-btn.active.is-ch-hit .rn-sub {
+  color: #fef08a;
+}
+
+.portal-race-mini.is-hit {
+  background: linear-gradient(180deg, #fffbeb 0%, #fff1f2 100%);
+  border: 1.5px solid #e11d48;
+}
+.mini-hit-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #e11d48;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+.mini-hit-badge.ch {
+  background: #d97706;
 }
 
 /* =========================================================
@@ -3350,4 +3406,178 @@ body {
 @media (max-width: 560px) {
   .portal-tab { padding: 10px 13px; font-size: 13px; }
   .portal-race-strip { grid-template-columns: 1fr; }
+}
+
+/* =========================================================
+   Mobile Horizontal-Overflow Guard (スマホ横ズレ完全防止)
+   ========================================================= */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.container,
+.portal-main,
+.portal-panel,
+.portal-two-col,
+.portal-col-main,
+.portal-col-side,
+.portal-box,
+.portal-side-card,
+.card,
+.race-detail-card,
+.radar-layout,
+.radar-main,
+.radar-sidebar,
+.rd-panel,
+.rd-chart-layout,
+.rd-hm-layout,
+.analytics-card,
+.ch-card,
+.five-card,
+.bt-card,
+.payout-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.umabashira-wrap,
+.table-scroll,
+.rd-board-wrap,
+.rd-hm-table-wrap,
+.rd-chart-svg-wrap,
+.chart-wrap,
+.rd-snap-table-wrap,
+.race-num-bar,
+.track-tabs,
+.date-tabs,
+.portal-nav-inner {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.portal-flash-main,
+.portal-notice-bar,
+.race-title,
+.bt-nums,
+.bt-names {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+  .portal-top-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .portal-brand {
+    min-width: 0;
+  }
+  .portal-brand-text strong {
+    font-size: 16px;
+  }
+  .portal-brand-text span {
+    font-size: 10.5px;
+    white-space: normal;
+    line-height: 1.35;
+  }
+  .portal-top-right {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .portal-updated-pill,
+  .portal-autoreload-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+  .sns-group {
+    gap: 5px;
+  }
+  .sns-btn {
+    padding: 4px 9px;
+    font-size: 11px;
+  }
+  .portal-notice-bar {
+    flex-wrap: wrap;
+    font-size: 12px;
+    gap: 6px;
+    padding: 10px 12px;
+  }
+  .portal-notice-link {
+    margin-left: 0;
+  }
+  .portal-box,
+  .portal-side-card,
+  .race-detail-card,
+  .card {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .portal-flash-row {
+    gap: 8px;
+    padding: 10px 4px;
+  }
+  .portal-flash-date {
+    display: none;
+  }
+  .race-num-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    padding-bottom: 6px;
+  }
+  .rnum-btn {
+    flex: 0 0 auto;
+    min-width: 74px;
+    padding: 6px 7px;
+  }
+  .picks-grid,
+  .bt-grid,
+  .analytics-grid,
+  .radar-alert-grid,
+  .payout-grid,
+  .challenge-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+  .section-header,
+  .race-head,
+  .uma-toolbar,
+  .rd-top-head,
+  .rd-subtabs-bar,
+  .ledger-filters {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .ledger-filters input[type="search"],
+  .ledger-filters select {
+    width: 100%;
+    max-width: 100%;
+  }
+  .rd-subtabs {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+  .ai-model-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  svg {
+    max-width: 100%;
+  }
 }
