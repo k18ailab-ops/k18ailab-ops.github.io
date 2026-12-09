@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.09 11:44 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 232,
+    "settled_races": 233,
     "bet_races": 141,
-    "skipped_races": 91,
-    "pending_races": 32,
+    "skipped_races": 92,
+    "pending_races": 31,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 31.9,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 69,
-      "skipped": 91,
+      "skipped": 92,
       "hits": 23,
       "hit_rate": 33.3,
       "invest": 45000,
@@ -1554,6 +1554,12 @@ window.K18_DATA = {
       "cum_roi": 77.3,
       "cum_profit": -20050,
       "tooltip": "#232 2026.12.09 (水) 園田2R｜累積回収率 77.3%（収支 -20,050円）"
+    },
+    {
+      "label": "園田3R",
+      "cum_roi": 77.3,
+      "cum_profit": -20050,
+      "tooltip": "#233 2026.12.09 (水) 園田3R｜累積回収率 77.3%（収支 -20,050円）"
     }
   ],
   "daily_series": [
@@ -1611,7 +1617,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.3,
       "cum_profit": -20050,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.3%（0/4R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.3%（0/5R的中）"
     }
   ],
   "track_stats": [
@@ -1654,7 +1660,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 21,
+      "races": 22,
       "hits": 9,
       "invest": 9600,
       "return": 6460,
@@ -1786,7 +1792,7 @@ window.K18_DATA = {
         "peak_balance": 1000,
         "status": "active",
         "races_bet": 1,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 0,
         "total_stake": 600,
@@ -1806,7 +1812,7 @@ window.K18_DATA = {
             "hits_detail": []
           }
         ],
-        "latest_race_id": "202650120902",
+        "latest_race_id": "202650120903",
         "progress_pct": 8.0,
         "multiplier": 0.4,
         "profit": -600,
@@ -1951,7 +1957,7 @@ window.K18_DATA = {
             "peak_balance": 1000,
             "status": "active",
             "races_bet": 1,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 0,
             "total_stake": 600,
@@ -1971,7 +1977,7 @@ window.K18_DATA = {
                 "hits_detail": []
               }
             ],
-            "latest_race_id": "202650120902",
+            "latest_race_id": "202650120903",
             "progress_pct": 8.0,
             "multiplier": 0.4,
             "profit": -600,
@@ -2097,14 +2103,14 @@ window.K18_DATA = {
             "status": "active",
             "tone_badge": "マイナス終了",
             "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-            "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C3三（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
             "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
             "balance": 400,
             "peak_balance": 1000,
             "multiplier": 0.4,
             "races_bet": 1,
-            "races_skipped": 1,
+            "races_skipped": 2,
             "hits": 0,
             "timeline": [
               {
@@ -2120,7 +2126,7 @@ window.K18_DATA = {
                 "hits_detail": []
               }
             ],
-            "latest_race_id": "202650120902"
+            "latest_race_id": "202650120903"
           },
           {
             "ymd": "20261209",
@@ -6289,14 +6295,14 @@ window.K18_DATA = {
         "status": "active",
         "tone_badge": "マイナス終了",
         "headline": "📊【2026.12.09 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-        "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C3三（賭¥600）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
         "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
         "balance": 400,
         "peak_balance": 1000,
         "multiplier": 0.4,
         "races_bet": 1,
-        "races_skipped": 1,
+        "races_skipped": 2,
         "hits": 0,
         "timeline": [
           {
@@ -6312,7 +6318,7 @@ window.K18_DATA = {
             "hits_detail": []
           }
         ],
-        "latest_race_id": "202650120902"
+        "latest_race_id": "202650120903"
       },
       {
         "ymd": "20261209",
@@ -191124,7 +191130,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -191593,7 +191600,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "3"
         },
         {
           "waku": 8,
@@ -191604,7 +191612,7 @@ window.K18_DATA = {
           "jockey": "塩津璃菜",
           "horse_weight": "476 (-3) 29.2 4",
           "odds": 44.4,
-          "pop_rank": 4,
+          "pop_rank": 5,
           "mark": "",
           "ai_score": 9.91,
           "ai_index": 35.0,
@@ -191660,7 +191668,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "2"
         }
       ],
       "has_full_runners": true,
@@ -191912,16 +191921,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "01",
+        "09",
+        "08"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "09": "2",
+        "08": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "01": 330
+        },
+        "fukusho": {
+          "01": 100,
+          "09": 150,
+          "08": 100
+        },
+        "wakuren": {
+          "01-08": 120
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-09": 2640
+        },
+        "wide": {
+          "01-09": 270,
+          "01-08": 110,
+          "08-09": 250
+        },
+        "umatan": {
+          "01-09": 3830
+        },
+        "sanrenpuku": {
+          "01-08-09": 330
+        },
+        "sanrentan": {
+          "01-09-08": 6360
+        }
+      },
+      "tansho_payout": {
+        "01": 330
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
