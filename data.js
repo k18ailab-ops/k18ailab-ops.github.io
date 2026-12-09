@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.09 17:44 JST",
   "summary": {
     "total_races": 264,
-    "settled_races": 258,
+    "settled_races": 259,
     "bet_races": 140,
-    "skipped_races": 118,
-    "pending_races": 6,
+    "skipped_races": 119,
+    "pending_races": 5,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 118,
+      "skipped": 119,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1710,6 +1710,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#258 2026.12.09 (水) 名古屋6R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "名古屋7R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#259 2026.12.09 (水) 名古屋7R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1767,7 +1773,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/30R的中）"
+      "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/31R的中）"
     }
   ],
   "track_stats": [
@@ -1846,7 +1852,7 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 30,
+      "races": 31,
       "hits": 0,
       "invest": 8200,
       "return": 0,
@@ -1904,150 +1910,11 @@ window.K18_DATA = {
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 1820,
-      "total_profit": -1180,
-      "total_multiplier": 0.61
+      "total_balance": 1620,
+      "total_profit": -1380,
+      "total_multiplier": 0.54
     },
     "tracks": [
-      {
-        "ymd": "20261209",
-        "track": "名古屋",
-        "category": "NAR",
-        "init_balance": 1000,
-        "target_balance": 5000,
-        "balance": 690,
-        "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 4,
-        "races_skipped": 2,
-        "races_scheduled": 12,
-        "hits": 2,
-        "total_stake": 1000,
-        "total_return": 690,
-        "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202648120901",
-            "race_num": "1R",
-            "race_name": "C17組",
-            "label": "1R C17組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120903",
-            "race_num": "3R",
-            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-            "label": "3R 名古屋チャレンジカッ",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120904",
-            "race_num": "4R",
-            "race_name": "道宏&亜実 結婚お祝い記念(C)",
-            "label": "4R 道宏&亜実 結婚お祝",
-            "stake": 200,
-            "return": 220,
-            "delta": 20,
-            "balance": 420,
-            "hit": true,
-            "hits_detail": [
-              "単勝 10（¥100→¥220）"
-            ]
-          },
-          {
-            "race_id": "202648120906",
-            "race_num": "6R",
-            "race_name": "C14組",
-            "label": "6R C14組",
-            "stake": 200,
-            "return": 470,
-            "delta": 270,
-            "balance": 690,
-            "hit": true,
-            "hits_detail": [
-              "単勝 02（¥100→¥270）",
-              "馬連 02-06（¥100→¥200）"
-            ]
-          }
-        ],
-        "latest_race_id": "202648120906",
-        "progress_pct": 13.8,
-        "multiplier": 0.69,
-        "profit": -310,
-        "recent": [
-          {
-            "race_id": "202648120901",
-            "race_num": "1R",
-            "race_name": "C17組",
-            "label": "1R C17組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120903",
-            "race_num": "3R",
-            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-            "label": "3R 名古屋チャレンジカッ",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120904",
-            "race_num": "4R",
-            "race_name": "道宏&亜実 結婚お祝い記念(C)",
-            "label": "4R 道宏&亜実 結婚お祝",
-            "stake": 200,
-            "return": 220,
-            "delta": 20,
-            "balance": 420,
-            "hit": true,
-            "hits_detail": [
-              "単勝 10（¥100→¥220）"
-            ]
-          },
-          {
-            "race_id": "202648120906",
-            "race_num": "6R",
-            "race_name": "C14組",
-            "label": "6R C14組",
-            "stake": 200,
-            "return": 470,
-            "delta": 270,
-            "balance": 690,
-            "hit": true,
-            "hits_detail": [
-              "単勝 02（¥100→¥270）",
-              "馬連 02-06（¥100→¥200）"
-            ]
-          }
-        ]
-      },
       {
         "ymd": "20261209",
         "track": "水沢",
@@ -2287,6 +2154,173 @@ window.K18_DATA = {
       },
       {
         "ymd": "20261209",
+        "track": "名古屋",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 5000,
+        "balance": 490,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 5,
+        "races_skipped": 2,
+        "races_scheduled": 12,
+        "hits": 2,
+        "total_stake": 1200,
+        "total_return": 690,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202648120901",
+            "race_num": "1R",
+            "race_name": "C17組",
+            "label": "1R C17組",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": [
+              "上位拮抗・3連複軸（不的中）"
+            ]
+          },
+          {
+            "race_id": "202648120903",
+            "race_num": "3R",
+            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+            "label": "3R 名古屋チャレンジカッ",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "上位拮抗・3連複軸（不的中）"
+            ]
+          },
+          {
+            "race_id": "202648120904",
+            "race_num": "4R",
+            "race_name": "道宏&亜実 結婚お祝い記念(C)",
+            "label": "4R 道宏&亜実 結婚お祝",
+            "stake": 200,
+            "return": 220,
+            "delta": 20,
+            "balance": 420,
+            "hit": true,
+            "hits_detail": [
+              "単勝 10（¥100→¥220）"
+            ]
+          },
+          {
+            "race_id": "202648120906",
+            "race_num": "6R",
+            "race_name": "C14組",
+            "label": "6R C14組",
+            "stake": 200,
+            "return": 470,
+            "delta": 270,
+            "balance": 690,
+            "hit": true,
+            "hits_detail": [
+              "単勝 02（¥100→¥270）",
+              "馬連 02-06（¥100→¥200）"
+            ]
+          },
+          {
+            "race_id": "202648120907",
+            "race_num": "7R",
+            "race_name": "C13組",
+            "label": "7R C13組",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 490,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
+          }
+        ],
+        "latest_race_id": "202648120907",
+        "progress_pct": 9.8,
+        "multiplier": 0.49,
+        "profit": -510,
+        "recent": [
+          {
+            "race_id": "202648120901",
+            "race_num": "1R",
+            "race_name": "C17組",
+            "label": "1R C17組",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": [
+              "上位拮抗・3連複軸（不的中）"
+            ]
+          },
+          {
+            "race_id": "202648120903",
+            "race_num": "3R",
+            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+            "label": "3R 名古屋チャレンジカッ",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "上位拮抗・3連複軸（不的中）"
+            ]
+          },
+          {
+            "race_id": "202648120904",
+            "race_num": "4R",
+            "race_name": "道宏&亜実 結婚お祝い記念(C)",
+            "label": "4R 道宏&亜実 結婚お祝",
+            "stake": 200,
+            "return": 220,
+            "delta": 20,
+            "balance": 420,
+            "hit": true,
+            "hits_detail": [
+              "単勝 10（¥100→¥220）"
+            ]
+          },
+          {
+            "race_id": "202648120906",
+            "race_num": "6R",
+            "race_name": "C14組",
+            "label": "6R C14組",
+            "stake": 200,
+            "return": 470,
+            "delta": 270,
+            "balance": 690,
+            "hit": true,
+            "hits_detail": [
+              "単勝 02（¥100→¥270）",
+              "馬連 02-06（¥100→¥200）"
+            ]
+          },
+          {
+            "race_id": "202648120907",
+            "race_num": "7R",
+            "race_name": "C13組",
+            "label": "7R C13組",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 490,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
+          }
+        ]
+      },
+      {
+        "ymd": "20261209",
         "track": "園田",
         "category": "NAR",
         "init_balance": 1000,
@@ -2429,150 +2463,11 @@ window.K18_DATA = {
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 1820,
-          "total_profit": -1180,
-          "total_multiplier": 0.61
+          "total_balance": 1620,
+          "total_profit": -1380,
+          "total_multiplier": 0.54
         },
         "tracks": [
-          {
-            "ymd": "20261209",
-            "track": "名古屋",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 5000,
-            "balance": 690,
-            "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 4,
-            "races_skipped": 2,
-            "races_scheduled": 12,
-            "hits": 2,
-            "total_stake": 1000,
-            "total_return": 690,
-            "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202648120901",
-                "race_num": "1R",
-                "race_name": "C17組",
-                "label": "1R C17組",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": [
-                  "上位拮抗・3連複軸（不的中）"
-                ]
-              },
-              {
-                "race_id": "202648120903",
-                "race_num": "3R",
-                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-                "label": "3R 名古屋チャレンジカッ",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "上位拮抗・3連複軸（不的中）"
-                ]
-              },
-              {
-                "race_id": "202648120904",
-                "race_num": "4R",
-                "race_name": "道宏&亜実 結婚お祝い記念(C)",
-                "label": "4R 道宏&亜実 結婚お祝",
-                "stake": 200,
-                "return": 220,
-                "delta": 20,
-                "balance": 420,
-                "hit": true,
-                "hits_detail": [
-                  "単勝 10（¥100→¥220）"
-                ]
-              },
-              {
-                "race_id": "202648120906",
-                "race_num": "6R",
-                "race_name": "C14組",
-                "label": "6R C14組",
-                "stake": 200,
-                "return": 470,
-                "delta": 270,
-                "balance": 690,
-                "hit": true,
-                "hits_detail": [
-                  "単勝 02（¥100→¥270）",
-                  "馬連 02-06（¥100→¥200）"
-                ]
-              }
-            ],
-            "latest_race_id": "202648120906",
-            "progress_pct": 13.8,
-            "multiplier": 0.69,
-            "profit": -310,
-            "recent": [
-              {
-                "race_id": "202648120901",
-                "race_num": "1R",
-                "race_name": "C17組",
-                "label": "1R C17組",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": [
-                  "上位拮抗・3連複軸（不的中）"
-                ]
-              },
-              {
-                "race_id": "202648120903",
-                "race_num": "3R",
-                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-                "label": "3R 名古屋チャレンジカッ",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "上位拮抗・3連複軸（不的中）"
-                ]
-              },
-              {
-                "race_id": "202648120904",
-                "race_num": "4R",
-                "race_name": "道宏&亜実 結婚お祝い記念(C)",
-                "label": "4R 道宏&亜実 結婚お祝",
-                "stake": 200,
-                "return": 220,
-                "delta": 20,
-                "balance": 420,
-                "hit": true,
-                "hits_detail": [
-                  "単勝 10（¥100→¥220）"
-                ]
-              },
-              {
-                "race_id": "202648120906",
-                "race_num": "6R",
-                "race_name": "C14組",
-                "label": "6R C14組",
-                "stake": 200,
-                "return": 470,
-                "delta": 270,
-                "balance": 690,
-                "hit": true,
-                "hits_detail": [
-                  "単勝 02（¥100→¥270）",
-                  "馬連 02-06（¥100→¥200）"
-                ]
-              }
-            ]
-          },
           {
             "ymd": "20261209",
             "track": "水沢",
@@ -2812,6 +2707,173 @@ window.K18_DATA = {
           },
           {
             "ymd": "20261209",
+            "track": "名古屋",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 5000,
+            "balance": 490,
+            "peak_balance": 1000,
+            "status": "active",
+            "races_bet": 5,
+            "races_skipped": 2,
+            "races_scheduled": 12,
+            "hits": 2,
+            "total_stake": 1200,
+            "total_return": 690,
+            "cleared_at": null,
+            "history": [
+              {
+                "race_id": "202648120901",
+                "race_num": "1R",
+                "race_name": "C17組",
+                "label": "1R C17組",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・3連複軸（不的中）"
+                ]
+              },
+              {
+                "race_id": "202648120903",
+                "race_num": "3R",
+                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+                "label": "3R 名古屋チャレンジカッ",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・3連複軸（不的中）"
+                ]
+              },
+              {
+                "race_id": "202648120904",
+                "race_num": "4R",
+                "race_name": "道宏&亜実 結婚お祝い記念(C)",
+                "label": "4R 道宏&亜実 結婚お祝",
+                "stake": 200,
+                "return": 220,
+                "delta": 20,
+                "balance": 420,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 10（¥100→¥220）"
+                ]
+              },
+              {
+                "race_id": "202648120906",
+                "race_num": "6R",
+                "race_name": "C14組",
+                "label": "6R C14組",
+                "stake": 200,
+                "return": 470,
+                "delta": 270,
+                "balance": 690,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 02（¥100→¥270）",
+                  "馬連 02-06（¥100→¥200）"
+                ]
+              },
+              {
+                "race_id": "202648120907",
+                "race_num": "7R",
+                "race_name": "C13組",
+                "label": "7R C13組",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 490,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
+              }
+            ],
+            "latest_race_id": "202648120907",
+            "progress_pct": 9.8,
+            "multiplier": 0.49,
+            "profit": -510,
+            "recent": [
+              {
+                "race_id": "202648120901",
+                "race_num": "1R",
+                "race_name": "C17組",
+                "label": "1R C17組",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・3連複軸（不的中）"
+                ]
+              },
+              {
+                "race_id": "202648120903",
+                "race_num": "3R",
+                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+                "label": "3R 名古屋チャレンジカッ",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・3連複軸（不的中）"
+                ]
+              },
+              {
+                "race_id": "202648120904",
+                "race_num": "4R",
+                "race_name": "道宏&亜実 結婚お祝い記念(C)",
+                "label": "4R 道宏&亜実 結婚お祝",
+                "stake": 200,
+                "return": 220,
+                "delta": 20,
+                "balance": 420,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 10（¥100→¥220）"
+                ]
+              },
+              {
+                "race_id": "202648120906",
+                "race_num": "6R",
+                "race_name": "C14組",
+                "label": "6R C14組",
+                "stake": 200,
+                "return": 470,
+                "delta": 270,
+                "balance": 690,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 02（¥100→¥270）",
+                  "馬連 02-06（¥100→¥200）"
+                ]
+              },
+              {
+                "race_id": "202648120907",
+                "race_num": "7R",
+                "race_name": "C13組",
+                "label": "7R C13組",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 490,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
+              }
+            ]
+          },
+          {
+            "ymd": "20261209",
             "track": "園田",
             "category": "NAR",
             "init_balance": 1000,
@@ -2945,84 +3007,6 @@ window.K18_DATA = {
           }
         ],
         "reviews": [
-          {
-            "ymd": "20261209",
-            "date_disp": "2026.12.09",
-            "track": "名古屋",
-            "category": "NAR",
-            "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥690（0.69倍・最高¥1,000）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦4R（的中2R・見送り2R）で残高¥690（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "勝負のハイライトは 6R C14組。賭け金¥200に対し払戻¥470（収支+270円）を叩き出し、残高を¥690まで押し上げました。",
-            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 690,
-            "peak_balance": 1000,
-            "multiplier": 0.69,
-            "races_bet": 4,
-            "races_skipped": 2,
-            "hits": 2,
-            "timeline": [
-              {
-                "race_id": "202648120901",
-                "race_num": "1R",
-                "race_name": "C17組",
-                "label": "1R C17組",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": [
-                  "上位拮抗・3連複軸（不的中）"
-                ]
-              },
-              {
-                "race_id": "202648120903",
-                "race_num": "3R",
-                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-                "label": "3R 名古屋チャレンジカッ",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": [
-                  "上位拮抗・3連複軸（不的中）"
-                ]
-              },
-              {
-                "race_id": "202648120904",
-                "race_num": "4R",
-                "race_name": "道宏&亜実 結婚お祝い記念(C)",
-                "label": "4R 道宏&亜実 結婚お祝",
-                "stake": 200,
-                "return": 220,
-                "delta": 20,
-                "balance": 420,
-                "hit": true,
-                "hits_detail": [
-                  "単勝 10（¥100→¥220）"
-                ]
-              },
-              {
-                "race_id": "202648120906",
-                "race_num": "6R",
-                "race_name": "C14組",
-                "label": "6R C14組",
-                "stake": 200,
-                "return": 470,
-                "delta": 270,
-                "balance": 690,
-                "hit": true,
-                "hits_detail": [
-                  "単勝 02（¥100→¥270）",
-                  "馬連 02-06（¥100→¥200）"
-                ]
-              }
-            ],
-            "latest_race_id": "202648120906"
-          },
           {
             "ymd": "20261209",
             "date_disp": "2026.12.09",
@@ -3171,6 +3155,98 @@ window.K18_DATA = {
               }
             ],
             "latest_race_id": "202636120912"
+          },
+          {
+            "ymd": "20261209",
+            "date_disp": "2026.12.09",
+            "track": "名古屋",
+            "category": "NAR",
+            "status": "active",
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥490（0.49倍・最高¥1,000）",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中2R・見送り2R）で残高¥490（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "勝負のハイライトは 6R C14組。賭け金¥200に対し払戻¥470（収支+270円）を叩き出し、残高を¥690まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 490,
+            "peak_balance": 1000,
+            "multiplier": 0.49,
+            "races_bet": 5,
+            "races_skipped": 2,
+            "hits": 2,
+            "timeline": [
+              {
+                "race_id": "202648120901",
+                "race_num": "1R",
+                "race_name": "C17組",
+                "label": "1R C17組",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・3連複軸（不的中）"
+                ]
+              },
+              {
+                "race_id": "202648120903",
+                "race_num": "3R",
+                "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+                "label": "3R 名古屋チャレンジカッ",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "上位拮抗・3連複軸（不的中）"
+                ]
+              },
+              {
+                "race_id": "202648120904",
+                "race_num": "4R",
+                "race_name": "道宏&亜実 結婚お祝い記念(C)",
+                "label": "4R 道宏&亜実 結婚お祝",
+                "stake": 200,
+                "return": 220,
+                "delta": 20,
+                "balance": 420,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 10（¥100→¥220）"
+                ]
+              },
+              {
+                "race_id": "202648120906",
+                "race_num": "6R",
+                "race_name": "C14組",
+                "label": "6R C14組",
+                "stake": 200,
+                "return": 470,
+                "delta": 270,
+                "balance": 690,
+                "hit": true,
+                "hits_detail": [
+                  "単勝 02（¥100→¥270）",
+                  "馬連 02-06（¥100→¥200）"
+                ]
+              },
+              {
+                "race_id": "202648120907",
+                "race_num": "7R",
+                "race_name": "C13組",
+                "label": "7R C13組",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 490,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
+              }
+            ],
+            "latest_race_id": "202648120907"
           },
           {
             "ymd": "20261209",
@@ -9001,84 +9077,6 @@ window.K18_DATA = {
       {
         "ymd": "20261209",
         "date_disp": "2026.12.09",
-        "track": "名古屋",
-        "category": "NAR",
-        "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥690（0.69倍・最高¥1,000）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦4R（的中2R・見送り2R）で残高¥690（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "勝負のハイライトは 6R C14組。賭け金¥200に対し払戻¥470（収支+270円）を叩き出し、残高を¥690まで押し上げました。",
-        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 690,
-        "peak_balance": 1000,
-        "multiplier": 0.69,
-        "races_bet": 4,
-        "races_skipped": 2,
-        "hits": 2,
-        "timeline": [
-          {
-            "race_id": "202648120901",
-            "race_num": "1R",
-            "race_name": "C17組",
-            "label": "1R C17組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120903",
-            "race_num": "3R",
-            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
-            "label": "3R 名古屋チャレンジカッ",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": [
-              "上位拮抗・3連複軸（不的中）"
-            ]
-          },
-          {
-            "race_id": "202648120904",
-            "race_num": "4R",
-            "race_name": "道宏&亜実 結婚お祝い記念(C)",
-            "label": "4R 道宏&亜実 結婚お祝",
-            "stake": 200,
-            "return": 220,
-            "delta": 20,
-            "balance": 420,
-            "hit": true,
-            "hits_detail": [
-              "単勝 10（¥100→¥220）"
-            ]
-          },
-          {
-            "race_id": "202648120906",
-            "race_num": "6R",
-            "race_name": "C14組",
-            "label": "6R C14組",
-            "stake": 200,
-            "return": 470,
-            "delta": 270,
-            "balance": 690,
-            "hit": true,
-            "hits_detail": [
-              "単勝 02（¥100→¥270）",
-              "馬連 02-06（¥100→¥200）"
-            ]
-          }
-        ],
-        "latest_race_id": "202648120906"
-      },
-      {
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
         "track": "水沢",
         "category": "NAR",
         "status": "active",
@@ -9224,6 +9222,98 @@ window.K18_DATA = {
           }
         ],
         "latest_race_id": "202636120912"
+      },
+      {
+        "ymd": "20261209",
+        "date_disp": "2026.12.09",
+        "track": "名古屋",
+        "category": "NAR",
+        "status": "active",
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.09 名古屋】振り返りレポート｜残高¥490（0.49倍・最高¥1,000）",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中2R・見送り2R）で残高¥490（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "勝負のハイライトは 6R C14組。賭け金¥200に対し払戻¥470（収支+270円）を叩き出し、残高を¥690まで押し上げました。",
+        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+        "balance": 490,
+        "peak_balance": 1000,
+        "multiplier": 0.49,
+        "races_bet": 5,
+        "races_skipped": 2,
+        "hits": 2,
+        "timeline": [
+          {
+            "race_id": "202648120901",
+            "race_num": "1R",
+            "race_name": "C17組",
+            "label": "1R C17組",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": [
+              "上位拮抗・3連複軸（不的中）"
+            ]
+          },
+          {
+            "race_id": "202648120903",
+            "race_num": "3R",
+            "race_name": "名古屋チャレンジカップ ランチュウ賞(2歳)",
+            "label": "3R 名古屋チャレンジカッ",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "上位拮抗・3連複軸（不的中）"
+            ]
+          },
+          {
+            "race_id": "202648120904",
+            "race_num": "4R",
+            "race_name": "道宏&亜実 結婚お祝い記念(C)",
+            "label": "4R 道宏&亜実 結婚お祝",
+            "stake": 200,
+            "return": 220,
+            "delta": 20,
+            "balance": 420,
+            "hit": true,
+            "hits_detail": [
+              "単勝 10（¥100→¥220）"
+            ]
+          },
+          {
+            "race_id": "202648120906",
+            "race_num": "6R",
+            "race_name": "C14組",
+            "label": "6R C14組",
+            "stake": 200,
+            "return": 470,
+            "delta": 270,
+            "balance": 690,
+            "hit": true,
+            "hits_detail": [
+              "単勝 02（¥100→¥270）",
+              "馬連 02-06（¥100→¥200）"
+            ]
+          },
+          {
+            "race_id": "202648120907",
+            "race_num": "7R",
+            "race_name": "C13組",
+            "label": "7R C13組",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 490,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
+          }
+        ],
+        "latest_race_id": "202648120907"
       },
       {
         "ymd": "20261209",
@@ -210556,7 +210646,7 @@ window.K18_DATA = {
           "jockey": "塚本征吾",
           "horse_weight": "496 (-1) 7.1 3",
           "odds": 6.2,
-          "pop_rank": 3,
+          "pop_rank": 4,
           "mark": "▲",
           "ai_score": 20.66,
           "ai_index": 42.0,
@@ -210612,7 +210702,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -210623,7 +210714,7 @@ window.K18_DATA = {
           "jockey": "近藤颯羽",
           "horse_weight": "387 (-9) 31.1 8",
           "odds": 23.2,
-          "pop_rank": 8,
+          "pop_rank": 7,
           "mark": "",
           "ai_score": 7.06,
           "ai_index": 35.0,
@@ -210679,7 +210770,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "2"
         },
         {
           "waku": 3,
@@ -211025,7 +211117,7 @@ window.K18_DATA = {
           "jockey": "加藤聡一",
           "horse_weight": "485 (-12) 10.6 5",
           "odds": 3.7,
-          "pop_rank": 5,
+          "pop_rank": 2,
           "mark": "",
           "ai_score": 14.66,
           "ai_index": 35.0,
@@ -211081,7 +211173,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -212135,16 +212228,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "01",
+        "02",
+        "08"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "02": "2",
+        "08": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "01": 620
+        },
+        "fukusho": {
+          "01": 180,
+          "02": 360,
+          "08": 210
+        },
+        "wakuren": {
+          "01-02": 6020
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-02": 4350
+        },
+        "wide": {
+          "01-02": 1130,
+          "01-08": 490,
+          "02-08": 1010
+        },
+        "umatan": {
+          "01-02": 7290
+        },
+        "sanrenpuku": {
+          "01-02-08": 4390
+        },
+        "sanrentan": {
+          "01-02-08": 29930
+        }
+      },
+      "tansho_payout": {
+        "01": 620
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強・単勝＆3連複",
@@ -212179,7 +212312,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 200,
-        "balance_before": 690
+        "return": 0,
+        "balance_before": 690,
+        "balance_after": 490
       },
       "confidence_rank": {
         "rank": "A",
