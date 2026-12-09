@@ -2585,7 +2585,7 @@
         <h3>📘 オッズレーダーの見方ガイド</h3>
         <div class="rd-guide-grid">
           <div class="rd-guide-card"><strong>🔥 大口急落（初回比 -12%以上）</strong><p>発売開始〜発走前にかけて単勝オッズが急激に下がっている馬。大口投票や直前気配の良化を示唆します。</p></div>
-          <div class="rd-guide-card"><strong>⭐ 高EV（AI期待値 1.15以上）</strong><p>LightGBM v2.1 の予測勝率 × 単勝オッズが 1.15 を超える馬。長期的にプラス収支が期待できる狙い目です。</p></div>
+          <div class="rd-guide-card"><strong>⭐ 高EV（AI期待値 1.15以上）</strong><p>LightGBM v2.2 の予測勝率 × 単勝オッズが 1.15 を超える馬。長期的にプラス収支が期待できる狙い目です。</p></div>
           <div class="rd-guide-card"><strong>💎 AI歪み（AI勝率 − 単勝支持率）</strong><p>プラスが大きいほど「実力の割に人気がない（過小評価）」状態。歪みヒートマップの赤いセルが狙い目です。</p></div>
         </div>
         <h3 style="margin-top:18px;">📊 競馬AIラボ ランク別 実績検証テーブル（全${settledAll.length}確定レース）</h3>
