@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.10 01:11 JST",
+  "generated_at": "2026.12.10 01:21 JST",
   "summary": {
     "total_races": 282,
     "settled_races": 264,
@@ -9800,6 +9800,326 @@ window.K18_DATA = {
         "roi_pct": 0.0
       },
       {
+        "ticket_id": "LOTO5_20261209_水沢",
+        "game_type": "LOTO5",
+        "ymd": "20261209",
+        "date_disp": "2026.12.09",
+        "label": "水沢 LOTO5（8R〜12R）",
+        "points": 2,
+        "cost": 200,
+        "est_hit_prob_pct": 1.75,
+        "settled_legs": 5,
+        "hit_legs": 1,
+        "status": "missed",
+        "status_label": "終了（1/5R的中）",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202636120908",
+            "track": "水沢",
+            "race_num": "8R",
+            "race_name": "C1",
+            "post_time": "14:35",
+            "picks": [
+              {
+                "num": "09",
+                "name": "トゥーナフラワー",
+                "mark": "◎",
+                "odds": 1.4
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "トゥーナフラワー",
+                "mark": "◎",
+                "odds": 1.4,
+                "prob": 0.5607
+              },
+              {
+                "num": "06",
+                "name": "ファーザーアウェイ",
+                "mark": "○",
+                "odds": 7.9,
+                "prob": 0.14
+              },
+              {
+                "num": "05",
+                "name": "オロスコピオ",
+                "mark": "△",
+                "odds": 8.7,
+                "prob": 0.0603
+              },
+              {
+                "num": "01",
+                "name": "アンテニトルス",
+                "mark": "▲",
+                "odds": 26.1,
+                "prob": 0.0642
+              },
+              {
+                "num": "03",
+                "name": "カレンルシェルブル",
+                "mark": "",
+                "odds": 10.6,
+                "prob": 0.0493
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "05",
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202636120909",
+            "track": "水沢",
+            "race_num": "9R",
+            "race_name": "C1",
+            "post_time": "15:15",
+            "picks": [
+              {
+                "num": "01",
+                "name": "リュウノソウル",
+                "mark": "◎",
+                "odds": 1.7
+              }
+            ],
+            "candidates": [
+              {
+                "num": "01",
+                "name": "リュウノソウル",
+                "mark": "◎",
+                "odds": 1.7,
+                "prob": 0.5213
+              },
+              {
+                "num": "09",
+                "name": "ヒロシゲウェーブ",
+                "mark": "○",
+                "odds": 3.5,
+                "prob": 0.1404
+              },
+              {
+                "num": "11",
+                "name": "ハーツケリー",
+                "mark": "▲",
+                "odds": 7.7,
+                "prob": 0.0815
+              },
+              {
+                "num": "04",
+                "name": "キタノヴァリュー",
+                "mark": "△",
+                "odds": 18.7,
+                "prob": 0.0383
+              },
+              {
+                "num": "12",
+                "name": "キャスパン",
+                "mark": "",
+                "odds": 61.5,
+                "prob": 0.0331
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "01",
+            "hit": true
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202636120910",
+            "track": "水沢",
+            "race_num": "10R",
+            "race_name": "C1",
+            "post_time": "15:50",
+            "picks": [
+              {
+                "num": "02",
+                "name": "スマイルディシー",
+                "mark": "◎",
+                "odds": 2.0
+              }
+            ],
+            "candidates": [
+              {
+                "num": "02",
+                "name": "スマイルディシー",
+                "mark": "◎",
+                "odds": 2.0,
+                "prob": 0.408
+              },
+              {
+                "num": "03",
+                "name": "ジュンハンス",
+                "mark": "○",
+                "odds": 4.3,
+                "prob": 0.237
+              },
+              {
+                "num": "12",
+                "name": "シンシア",
+                "mark": "▲",
+                "odds": 4.1,
+                "prob": 0.1299
+              },
+              {
+                "num": "06",
+                "name": "ダンストンセリュー",
+                "mark": "△",
+                "odds": 10.2,
+                "prob": 0.0462
+              },
+              {
+                "num": "05",
+                "name": "マルケイロジャー",
+                "mark": "",
+                "odds": 35.0,
+                "prob": 0.0333
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "08",
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202636120911",
+            "track": "水沢",
+            "race_num": "11R",
+            "race_name": "仲冬特別(A)",
+            "post_time": "16:25",
+            "picks": [
+              {
+                "num": "05",
+                "name": "シマサンブラック",
+                "mark": "◎",
+                "odds": 2.4
+              },
+              {
+                "num": "06",
+                "name": "ラティサワー",
+                "mark": "○",
+                "odds": 3.0
+              }
+            ],
+            "candidates": [
+              {
+                "num": "05",
+                "name": "シマサンブラック",
+                "mark": "◎",
+                "odds": 2.4,
+                "prob": 0.2398
+              },
+              {
+                "num": "06",
+                "name": "ラティサワー",
+                "mark": "○",
+                "odds": 3.0,
+                "prob": 0.1104
+              },
+              {
+                "num": "04",
+                "name": "サンエイブレーヴ",
+                "mark": "▲",
+                "odds": 5.6,
+                "prob": 0.1098
+              },
+              {
+                "num": "11",
+                "name": "サンライズウェーヴ",
+                "mark": "△",
+                "odds": 10.9,
+                "prob": 0.0958
+              },
+              {
+                "num": "10",
+                "name": "フレイムウィングス",
+                "mark": "",
+                "odds": 15.6,
+                "prob": 0.0779
+              }
+            ],
+            "pick_count": 2,
+            "settled": true,
+            "winner": "04",
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202636120912",
+            "track": "水沢",
+            "race_num": "12R",
+            "race_name": "師走特別(A)",
+            "post_time": "17:00",
+            "picks": [
+              {
+                "num": "12",
+                "name": "プリンスミノル",
+                "mark": "◎",
+                "odds": 2.1
+              }
+            ],
+            "candidates": [
+              {
+                "num": "12",
+                "name": "プリンスミノル",
+                "mark": "◎",
+                "odds": 2.1,
+                "prob": 0.4196
+              },
+              {
+                "num": "06",
+                "name": "イタズラベガ",
+                "mark": "○",
+                "odds": 5.2,
+                "prob": 0.1799
+              },
+              {
+                "num": "01",
+                "name": "ブレイクバウンズ",
+                "mark": "",
+                "odds": 10.0,
+                "prob": 0.0586
+              },
+              {
+                "num": "10",
+                "name": "シンヨモギネス",
+                "mark": "▲",
+                "odds": 7.3,
+                "prob": 0.0773
+              },
+              {
+                "num": "04",
+                "name": "ボウトロイ",
+                "mark": "△",
+                "odds": 9.9,
+                "prob": 0.0618
+              }
+            ],
+            "pick_count": 1,
+            "settled": true,
+            "winner": "07",
+            "hit": false
+          }
+        ],
+        "track": "水沢",
+        "official_launched": true,
+        "official_payout": 0,
+        "winning_tickets": 0,
+        "sales_yen": 310200,
+        "sales_tickets": 3102,
+        "carryover_prev": 0,
+        "carryover_next": 217140,
+        "winning_combo": "05-01-08-04-07",
+        "payout_source": "オッズパーク公式",
+        "actual_return": 0,
+        "profit": -200,
+        "roi_pct": 0.0
+      },
+      {
         "ticket_id": "LOTO5_20261208_水沢",
         "game_type": "LOTO5",
         "ymd": "20261208",
@@ -9808,9 +10128,9 @@ window.K18_DATA = {
         "points": 2,
         "cost": 200,
         "est_hit_prob_pct": 7.37,
-        "settled_legs": 0,
-        "hit_legs": 0,
-        "status": "pending",
+        "settled_legs": 5,
+        "hit_legs": 2,
+        "status": "missed",
         "status_label": "発走待ち",
         "legs": [
           {
@@ -9867,7 +10187,7 @@ window.K18_DATA = {
             ],
             "pick_count": 1,
             "settled": true,
-            "winner": null,
+            "winner": "04",
             "hit": false
           },
           {
@@ -9924,7 +10244,7 @@ window.K18_DATA = {
             ],
             "pick_count": 1,
             "settled": true,
-            "winner": null,
+            "winner": "03",
             "hit": false
           },
           {
@@ -9981,8 +10301,8 @@ window.K18_DATA = {
             ],
             "pick_count": 1,
             "settled": true,
-            "winner": null,
-            "hit": false
+            "winner": "10",
+            "hit": true
           },
           {
             "leg_no": 4,
@@ -10038,7 +10358,7 @@ window.K18_DATA = {
             ],
             "pick_count": 1,
             "settled": true,
-            "winner": null,
+            "winner": "05",
             "hit": false
           },
           {
@@ -10101,18 +10421,23 @@ window.K18_DATA = {
             ],
             "pick_count": 2,
             "settled": true,
-            "winner": null,
-            "hit": false
+            "winner": "06",
+            "hit": true
           }
         ],
         "track": "水沢",
-        "official_launched": null,
-        "official_payout": null,
-        "winning_tickets": null,
+        "official_launched": true,
+        "official_payout": 129200,
+        "winning_tickets": 4,
+        "sales_yen": 738300,
+        "sales_tickets": 7383,
+        "carryover_prev": 0,
         "carryover_next": 0,
+        "winning_combo": "04-03-10-05-06",
+        "payout_source": "オッズパーク公式",
         "actual_return": 0,
-        "profit": null,
-        "roi_pct": null
+        "profit": -200,
+        "roi_pct": 0.0
       },
       {
         "ticket_id": "LOTO5_20261207_佐賀",
@@ -11085,10 +11410,15 @@ window.K18_DATA = {
           }
         ],
         "track": "佐賀",
-        "official_launched": null,
-        "official_payout": null,
-        "winning_tickets": null,
+        "official_launched": true,
+        "official_payout": 0,
+        "winning_tickets": 0,
+        "sales_yen": 0,
+        "sales_tickets": 8792,
+        "carryover_prev": 0,
         "carryover_next": 0,
+        "winning_combo": "",
+        "payout_source": "オッズパーク公式",
         "actual_return": 0,
         "profit": null,
         "roi_pct": null
@@ -12639,12 +12969,12 @@ window.K18_DATA = {
       "roi_pct": 0.0
     },
     "loto5_summary": {
-      "total_games": 8,
+      "total_games": 10,
       "perfect_hits": 1,
-      "total_cost": 3600,
+      "total_cost": 4000,
       "total_return": 25630,
-      "profit": 22030,
-      "roi_pct": 711.9
+      "profit": 21630,
+      "roi_pct": 640.8
     }
   },
   "portal_feed": {
@@ -12704,6 +13034,28 @@ window.K18_DATA = {
       },
       {
         "kind": "LOTO5",
+        "ymd": "20261209",
+        "date_disp": "2026.12.09",
+        "title": "水沢 LOTO5（8R〜12R）",
+        "payout": 0,
+        "sub": "的中なし（0口・キャリーオーバー）",
+        "highlight": false,
+        "href": "five_detail.html?id=LOTO5_20261209_水沢",
+        "race_id": ""
+      },
+      {
+        "kind": "LOTO5",
+        "ymd": "20261208",
+        "date_disp": "2026.12.08",
+        "title": "水沢 LOTO5（8R〜12R）",
+        "payout": 129200,
+        "sub": "公式払戻 ¥129,200（4口的中）",
+        "highlight": false,
+        "href": "five_detail.html?id=LOTO5_20261208_水沢",
+        "race_id": ""
+      },
+      {
+        "kind": "LOTO5",
         "ymd": "20261207",
         "date_disp": "2026.12.07",
         "title": "🏆【AI完全的中】佐賀 LOTO5（8R〜12R）",
@@ -12723,17 +13075,6 @@ window.K18_DATA = {
         "highlight": true,
         "href": "",
         "race_id": "202655120704"
-      },
-      {
-        "kind": "LOTO5",
-        "ymd": "20261207",
-        "date_disp": "2026.12.07",
-        "title": "水沢 LOTO5（8R〜12R）",
-        "payout": 364140,
-        "sub": "公式払戻 ¥364,140（1口的中）",
-        "highlight": false,
-        "href": "five_detail.html?id=LOTO5_20261207_水沢",
-        "race_id": ""
       },
       {
         "kind": "NAR",
@@ -12778,17 +13119,6 @@ window.K18_DATA = {
         "highlight": true,
         "href": "",
         "race_id": "202609050209"
-      },
-      {
-        "kind": "WIN5",
-        "ymd": "20261206",
-        "date_disp": "2026.12.06",
-        "title": "JRA WIN5（中山・中京・阪神）",
-        "payout": 2847590,
-        "sub": "公式払戻 ¥2,847,590（163票的中）",
-        "highlight": false,
-        "href": "five_detail.html?id=WIN5_20261206",
-        "race_id": ""
       },
       {
         "kind": "JRA",

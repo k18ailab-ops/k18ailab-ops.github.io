@@ -39,6 +39,20 @@
         "actual_return": 0,
         "profit": -100,
         "roi_pct": 0.0
+      },
+      {
+        "game_type": "LOTO5",
+        "label": "水沢 LOTO5（8R〜12R）",
+        "points": 2,
+        "cost": 200,
+        "status": "missed",
+        "status_label": "終了（1/5R的中）",
+        "official_launched": true,
+        "official_payout": 0,
+        "winning_tickets": 0,
+        "actual_return": 0,
+        "profit": -200,
+        "roi_pct": 0.0
       }
     ],
     "win5_summary": {
@@ -50,12 +64,12 @@
       "roi_pct": 0.0
     },
     "loto5_summary": {
-      "total_games": 8,
+      "total_games": 10,
       "perfect_hits": 1,
-      "total_cost": 3600,
+      "total_cost": 4000,
       "total_return": 25630,
-      "profit": 22030,
-      "roi_pct": 711.9
+      "profit": 21630,
+      "roi_pct": 640.8
     }
   },
   "top_hits": [],
