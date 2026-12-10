@@ -1395,7 +1395,7 @@
             </div>
             <div class="ch-footer-row">
               <span class="ch-recent-lbl">当日戦績</span>
-              <div class="ch-dots">${dots || '<small class="muted">全レース見送り</small>'}</div>
+              <div class="ch-dots">${dots || (t.races_bet === 0 && t.races_skipped === 0 ? '<small class="muted">発走前・待機中</small>' : '<small class="muted">全レース見送り</small>')}</div>
             </div>
           </div>
         `;
@@ -1532,12 +1532,14 @@
 
     let combProb = 1.0;
     let settledLegs = 0;
+    let settledFlagCount = 0;
     let hitLegs = 0;
     const newLegs = legs.map((lg, i) => {
       const chosen = candsList[i].slice(0, counts[i]);
       combProb *= sumProb(candsList[i], counts[i]);
       const chosenNums = chosen.map((h) => String(h.num).padStart(2, '0'));
       let isHit = false;
+      if (lg.settled) settledFlagCount += 1;
       if (lg.settled && lg.winner) {
         settledLegs += 1;
         isHit = chosenNums.includes(String(lg.winner).padStart(2, '0'));
@@ -1565,6 +1567,9 @@
     } else if (settledLegs > 0) {
       status = 'alive';
       statusLabel = `🔥 ${hitLegs}/5R突破中！`;
+    } else if (settledFlagCount === 5) {
+      status = 'cancelled';
+      statusLabel = '開催中止・返還';
     }
 
     const officialLaunched = g.official_launched;
@@ -2110,7 +2115,7 @@
             : isChallengeHit
             ? `<span class="mini-hit-badge ch">🎯 挑的中 ¥${Number(chInfo.return || 0).toLocaleString()}</span>`
             : `<span>${esc(r.post_time || '')}</span>`;
-          const honmei = r.picks && r.picks[0] ? `◎${r.picks[0].num} ${r.picks[0].name}` : `${r.post_time || ''}発走予定`;
+          const honmei = r.picks && r.picks[0] ? `◎${r.picks[0].num} ${r.picks[0].horse || r.picks[0].name || ''}` : `${r.post_time || ''}発走予定`;
           return `
             <button type="button" class="portal-race-mini ${isNormalHit || isChallengeHit ? 'is-hit' : ''}" data-mini-rid="${esc(r.race_id)}">
               <div class="portal-race-mini-top">
