@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.10 10:41 JST",
+  "generated_at": "2026.12.10 10:42 JST",
   "summary": {
     "total_races": 288,
     "settled_races": 264,
@@ -10131,7 +10131,7 @@ window.K18_DATA = {
         "settled_legs": 5,
         "hit_legs": 2,
         "status": "missed",
-        "status_label": "発走待ち",
+        "status_label": "終了（2/5R的中）",
         "legs": [
           {
             "leg_no": 1,
@@ -11120,8 +11120,8 @@ window.K18_DATA = {
         "est_hit_prob_pct": 5.03,
         "settled_legs": 0,
         "hit_legs": 0,
-        "status": "pending",
-        "status_label": "発走待ち",
+        "status": "cancelled",
+        "status_label": "開催中止・返還",
         "legs": [
           {
             "leg_no": 1,
