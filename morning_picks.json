@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:28:39.200301+09:00",
+  "updated_at": "2026-12-10T10:30:31.719595+09:00",
   "target_ymd": "20261210",
   "target_date": "2026.12.10(木)",
   "site_url": "https://k18ailab-ops.github.io/",
@@ -154,7 +154,7 @@
         "label": "園田 LOTO5（8R〜12R）",
         "points": 1,
         "cost": 100,
-        "est_hit_prob_pct": 6.17,
+        "est_hit_prob_pct": 5.3,
         "settled_legs": 0,
         "hit_legs": 0,
         "status": "pending",
@@ -172,7 +172,7 @@
                 "num": "02",
                 "name": "バフェ",
                 "mark": "◎",
-                "odds": 1.6
+                "odds": 1.8
               }
             ],
             "candidates": [
@@ -180,36 +180,36 @@
                 "num": "02",
                 "name": "バフェ",
                 "mark": "◎",
-                "odds": 1.6,
-                "prob": 0.5406
+                "odds": 1.8,
+                "prob": 0.4645
               },
               {
                 "num": "01",
                 "name": "ルヴァロワール",
                 "mark": "○",
-                "odds": 2.3,
-                "prob": 0.2748
-              },
-              {
-                "num": "06",
-                "name": "シュトローム",
-                "mark": "▲",
-                "odds": 8.4,
-                "prob": 0.0849
+                "odds": 2.6,
+                "prob": 0.2767
               },
               {
                 "num": "05",
                 "name": "グランキンバリー",
-                "mark": "△",
-                "odds": 13.1,
-                "prob": 0.0489
+                "mark": "▲",
+                "odds": 5.7,
+                "prob": 0.1184
               },
               {
-                "num": "03",
-                "name": "アウローラルミエル",
+                "num": "06",
+                "name": "シュトローム",
+                "mark": "△",
+                "odds": 9.7,
+                "prob": 0.0849
+              },
+              {
+                "num": "08",
+                "name": "タンタンドル",
                 "mark": "☆",
-                "odds": null,
-                "prob": 0.0131
+                "odds": 45.6,
+                "prob": 0.0157
               }
             ],
             "pick_count": 1,
