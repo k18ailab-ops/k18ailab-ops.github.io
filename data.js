@@ -2,17 +2,17 @@ window.K18_DATA = {
   "generated_at": "2026.12.10 19:34 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 285,
-    "bet_races": 146,
+    "settled_races": 286,
+    "bet_races": 147,
     "skipped_races": 139,
-    "pending_races": 3,
-    "hits": 49,
+    "pending_races": 2,
+    "hits": 50,
     "plus_races": 23,
-    "hit_rate": 33.6,
-    "invest": 92800,
-    "return": 73770,
-    "profit": -19030,
-    "roi": 79.5,
+    "hit_rate": 34.0,
+    "invest": 93800,
+    "return": 74660,
+    "profit": -19140,
+    "roi": 79.6,
     "tansho_roi": 68.7,
     "tansho_hits": 14
   },
@@ -20,12 +20,12 @@ window.K18_DATA = {
     "ymd": "20261210",
     "label": "12/10",
     "is_today": true,
-    "races": 6,
-    "hits": 4,
-    "invest": 4800,
-    "return": 5620,
-    "profit": 820,
-    "roi": 117.1
+    "races": 7,
+    "hits": 5,
+    "invest": 5800,
+    "return": 6510,
+    "profit": 710,
+    "roi": 112.2
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@ window.K18_DATA = {
       "roi": 89.8
     },
     "NAR": {
-      "races": 74,
+      "races": 75,
       "skipped": 139,
-      "hits": 27,
-      "hit_rate": 36.5,
-      "invest": 49600,
-      "return": 34960,
-      "profit": -14640,
-      "roi": 70.5
+      "hits": 28,
+      "hit_rate": 37.3,
+      "invest": 50600,
+      "return": 35850,
+      "profit": -14750,
+      "roi": 70.8
     }
   },
   "race_series": [
@@ -1872,6 +1872,12 @@ window.K18_DATA = {
       "cum_roi": 79.5,
       "cum_profit": -19030,
       "tooltip": "#285 2026.12.10 (木) 名古屋9R｜累積回収率 79.5%（収支 -19,030円）"
+    },
+    {
+      "label": "名古屋10R",
+      "cum_roi": 79.6,
+      "cum_profit": -19140,
+      "tooltip": "#286 2026.12.10 (木) 名古屋10R｜累積回収率 79.6%（収支 -19,140円）"
     }
   ],
   "daily_series": [
@@ -1934,10 +1940,10 @@ window.K18_DATA = {
     {
       "ymd": "20261210",
       "label": "12/10",
-      "day_roi": 117.1,
-      "cum_roi": 79.5,
-      "cum_profit": -19030,
-      "tooltip": "12/10｜単日 117.1% / 累積 79.5%（4/21R的中）"
+      "day_roi": 112.2,
+      "cum_roi": 79.6,
+      "cum_profit": -19140,
+      "tooltip": "12/10｜単日 112.2% / 累積 79.6%（5/22R的中）"
     }
   ],
   "track_stats": [
@@ -1998,11 +2004,11 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 45,
-      "hits": 2,
-      "invest": 10400,
-      "return": 3680,
-      "roi": 35.4
+      "races": 46,
+      "hits": 3,
+      "invest": 11400,
+      "return": 4570,
+      "roi": 40.1
     },
     {
       "name": "水沢",
@@ -2049,10 +2055,10 @@ window.K18_DATA = {
     },
     {
       "name": "ワイド",
-      "hits": 14,
-      "invest": 12000,
+      "hits": 15,
+      "invest": 12200,
       "return": 5910,
-      "roi": 49.2
+      "roi": 48.4
     },
     {
       "name": "3連複",
@@ -2074,9 +2080,9 @@ window.K18_DATA = {
       "active_tracks": 1,
       "bust_tracks": 1,
       "total_init": 2000,
-      "total_balance": 1090,
-      "total_profit": -910,
-      "total_multiplier": 0.55
+      "total_balance": 1040,
+      "total_profit": -960,
+      "total_multiplier": 0.52
     },
     "tracks": [
       {
@@ -2085,15 +2091,15 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 1090,
+        "balance": 1040,
         "peak_balance": 1690,
         "status": "active",
-        "races_bet": 5,
+        "races_bet": 6,
         "races_skipped": 4,
         "races_scheduled": 12,
-        "hits": 3,
-        "total_stake": 2100,
-        "total_return": 2190,
+        "hits": 4,
+        "total_stake": 2500,
+        "total_return": 2540,
         "cleared_at": null,
         "history": [
           {
@@ -2165,12 +2171,27 @@ window.K18_DATA = {
             "balance": 1090,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202648121010",
+            "race_num": "10R",
+            "race_name": "桜錦特別(A)",
+            "label": "10R 桜錦特別(A)",
+            "stake": 400,
+            "return": 350,
+            "delta": -50,
+            "balance": 1040,
+            "hit": true,
+            "hits_detail": [
+              "複勝 07（¥400→440円）",
+              "ワイド 07-09（¥300→450円）"
+            ]
           }
         ],
-        "latest_race_id": "202648121009",
-        "progress_pct": 21.8,
-        "multiplier": 1.09,
-        "profit": 90,
+        "latest_race_id": "202648121010",
+        "progress_pct": 20.8,
+        "multiplier": 1.04,
+        "profit": 40,
         "recent": [
           {
             "race_id": "202648121001",
@@ -2241,6 +2262,21 @@ window.K18_DATA = {
             "balance": 1090,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202648121010",
+            "race_num": "10R",
+            "race_name": "桜錦特別(A)",
+            "label": "10R 桜錦特別(A)",
+            "stake": 400,
+            "return": 350,
+            "delta": -50,
+            "balance": 1040,
+            "hit": true,
+            "hits_detail": [
+              "複勝 07（¥400→440円）",
+              "ワイド 07-09（¥300→450円）"
+            ]
           }
         ]
       },
@@ -2388,9 +2424,9 @@ window.K18_DATA = {
           "active_tracks": 1,
           "bust_tracks": 1,
           "total_init": 2000,
-          "total_balance": 1090,
-          "total_profit": -910,
-          "total_multiplier": 0.55
+          "total_balance": 1040,
+          "total_profit": -960,
+          "total_multiplier": 0.52
         },
         "tracks": [
           {
@@ -2399,15 +2435,15 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 1090,
+            "balance": 1040,
             "peak_balance": 1690,
             "status": "active",
-            "races_bet": 5,
+            "races_bet": 6,
             "races_skipped": 4,
             "races_scheduled": 12,
-            "hits": 3,
-            "total_stake": 2100,
-            "total_return": 2190,
+            "hits": 4,
+            "total_stake": 2500,
+            "total_return": 2540,
             "cleared_at": null,
             "history": [
               {
@@ -2479,12 +2515,27 @@ window.K18_DATA = {
                 "balance": 1090,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202648121010",
+                "race_num": "10R",
+                "race_name": "桜錦特別(A)",
+                "label": "10R 桜錦特別(A)",
+                "stake": 400,
+                "return": 350,
+                "delta": -50,
+                "balance": 1040,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 07（¥400→440円）",
+                  "ワイド 07-09（¥300→450円）"
+                ]
               }
             ],
-            "latest_race_id": "202648121009",
-            "progress_pct": 21.8,
-            "multiplier": 1.09,
-            "profit": 90,
+            "latest_race_id": "202648121010",
+            "progress_pct": 20.8,
+            "multiplier": 1.04,
+            "profit": 40,
             "recent": [
               {
                 "race_id": "202648121001",
@@ -2555,6 +2606,21 @@ window.K18_DATA = {
                 "balance": 1090,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202648121010",
+                "race_num": "10R",
+                "race_name": "桜錦特別(A)",
+                "label": "10R 桜錦特別(A)",
+                "stake": 400,
+                "return": 350,
+                "delta": -50,
+                "balance": 1040,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 07（¥400→440円）",
+                  "ワイド 07-09（¥300→450円）"
+                ]
               }
             ]
           },
@@ -2700,16 +2766,16 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "プラス終了",
-            "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,090（1.09倍）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中3R・見送り4R）で、軍資金¥1,000を¥1,090（1.09倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
+            "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,040（1.04倍）",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦6R（的中4R・見送り4R）で、軍資金¥1,000を¥1,040（1.04倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
             "highlight": "勝負のハイライトは 5R C8組。賭け金¥500に対し払戻¥880（収支+380円）を叩き出し、残高を¥1,690まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1090,
+            "balance": 1040,
             "peak_balance": 1690,
-            "multiplier": 1.09,
-            "races_bet": 5,
+            "multiplier": 1.04,
+            "races_bet": 6,
             "races_skipped": 4,
-            "hits": 3,
+            "hits": 4,
             "timeline": [
               {
                 "race_id": "202648121001",
@@ -2780,9 +2846,24 @@ window.K18_DATA = {
                 "balance": 1090,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202648121010",
+                "race_num": "10R",
+                "race_name": "桜錦特別(A)",
+                "label": "10R 桜錦特別(A)",
+                "stake": 400,
+                "return": 350,
+                "delta": -50,
+                "balance": 1040,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 07（¥400→440円）",
+                  "ワイド 07-09（¥300→450円）"
+                ]
               }
             ],
-            "latest_race_id": "202648121009"
+            "latest_race_id": "202648121010"
           },
           {
             "ymd": "20261210",
@@ -10008,16 +10089,16 @@ window.K18_DATA = {
         "category": "NAR",
         "status": "active",
         "tone_badge": "プラス終了",
-        "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,090（1.09倍）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中3R・見送り4R）で、軍資金¥1,000を¥1,090（1.09倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
+        "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,040（1.04倍）",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦6R（的中4R・見送り4R）で、軍資金¥1,000を¥1,040（1.04倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
         "highlight": "勝負のハイライトは 5R C8組。賭け金¥500に対し払戻¥880（収支+380円）を叩き出し、残高を¥1,690まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1090,
+        "balance": 1040,
         "peak_balance": 1690,
-        "multiplier": 1.09,
-        "races_bet": 5,
+        "multiplier": 1.04,
+        "races_bet": 6,
         "races_skipped": 4,
-        "hits": 3,
+        "hits": 4,
         "timeline": [
           {
             "race_id": "202648121001",
@@ -10088,9 +10169,24 @@ window.K18_DATA = {
             "balance": 1090,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202648121010",
+            "race_num": "10R",
+            "race_name": "桜錦特別(A)",
+            "label": "10R 桜錦特別(A)",
+            "stake": 400,
+            "return": 350,
+            "delta": -50,
+            "balance": 1040,
+            "hit": true,
+            "hits_detail": [
+              "複勝 07（¥400→440円）",
+              "ワイド 07-09（¥300→450円）"
+            ]
           }
         ],
-        "latest_race_id": "202648121009"
+        "latest_race_id": "202648121010"
       },
       {
         "ymd": "20261210",
@@ -14408,6 +14504,17 @@ window.K18_DATA = {
         "kind": "NAR",
         "ymd": "20261210",
         "date_disp": "2026.12.10 (木)",
+        "title": "名古屋 10R 桜錦特別(A)",
+        "payout": 890,
+        "sub": "払戻 ¥890（回収率 89.0%）｜複勝 07（¥400→440円） / ワイド 07-09（¥300→450円）",
+        "highlight": false,
+        "href": "",
+        "race_id": "202648121010"
+      },
+      {
+        "kind": "NAR",
+        "ymd": "20261210",
+        "date_disp": "2026.12.10 (木)",
         "title": "園田 10R JAみのり 酒米の王様 山田錦杯C2一",
         "payout": 890,
         "sub": "払戻 ¥890（回収率 89.0%）｜複勝 03（¥400→440円） / ワイド 03-09（¥300→450円）",
@@ -14480,17 +14587,6 @@ window.K18_DATA = {
         "highlight": true,
         "href": "",
         "race_id": "202607040212"
-      },
-      {
-        "kind": "JRA",
-        "ymd": "20261206",
-        "date_disp": "2026.12.06 (日)",
-        "title": "阪神 9R 豊中特別",
-        "payout": 2310,
-        "sub": "払戻 ¥2,310（回収率 385.0%）｜馬連 01-06（1,560円） / 3連複 01-02-06（750円）",
-        "highlight": true,
-        "href": "",
-        "race_id": "202609050209"
       }
     ]
   },
@@ -264528,7 +264624,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -264600,7 +264697,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -264744,7 +264842,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -265516,23 +265615,68 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "top3": [
+        "09",
+        "07",
+        "06"
+      ],
+      "finish_positions": {
+        "09": "1",
+        "07": "2",
+        "06": "3"
+      },
+      "invest": 1000,
+      "return": 890,
+      "hit": true,
+      "hits": [
+        "複勝 07（¥400→440円）",
+        "ワイド 07-09（¥300→450円）"
+      ],
+      "payouts": {
+        "tansho": {
+          "09": 370
+        },
+        "fukusho": {
+          "09": 120,
+          "07": 110,
+          "06": 240
+        },
+        "wakuren": {
+          "07-08": 250
+        },
+        "wakutan": {},
+        "umaren": {
+          "07-09": 280
+        },
+        "wide": {
+          "07-09": 150,
+          "06-09": 580,
+          "06-07": 450
+        },
+        "umatan": {
+          "09-07": 700
+        },
+        "sanrenpuku": {
+          "06-07-09": 1550
+        },
+        "sanrentan": {
+          "09-07-06": 5670
+        }
+      },
+      "tansho_payout": {
+        "09": 370
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥400（残高¥1,090から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 400,
-        "balance_before": 1090
+        "return": 350,
+        "balance_before": 1090,
+        "balance_after": 1040
       },
       "confidence_rank": {
         "rank": "A",
