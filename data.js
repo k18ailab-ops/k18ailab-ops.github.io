@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.10 09:34 JST",
+  "generated_at": "2026.12.10 10:02 JST",
   "summary": {
     "total_races": 288,
     "settled_races": 264,
@@ -233141,7 +233141,8 @@ window.K18_DATA = {
           "mark": "○",
           "num": "04",
           "horse": "シェナキング",
-          "note": "AIv3.0 勝率26.5%/複勝61.8%・EV0.87｜単勝3.3倍・近走7-3-8-3（竹村達也）"
+          "note": "AIv3.0 勝率26.5%/複勝61.8%・EV0.87｜単勝3.3倍・近走7-3-8-3（竹村達也）",
+          "odds": 1.0
         },
         {
           "mark": "▲",
@@ -233180,7 +233181,7 @@ window.K18_DATA = {
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 1
+          "pop": 2
         },
         {
           "waku": 2,
@@ -233247,7 +233248,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 3
         },
         {
           "waku": 3,
@@ -233314,7 +233315,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 4
         },
         {
           "waku": 4,
@@ -233324,7 +233325,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "竹村達也",
           "horse_weight": "3.3 2",
-          "odds": 3.3,
+          "odds": 1.0,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 41.94,
@@ -233381,7 +233382,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 1
         },
         {
           "waku": 5,
@@ -233791,7 +233792,27 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:01",
+          "odds": {
+            "04": 1.0
+          },
+          "pop": {
+            "01": 2,
+            "02": 3,
+            "03": 4,
+            "04": 1,
+            "05": 5,
+            "06": 6,
+            "07": 7,
+            "08": 8,
+            "09": 9,
+            "10": 10
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
