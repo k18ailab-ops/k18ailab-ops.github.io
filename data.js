@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.10 11:55 JST",
+  "generated_at": "2026.12.10 11:56 JST",
   "summary": {
     "total_races": 288,
     "settled_races": 267,
@@ -240527,7 +240527,7 @@ window.K18_DATA = {
           "num": "07",
           "horse": "ヤマニンラベーラ",
           "note": "AIv3.0 勝率8.0%/複勝30.5%・EV0.86｜単勝10.8倍・近走6-5-9-2（田野豊三）",
-          "odds": 12.5
+          "odds": 12.3
         }
       ],
       "runners": [
@@ -240539,7 +240539,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "小谷周平",
           "horse_weight": "27.4 9",
-          "odds": 107.9,
+          "odds": 102.3,
           "pop_rank": 9,
           "mark": "",
           "ai_score": 6.18,
@@ -240606,7 +240606,7 @@ window.K18_DATA = {
           "kinryo": "52.0",
           "jockey": "塩津璃菜",
           "horse_weight": "18.9 8",
-          "odds": 36.9,
+          "odds": 30.1,
           "pop_rank": 8,
           "mark": "",
           "ai_score": 8.89,
@@ -240663,7 +240663,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 6
         },
         {
           "waku": 3,
@@ -240740,7 +240740,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "佐々木世",
           "horse_weight": "15.5 7",
-          "odds": 30.3,
+          "odds": 30.6,
           "pop_rank": 7,
           "mark": "",
           "ai_score": 11.46,
@@ -240797,7 +240797,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 7
         },
         {
           "waku": 5,
@@ -240807,7 +240807,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "高畑皓一",
           "horse_weight": "55.4 10",
-          "odds": 149.1,
+          "odds": 148.1,
           "pop_rank": 10,
           "mark": "",
           "ai_score": 3.64,
@@ -240874,7 +240874,7 @@ window.K18_DATA = {
           "kinryo": "52.0",
           "jockey": "高橋洸佑",
           "horse_weight": "10.8 4",
-          "odds": 60.3,
+          "odds": 60.9,
           "pop_rank": 4,
           "mark": "",
           "ai_score": 12.63,
@@ -240941,7 +240941,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "田野豊三",
           "horse_weight": "10.8 5",
-          "odds": 12.5,
+          "odds": 12.3,
           "pop_rank": 5,
           "mark": "△",
           "ai_score": 15.57,
@@ -241142,7 +241142,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "大山真吾",
           "horse_weight": "11.4 6",
-          "odds": 18.0,
+          "odds": 17.8,
           "pop_rank": 6,
           "mark": "",
           "ai_score": 12.5,
@@ -241208,34 +241208,6 @@ window.K18_DATA = {
       "bets": {},
       "preliminary": true,
       "odds_history": [
-        {
-          "ts": "10:29",
-          "odds": {
-            "01": 87.2,
-            "02": 32.7,
-            "03": 1.2,
-            "04": 10.0,
-            "05": 87.2,
-            "06": 15.3,
-            "07": 37.3,
-            "08": 13.7,
-            "09": 52.3,
-            "10": 7.2
-          },
-          "pop": {
-            "01": 9,
-            "02": 6,
-            "03": 1,
-            "04": 3,
-            "05": 10,
-            "06": 5,
-            "07": 7,
-            "08": 4,
-            "09": 8,
-            "10": 2
-          },
-          "fuku": {}
-        },
         {
           "ts": "10:35",
           "odds": {
@@ -241871,6 +241843,34 @@ window.K18_DATA = {
             "02": 7,
             "03": 1,
             "04": 6,
+            "05": 10,
+            "06": 8,
+            "07": 4,
+            "08": 2,
+            "09": 3,
+            "10": 5
+          },
+          "fuku": {}
+        },
+        {
+          "ts": "11:56",
+          "odds": {
+            "01": 102.3,
+            "02": 30.1,
+            "03": 1.3,
+            "04": 30.6,
+            "05": 148.1,
+            "06": 60.9,
+            "07": 12.3,
+            "08": 4.9,
+            "09": 10.3,
+            "10": 17.8
+          },
+          "pop": {
+            "01": 9,
+            "02": 6,
+            "03": 1,
+            "04": 7,
             "05": 10,
             "06": 8,
             "07": 4,
@@ -259500,7 +259500,7 @@ window.K18_DATA = {
           "num": "04",
           "horse": "マンノライトニング",
           "note": "AIv3.1 勝率40.4%/複勝76.1%・EV0.97｜単勝2.4倍・近走4-7-1-1（渡辺竜也）",
-          "odds": 11.5
+          "odds": 11.7
         },
         {
           "mark": "○",
@@ -259521,7 +259521,7 @@ window.K18_DATA = {
           "num": "08",
           "horse": "ブライトビギニング",
           "note": "AIv3.1 勝率14.3%/複勝44.8%・EV0.70｜単勝4.9倍・近走3-1-1-1（塚本征吾）",
-          "odds": 5.1
+          "odds": 5.2
         }
       ],
       "runners": [
@@ -259533,7 +259533,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "近藤颯羽",
           "horse_weight": "86.5 9",
-          "odds": 55.3,
+          "odds": 56.0,
           "pop_rank": 9,
           "mark": "",
           "ai_score": 2.82,
@@ -259603,7 +259603,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "明星晴大",
           "horse_weight": "19.4 7",
-          "odds": 16.6,
+          "odds": 16.8,
           "pop_rank": 7,
           "mark": "",
           "ai_score": 9.11,
@@ -259673,7 +259673,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "細川智史",
           "horse_weight": "74.6 8",
-          "odds": 12.1,
+          "odds": 11.7,
           "pop_rank": 8,
           "mark": "",
           "ai_score": 3.48,
@@ -259745,7 +259745,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "渡辺竜也",
           "horse_weight": "2.4 1",
-          "odds": 11.5,
+          "odds": 11.7,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 59.45,
@@ -259808,7 +259808,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 6
         },
         {
           "waku": 5,
@@ -259818,7 +259818,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "筒井勇介",
           "horse_weight": "186.4 11",
-          "odds": 22.6,
+          "odds": 22.9,
           "pop_rank": 11,
           "mark": "",
           "ai_score": 0.94,
@@ -259964,7 +259964,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "小笠原羚",
           "horse_weight": "104.0 10",
-          "odds": 33.2,
+          "odds": 33.6,
           "pop_rank": 10,
           "mark": "",
           "ai_score": 2.5,
@@ -260034,7 +260034,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "塚本征吾",
           "horse_weight": "4.9 3",
-          "odds": 5.1,
+          "odds": 5.2,
           "pop_rank": 3,
           "mark": "△",
           "ai_score": 25.49,
@@ -260176,7 +260176,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "丸野勝虎",
           "horse_weight": "17.2 5",
-          "odds": 13.1,
+          "odds": 11.4,
           "pop_rank": 5,
           "mark": "",
           "ai_score": 10.21,
@@ -260239,7 +260239,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 4
         },
         {
           "waku": 8,
@@ -260249,7 +260249,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "松本一心",
           "horse_weight": "715.0 12",
-          "odds": 83.0,
+          "odds": 84.1,
           "pop_rank": 12,
           "mark": "",
           "ai_score": 0.55,
@@ -260736,6 +260736,36 @@ window.K18_DATA = {
             "08": 3,
             "09": 1,
             "10": 6,
+            "12": 11
+          },
+          "fuku": {}
+        },
+        {
+          "ts": "11:56",
+          "odds": {
+            "01": 56.0,
+            "02": 16.8,
+            "03": 11.7,
+            "04": 11.7,
+            "05": 22.9,
+            "06": 3.1,
+            "07": 33.6,
+            "08": 5.2,
+            "09": 3.0,
+            "10": 11.4,
+            "12": 84.1
+          },
+          "pop": {
+            "01": 10,
+            "02": 7,
+            "03": 5,
+            "04": 6,
+            "05": 8,
+            "06": 2,
+            "07": 9,
+            "08": 3,
+            "09": 1,
+            "10": 4,
             "12": 11
           },
           "fuku": {}
@@ -262038,28 +262068,28 @@ window.K18_DATA = {
           "num": "01",
           "horse": "ボッシュ",
           "note": "AIv3.1 勝率26.7%/複勝46.6%・EV1.12｜単勝4.2倍・近走6-8-3-5（望月洵輝）",
-          "odds": 4.4
+          "odds": 5.1
         },
         {
           "mark": "○",
           "num": "07",
           "horse": "トゥスコラーナ",
           "note": "AIv3.1 勝率12.1%/複勝33.5%・EV0.73｜単勝6.0倍・近走4-1-7-3（大畑雅章）",
-          "odds": 20.6
+          "odds": 23.8
         },
         {
           "mark": "▲",
           "num": "03",
           "horse": "ウェイトノーモア",
           "note": "AIv3.1 勝率10.2%/複勝30.6%・EV0.69｜単勝6.8倍・近走4-7-9-2（横川怜央）",
-          "odds": 20.6
+          "odds": 23.8
         },
         {
           "mark": "△",
           "num": "08",
           "horse": "ナガノキングダイヤ",
           "note": "AIv3.1 勝率10.1%/複勝37.0%・EV0.58｜単勝5.7倍・近走4-2-1-2（近藤颯羽）",
-          "odds": 4.1
+          "odds": 2.6
         }
       ],
       "runners": [
@@ -262071,7 +262101,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "望月洵輝",
           "horse_weight": "4.2 1",
-          "odds": 4.4,
+          "odds": 5.1,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 38.37,
@@ -262143,7 +262173,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "丸野勝虎",
           "horse_weight": "22.1 11",
-          "odds": 12.9,
+          "odds": 14.9,
           "pop_rank": 11,
           "mark": "",
           "ai_score": 5.64,
@@ -262213,7 +262243,7 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "横川怜央",
           "horse_weight": "6.8 4",
-          "odds": 20.6,
+          "odds": 23.8,
           "pop_rank": 4,
           "mark": "▲",
           "ai_score": 17.8,
@@ -262285,7 +262315,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "大畑慧悟",
           "horse_weight": "17.0 9",
-          "odds": 14.7,
+          "odds": 17.0,
           "pop_rank": 9,
           "mark": "",
           "ai_score": 9.81,
@@ -262357,7 +262387,7 @@ window.K18_DATA = {
           "kinryo": "53.0",
           "jockey": "木之前葵",
           "horse_weight": "14.9 8",
-          "odds": 9.3,
+          "odds": 10.8,
           "pop_rank": 8,
           "mark": "",
           "ai_score": 7.95,
@@ -262427,7 +262457,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "筒井勇介",
           "horse_weight": "17.5 10",
-          "odds": 10.3,
+          "odds": 11.9,
           "pop_rank": 10,
           "mark": "",
           "ai_score": 7.78,
@@ -262497,7 +262527,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "大畑雅章",
           "horse_weight": "6.0 3",
-          "odds": 20.6,
+          "odds": 23.8,
           "pop_rank": 3,
           "mark": "○",
           "ai_score": 20.46,
@@ -262567,7 +262597,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "近藤颯羽",
           "horse_weight": "5.7 2",
-          "odds": 4.1,
+          "odds": 2.6,
           "pop_rank": 2,
           "mark": "△",
           "ai_score": 19.39,
@@ -262639,7 +262669,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "塚本征吾",
           "horse_weight": "11.2 6",
-          "odds": 7.9,
+          "odds": 9.1,
           "pop_rank": 6,
           "mark": "",
           "ai_score": 14.38,
@@ -262712,7 +262742,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "加藤聡一",
           "horse_weight": "10.2 5",
-          "odds": 51.6,
+          "odds": 59.6,
           "pop_rank": 5,
           "mark": "",
           "ai_score": 14.78,
@@ -262784,7 +262814,7 @@ window.K18_DATA = {
           "kinryo": "52.0",
           "jockey": "小笠原羚",
           "horse_weight": "36.9 12",
-          "odds": 6.0,
+          "odds": 7.0,
           "pop_rank": 12,
           "mark": "",
           "ai_score": 4.78,
@@ -262857,7 +262887,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "今井貴大",
           "horse_weight": "13.0 7",
-          "odds": 34.4,
+          "odds": 39.7,
           "pop_rank": 7,
           "mark": "",
           "ai_score": 13.86,
@@ -263359,6 +263389,38 @@ window.K18_DATA = {
             "10": 51.6,
             "11": 6.0,
             "12": 34.4
+          },
+          "pop": {
+            "01": 2,
+            "02": 7,
+            "03": 9,
+            "04": 8,
+            "05": 5,
+            "06": 6,
+            "07": 10,
+            "08": 1,
+            "09": 4,
+            "10": 12,
+            "11": 3,
+            "12": 11
+          },
+          "fuku": {}
+        },
+        {
+          "ts": "11:56",
+          "odds": {
+            "01": 5.1,
+            "02": 14.9,
+            "03": 23.8,
+            "04": 17.0,
+            "05": 10.8,
+            "06": 11.9,
+            "07": 23.8,
+            "08": 2.6,
+            "09": 9.1,
+            "10": 59.6,
+            "11": 7.0,
+            "12": 39.7
           },
           "pop": {
             "01": 2,
