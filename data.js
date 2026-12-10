@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.10 10:05 JST",
+  "generated_at": "2026.12.10 10:06 JST",
   "summary": {
     "total_races": 288,
     "settled_races": 264,
@@ -241448,7 +241448,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 2
         },
         {
           "waku": 2,
@@ -241515,7 +241515,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 3
         },
         {
           "waku": 3,
@@ -241525,7 +241525,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "細川智史",
           "horse_weight": "163.5 9",
-          "odds": 163.5,
+          "odds": 1.0,
           "pop_rank": 9,
           "mark": "",
           "ai_score": 0.89,
@@ -241582,7 +241582,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 1
         },
         {
           "waku": 4,
@@ -242126,7 +242126,28 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:06",
+          "odds": {
+            "03": 1.0
+          },
+          "pop": {
+            "01": 2,
+            "02": 3,
+            "03": 1,
+            "04": 4,
+            "05": 5,
+            "06": 6,
+            "07": 7,
+            "08": 8,
+            "09": 9,
+            "10": 10,
+            "11": 11
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -242992,7 +243013,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 2
         },
         {
           "waku": 2,
@@ -243064,7 +243085,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 3
         },
         {
           "waku": 3,
@@ -243074,7 +243095,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "加藤聡一",
           "horse_weight": "116.4 10",
-          "odds": 116.4,
+          "odds": 1.0,
           "pop_rank": 10,
           "mark": "",
           "ai_score": 1.36,
@@ -243136,7 +243157,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 1
         },
         {
           "waku": 4,
@@ -243795,7 +243816,29 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:06",
+          "odds": {
+            "03": 1.0
+          },
+          "pop": {
+            "01": 2,
+            "02": 3,
+            "03": 1,
+            "04": 4,
+            "05": 5,
+            "06": 6,
+            "07": 7,
+            "08": 8,
+            "09": 9,
+            "10": 10,
+            "11": 11,
+            "12": 12
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -244594,7 +244637,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 2
         },
         {
           "waku": 2,
@@ -244664,7 +244707,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 3
         },
         {
           "waku": 3,
@@ -244674,7 +244717,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "丹羽克輝",
           "horse_weight": "80.7 7",
-          "odds": 80.7,
+          "odds": 1.0,
           "pop_rank": 7,
           "mark": "",
           "ai_score": 2.69,
@@ -244734,7 +244777,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 1
         },
         {
           "waku": 4,
@@ -245242,7 +245285,27 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:06",
+          "odds": {
+            "03": 1.0
+          },
+          "pop": {
+            "01": 2,
+            "02": 3,
+            "03": 1,
+            "04": 4,
+            "05": 5,
+            "06": 6,
+            "07": 7,
+            "08": 8,
+            "09": 9,
+            "10": 10
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
