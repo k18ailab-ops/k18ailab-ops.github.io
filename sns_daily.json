@@ -7,9 +7,9 @@
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
   "note_title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率200.0%（的中1/2R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 10,
+    "total_races": 11,
     "bet_races": 2,
-    "skipped_races": 8,
+    "skipped_races": 9,
     "hits": 1,
     "invest": 1200,
     "return": 2400,
@@ -17,7 +17,7 @@
     "roi": 200.0
   },
   "total_summary": {
-    "settled_races": 274,
+    "settled_races": 275,
     "hits": 46,
     "invest": 89200,
     "return": 70550,
@@ -32,7 +32,7 @@
         "points": 12,
         "cost": 1200,
         "status": "missed",
-        "status_label": "終了（0/5R的中）",
+        "status_label": "終了（1/5R的中）",
         "official_launched": null,
         "official_payout": null,
         "winning_tickets": null,
