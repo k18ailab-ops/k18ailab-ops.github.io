@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.10 20:43 JST",
+  "generated_at": "2026.12.10 21:10 JST",
   "summary": {
     "total_races": 288,
     "settled_races": 288,
@@ -14490,6 +14490,14 @@ window.K18_DATA = {
     "note_articles": [
       {
         "badge": "note記事",
+        "date": "2026.12.10 21:02",
+        "title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率112.2%（的中5/7R）｜通算288R・通算回収率79.6%",
+        "summary": "競馬AIラボ（Hybrid AI v3.3）による 2026.12.10 の全予想・確定結果レポートです。 的中レースだけを切り抜かず、 不的中・見送り（ケン）も含めた全レースの成績を正直に公開 しています。",
+        "image": "https://assets.st-note.com/production/uploads/images/347643029/rectangle_large_type_2_382290bd17f210c147d06b2c6abbbaaa.png?width=800",
+        "url": "https://note.com/k18ailab/n/nc54c17a54879"
+      },
+      {
+        "badge": "note記事",
         "date": "2026.12.10 14:30",
         "title": "【悲報】キャリーオーバー672万円の園田LOTO5、第1戦（8R）でいきなり9番が来て開始2分で終了しました😂｜ここからの園田・名古屋後半AI推奨馬を公開！",
         "summary": "競馬AIラボ（K18）です！",
@@ -14519,14 +14527,6 @@ window.K18_DATA = {
         "summary": "こんにちは！競馬AIラボ（Hybrid AI v3.1）です。 今週末 2026年12月12日（土） は、中京競馬場・芝2000mでハンデ重賞 「第62回 中日新聞杯（G3）」 が開催されます！ 「1番人気が長年勝ち切…",
         "image": "https://assets.st-note.com/production/uploads/images/347403444/rectangle_large_type_2_321358c0c71af468383b4a12c5e562fb.png?width=800",
         "url": "https://note.com/k18ailab/n/n6ade777ed035"
-      },
-      {
-        "badge": "note記事",
-        "date": "2026.12.10 11:34",
-        "title": "【2026 阪神ジュベナイルフィリーズ(G1)】登録馬ベースAIデータ展望｜無敗2強「ジーティーマイカ×プルヴィナル」の期待値と穴の条件",
-        "summary": "こんにちは！競馬AIラボ（Hybrid AI v3.1）です。 今週末 2026年12月13日（日） は、来春の桜花賞を占う2歳女王決定戦 「第78回 阪神ジュベナイルフィリーズ（G1・阪神芝1600m外回り）」 が開…",
-        "image": "https://assets.st-note.com/production/uploads/images/347401028/rectangle_large_type_2_9afacd83d91c02b4cc64a9a2527af9e8.png?width=800",
-        "url": "https://note.com/k18ailab/n/n947fea099aaf"
       }
     ],
     "payout_flash": [
