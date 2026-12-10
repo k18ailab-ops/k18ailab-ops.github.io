@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:30:31.719595+09:00",
+  "updated_at": "2026-12-10T10:30:49.483294+09:00",
   "target_ymd": "20261210",
   "target_date": "2026.12.10(木)",
   "site_url": "https://k18ailab-ops.github.io/",
@@ -154,7 +154,7 @@
         "label": "園田 LOTO5（8R〜12R）",
         "points": 1,
         "cost": 100,
-        "est_hit_prob_pct": 5.3,
+        "est_hit_prob_pct": 4.31,
         "settled_legs": 0,
         "hit_legs": 0,
         "status": "pending",
@@ -229,7 +229,7 @@
                 "num": "10",
                 "name": "ジーベローチェ",
                 "mark": "◎",
-                "odds": 1.5
+                "odds": 1.8
               }
             ],
             "candidates": [
@@ -237,36 +237,36 @@
                 "num": "10",
                 "name": "ジーベローチェ",
                 "mark": "◎",
-                "odds": 1.5,
-                "prob": 0.5704
-              },
-              {
-                "num": "06",
-                "name": "クロボタン",
-                "mark": "○",
-                "odds": 5.2,
-                "prob": 0.1457
-              },
-              {
-                "num": "07",
-                "name": "ザセンチュリー",
-                "mark": "▲",
-                "odds": 5.9,
-                "prob": 0.1196
+                "odds": 1.8,
+                "prob": 0.4794
               },
               {
                 "num": "09",
                 "name": "アイルトン",
+                "mark": "○",
+                "odds": 4.0,
+                "prob": 0.1531
+              },
+              {
+                "num": "06",
+                "name": "クロボタン",
+                "mark": "▲",
+                "odds": 6.1,
+                "prob": 0.1475
+              },
+              {
+                "num": "07",
+                "name": "ザセンチュリー",
                 "mark": "△",
-                "odds": 11.8,
-                "prob": 0.0543
+                "odds": 6.9,
+                "prob": 0.1101
               },
               {
                 "num": "03",
                 "name": "ホワイトラバーズ",
                 "mark": "☆",
-                "odds": 20.8,
-                "prob": 0.031
+                "odds": 24.4,
+                "prob": 0.03
               }
             ],
             "pick_count": 1,
@@ -295,35 +295,35 @@
                 "name": "ベルラフィネ",
                 "mark": "◎",
                 "odds": 1.4,
-                "prob": 0.6637
-              },
-              {
-                "num": "01",
-                "name": "リーデレ",
-                "mark": "○",
-                "odds": 7.9,
-                "prob": 0.1023
+                "prob": 0.6418
               },
               {
                 "num": "06",
                 "name": "エラガバリウム",
+                "mark": "○",
+                "odds": 6.9,
+                "prob": 0.0813
+              },
+              {
+                "num": "01",
+                "name": "リーデレ",
                 "mark": "▲",
-                "odds": 5.1,
-                "prob": 0.0976
+                "odds": 9.6,
+                "prob": 0.0802
               },
               {
-                "num": "10",
-                "name": "サトノグラン",
+                "num": "07",
+                "name": "エルグランゴラッソ",
                 "mark": "△",
-                "odds": 14.5,
-                "prob": 0.0399
+                "odds": 11.4,
+                "prob": 0.0644
               },
               {
-                "num": "03",
-                "name": "クロワール",
+                "num": "08",
+                "name": "ララヴァニーユ",
                 "mark": "☆",
-                "odds": 17.4,
-                "prob": 0.0323
+                "odds": 10.4,
+                "prob": 0.0427
               }
             ],
             "pick_count": 1,
