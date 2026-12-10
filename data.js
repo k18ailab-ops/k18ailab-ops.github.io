@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.10 14:35 JST",
+  "generated_at": "2026.12.10 14:37 JST",
   "summary": {
     "total_races": 288,
     "settled_races": 273,
@@ -13457,6 +13457,22 @@ window.K18_DATA = {
     "note_articles": [
       {
         "badge": "note記事",
+        "date": "2026.12.10 14:30",
+        "title": "【悲報】キャリーオーバー672万円の園田LOTO5、第1戦（8R）でいきなり9番が来て開始2分で終了しました😂｜ここからの園田・名古屋後半AI推奨馬を公開！",
+        "summary": "競馬AIラボ（K18）です！",
+        "image": "https://assets.st-note.com/production/uploads/images/347473284/rectangle_large_type_2_70611fed9a8fd77178b7f63955f01c86.png?width=800",
+        "url": "https://note.com/k18ailab/n/n333a076cc0c2"
+      },
+      {
+        "badge": "note記事",
+        "date": "2026.12.10 14:06",
+        "title": "【CO672万円・園田LOTO5 最終買い目】2026.12.10(木) 14:18締切｜11R1点突破の厳選24点(¥2,400)勝負フォーメーション",
+        "summary": "キャリーオーバー 6,727,070円 が発生している本日 2026年12月10日（木）の 園田競馬 LOTO5（8R〜12R・14:18締切） の最終勝負買い目（24点 / ¥2,400）を公開します！ 本日1R〜7…",
+        "image": "https://assets.st-note.com/production/uploads/images/347462794/rectangle_large_type_2_df72ddbde73f5538a6eeae66f895cc19.png?width=800",
+        "url": "https://note.com/k18ailab/n/n10a7c2c60aa1"
+      },
+      {
+        "badge": "note記事",
         "date": "2026.12.10 11:43",
         "title": "【2026 カペラステークス(G3)】登録馬ベースAIデータ展望｜重賞連勝ドラゴンウェルズ×電撃ダ1200mの穴条件",
         "summary": "こんにちは！競馬AIラボ（Hybrid AI v3.1）です。 今週末 2026年12月13日（日） は、JRA唯一のダート1200m重賞 「第19回 カペラステークス（G3・中山ダ1200m）」 が開催されます！ 芝…",
@@ -13478,22 +13494,6 @@ window.K18_DATA = {
         "summary": "こんにちは！競馬AIラボ（Hybrid AI v3.1）です。 今週末 2026年12月13日（日） は、来春の桜花賞を占う2歳女王決定戦 「第78回 阪神ジュベナイルフィリーズ（G1・阪神芝1600m外回り）」 が開…",
         "image": "https://assets.st-note.com/production/uploads/images/347401028/rectangle_large_type_2_9afacd83d91c02b4cc64a9a2527af9e8.png?width=800",
         "url": "https://note.com/k18ailab/n/n947fea099aaf"
-      },
-      {
-        "badge": "note記事",
-        "date": "2026.12.10 11:02",
-        "title": "【12/10(木) 速報】Hybrid AI v3.1 始動！園田1R本命1着スタート＆名古屋後半の「🔥AI穴馬レーダー」注目3頭",
-        "summary": "競馬AIラボ（K18）です！ 本日より、予測エンジンを Hybrid AI v3.1（LightGBM × CatBoost × ニューラルネット 全11モデル／95特徴量） へ大型アップデートして稼働しています。",
-        "image": "https://assets.st-note.com/production/uploads/images/347390129/rectangle_large_type_2_91174d7245eb4720d7f75fc21e0ddb94.png?width=800",
-        "url": "https://note.com/k18ailab/n/na068117c4f5d"
-      },
-      {
-        "badge": "朝イチnote",
-        "date": "2026.12.10 10:33",
-        "title": "【2026.12.10(木) 競馬AIラボ】本日の注目3レース＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
-        "summary": "おはようございます！競馬AIラボ（LightGBM v2.1）による 2026.12.10(木) の「朝の注目3レース」速報です。 朝時点の出馬表・過去レースDB（持ちタイム・コース適性・騎手/調教師成績・先行力）をも…",
-        "image": "https://assets.st-note.com/production/uploads/images/347378592/rectangle_large_type_2_4db5dc1d0551f77fd81de6b68f8577ec.png?width=800",
-        "url": "https://note.com/k18ailab/n/ne3f7f8e0c484"
       }
     ],
     "payout_flash": [
@@ -241743,7 +241743,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -244798,7 +244798,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -248088,7 +248088,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -251284,7 +251284,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -254495,7 +254495,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -257358,7 +257358,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -258772,7 +258772,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -260347,7 +260347,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -261761,7 +261761,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -263219,7 +263219,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -264863,7 +264863,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -266443,7 +266443,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -267972,7 +267972,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
@@ -269671,7 +269671,7 @@ window.K18_DATA = {
       "tansho_payout": null,
       "challenge_pick": {
         "mode": "pending",
-        "label": "出馬表 先行公開中（発走15分前に最新オッズでAI最適買い目を確定）"
+        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
       },
       "confidence_rank": {
         "rank": "予",
