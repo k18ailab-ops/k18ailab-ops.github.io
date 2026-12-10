@@ -5,24 +5,24 @@
   "site_url": "https://k18ailab-ops.github.io/",
   "note_markdown_url": "https://k18ailab-ops.github.io/note_daily.md",
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
-  "note_title": "【2026.12.10 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/1R）｜LightGBM全成績",
+  "note_title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率200.0%（的中1/2R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 9,
-    "bet_races": 1,
+    "total_races": 10,
+    "bet_races": 2,
     "skipped_races": 8,
-    "hits": 0,
-    "invest": 600,
-    "return": 0,
-    "profit": -600,
-    "roi": 0.0
+    "hits": 1,
+    "invest": 1200,
+    "return": 2400,
+    "profit": 1200,
+    "roi": 200.0
   },
   "total_summary": {
-    "settled_races": 273,
-    "hits": 45,
-    "invest": 88600,
-    "return": 68150,
-    "profit": -20450,
-    "roi": 76.9
+    "settled_races": 274,
+    "hits": 46,
+    "invest": 89200,
+    "return": 70550,
+    "profit": -18650,
+    "roi": 79.1
   },
   "five_race_results": {
     "day_games": [
@@ -58,7 +58,26 @@
       "roi_pct": 640.8
     }
   },
-  "top_hits": [],
-  "instagram_caption": "📊【2026.12.10 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/1R）\n■ 投資 ¥600 → 払戻 ¥0（-600円）\n■ 通算回収率：76.9%（投資¥88,600 → 払戻¥68,150）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
-  "x_post_text": "📊2026.12.10 競馬AI検証レポート\n的中：0/1R｜回収率：0.0%\n投資¥600→払戻¥0（-600円）\n通算回収率：76.9%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
+  "top_hits": [
+    {
+      "race_id": "202648121002",
+      "track": "名古屋",
+      "race_num": "2R",
+      "race_name": "C11組",
+      "top3": [
+        "03",
+        "10",
+        "01"
+      ],
+      "invest": 600,
+      "return": 2400,
+      "roi": 400.0,
+      "hits": [
+        "単勝 03（¥200→2,400円）"
+      ],
+      "bet_plan": "【v3.1 C穴特化🔥／¥600】単勝 03(¥200) ／ ワイド 03-11(¥100) ／ 馬連 03-11(¥100) ／ ワイド 03-09(¥100) ／ 馬連 03-09(¥100)"
+    }
+  ],
+  "instagram_caption": "📊【2026.12.10 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：200.0%（的中 1/2R）\n■ 投資 ¥1,200 → 払戻 ¥2,400（+1,200円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n■ 通算回収率：79.1%（投資¥89,200 → 払戻¥70,550）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
+  "x_post_text": "📊2026.12.10 競馬AI検証レポート\n的中：1/2R｜回収率：200.0%\n投資¥1,200→払戻¥2,400（+1,200円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n通算回収率：79.1%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
 }
