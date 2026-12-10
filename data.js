@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.10 14:28 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 272,
+    "settled_races": 273,
     "bet_races": 141,
-    "skipped_races": 131,
-    "pending_races": 16,
+    "skipped_races": 132,
+    "pending_races": 15,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 31.9,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 69,
-      "skipped": 131,
+      "skipped": 132,
       "hits": 23,
       "hit_rate": 33.3,
       "invest": 45400,
@@ -1794,6 +1794,12 @@ window.K18_DATA = {
       "cum_roi": 76.9,
       "cum_profit": -20450,
       "tooltip": "#272 2026.12.10 (木) 名古屋1R｜累積回収率 76.9%（収支 -20,450円）"
+    },
+    {
+      "label": "園田8R",
+      "cum_roi": 76.9,
+      "cum_profit": -20450,
+      "tooltip": "#273 2026.12.10 (木) 園田8R｜累積回収率 76.9%（収支 -20,450円）"
     }
   ],
   "daily_series": [
@@ -1859,7 +1865,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 76.9,
       "cum_profit": -20450,
-      "tooltip": "12/10｜単日 0.0% / 累積 76.9%（0/8R的中）"
+      "tooltip": "12/10｜単日 0.0% / 累積 76.9%（0/9R的中）"
     }
   ],
   "track_stats": [
@@ -1902,7 +1908,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 38,
+      "races": 39,
       "hits": 9,
       "invest": 10600,
       "return": 6460,
@@ -2126,7 +2132,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202650121007",
+        "latest_race_id": "202650121008",
         "progress_pct": 0.0,
         "multiplier": 0.0,
         "profit": -1000,
@@ -2328,7 +2334,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202650121007",
+            "latest_race_id": "202650121008",
             "progress_pct": 0.0,
             "multiplier": 0.0,
             "profit": -1000,
@@ -2499,7 +2505,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202650121007"
+            "latest_race_id": "202650121008"
           }
         ]
       },
@@ -9301,7 +9307,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202650121007"
+        "latest_race_id": "202650121008"
       }
     ]
   },
@@ -9631,10 +9637,10 @@ window.K18_DATA = {
         "points": 12,
         "cost": 1200,
         "est_hit_prob_pct": 8.14,
-        "settled_legs": 0,
+        "settled_legs": 1,
         "hit_legs": 0,
-        "status": "pending",
-        "status_label": "発走待ち",
+        "status": "missed",
+        "status_label": "終了（0/5R的中）",
         "legs": [
           {
             "leg_no": 1,
@@ -9689,8 +9695,8 @@ window.K18_DATA = {
               }
             ],
             "pick_count": 1,
-            "settled": false,
-            "winner": null,
+            "settled": true,
+            "winner": "09",
             "hit": false
           },
           {
@@ -254674,7 +254680,7 @@ window.K18_DATA = {
           "jockey": "杉浦健太",
           "horse_weight": "450 (-11) 21.6 6",
           "odds": 42.6,
-          "pop_rank": 6,
+          "pop_rank": 8,
           "mark": "",
           "ai_score": 7.62,
           "ai_index": 35.0,
@@ -254733,7 +254739,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 8
+          "pop": 8,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -254744,7 +254751,7 @@ window.K18_DATA = {
           "jockey": "佐々木世",
           "horse_weight": "431 (-6) 6.3 2",
           "odds": 7.9,
-          "pop_rank": 2,
+          "pop_rank": 4,
           "mark": "○",
           "ai_score": 27.94,
           "ai_index": 48.4,
@@ -254805,7 +254812,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -255032,7 +255040,7 @@ window.K18_DATA = {
           "jockey": "土方颯太",
           "horse_weight": "476 (-1) 22.3 7",
           "odds": 14.5,
-          "pop_rank": 8,
+          "pop_rank": 7,
           "mark": "",
           "ai_score": 8.03,
           "ai_index": 35.0,
@@ -255091,7 +255099,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "1"
         }
       ],
       "has_full_runners": true,
@@ -255733,20 +255742,60 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "09",
+        "05",
+        "04"
+      ],
+      "finish_positions": {
+        "09": "1",
+        "05": "2",
+        "04": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "09": 1450
+        },
+        "fukusho": {
+          "09": 380,
+          "05": 250,
+          "04": 630
+        },
+        "wakuren": {
+          "05-08": 1590
+        },
+        "wakutan": {},
+        "umaren": {
+          "05-09": 4310
+        },
+        "wide": {
+          "05-09": 1190,
+          "04-09": 3680,
+          "04-05": 1600
+        },
+        "umatan": {
+          "09-05": 9770
+        },
+        "sanrenpuku": {
+          "04-05-09": 26460
+        },
+        "sanrentan": {
+          "09-05-04": 275760
+        }
+      },
+      "tansho_payout": {
+        "09": 1450
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "中穴EV＋ワイド保険",
-        "label": "（本日の園田チャレンジ終了済み／参考¥400配分）単勝 05：¥200 ／ ワイド 01-05：¥200",
+        "label": "【中穴保険型】単勝 05(40%) ＋ ワイド 05-01(60%)",
         "tickets": [
           {
             "type": "tansho",
