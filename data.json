@@ -2,30 +2,30 @@
   "generated_at": "2026.12.10 17:49 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 282,
-    "bet_races": 145,
+    "settled_races": 283,
+    "bet_races": 146,
     "skipped_races": 137,
-    "pending_races": 6,
+    "pending_races": 5,
     "hits": 49,
     "plus_races": 23,
-    "hit_rate": 33.8,
-    "invest": 92200,
+    "hit_rate": 33.6,
+    "invest": 92800,
     "return": 73770,
-    "profit": -18430,
-    "roi": 80.0,
-    "tansho_roi": 70.5,
+    "profit": -19030,
+    "roi": 79.5,
+    "tansho_roi": 68.7,
     "tansho_hits": 14
   },
   "today_summary": {
     "ymd": "20261210",
     "label": "12/10",
     "is_today": true,
-    "races": 5,
+    "races": 6,
     "hits": 4,
-    "invest": 4200,
+    "invest": 4800,
     "return": 5620,
-    "profit": 1420,
-    "roi": 133.8
+    "profit": 820,
+    "roi": 117.1
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@
       "roi": 89.8
     },
     "NAR": {
-      "races": 73,
+      "races": 74,
       "skipped": 137,
       "hits": 27,
-      "hit_rate": 37.0,
-      "invest": 49000,
+      "hit_rate": 36.5,
+      "invest": 49600,
       "return": 34960,
-      "profit": -14040,
-      "roi": 71.3
+      "profit": -14640,
+      "roi": 70.5
     }
   },
   "race_series": [
@@ -1854,6 +1854,12 @@
       "cum_roi": 80.0,
       "cum_profit": -18430,
       "tooltip": "#282 2026.12.10 (木) 名古屋6R｜累積回収率 80.0%（収支 -18,430円）"
+    },
+    {
+      "label": "名古屋7R",
+      "cum_roi": 79.5,
+      "cum_profit": -19030,
+      "tooltip": "#283 2026.12.10 (木) 名古屋7R｜累積回収率 79.5%（収支 -19,030円）"
     }
   ],
   "daily_series": [
@@ -1916,10 +1922,10 @@
     {
       "ymd": "20261210",
       "label": "12/10",
-      "day_roi": 133.8,
-      "cum_roi": 80.0,
-      "cum_profit": -18430,
-      "tooltip": "12/10｜単日 133.8% / 累積 80.0%（4/18R的中）"
+      "day_roi": 117.1,
+      "cum_roi": 79.5,
+      "cum_profit": -19030,
+      "tooltip": "12/10｜単日 117.1% / 累積 79.5%（4/19R的中）"
     }
   ],
   "track_stats": [
@@ -1980,11 +1986,11 @@
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 42,
+      "races": 43,
       "hits": 2,
-      "invest": 9800,
+      "invest": 10400,
       "return": 3680,
-      "roi": 37.6
+      "roi": 35.4
     },
     {
       "name": "水沢",
@@ -2018,9 +2024,9 @@
     {
       "name": "単勝",
       "hits": 14,
-      "invest": 3700,
+      "invest": 3800,
       "return": 2610,
-      "roi": 70.5
+      "roi": 68.7
     },
     {
       "name": "馬連",
@@ -2032,9 +2038,9 @@
     {
       "name": "ワイド",
       "hits": 14,
-      "invest": 11800,
+      "invest": 12000,
       "return": 5910,
-      "roi": 50.1
+      "roi": 49.2
     },
     {
       "name": "3連複",
@@ -2056,9 +2062,9 @@
       "active_tracks": 1,
       "bust_tracks": 1,
       "total_init": 2000,
-      "total_balance": 1690,
-      "total_profit": -310,
-      "total_multiplier": 0.84
+      "total_balance": 1090,
+      "total_profit": -910,
+      "total_multiplier": 0.55
     },
     "tracks": [
       {
@@ -2067,14 +2073,14 @@
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 1690,
+        "balance": 1090,
         "peak_balance": 1690,
         "status": "active",
-        "races_bet": 4,
+        "races_bet": 5,
         "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 3,
-        "total_stake": 1500,
+        "total_stake": 2100,
         "total_return": 2190,
         "cleared_at": null,
         "history": [
@@ -2135,12 +2141,24 @@
               "ワイド 06-10（¥200→¥480）",
               "馬連 06-10（¥100→¥400）"
             ]
+          },
+          {
+            "race_id": "202648121007",
+            "race_num": "7R",
+            "race_name": "敦盛賞(C)",
+            "label": "7R 敦盛賞(C)",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 1090,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202648121006",
-        "progress_pct": 33.8,
-        "multiplier": 1.69,
-        "profit": 690,
+        "latest_race_id": "202648121007",
+        "progress_pct": 21.8,
+        "multiplier": 1.09,
+        "profit": 90,
         "recent": [
           {
             "race_id": "202648121001",
@@ -2199,6 +2217,18 @@
               "ワイド 06-10（¥200→¥480）",
               "馬連 06-10（¥100→¥400）"
             ]
+          },
+          {
+            "race_id": "202648121007",
+            "race_num": "7R",
+            "race_name": "敦盛賞(C)",
+            "label": "7R 敦盛賞(C)",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 1090,
+            "hit": false,
+            "hits_detail": []
           }
         ]
       },
@@ -2346,9 +2376,9 @@
           "active_tracks": 1,
           "bust_tracks": 1,
           "total_init": 2000,
-          "total_balance": 1690,
-          "total_profit": -310,
-          "total_multiplier": 0.84
+          "total_balance": 1090,
+          "total_profit": -910,
+          "total_multiplier": 0.55
         },
         "tracks": [
           {
@@ -2357,14 +2387,14 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 1690,
+            "balance": 1090,
             "peak_balance": 1690,
             "status": "active",
-            "races_bet": 4,
+            "races_bet": 5,
             "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 3,
-            "total_stake": 1500,
+            "total_stake": 2100,
             "total_return": 2190,
             "cleared_at": null,
             "history": [
@@ -2425,12 +2455,24 @@
                   "ワイド 06-10（¥200→¥480）",
                   "馬連 06-10（¥100→¥400）"
                 ]
+              },
+              {
+                "race_id": "202648121007",
+                "race_num": "7R",
+                "race_name": "敦盛賞(C)",
+                "label": "7R 敦盛賞(C)",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 1090,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202648121006",
-            "progress_pct": 33.8,
-            "multiplier": 1.69,
-            "profit": 690,
+            "latest_race_id": "202648121007",
+            "progress_pct": 21.8,
+            "multiplier": 1.09,
+            "profit": 90,
             "recent": [
               {
                 "race_id": "202648121001",
@@ -2489,6 +2531,18 @@
                   "ワイド 06-10（¥200→¥480）",
                   "馬連 06-10（¥100→¥400）"
                 ]
+              },
+              {
+                "race_id": "202648121007",
+                "race_num": "7R",
+                "race_name": "敦盛賞(C)",
+                "label": "7R 敦盛賞(C)",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 1090,
+                "hit": false,
+                "hits_detail": []
               }
             ]
           },
@@ -2634,14 +2688,14 @@
             "category": "NAR",
             "status": "active",
             "tone_badge": "プラス終了",
-            "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,690（1.69倍）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦4R（的中3R・見送り2R）で、軍資金¥1,000を¥1,690（1.69倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
+            "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,090（1.09倍）",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中3R・見送り2R）で、軍資金¥1,000を¥1,090（1.09倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
             "highlight": "勝負のハイライトは 5R C8組。賭け金¥500に対し払戻¥880（収支+380円）を叩き出し、残高を¥1,690まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1690,
+            "balance": 1090,
             "peak_balance": 1690,
-            "multiplier": 1.69,
-            "races_bet": 4,
+            "multiplier": 1.09,
+            "races_bet": 5,
             "races_skipped": 2,
             "hits": 3,
             "timeline": [
@@ -2702,9 +2756,21 @@
                   "ワイド 06-10（¥200→¥480）",
                   "馬連 06-10（¥100→¥400）"
                 ]
+              },
+              {
+                "race_id": "202648121007",
+                "race_num": "7R",
+                "race_name": "敦盛賞(C)",
+                "label": "7R 敦盛賞(C)",
+                "stake": 600,
+                "return": 0,
+                "delta": -600,
+                "balance": 1090,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202648121006"
+            "latest_race_id": "202648121007"
           },
           {
             "ymd": "20261210",
@@ -9930,14 +9996,14 @@
         "category": "NAR",
         "status": "active",
         "tone_badge": "プラス終了",
-        "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,690（1.69倍）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦4R（的中3R・見送り2R）で、軍資金¥1,000を¥1,690（1.69倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
+        "headline": "📈【2026.12.10 名古屋】プラス収支フィニッシュ！¥1,000 → ¥1,090（1.09倍）",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中3R・見送り2R）で、軍資金¥1,000を¥1,090（1.09倍／最高¥1,690）まで伸ばしてプラス圏で終了しました。",
         "highlight": "勝負のハイライトは 5R C8組。賭け金¥500に対し払戻¥880（収支+380円）を叩き出し、残高を¥1,690まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1690,
+        "balance": 1090,
         "peak_balance": 1690,
-        "multiplier": 1.69,
-        "races_bet": 4,
+        "multiplier": 1.09,
+        "races_bet": 5,
         "races_skipped": 2,
         "hits": 3,
         "timeline": [
@@ -9998,9 +10064,21 @@
               "ワイド 06-10（¥200→¥480）",
               "馬連 06-10（¥100→¥400）"
             ]
+          },
+          {
+            "race_id": "202648121007",
+            "race_num": "7R",
+            "race_name": "敦盛賞(C)",
+            "label": "7R 敦盛賞(C)",
+            "stake": 600,
+            "return": 0,
+            "delta": -600,
+            "balance": 1090,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202648121006"
+        "latest_race_id": "202648121007"
       },
       {
         "ymd": "20261210",
@@ -254951,7 +255029,7 @@
           "jockey": "細川智史",
           "horse_weight": "387 (+1) 5.7 4",
           "odds": 5.8,
-          "pop_rank": 3,
+          "pop_rank": 4,
           "mark": "",
           "ai_score": 26.25,
           "ai_index": 69.1,
@@ -255012,7 +255090,8 @@
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -255310,7 +255389,7 @@
           "jockey": "望月洵輝",
           "horse_weight": "518 (-3) 3.3 1",
           "odds": 4.4,
-          "pop_rank": 1,
+          "pop_rank": 2,
           "mark": "◎",
           "ai_score": 39.82,
           "ai_index": 97.0,
@@ -255372,7 +255451,8 @@
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -255455,7 +255535,7 @@
           "jockey": "小笠原羚",
           "horse_weight": "511 (+2) 3.9 2",
           "odds": 2.0,
-          "pop_rank": 2,
+          "pop_rank": 1,
           "mark": "△",
           "ai_score": 24.54,
           "ai_index": 65.5,
@@ -255517,7 +255597,8 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         }
       ],
       "has_full_runners": true,
@@ -256316,23 +256397,65 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "12",
+        "10",
+        "05"
+      ],
+      "finish_positions": {
+        "12": "1",
+        "10": "2",
+        "05": "3"
+      },
+      "invest": 600,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "12": 200
+        },
+        "fukusho": {
+          "12": 130,
+          "10": 130,
+          "05": 110
+        },
+        "wakuren": {
+          "07-08": 320
+        },
+        "wakutan": {},
+        "umaren": {
+          "10-12": 370
+        },
+        "wide": {
+          "10-12": 190,
+          "05-12": 210,
+          "05-10": 240
+        },
+        "umatan": {
+          "12-10": 510
+        },
+        "sanrenpuku": {
+          "05-10-12": 410
+        },
+        "sanrentan": {
+          "12-10-05": 1250
+        }
+      },
+      "tansho_payout": {
+        "12": 200
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥600（残高¥1,690から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 600,
-        "balance_before": 1690
+        "return": 0,
+        "balance_before": 1690,
+        "balance_after": 1090
       },
       "confidence_rank": {
         "rank": "S",
