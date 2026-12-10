@@ -1,144 +1,144 @@
 {
-  "updated_at": "2026-12-09T08:55:29.276639+09:00",
-  "target_ymd": "20261209",
-  "target_date": "2026.12.09(水)",
+  "updated_at": "2026-12-10T10:28:39.200301+09:00",
+  "target_ymd": "20261210",
+  "target_date": "2026.12.10(木)",
   "site_url": "https://k18ailab-ops.github.io/",
   "note_morning_url": "https://k18ailab-ops.github.io/note_morning.md",
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_morning_cover.png",
-  "note_title": "【2026.12.09(水) 競馬AIラボ】本日の注目3レース＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
+  "note_title": "【2026.12.10(木) 競馬AIラボ】本日の注目3レース＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
   "picks": [
     {
-      "race_id": "202636120911",
-      "category": "NAR",
-      "track": "水沢",
-      "race_num": "11R",
-      "race_name": "仲冬特別(A)",
-      "surface": "ダ",
-      "distance": 1600,
-      "post_time": "16:25",
-      "field_size": 12,
-      "has_odds": true,
-      "margin": 14.4,
-      "top3": [
-        {
-          "mark": "◎",
-          "horse_num": 5,
-          "horse_name": "シマサンブラック",
-          "jockey_name": "村上忍",
-          "odds": 3.5,
-          "pred_win_prob": 0.3062,
-          "pred_top3_prob": 0.5543,
-          "horse_prev_runs": 5
-        },
-        {
-          "mark": "○",
-          "horse_num": 7,
-          "horse_name": "ジョリーロジャー",
-          "jockey_name": "山本政聡",
-          "odds": 4.8,
-          "pred_win_prob": 0.1622,
-          "pred_top3_prob": 0.4195,
-          "horse_prev_runs": 2
-        },
-        {
-          "mark": "▲",
-          "horse_num": 4,
-          "horse_name": "サンエイブレーヴ",
-          "jockey_name": "坂井瑛音",
-          "odds": 6.1,
-          "pred_win_prob": 0.1362,
-          "pred_top3_prob": 0.329,
-          "horse_prev_runs": 5
-        }
-      ]
-    },
-    {
-      "race_id": "202650120912",
+      "race_id": "202650121012",
       "category": "NAR",
       "track": "園田",
       "race_num": "12R",
-      "race_name": "ノースポール賞B2",
+      "race_name": "C1",
       "surface": "ダ",
       "distance": 1400,
       "post_time": "16:40",
-      "field_size": 12,
+      "field_size": 11,
       "has_odds": true,
-      "margin": 21.7,
+      "margin": 45.9,
       "top3": [
         {
           "mark": "◎",
-          "horse_num": 3,
-          "horse_name": "サンライズナスカ",
-          "jockey_name": "土方颯太",
-          "odds": 2.3,
-          "pred_win_prob": 0.4036,
-          "pred_top3_prob": 0.6242,
-          "horse_prev_runs": 3
-        },
-        {
-          "mark": "○",
           "horse_num": 8,
-          "horse_name": "ダノンワンナップ",
+          "horse_name": "クラウンハート",
           "jockey_name": "吉村智洋",
-          "odds": 4.7,
-          "pred_win_prob": 0.1863,
-          "pred_top3_prob": 0.5055,
+          "odds": 1.4,
+          "pred_win_prob": 0.6352,
+          "pred_top3_prob": 0.7934,
           "horse_prev_runs": 2
         },
         {
+          "mark": "○",
+          "horse_num": 4,
+          "horse_name": "セラサイト",
+          "jockey_name": "小牧太",
+          "odds": 3.8,
+          "pred_win_prob": 0.1759,
+          "pred_top3_prob": 0.5545,
+          "horse_prev_runs": 4
+        },
+        {
           "mark": "▲",
-          "horse_num": 6,
-          "horse_name": "エイシンケプラー",
-          "jockey_name": "長尾翼玖",
-          "odds": 6.7,
-          "pred_win_prob": 0.0875,
-          "pred_top3_prob": 0.3441,
+          "horse_num": 11,
+          "horse_name": "エポカリーナ",
+          "jockey_name": "下原理",
+          "odds": 8.1,
+          "pred_win_prob": 0.0685,
+          "pred_top3_prob": 0.4467,
           "horse_prev_runs": 1
         }
       ]
     },
     {
-      "race_id": "202648120911",
+      "race_id": "202648121007",
       "category": "NAR",
       "track": "名古屋",
-      "race_num": "11R",
-      "race_name": "寒牡丹特別(A)",
+      "race_num": "7R",
+      "race_name": "敦盛賞(C)",
       "surface": "ダ",
-      "distance": 1700,
-      "post_time": "19:50",
+      "distance": 1400,
+      "post_time": "17:40",
       "field_size": 12,
       "has_odds": true,
-      "margin": 42.4,
+      "margin": 43.6,
       "top3": [
         {
           "mark": "◎",
-          "horse_num": 6,
-          "horse_name": "スイッチブレード",
-          "jockey_name": "大畑雅章",
+          "horse_num": 10,
+          "horse_name": "ウインエンブレム",
+          "jockey_name": "望月洵輝",
           "odds": 1.6,
-          "pred_win_prob": 0.5308,
-          "pred_top3_prob": 0.7409,
-          "horse_prev_runs": 2
+          "pred_win_prob": 0.5579,
+          "pred_top3_prob": 0.7286,
+          "horse_prev_runs": 6
         },
         {
           "mark": "○",
-          "horse_num": 11,
-          "horse_name": "レイジングスラスト",
-          "jockey_name": "丸野勝虎",
-          "odds": 8.1,
-          "pred_win_prob": 0.1066,
-          "pred_top3_prob": 0.3676,
-          "horse_prev_runs": 2
+          "horse_num": 5,
+          "horse_name": "クライナリーゼ",
+          "jockey_name": "細川智史",
+          "odds": 6.1,
+          "pred_win_prob": 0.1214,
+          "pred_top3_prob": 0.4466,
+          "horse_prev_runs": 6
         },
         {
           "mark": "▲",
-          "horse_num": 8,
-          "horse_name": "ノボリユーミン",
+          "horse_num": 6,
+          "horse_name": "ハイグッドエース",
+          "jockey_name": "松本一心",
+          "odds": 9.2,
+          "pred_win_prob": 0.0662,
+          "pred_top3_prob": 0.2832,
+          "horse_prev_runs": 7
+        }
+      ]
+    },
+    {
+      "race_id": "202648121010",
+      "category": "NAR",
+      "track": "名古屋",
+      "race_num": "10R",
+      "race_name": "桜錦特別(A)",
+      "surface": "ダ",
+      "distance": 1500,
+      "post_time": "19:25",
+      "field_size": 10,
+      "has_odds": true,
+      "margin": 35.9,
+      "top3": [
+        {
+          "mark": "◎",
+          "horse_num": 9,
+          "horse_name": "エイシンガウディ",
+          "jockey_name": "望月洵輝",
+          "odds": 1.6,
+          "pred_win_prob": 0.526,
+          "pred_top3_prob": 0.6968,
+          "horse_prev_runs": 1
+        },
+        {
+          "mark": "○",
+          "horse_num": 5,
+          "horse_name": "ソーラレイ",
           "jockey_name": "今井貴大",
-          "odds": 8.9,
-          "pred_win_prob": 0.0906,
-          "pred_top3_prob": 0.3943,
-          "horse_prev_runs": 2
+          "odds": 5.8,
+          "pred_win_prob": 0.1666,
+          "pred_top3_prob": 0.4313,
+          "horse_prev_runs": 3
+        },
+        {
+          "mark": "▲",
+          "horse_num": 2,
+          "horse_name": "ザイツィンガー",
+          "jockey_name": "丸野勝虎",
+          "odds": 11.6,
+          "pred_win_prob": 0.0661,
+          "pred_top3_prob": 0.3621,
+          "horse_prev_runs": 1
         }
       ]
     }
@@ -147,334 +147,14 @@
     "win5": [],
     "loto5": [
       {
-        "ticket_id": "LOTO5_20261209_水沢",
+        "ticket_id": "LOTO5_20261210_園田",
         "game_type": "LOTO5",
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
-        "label": "水沢 LOTO5（8R〜12R）",
-        "points": 8,
-        "cost": 800,
-        "est_hit_prob_pct": 3.79,
-        "settled_legs": 0,
-        "hit_legs": 0,
-        "status": "pending",
-        "status_label": "発走待ち",
-        "legs": [
-          {
-            "leg_no": 1,
-            "race_id": "202636120908",
-            "track": "水沢",
-            "race_num": "8R",
-            "race_name": "C1",
-            "post_time": "14:35",
-            "picks": [
-              {
-                "num": "06",
-                "name": "ファーザーアウェイ",
-                "mark": "◎",
-                "odds": 2.1
-              },
-              {
-                "num": "09",
-                "name": "トゥーナフラワー",
-                "mark": "○",
-                "odds": 3.1
-              }
-            ],
-            "candidates": [
-              {
-                "num": "06",
-                "name": "ファーザーアウェイ",
-                "mark": "◎",
-                "odds": 2.1,
-                "prob": 0.4155
-              },
-              {
-                "num": "09",
-                "name": "トゥーナフラワー",
-                "mark": "○",
-                "odds": 3.1,
-                "prob": 0.3087
-              },
-              {
-                "num": "02",
-                "name": "ゴールデンレディー",
-                "mark": "▲",
-                "odds": 7.1,
-                "prob": 0.0713
-              },
-              {
-                "num": "05",
-                "name": "オロスコピオ",
-                "mark": "△",
-                "odds": 11.9,
-                "prob": 0.0583
-              },
-              {
-                "num": "07",
-                "name": "ジェイケイミリミリ",
-                "mark": "☆",
-                "odds": 15.0,
-                "prob": 0.0386
-              }
-            ],
-            "pick_count": 2,
-            "settled": false,
-            "winner": null,
-            "hit": false
-          },
-          {
-            "leg_no": 2,
-            "race_id": "202636120909",
-            "track": "水沢",
-            "race_num": "9R",
-            "race_name": "C1",
-            "post_time": "15:15",
-            "picks": [
-              {
-                "num": "01",
-                "name": "リュウノソウル",
-                "mark": "◎",
-                "odds": 2.5
-              }
-            ],
-            "candidates": [
-              {
-                "num": "01",
-                "name": "リュウノソウル",
-                "mark": "◎",
-                "odds": 2.5,
-                "prob": 0.3992
-              },
-              {
-                "num": "09",
-                "name": "ヒロシゲウェーブ",
-                "mark": "○",
-                "odds": 3.8,
-                "prob": 0.2013
-              },
-              {
-                "num": "11",
-                "name": "ハーツケリー",
-                "mark": "▲",
-                "odds": 6.5,
-                "prob": 0.0814
-              },
-              {
-                "num": "12",
-                "name": "キャスパン",
-                "mark": "△",
-                "odds": 10.2,
-                "prob": 0.0649
-              },
-              {
-                "num": "07",
-                "name": "ラブリーファンク",
-                "mark": "☆",
-                "odds": 12.9,
-                "prob": 0.0426
-              }
-            ],
-            "pick_count": 1,
-            "settled": false,
-            "winner": null,
-            "hit": false
-          },
-          {
-            "leg_no": 3,
-            "race_id": "202636120910",
-            "track": "水沢",
-            "race_num": "10R",
-            "race_name": "C1",
-            "post_time": "15:50",
-            "picks": [
-              {
-                "num": "02",
-                "name": "スマイルディシー",
-                "mark": "◎",
-                "odds": 1.6
-              }
-            ],
-            "candidates": [
-              {
-                "num": "02",
-                "name": "スマイルディシー",
-                "mark": "◎",
-                "odds": 1.6,
-                "prob": 0.5555
-              },
-              {
-                "num": "12",
-                "name": "シンシア",
-                "mark": "○",
-                "odds": 5.2,
-                "prob": 0.1863
-              },
-              {
-                "num": "05",
-                "name": "マルケイロジャー",
-                "mark": "▲",
-                "odds": 10.4,
-                "prob": 0.0706
-              },
-              {
-                "num": "03",
-                "name": "ジュンハンス",
-                "mark": "△",
-                "odds": 7.6,
-                "prob": 0.066
-              },
-              {
-                "num": "08",
-                "name": "シュガーストーン",
-                "mark": "☆",
-                "odds": 16.7,
-                "prob": 0.0329
-              }
-            ],
-            "pick_count": 1,
-            "settled": false,
-            "winner": null,
-            "hit": false
-          },
-          {
-            "leg_no": 4,
-            "race_id": "202636120911",
-            "track": "水沢",
-            "race_num": "11R",
-            "race_name": "仲冬特別(A)",
-            "post_time": "16:25",
-            "picks": [
-              {
-                "num": "05",
-                "name": "シマサンブラック",
-                "mark": "◎",
-                "odds": 3.5
-              },
-              {
-                "num": "07",
-                "name": "ジョリーロジャー",
-                "mark": "○",
-                "odds": 4.8
-              }
-            ],
-            "candidates": [
-              {
-                "num": "05",
-                "name": "シマサンブラック",
-                "mark": "◎",
-                "odds": 3.5,
-                "prob": 0.3062
-              },
-              {
-                "num": "07",
-                "name": "ジョリーロジャー",
-                "mark": "○",
-                "odds": 4.8,
-                "prob": 0.1622
-              },
-              {
-                "num": "04",
-                "name": "サンエイブレーヴ",
-                "mark": "▲",
-                "odds": 6.1,
-                "prob": 0.1362
-              },
-              {
-                "num": "10",
-                "name": "フレイムウィングス",
-                "mark": "△",
-                "odds": 9.8,
-                "prob": 0.0653
-              },
-              {
-                "num": "09",
-                "name": "ゲームアップロード",
-                "mark": "☆",
-                "odds": 9.6,
-                "prob": 0.0633
-              }
-            ],
-            "pick_count": 2,
-            "settled": false,
-            "winner": null,
-            "hit": false
-          },
-          {
-            "leg_no": 5,
-            "race_id": "202636120912",
-            "track": "水沢",
-            "race_num": "12R",
-            "race_name": "師走特別(A)",
-            "post_time": "17:00",
-            "picks": [
-              {
-                "num": "12",
-                "name": "プリンスミノル",
-                "mark": "◎",
-                "odds": 3.0
-              },
-              {
-                "num": "06",
-                "name": "イタズラベガ",
-                "mark": "○",
-                "odds": 5.7
-              }
-            ],
-            "candidates": [
-              {
-                "num": "12",
-                "name": "プリンスミノル",
-                "mark": "◎",
-                "odds": 3.0,
-                "prob": 0.2993
-              },
-              {
-                "num": "06",
-                "name": "イタズラベガ",
-                "mark": "○",
-                "odds": 5.7,
-                "prob": 0.2045
-              },
-              {
-                "num": "04",
-                "name": "ボウトロイ",
-                "mark": "▲",
-                "odds": 6.0,
-                "prob": 0.0971
-              },
-              {
-                "num": "09",
-                "name": "ソラーロ",
-                "mark": "△",
-                "odds": 10.7,
-                "prob": 0.0944
-              },
-              {
-                "num": "10",
-                "name": "シンヨモギネス",
-                "mark": "☆",
-                "odds": 5.4,
-                "prob": 0.0865
-              }
-            ],
-            "pick_count": 2,
-            "settled": false,
-            "winner": null,
-            "hit": false
-          }
-        ],
-        "track": "水沢"
-      },
-      {
-        "ticket_id": "LOTO5_20261209_園田",
-        "game_type": "LOTO5",
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
+        "ymd": "20261210",
+        "date_disp": "2026.12.10",
         "label": "園田 LOTO5（8R〜12R）",
-        "points": 2,
-        "cost": 200,
-        "est_hit_prob_pct": 3.55,
+        "points": 1,
+        "cost": 100,
+        "est_hit_prob_pct": 6.17,
         "settled_legs": 0,
         "hit_legs": 0,
         "status": "pending",
@@ -482,54 +162,54 @@
         "legs": [
           {
             "leg_no": 1,
-            "race_id": "202650120908",
+            "race_id": "202650121008",
             "track": "園田",
             "race_num": "8R",
-            "race_name": "C1",
+            "race_name": "C2",
             "post_time": "14:20",
             "picks": [
               {
-                "num": "01",
-                "name": "チヨ",
+                "num": "02",
+                "name": "バフェ",
                 "mark": "◎",
                 "odds": 1.6
               }
             ],
             "candidates": [
               {
-                "num": "01",
-                "name": "チヨ",
+                "num": "02",
+                "name": "バフェ",
                 "mark": "◎",
                 "odds": 1.6,
-                "prob": 0.4571
+                "prob": 0.5406
               },
               {
-                "num": "05",
-                "name": "ジョーカー",
+                "num": "01",
+                "name": "ルヴァロワール",
                 "mark": "○",
-                "odds": 5.2,
-                "prob": 0.2443
-              },
-              {
-                "num": "02",
-                "name": "マルベック",
-                "mark": "▲",
-                "odds": 4.8,
-                "prob": 0.1532
+                "odds": 2.3,
+                "prob": 0.2748
               },
               {
                 "num": "06",
-                "name": "クレイズシネマ",
-                "mark": "△",
-                "odds": 8.5,
-                "prob": 0.0706
+                "name": "シュトローム",
+                "mark": "▲",
+                "odds": 8.4,
+                "prob": 0.0849
               },
               {
-                "num": "07",
-                "name": "メイショウジンソウ",
+                "num": "05",
+                "name": "グランキンバリー",
+                "mark": "△",
+                "odds": 13.1,
+                "prob": 0.0489
+              },
+              {
+                "num": "03",
+                "name": "アウローラルミエル",
                 "mark": "☆",
-                "odds": 21.1,
-                "prob": 0.0341
+                "odds": null,
+                "prob": 0.0131
               }
             ],
             "pick_count": 1,
@@ -539,54 +219,54 @@
           },
           {
             "leg_no": 2,
-            "race_id": "202650120909",
+            "race_id": "202650121009",
             "track": "園田",
             "race_num": "9R",
-            "race_name": "C2一",
+            "race_name": "C2",
             "post_time": "14:55",
             "picks": [
               {
-                "num": "02",
-                "name": "エンドレステイル",
+                "num": "10",
+                "name": "ジーベローチェ",
                 "mark": "◎",
-                "odds": 1.3
+                "odds": 1.5
               }
             ],
             "candidates": [
               {
-                "num": "02",
-                "name": "エンドレステイル",
+                "num": "10",
+                "name": "ジーベローチェ",
                 "mark": "◎",
-                "odds": 1.3,
-                "prob": 0.7266
-              },
-              {
-                "num": "08",
-                "name": "ソレム",
-                "mark": "○",
-                "odds": 9.0,
-                "prob": 0.0779
-              },
-              {
-                "num": "05",
-                "name": "サマーエンジェル",
-                "mark": "▲",
-                "odds": 6.3,
-                "prob": 0.0568
-              },
-              {
-                "num": "03",
-                "name": "ユナモンスター",
-                "mark": "△",
-                "odds": 13.2,
-                "prob": 0.0429
+                "odds": 1.5,
+                "prob": 0.5704
               },
               {
                 "num": "06",
-                "name": "バクレツマホウ",
+                "name": "クロボタン",
+                "mark": "○",
+                "odds": 5.2,
+                "prob": 0.1457
+              },
+              {
+                "num": "07",
+                "name": "ザセンチュリー",
+                "mark": "▲",
+                "odds": 5.9,
+                "prob": 0.1196
+              },
+              {
+                "num": "09",
+                "name": "アイルトン",
+                "mark": "△",
+                "odds": 11.8,
+                "prob": 0.0543
+              },
+              {
+                "num": "03",
+                "name": "ホワイトラバーズ",
                 "mark": "☆",
-                "odds": 23.5,
-                "prob": 0.0299
+                "odds": 20.8,
+                "prob": 0.031
               }
             ],
             "pick_count": 1,
@@ -596,54 +276,54 @@
           },
           {
             "leg_no": 3,
-            "race_id": "202650120910",
+            "race_id": "202650121010",
             "track": "園田",
             "race_num": "10R",
-            "race_name": "スノードロップ賞C2一",
+            "race_name": "JAみのり 酒米の王様 山田錦杯C2一",
             "post_time": "15:30",
             "picks": [
               {
-                "num": "10",
-                "name": "キングズテイル",
+                "num": "09",
+                "name": "ベルラフィネ",
                 "mark": "◎",
-                "odds": 1.6
+                "odds": 1.4
               }
             ],
             "candidates": [
               {
-                "num": "10",
-                "name": "キングズテイル",
+                "num": "09",
+                "name": "ベルラフィネ",
                 "mark": "◎",
-                "odds": 1.6,
-                "prob": 0.5496
+                "odds": 1.4,
+                "prob": 0.6637
               },
               {
-                "num": "07",
-                "name": "ジェットエアー",
+                "num": "01",
+                "name": "リーデレ",
                 "mark": "○",
-                "odds": 7.5,
-                "prob": 0.1463
-              },
-              {
-                "num": "04",
-                "name": "タガノミトゥンドゥ",
-                "mark": "▲",
-                "odds": 4.7,
-                "prob": 0.1158
+                "odds": 7.9,
+                "prob": 0.1023
               },
               {
                 "num": "06",
-                "name": "ベストマリア",
-                "mark": "△",
-                "odds": 14.0,
-                "prob": 0.0428
+                "name": "エラガバリウム",
+                "mark": "▲",
+                "odds": 5.1,
+                "prob": 0.0976
               },
               {
-                "num": "08",
-                "name": "ミコカスターニャ",
+                "num": "10",
+                "name": "サトノグラン",
+                "mark": "△",
+                "odds": 14.5,
+                "prob": 0.0399
+              },
+              {
+                "num": "03",
+                "name": "クロワール",
                 "mark": "☆",
-                "odds": 17.0,
-                "prob": 0.0369
+                "odds": 17.4,
+                "prob": 0.0323
               }
             ],
             "pick_count": 1,
@@ -653,117 +333,111 @@
           },
           {
             "leg_no": 4,
-            "race_id": "202650120911",
+            "race_id": "202650121011",
             "track": "園田",
             "race_num": "11R",
-            "race_name": "園田金盃重賞",
+            "race_name": "兵庫馬事畜産特別A2B1",
             "post_time": "16:05",
             "picks": [
               {
-                "num": "10",
-                "name": "ゴッドフェンサー",
+                "num": "05",
+                "name": "ワーイズオーバー",
                 "mark": "◎",
-                "odds": 2.7
-              },
-              {
-                "num": "08",
-                "name": "オケマル",
-                "mark": "○",
-                "odds": 4.1
+                "odds": 2.0
               }
             ],
             "candidates": [
               {
-                "num": "10",
-                "name": "ゴッドフェンサー",
-                "mark": "◎",
-                "odds": 2.7,
-                "prob": 0.2882
-              },
-              {
-                "num": "08",
-                "name": "オケマル",
-                "mark": "○",
-                "odds": 4.1,
-                "prob": 0.1943
-              },
-              {
                 "num": "05",
-                "name": "ミルトイブニング",
-                "mark": "▲",
-                "odds": 6.4,
-                "prob": 0.1291
+                "name": "ワーイズオーバー",
+                "mark": "◎",
+                "odds": 2.0,
+                "prob": 0.4745
               },
               {
                 "num": "11",
-                "name": "ダンテバローズ",
-                "mark": "△",
-                "odds": 9.5,
-                "prob": 0.1048
+                "name": "トモジャシック",
+                "mark": "○",
+                "odds": 4.5,
+                "prob": 0.1344
               },
               {
                 "num": "06",
-                "name": "エイシンレオ",
+                "name": "ゼンダンスカイ",
+                "mark": "▲",
+                "odds": 7.0,
+                "prob": 0.1136
+              },
+              {
+                "num": "09",
+                "name": "ベラジオウマムスコ",
+                "mark": "△",
+                "odds": 9.0,
+                "prob": 0.0764
+              },
+              {
+                "num": "12",
+                "name": "ファンシンレディー",
                 "mark": "☆",
-                "odds": 8.1,
-                "prob": 0.0952
+                "odds": 12.4,
+                "prob": 0.0601
               }
             ],
-            "pick_count": 2,
+            "pick_count": 1,
             "settled": false,
             "winner": null,
             "hit": false
           },
           {
             "leg_no": 5,
-            "race_id": "202650120912",
+            "race_id": "202650121012",
             "track": "園田",
             "race_num": "12R",
-            "race_name": "ノースポール賞B2",
+            "race_name": "C1",
             "post_time": "16:40",
             "picks": [
               {
-                "num": "03",
-                "name": "サンライズナスカ",
+                "num": "08",
+                "name": "クラウンハート",
                 "mark": "◎",
-                "odds": 2.3
+                "odds": 1.4
               }
             ],
             "candidates": [
               {
-                "num": "03",
-                "name": "サンライズナスカ",
-                "mark": "◎",
-                "odds": 2.3,
-                "prob": 0.4036
-              },
-              {
                 "num": "08",
-                "name": "ダノンワンナップ",
+                "name": "クラウンハート",
+                "mark": "◎",
+                "odds": 1.4,
+                "prob": 0.6352
+              },
+              {
+                "num": "04",
+                "name": "セラサイト",
                 "mark": "○",
-                "odds": 4.7,
-                "prob": 0.1863
-              },
-              {
-                "num": "06",
-                "name": "エイシンケプラー",
-                "mark": "▲",
-                "odds": 6.7,
-                "prob": 0.0875
-              },
-              {
-                "num": "07",
-                "name": "アストラッド",
-                "mark": "△",
-                "odds": 12.0,
-                "prob": 0.0681
+                "odds": 3.8,
+                "prob": 0.1759
               },
               {
                 "num": "11",
-                "name": "スティールブライト",
+                "name": "エポカリーナ",
+                "mark": "▲",
+                "odds": 8.1,
+                "prob": 0.0685
+              },
+              {
+                "num": "06",
+                "name": "チャンチャン",
+                "mark": "△",
+                "odds": 14.2,
+                "prob": 0.0288
+              },
+              {
+                "num": "05",
+                "name": "レゾンドゥスリール",
                 "mark": "☆",
-                "odds": 13.0,
-                "prob": 0.066
+                "odds": 25.2,
+                "prob": 0.0275
               }
             ],
             "pick_count": 1,
@@ -776,6 +450,6 @@
       }
     ]
   },
-  "x_post_text": "☀️【12/9(水) 競馬AIラボ 朝の注目3レース】\n① 水沢11R 仲冬特別(A)(16:25)\n　◎05 シマサンブラック(村上忍)\n② 園田12R ノースポール賞B2(16:40)\n　◎03 サンライズナスカ(土方颯太)\n③ 名古屋11R 寒牡丹特別(A)(19:50)\n　◎06 スイッチブレード(大畑雅章)\n🎯水沢 LOTO5（8R〜12R） 8点予想も公開中\n\n最終買い目(¥1,000 EV判定)＆WIN5/LOTO5はHPで無料公開👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #地方競馬 #中央競馬",
-  "instagram_caption": "☀️【2026.12.09(水) 競馬AIラボ｜朝の注目3レース】\n\n■ 水沢11R 仲冬特別(A)（16:25発走）\n◎ 05 シマサンブラック（村上忍）\n○ 07 ジョリーロジャー（山本政聡）\n\n■ 園田12R ノースポール賞B2（16:40発走）\n◎ 03 サンライズナスカ（土方颯太）\n○ 08 ダノンワンナップ（吉村智洋）\n\n■ 名古屋11R 寒牡丹特別(A)（19:50発走）\n◎ 06 スイッチブレード（大畑雅章）\n○ 11 レイジングスラスト（丸野勝虎）\n\n🎯【本日の WIN5 / LOTO5 朝イチAIフォーメーション】\n・水沢 LOTO5（8R〜12R）（8点 / ¥800）：06/09 × 01 × 02 × 05/07 × 12/06\n・園田 LOTO5（8R〜12R）（2点 / ¥200）：01 × 02 × 10 × 10/08 × 03\n\n最終的な買い目（1レース¥1,000 EV判定）と全レース無料馬柱は、発走15分前にプロフィールの公式HPへ自動公開📊\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #オッズパーク #WIN5 #LOTO5"
+  "x_post_text": "☀️【12/10(木) 競馬AIラボ 朝の注目3レース】\n① 園田12R C1(16:40)\n　◎08 クラウンハート(吉村智洋)\n② 名古屋7R 敦盛賞(C)(17:40)\n　◎10 ウインエンブレム(望月洵輝)\n③ 名古屋10R 桜錦特別(A)(19:25)\n　◎09 エイシンガウディ(望月洵輝)\n🎯園田 LOTO5（8R〜12R） 1点予想も公開中\n\n最終買い目(¥1,000 EV判定)＆WIN5/LOTO5はHPで無料公開👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #地方競馬 #中央競馬",
+  "instagram_caption": "☀️【2026.12.10(木) 競馬AIラボ｜朝の注目3レース】\n\n■ 園田12R C1（16:40発走）\n◎ 08 クラウンハート（吉村智洋）\n○ 04 セラサイト（小牧太）\n\n■ 名古屋7R 敦盛賞(C)（17:40発走）\n◎ 10 ウインエンブレム（望月洵輝）\n○ 05 クライナリーゼ（細川智史）\n\n■ 名古屋10R 桜錦特別(A)（19:25発走）\n◎ 09 エイシンガウディ（望月洵輝）\n○ 05 ソーラレイ（今井貴大）\n\n🎯【本日の WIN5 / LOTO5 朝イチAIフォーメーション】\n・園田 LOTO5（8R〜12R）（1点 / ¥100）：02 × 10 × 09 × 05 × 08\n\n最終的な買い目（1レース¥1,000 EV判定）と全レース無料馬柱は、発走15分前にプロフィールの公式HPへ自動公開📊\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #オッズパーク #WIN5 #LOTO5"
 }
