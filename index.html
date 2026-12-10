@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261210144545" />
+  <link rel="stylesheet" href="./style.css?v=20261210144708" />
 </head>
 <body class="portal-body">
   <!-- ポータル 2段ヘッダー（1段目：ブランド＆SNS / 2段目：ブルーメインタブバー） -->
@@ -22,7 +22,7 @@
           <img src="./k18_icon.png?v=20261209" alt="K18 競馬AIラボ" width="42" height="42" class="portal-brand-icon" />
           <div class="portal-brand-text">
             <strong>競馬AIラボ <span class="portal-k18-badge">K18</span></strong>
-            <span>JRA中央全10場 × 地方オッズパーク平地9場｜Hybrid AI v3.2</span>
+            <span>JRA中央全10場 × 地方オッズパーク平地9場｜Hybrid AI v3.3</span>
           </div>
         </a>
         <div class="portal-top-right">
@@ -276,7 +276,7 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-eyebrow">HYBRID AI v3.2 ANALYTICS</span>
+            <span class="section-eyebrow">HYBRID AI v3.3 ANALYTICS</span>
             <h2>🤖 AIモデル分析 ＆ 回収率ダッシュボード</h2>
           </div>
         </div>
@@ -284,12 +284,12 @@
         <!-- AIモデル概要カード -->
         <div class="ai-model-banner card">
           <div class="ai-model-left">
-            <span class="ai-model-pill">Hybrid AI v3.2（6,711R学習・11モデル＋穴馬レーダー）</span>
+            <span class="ai-model-pill">Hybrid AI v3.3（6,711R学習・98特徴量・11モデル＋的中バランス刷新）</span>
             <h3>勝率・複勝率・オッズ非依存実力の3モデル＋期待値(EV)フィルタ</h3>
-            <p>半年超・6,711レース／73,904頭のJRA全10場・オッズパーク平地9場データ（95特徴量：前走レースレベル・鞍上強化・斤量減・前走上がり順位・展開ペース予測・馬場×脚質バイアス・騎手×調教師勝負ライン）から、LightGBM × CatBoost × ニューラルネット(MLP) の11モデル異種AIアンサンブルで学習。オッズ非依存の実力乖離による穴馬レーダーとケリー最適配分で勝負します。</p>
+            <p>半年超・6,711レース／73,904頭のJRA全10場・オッズパーク平地9場データ（98特徴量：直近安定モメンタム・同場連対率・前走レースレベル・鞍上強化・展開ペース予測・馬場×脚質バイアス）から、LightGBM × CatBoost × ニューラルネット(MLP) の11モデル異種AIアンサンブルで学習。複勝＋ワイドの本線堅実枠と穴馬レーダーの両輪で的中率・回収率を両立します。</p>
           </div>
           <div class="ai-model-specs">
-            <div><span>学習特徴量</span><strong>95特徴量</strong></div>
+            <div><span>学習特徴量</span><strong>98特徴量</strong></div>
             <div><span>モデル構成</span><strong>Win / Top3 / Ability</strong></div>
             <div><span>自動更新</span><strong>毎日02:30 DB＋週次再学習</strong></div>
             <div><span>検証方針</span><strong>不的中・見送り全公開</strong></div>
@@ -494,7 +494,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>競馬AIラボ（K18）</strong> — Hybrid AI v3.2（6,711R学習・11モデル＋穴馬レーダー）中央JRA全10場＋地方オッズパーク平地9場
+        <strong>競馬AIラボ（K18）</strong> — Hybrid AI v3.3（6,711R学習・98特徴量・11モデル）中央JRA全10場＋地方オッズパーク平地9場
       </div>
       <div class="footer-note">
         ※本サイトはAI分析結果の公開であり、的中や利益を保証するものではありません。馬券購入は自己責任でお願いします（20歳未満の購入不可）。
@@ -502,7 +502,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261210144545"></script>
-  <script src="./app.js?v=20261210144545"></script>
+  <script src="./data.js?v=20261210144708"></script>
+  <script src="./app.js?v=20261210144708"></script>
 </body>
 </html>
