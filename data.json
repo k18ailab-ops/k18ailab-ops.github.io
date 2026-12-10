@@ -2,10 +2,10 @@
   "generated_at": "2026.12.10 13:53 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 270,
+    "settled_races": 271,
     "bet_races": 141,
-    "skipped_races": 129,
-    "pending_races": 18,
+    "skipped_races": 130,
+    "pending_races": 17,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 31.9,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 69,
-      "skipped": 129,
+      "skipped": 130,
       "hits": 23,
       "hit_rate": 33.3,
       "invest": 45400,
@@ -1782,6 +1782,12 @@
       "cum_roi": 76.9,
       "cum_profit": -20450,
       "tooltip": "#270 2026.12.10 (木) 園田6R｜累積回収率 76.9%（収支 -20,450円）"
+    },
+    {
+      "label": "園田7R",
+      "cum_roi": 76.9,
+      "cum_profit": -20450,
+      "tooltip": "#271 2026.12.10 (木) 園田7R｜累積回収率 76.9%（収支 -20,450円）"
     }
   ],
   "daily_series": [
@@ -1847,7 +1853,7 @@
       "day_roi": 0.0,
       "cum_roi": 76.9,
       "cum_profit": -20450,
-      "tooltip": "12/10｜単日 0.0% / 累積 76.9%（0/6R的中）"
+      "tooltip": "12/10｜単日 0.0% / 累積 76.9%（0/7R的中）"
     }
   ],
   "track_stats": [
@@ -1890,7 +1896,7 @@
     {
       "name": "園田",
       "category": "NAR",
-      "races": 37,
+      "races": 38,
       "hits": 9,
       "invest": 10600,
       "return": 6460,
@@ -2084,7 +2090,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650121006",
+        "latest_race_id": "202650121007",
         "progress_pct": 0.0,
         "multiplier": 0.0,
         "profit": -1000,
@@ -2256,7 +2262,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650121006",
+            "latest_race_id": "202650121007",
             "progress_pct": 0.0,
             "multiplier": 0.0,
             "profit": -1000,
@@ -2412,7 +2418,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650121006"
+            "latest_race_id": "202650121007"
           }
         ]
       },
@@ -9199,7 +9205,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650121006"
+        "latest_race_id": "202650121007"
       }
     ]
   },
@@ -251245,7 +251251,8 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 3,
@@ -251387,7 +251394,8 @@
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -251751,7 +251759,7 @@
           "jockey": "小谷哲平",
           "horse_weight": "453 (+1) 12.8 5",
           "odds": 7.6,
-          "pop_rank": 5,
+          "pop_rank": 4,
           "mark": "",
           "ai_score": 12.12,
           "ai_index": 35.0,
@@ -251812,7 +251820,8 @@
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "2"
         }
       ],
       "has_full_runners": true,
@@ -252502,16 +252511,56 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "02",
+        "10",
+        "04"
+      ],
+      "finish_positions": {
+        "02": "1",
+        "10": "2",
+        "04": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "02": 210
+        },
+        "fukusho": {
+          "02": 120,
+          "10": 190,
+          "04": 150
+        },
+        "wakuren": {
+          "02-08": 320
+        },
+        "wakutan": {},
+        "umaren": {
+          "02-10": 770
+        },
+        "wide": {
+          "02-10": 380,
+          "02-04": 240,
+          "04-10": 750
+        },
+        "umatan": {
+          "02-10": 1230
+        },
+        "sanrenpuku": {
+          "02-04-10": 1630
+        },
+        "sanrentan": {
+          "02-10-04": 6230
+        }
+      },
+      "tansho_payout": {
+        "02": 210
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
