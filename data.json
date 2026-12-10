@@ -2,10 +2,10 @@
   "generated_at": "2026.12.10 13:19 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 269,
+    "settled_races": 270,
     "bet_races": 141,
-    "skipped_races": 128,
-    "pending_races": 19,
+    "skipped_races": 129,
+    "pending_races": 18,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 31.9,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 69,
-      "skipped": 128,
+      "skipped": 129,
       "hits": 23,
       "hit_rate": 33.3,
       "invest": 45400,
@@ -1776,6 +1776,12 @@
       "cum_roi": 76.9,
       "cum_profit": -20450,
       "tooltip": "#269 2026.12.10 (木) 園田5R｜累積回収率 76.9%（収支 -20,450円）"
+    },
+    {
+      "label": "園田6R",
+      "cum_roi": 76.9,
+      "cum_profit": -20450,
+      "tooltip": "#270 2026.12.10 (木) 園田6R｜累積回収率 76.9%（収支 -20,450円）"
     }
   ],
   "daily_series": [
@@ -1841,7 +1847,7 @@
       "day_roi": 0.0,
       "cum_roi": 76.9,
       "cum_profit": -20450,
-      "tooltip": "12/10｜単日 0.0% / 累積 76.9%（0/5R的中）"
+      "tooltip": "12/10｜単日 0.0% / 累積 76.9%（0/6R的中）"
     }
   ],
   "track_stats": [
@@ -1884,7 +1890,7 @@
     {
       "name": "園田",
       "category": "NAR",
-      "races": 36,
+      "races": 37,
       "hits": 9,
       "invest": 10600,
       "return": 6460,
@@ -1975,12 +1981,12 @@
     "summary": {
       "total_tracks": 2,
       "cleared_tracks": 0,
-      "active_tracks": 2,
-      "bust_tracks": 0,
+      "active_tracks": 1,
+      "bust_tracks": 1,
       "total_init": 2000,
-      "total_balance": 1200,
-      "total_profit": -800,
-      "total_multiplier": 0.6
+      "total_balance": 1000,
+      "total_profit": -1000,
+      "total_multiplier": 0.5
     },
     "tracks": [
       {
@@ -2012,14 +2018,14 @@
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 200,
+        "balance": 0,
         "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 3,
+        "status": "bust",
+        "races_bet": 4,
         "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 0,
-        "total_stake": 800,
+        "total_stake": 1000,
         "total_return": 0,
         "cleared_at": null,
         "history": [
@@ -2062,12 +2068,26 @@
             "balance": 200,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202650121006",
+            "race_num": "6R",
+            "race_name": "2歳未勝利",
+            "label": "6R 2歳未勝利",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202650121005",
-        "progress_pct": 4.0,
-        "multiplier": 0.2,
-        "profit": -800,
+        "latest_race_id": "202650121006",
+        "progress_pct": 0.0,
+        "multiplier": 0.0,
+        "profit": -1000,
         "recent": [
           {
             "race_id": "202650121002",
@@ -2108,6 +2128,20 @@
             "balance": 200,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202650121006",
+            "race_num": "6R",
+            "race_name": "2歳未勝利",
+            "label": "6R 2歳未勝利",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
           }
         ]
       }
@@ -2119,12 +2153,12 @@
         "summary": {
           "total_tracks": 2,
           "cleared_tracks": 0,
-          "active_tracks": 2,
-          "bust_tracks": 0,
+          "active_tracks": 1,
+          "bust_tracks": 1,
           "total_init": 2000,
-          "total_balance": 1200,
-          "total_profit": -800,
-          "total_multiplier": 0.6
+          "total_balance": 1000,
+          "total_profit": -1000,
+          "total_multiplier": 0.5
         },
         "tracks": [
           {
@@ -2156,14 +2190,14 @@
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 200,
+            "balance": 0,
             "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 3,
+            "status": "bust",
+            "races_bet": 4,
             "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 0,
-            "total_stake": 800,
+            "total_stake": 1000,
             "total_return": 0,
             "cleared_at": null,
             "history": [
@@ -2206,12 +2240,26 @@
                 "balance": 200,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202650121006",
+                "race_num": "6R",
+                "race_name": "2歳未勝利",
+                "label": "6R 2歳未勝利",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202650121005",
-            "progress_pct": 4.0,
-            "multiplier": 0.2,
-            "profit": -800,
+            "latest_race_id": "202650121006",
+            "progress_pct": 0.0,
+            "multiplier": 0.0,
+            "profit": -1000,
             "recent": [
               {
                 "race_id": "202650121002",
@@ -2252,6 +2300,20 @@
                 "balance": 200,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202650121006",
+                "race_num": "6R",
+                "race_name": "2歳未勝利",
+                "label": "6R 2歳未勝利",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
               }
             ]
           }
@@ -2282,16 +2344,16 @@
             "date_disp": "2026.12.10",
             "track": "園田",
             "category": "NAR",
-            "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥200（0.20倍・最高¥1,000）",
-            "lead": "本日の園田（地方(オッズパーク)）は参戦3R（的中0R・見送り2R）で残高¥200（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 5R クルサ賞C3（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.10 園田】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+            "lead": "本日の園田（地方(オッズパーク)）は参戦4R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 6R 2歳未勝利（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
             "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 200,
+            "balance": 0,
             "peak_balance": 1000,
-            "multiplier": 0.2,
-            "races_bet": 3,
+            "multiplier": 0.0,
+            "races_bet": 4,
             "races_skipped": 2,
             "hits": 0,
             "timeline": [
@@ -2334,9 +2396,23 @@
                 "balance": 200,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202650121006",
+                "race_num": "6R",
+                "race_name": "2歳未勝利",
+                "label": "6R 2歳未勝利",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202650121005"
+            "latest_race_id": "202650121006"
           }
         ]
       },
@@ -9055,16 +9131,16 @@
         "date_disp": "2026.12.10",
         "track": "園田",
         "category": "NAR",
-        "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥200（0.20倍・最高¥1,000）",
-        "lead": "本日の園田（地方(オッズパーク)）は参戦3R（的中0R・見送り2R）で残高¥200（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 5R クルサ賞C3（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "status": "bust",
+        "tone_badge": "資金尽き",
+        "headline": "📝【2026.12.10 園田】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+        "lead": "本日の園田（地方(オッズパーク)）は参戦4R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 6R 2歳未勝利（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
         "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 200,
+        "balance": 0,
         "peak_balance": 1000,
-        "multiplier": 0.2,
-        "races_bet": 3,
+        "multiplier": 0.0,
+        "races_bet": 4,
         "races_skipped": 2,
         "hits": 0,
         "timeline": [
@@ -9107,9 +9183,23 @@
             "balance": 200,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202650121006",
+            "race_num": "6R",
+            "race_name": "2歳未勝利",
+            "label": "6R 2歳未勝利",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202650121005"
+        "latest_race_id": "202650121006"
       }
     ]
   },
@@ -247827,7 +247917,7 @@
           "jockey": "下原理",
           "horse_weight": "440 (-8) 5.0 3",
           "odds": 5.5,
-          "pop_rank": 3,
+          "pop_rank": 4,
           "mark": "▲",
           "ai_score": 24.51,
           "ai_index": 48.9,
@@ -247866,7 +247956,8 @@
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 2,
@@ -247970,7 +248061,7 @@
           "jockey": "渡瀬和幸",
           "horse_weight": "448 (-5) 9.1 4",
           "odds": 3.3,
-          "pop_rank": 4,
+          "pop_rank": 2,
           "mark": "△",
           "ai_score": 14.98,
           "ai_index": 35.7,
@@ -248029,7 +248120,8 @@
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 5,
@@ -248518,7 +248610,8 @@
               "jra": false
             }
           ],
-          "pop": 12
+          "pop": 12,
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -249344,16 +249437,56 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "04",
+        "11",
+        "01"
+      ],
+      "finish_positions": {
+        "04": "1",
+        "11": "2",
+        "01": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "04": 330
+        },
+        "fukusho": {
+          "04": 180,
+          "11": 5000,
+          "01": 200
+        },
+        "wakuren": {
+          "04-08": 5040
+        },
+        "wakutan": {},
+        "umaren": {
+          "04-11": 49180
+        },
+        "wide": {
+          "04-11": 13550,
+          "01-04": 670,
+          "01-11": 25600
+        },
+        "umatan": {
+          "04-11": 72870
+        },
+        "sanrenpuku": {
+          "01-04-11": 150940
+        },
+        "sanrentan": {
+          "04-11-01": 710320
+        }
+      },
+      "tansho_payout": {
+        "04": 330
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強・単勝＆3連複",
@@ -249388,7 +249521,9 @@
           }
         ],
         "stake": 200,
-        "balance_before": 200
+        "return": 0,
+        "balance_before": 200,
+        "balance_after": 0
       },
       "confidence_rank": {
         "rank": "A",
