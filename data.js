@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.10 10:48 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 264,
+    "settled_races": 265,
     "bet_races": 140,
-    "skipped_races": 124,
-    "pending_races": 24,
+    "skipped_races": 125,
+    "pending_races": 23,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 124,
+      "skipped": 125,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1746,6 +1746,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#264 2026.12.09 (水) 名古屋12R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "園田1R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#265 2026.12.10 (木) 園田1R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1804,6 +1810,14 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "12/09｜単日 0.0% / 累積 77.4%（0/36R的中）"
+    },
+    {
+      "ymd": "20261210",
+      "label": "12/10",
+      "day_roi": 0.0,
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "12/10｜単日 0.0% / 累積 77.4%（0/1R的中）"
     }
   ],
   "track_stats": [
@@ -1846,7 +1860,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 31,
+      "races": 32,
       "hits": 9,
       "invest": 10000,
       "return": 6460,
@@ -1978,7 +1992,7 @@ window.K18_DATA = {
         "peak_balance": 1000,
         "status": "active",
         "races_bet": 0,
-        "races_skipped": 0,
+        "races_skipped": 1,
         "races_scheduled": 12,
         "hits": 0,
         "total_stake": 0,
@@ -2040,7 +2054,7 @@ window.K18_DATA = {
             "peak_balance": 1000,
             "status": "active",
             "races_bet": 0,
-            "races_skipped": 0,
+            "races_skipped": 1,
             "races_scheduled": 12,
             "hits": 0,
             "total_stake": 0,
@@ -2081,16 +2095,16 @@ window.K18_DATA = {
             "track": "園田",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "発走待機中",
-            "headline": "⏳【2026.12.10 園田】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
-            "lead": "本日（2026.12.10）の園田（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
-            "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+            "tone_badge": "全見送り",
+            "headline": "🛡️【2026.12.10 園田】全1R見送り（ケン）で軍資金¥1,000を完全温存",
+            "lead": "本日の園田（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、Hybrid AI v3.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+            "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
             "balance": 1000,
             "peak_balance": 1000,
             "multiplier": 1.0,
             "races_bet": 0,
-            "races_skipped": 0,
+            "races_skipped": 1,
             "hits": 0,
             "timeline": [],
             "latest_race_id": "202650121001"
@@ -8813,16 +8827,16 @@ window.K18_DATA = {
         "track": "園田",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "発走待機中",
-        "headline": "⏳【2026.12.10 園田】本日の5,000円チャレンジ待機中（全12R予定・¥1,000スタート）",
-        "lead": "本日（2026.12.10）の園田（地方(オッズパーク)）は全12Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
-        "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+        "tone_badge": "全見送り",
+        "headline": "🛡️【2026.12.10 園田】全1R見送り（ケン）で軍資金¥1,000を完全温存",
+        "lead": "本日の園田（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、Hybrid AI v3.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
+        "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
         "balance": 1000,
         "peak_balance": 1000,
         "multiplier": 1.0,
         "races_bet": 0,
-        "races_skipped": 0,
+        "races_skipped": 1,
         "hits": 0,
         "timeline": [],
         "latest_race_id": "202650121001"
@@ -233189,7 +233203,8 @@ window.K18_DATA = {
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -233547,7 +233562,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -233687,7 +233703,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 9
+          "pop": 9,
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -234119,16 +234136,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "01",
+        "08",
+        "06"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "08": "2",
+        "06": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "01": 150
+        },
+        "fukusho": {
+          "01": 130,
+          "08": 2580,
+          "06": 270
+        },
+        "wakuren": {
+          "01-07": 7900
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-08": 18590
+        },
+        "wide": {
+          "01-08": 6000,
+          "01-06": 440,
+          "06-08": 9160
+        },
+        "umatan": {
+          "01-08": 11750
+        },
+        "sanrenpuku": {
+          "01-06-08": 35760
+        },
+        "sanrentan": {
+          "01-08-06": 161460
+        }
+      },
+      "tansho_payout": {
+        "01": 150
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
