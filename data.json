@@ -2,17 +2,17 @@
   "generated_at": "2026.12.10 16:14 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 278,
-    "bet_races": 144,
+    "settled_races": 279,
+    "bet_races": 145,
     "skipped_races": 134,
-    "pending_races": 10,
-    "hits": 48,
-    "plus_races": 22,
-    "hit_rate": 33.3,
-    "invest": 91200,
-    "return": 72720,
-    "profit": -18480,
-    "roi": 79.7,
+    "pending_races": 9,
+    "hits": 49,
+    "plus_races": 23,
+    "hit_rate": 33.8,
+    "invest": 92200,
+    "return": 73770,
+    "profit": -18430,
+    "roi": 80.0,
     "tansho_roi": 70.5,
     "tansho_hits": 14
   },
@@ -20,12 +20,12 @@
     "ymd": "20261210",
     "label": "12/10",
     "is_today": true,
-    "races": 4,
-    "hits": 3,
-    "invest": 3200,
-    "return": 4570,
-    "profit": 1370,
-    "roi": 142.8
+    "races": 5,
+    "hits": 4,
+    "invest": 4200,
+    "return": 5620,
+    "profit": 1420,
+    "roi": 133.8
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@
       "roi": 89.8
     },
     "NAR": {
-      "races": 72,
+      "races": 73,
       "skipped": 134,
-      "hits": 26,
-      "hit_rate": 36.1,
-      "invest": 48000,
-      "return": 33910,
-      "profit": -14090,
-      "roi": 70.6
+      "hits": 27,
+      "hit_rate": 37.0,
+      "invest": 49000,
+      "return": 34960,
+      "profit": -14040,
+      "roi": 71.3
     }
   },
   "race_series": [
@@ -1830,6 +1830,12 @@
       "cum_roi": 79.7,
       "cum_profit": -18480,
       "tooltip": "#278 2026.12.10 (木) 名古屋4R｜累積回収率 79.7%（収支 -18,480円）"
+    },
+    {
+      "label": "園田11R",
+      "cum_roi": 80.0,
+      "cum_profit": -18430,
+      "tooltip": "#279 2026.12.10 (木) 園田11R｜累積回収率 80.0%（収支 -18,430円）"
     }
   ],
   "daily_series": [
@@ -1892,10 +1898,10 @@
     {
       "ymd": "20261210",
       "label": "12/10",
-      "day_roi": 142.8,
-      "cum_roi": 79.7,
-      "cum_profit": -18480,
-      "tooltip": "12/10｜単日 142.8% / 累積 79.7%（3/14R的中）"
+      "day_roi": 133.8,
+      "cum_roi": 80.0,
+      "cum_profit": -18430,
+      "tooltip": "12/10｜単日 133.8% / 累積 80.0%（4/15R的中）"
     }
   ],
   "track_stats": [
@@ -1938,11 +1944,11 @@
     {
       "name": "園田",
       "category": "NAR",
-      "races": 41,
-      "hits": 10,
-      "invest": 11600,
-      "return": 7350,
-      "roi": 63.4
+      "races": 42,
+      "hits": 11,
+      "invest": 12600,
+      "return": 8400,
+      "roi": 66.7
     },
     {
       "name": "阪神",
@@ -2007,10 +2013,10 @@
     },
     {
       "name": "ワイド",
-      "hits": 13,
-      "invest": 11600,
+      "hits": 14,
+      "invest": 11800,
       "return": 5910,
-      "roi": 50.9
+      "roi": 50.1
     },
     {
       "name": "3連複",
@@ -2220,7 +2226,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650121010",
+        "latest_race_id": "202650121011",
         "progress_pct": 0.0,
         "multiplier": 0.0,
         "profit": -1000,
@@ -2480,7 +2486,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650121010",
+            "latest_race_id": "202650121011",
             "progress_pct": 0.0,
             "multiplier": 0.0,
             "profit": -1000,
@@ -2680,7 +2686,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650121010"
+            "latest_race_id": "202650121011"
           }
         ]
       },
@@ -9961,7 +9967,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650121010"
+        "latest_race_id": "202650121011"
       }
     ]
   },
@@ -10291,10 +10297,10 @@
         "points": 24,
         "cost": 2400,
         "est_hit_prob_pct": 12.37,
-        "settled_legs": 3,
-        "hit_legs": 2,
+        "settled_legs": 4,
+        "hit_legs": 3,
         "status": "missed",
-        "status_label": "終了（2/5R的中）",
+        "status_label": "終了（3/5R的中）",
         "legs": [
           {
             "leg_no": 1,
@@ -10544,9 +10550,9 @@
               }
             ],
             "pick_count": 2,
-            "settled": false,
-            "winner": null,
-            "hit": false
+            "settled": true,
+            "winner": "01",
+            "hit": true
           },
           {
             "leg_no": 5,
@@ -14183,6 +14189,17 @@
         "kind": "NAR",
         "ymd": "20261210",
         "date_disp": "2026.12.10 (木)",
+        "title": "園田 11R 兵庫馬事畜産特別A2B1",
+        "payout": 1050,
+        "sub": "払戻 ¥1,050（回収率 105.0%）｜複勝 02（¥400→480円） / ワイド 01-02（¥300→570円）",
+        "highlight": false,
+        "href": "",
+        "race_id": "202650121011"
+      },
+      {
+        "kind": "NAR",
+        "ymd": "20261210",
+        "date_disp": "2026.12.10 (木)",
         "title": "園田 10R JAみのり 酒米の王様 山田錦杯C2一",
         "payout": 890,
         "sub": "払戻 ¥890（回収率 89.0%）｜複勝 03（¥400→440円） / ワイド 03-09（¥300→450円）",
@@ -14277,17 +14294,6 @@
         "highlight": true,
         "href": "",
         "race_id": "202609050209"
-      },
-      {
-        "kind": "JRA",
-        "ymd": "20261206",
-        "date_disp": "2026.12.06 (日)",
-        "title": "阪神 10R 元町S",
-        "payout": 590,
-        "sub": "払戻 ¥590（回収率 98.3%）｜馬連 06-10（590円）",
-        "highlight": false,
-        "href": "",
-        "race_id": "202609050210"
       }
     ]
   },
@@ -265021,7 +265027,8 @@
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -265091,7 +265098,8 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "2"
         },
         {
           "waku": 3,
@@ -265802,7 +265810,8 @@
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         }
       ],
       "has_full_runners": true,
@@ -266599,16 +266608,59 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "top3": [
+        "01",
+        "02",
+        "12"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "02": "2",
+        "12": "3"
+      },
+      "invest": 1000,
+      "return": 1050,
+      "hit": true,
+      "hits": [
+        "複勝 02（¥400→480円）",
+        "ワイド 01-02（¥300→570円）"
+      ],
+      "payouts": {
+        "tansho": {
+          "01": 300
+        },
+        "fukusho": {
+          "01": 120,
+          "02": 120,
+          "12": 150
+        },
+        "wakuren": {
+          "01-02": 450
+        },
+        "wakutan": {},
+        "umaren": {
+          "01-02": 370
+        },
+        "wide": {
+          "01-02": 190,
+          "01-12": 370,
+          "02-12": 260
+        },
+        "umatan": {
+          "01-02": 680
+        },
+        "sanrenpuku": {
+          "01-02-12": 750
+        },
+        "sanrentan": {
+          "01-02-12": 2700
+        }
+      },
+      "tansho_payout": {
+        "01": 300
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",

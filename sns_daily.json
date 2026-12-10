@@ -5,24 +5,24 @@
   "site_url": "https://k18ailab-ops.github.io/",
   "note_markdown_url": "https://k18ailab-ops.github.io/note_daily.md",
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
-  "note_title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率142.8%（的中3/4R）｜LightGBM全成績",
+  "note_title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率133.8%（的中4/5R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 14,
-    "bet_races": 4,
+    "total_races": 15,
+    "bet_races": 5,
     "skipped_races": 10,
-    "hits": 3,
-    "invest": 3200,
-    "return": 4570,
-    "profit": 1370,
-    "roi": 142.8
+    "hits": 4,
+    "invest": 4200,
+    "return": 5620,
+    "profit": 1420,
+    "roi": 133.8
   },
   "total_summary": {
-    "settled_races": 278,
-    "hits": 48,
-    "invest": 91200,
-    "return": 72720,
-    "profit": -18480,
-    "roi": 79.7
+    "settled_races": 279,
+    "hits": 49,
+    "invest": 92200,
+    "return": 73770,
+    "profit": -18430,
+    "roi": 80.0
   },
   "five_race_results": {
     "day_games": [
@@ -32,7 +32,7 @@
         "points": 24,
         "cost": 2400,
         "status": "missed",
-        "status_label": "終了（2/5R的中）",
+        "status_label": "終了（3/5R的中）",
         "official_launched": null,
         "official_payout": null,
         "winning_tickets": null,
@@ -97,25 +97,25 @@
       "bet_plan": "【v3.3 B本線堅実📡急落／¥1,000】複勝 11(¥400) ／ ワイド 07-11(¥300) ／ ワイド 04-11(¥300)"
     },
     {
-      "race_id": "202650121010",
+      "race_id": "202650121011",
       "track": "園田",
-      "race_num": "10R",
-      "race_name": "JAみのり 酒米の王様 山田錦杯C2一",
+      "race_num": "11R",
+      "race_name": "兵庫馬事畜産特別A2B1",
       "top3": [
-        "03",
-        "09",
-        "08"
+        "01",
+        "02",
+        "12"
       ],
       "invest": 1000,
-      "return": 890,
-      "roi": 89.0,
+      "return": 1050,
+      "roi": 105.0,
       "hits": [
-        "複勝 03（¥400→440円）",
-        "ワイド 03-09（¥300→450円）"
+        "複勝 02（¥400→480円）",
+        "ワイド 01-02（¥300→570円）"
       ],
-      "bet_plan": "【v3.3 B本線堅実📡急落／¥1,000】複勝 03(¥400) ／ ワイド 03-09(¥300) ／ ワイド 03-07(¥300)"
+      "bet_plan": "【v3.3 B本線堅実📡急落／¥1,000】複勝 02(¥400) ／ ワイド 01-02(¥300) ／ ワイド 02-07(¥300)"
     }
   ],
-  "instagram_caption": "📊【2026.12.10 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：142.8%（的中 3/4R）\n■ 投資 ¥3,200 → 払戻 ¥4,570（+1,370円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n■ 通算回収率：79.7%（投資¥91,200 → 払戻¥72,720）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
-  "x_post_text": "📊2026.12.10 競馬AI検証レポート\n的中：3/4R｜回収率：142.8%\n投資¥3,200→払戻¥4,570（+1,370円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n通算回収率：79.7%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
+  "instagram_caption": "📊【2026.12.10 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：133.8%（的中 4/5R）\n■ 投資 ¥4,200 → 払戻 ¥5,620（+1,420円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n■ 通算回収率：80.0%（投資¥92,200 → 払戻¥73,770）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
+  "x_post_text": "📊2026.12.10 競馬AI検証レポート\n的中：4/5R｜回収率：133.8%\n投資¥4,200→払戻¥5,620（+1,420円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n通算回収率：80.0%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
 }
