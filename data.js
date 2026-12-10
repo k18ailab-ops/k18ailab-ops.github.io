@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.10 11:18 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 265,
+    "settled_races": 266,
     "bet_races": 140,
-    "skipped_races": 125,
-    "pending_races": 23,
+    "skipped_races": 126,
+    "pending_races": 22,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 125,
+      "skipped": 126,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1752,6 +1752,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#265 2026.12.10 (木) 園田1R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "園田2R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#266 2026.12.10 (木) 園田2R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1817,7 +1823,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/10｜単日 0.0% / 累積 77.4%（0/1R的中）"
+      "tooltip": "12/10｜単日 0.0% / 累積 77.4%（0/2R的中）"
     }
   ],
   "track_stats": [
@@ -1860,7 +1866,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 32,
+      "races": 33,
       "hits": 9,
       "invest": 10000,
       "return": 6460,
@@ -1954,9 +1960,9 @@ window.K18_DATA = {
       "active_tracks": 2,
       "bust_tracks": 0,
       "total_init": 2000,
-      "total_balance": 2000,
-      "total_profit": 0,
-      "total_multiplier": 1.0
+      "total_balance": 1600,
+      "total_profit": -400,
+      "total_multiplier": 0.8
     },
     "tracks": [
       {
@@ -1988,22 +1994,52 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 1000,
+        "balance": 600,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 0,
+        "races_bet": 1,
         "races_skipped": 1,
         "races_scheduled": 12,
         "hits": 0,
-        "total_stake": 0,
+        "total_stake": 400,
         "total_return": 0,
         "cleared_at": null,
-        "history": [],
-        "latest_race_id": "202650121001",
-        "progress_pct": 20.0,
-        "multiplier": 1.0,
-        "profit": 0,
-        "recent": []
+        "history": [
+          {
+            "race_id": "202650121002",
+            "race_num": "2R",
+            "race_name": "ステップアップ2026(2歳)",
+            "label": "2R ステップアップ202",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
+          }
+        ],
+        "latest_race_id": "202650121002",
+        "progress_pct": 12.0,
+        "multiplier": 0.6,
+        "profit": -400,
+        "recent": [
+          {
+            "race_id": "202650121002",
+            "race_num": "2R",
+            "race_name": "ステップアップ2026(2歳)",
+            "label": "2R ステップアップ202",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
+          }
+        ]
       }
     ],
     "days": [
@@ -2016,9 +2052,9 @@ window.K18_DATA = {
           "active_tracks": 2,
           "bust_tracks": 0,
           "total_init": 2000,
-          "total_balance": 2000,
-          "total_profit": 0,
-          "total_multiplier": 1.0
+          "total_balance": 1600,
+          "total_profit": -400,
+          "total_multiplier": 0.8
         },
         "tracks": [
           {
@@ -2050,22 +2086,52 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 1000,
+            "balance": 600,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 0,
+            "races_bet": 1,
             "races_skipped": 1,
             "races_scheduled": 12,
             "hits": 0,
-            "total_stake": 0,
+            "total_stake": 400,
             "total_return": 0,
             "cleared_at": null,
-            "history": [],
-            "latest_race_id": "202650121001",
-            "progress_pct": 20.0,
-            "multiplier": 1.0,
-            "profit": 0,
-            "recent": []
+            "history": [
+              {
+                "race_id": "202650121002",
+                "race_num": "2R",
+                "race_name": "ステップアップ2026(2歳)",
+                "label": "2R ステップアップ202",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
+              }
+            ],
+            "latest_race_id": "202650121002",
+            "progress_pct": 12.0,
+            "multiplier": 0.6,
+            "profit": -400,
+            "recent": [
+              {
+                "race_id": "202650121002",
+                "race_num": "2R",
+                "race_name": "ステップアップ2026(2歳)",
+                "label": "2R ステップアップ202",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
+              }
+            ]
           }
         ],
         "reviews": [
@@ -2095,19 +2161,34 @@ window.K18_DATA = {
             "track": "園田",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "全見送り",
-            "headline": "🛡️【2026.12.10 園田】全1R見送り（ケン）で軍資金¥1,000を完全温存",
-            "lead": "本日の園田（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、Hybrid AI v3.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
-            "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
-            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1000,
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
+            "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 2R ステップアップ2026(2歳)（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+            "balance": 600,
             "peak_balance": 1000,
-            "multiplier": 1.0,
-            "races_bet": 0,
+            "multiplier": 0.6,
+            "races_bet": 1,
             "races_skipped": 1,
             "hits": 0,
-            "timeline": [],
-            "latest_race_id": "202650121001"
+            "timeline": [
+              {
+                "race_id": "202650121002",
+                "race_num": "2R",
+                "race_name": "ステップアップ2026(2歳)",
+                "label": "2R ステップアップ202",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": [
+                  "1強・単勝＆3連複（不的中）"
+                ]
+              }
+            ],
+            "latest_race_id": "202650121002"
           }
         ]
       },
@@ -8827,19 +8908,34 @@ window.K18_DATA = {
         "track": "園田",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "全見送り",
-        "headline": "🛡️【2026.12.10 園田】全1R見送り（ケン）で軍資金¥1,000を完全温存",
-        "lead": "本日の園田（地方(オッズパーク)）はガチガチの本命決着や期待値不足のレースが続き、Hybrid AI v3.1のEVフィルタが全1Rを見送り判定。無駄打ちゼロで軍資金¥1,000を守り切りました。",
-        "highlight": "本日は全レースで期待値基準（EV>=1.15 / 実力裏付け）に届かず見送り徹底となりました。",
-        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1000,
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
+        "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 2R ステップアップ2026(2歳)（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+        "balance": 600,
         "peak_balance": 1000,
-        "multiplier": 1.0,
-        "races_bet": 0,
+        "multiplier": 0.6,
+        "races_bet": 1,
         "races_skipped": 1,
         "hits": 0,
-        "timeline": [],
-        "latest_race_id": "202650121001"
+        "timeline": [
+          {
+            "race_id": "202650121002",
+            "race_num": "2R",
+            "race_name": "ステップアップ2026(2歳)",
+            "label": "2R ステップアップ202",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": [
+              "1強・単勝＆3連複（不的中）"
+            ]
+          }
+        ],
+        "latest_race_id": "202650121002"
       }
     ]
   },
@@ -235373,7 +235469,7 @@ window.K18_DATA = {
           "jockey": "杉浦健太",
           "horse_weight": "461 (+1) 5.9 4",
           "odds": 3.9,
-          "pop_rank": 4,
+          "pop_rank": 2,
           "mark": "▲",
           "ai_score": 21.17,
           "ai_index": 39.9,
@@ -235434,7 +235530,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 3,
@@ -235505,7 +235602,7 @@ window.K18_DATA = {
           "jockey": "大山真吾",
           "horse_weight": "459 (0) 5.4 3",
           "odds": 4.6,
-          "pop_rank": 3,
+          "pop_rank": 4,
           "mark": "△",
           "ai_score": 19.47,
           "ai_index": 37.9,
@@ -235566,7 +235663,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "2"
         },
         {
           "waku": 5,
@@ -235577,7 +235675,7 @@ window.K18_DATA = {
           "jockey": "廣瀬航",
           "horse_weight": "458 (-8) 4.4 2",
           "odds": 3.9,
-          "pop_rank": 2,
+          "pop_rank": 3,
           "mark": "○",
           "ai_score": 29.44,
           "ai_index": 49.6,
@@ -235636,7 +235734,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "3"
         },
         {
           "waku": 6,
@@ -236206,16 +236305,53 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "02",
+        "04",
+        "05"
+      ],
+      "finish_positions": {
+        "02": "1",
+        "04": "2",
+        "05": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "02": 390
+        },
+        "fukusho": {
+          "02": 230,
+          "04": 210
+        },
+        "wakuren": {},
+        "wakutan": {},
+        "umaren": {
+          "02-04": 710
+        },
+        "wide": {
+          "02-04": 270,
+          "02-05": 280,
+          "04-05": 310
+        },
+        "umatan": {
+          "02-04": 1130
+        },
+        "sanrenpuku": {
+          "02-04-05": 660
+        },
+        "sanrentan": {
+          "02-04-05": 3510
+        }
+      },
+      "tansho_payout": {
+        "02": 390
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "1強・単勝＆3連複",
@@ -236250,7 +236386,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 400,
-        "balance_before": 1000
+        "return": 0,
+        "balance_before": 1000,
+        "balance_after": 600
       },
       "confidence_rank": {
         "rank": "A",
