@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.10 12:18 JST",
   "summary": {
     "total_races": 288,
-    "settled_races": 267,
+    "settled_races": 268,
     "bet_races": 140,
-    "skipped_races": 127,
-    "pending_races": 21,
+    "skipped_races": 128,
+    "pending_races": 20,
     "hits": 45,
     "plus_races": 20,
     "hit_rate": 32.1,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 68,
-      "skipped": 127,
+      "skipped": 128,
       "hits": 23,
       "hit_rate": 33.8,
       "invest": 44800,
@@ -1764,6 +1764,12 @@ window.K18_DATA = {
       "cum_roi": 77.4,
       "cum_profit": -19850,
       "tooltip": "#267 2026.12.10 (木) 園田3R｜累積回収率 77.4%（収支 -19,850円）"
+    },
+    {
+      "label": "園田4R",
+      "cum_roi": 77.4,
+      "cum_profit": -19850,
+      "tooltip": "#268 2026.12.10 (木) 園田4R｜累積回収率 77.4%（収支 -19,850円）"
     }
   ],
   "daily_series": [
@@ -1829,7 +1835,7 @@ window.K18_DATA = {
       "day_roi": 0.0,
       "cum_roi": 77.4,
       "cum_profit": -19850,
-      "tooltip": "12/10｜単日 0.0% / 累積 77.4%（0/3R的中）"
+      "tooltip": "12/10｜単日 0.0% / 累積 77.4%（0/4R的中）"
     }
   ],
   "track_stats": [
@@ -1872,7 +1878,7 @@ window.K18_DATA = {
     {
       "name": "園田",
       "category": "NAR",
-      "races": 34,
+      "races": 35,
       "hits": 9,
       "invest": 10000,
       "return": 6460,
@@ -1966,9 +1972,9 @@ window.K18_DATA = {
       "active_tracks": 2,
       "bust_tracks": 0,
       "total_init": 2000,
-      "total_balance": 1600,
-      "total_profit": -400,
-      "total_multiplier": 0.8
+      "total_balance": 1400,
+      "total_profit": -600,
+      "total_multiplier": 0.7
     },
     "tracks": [
       {
@@ -2000,14 +2006,14 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 600,
+        "balance": 400,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 1,
+        "races_bet": 2,
         "races_skipped": 2,
         "races_scheduled": 12,
         "hits": 0,
-        "total_stake": 400,
+        "total_stake": 600,
         "total_return": 0,
         "cleared_at": null,
         "history": [
@@ -2024,12 +2030,26 @@ window.K18_DATA = {
             "hits_detail": [
               "1強・単勝＆3連複（不的中）"
             ]
+          },
+          {
+            "race_id": "202650121004",
+            "race_num": "4R",
+            "race_name": "ベータ賞C3二",
+            "label": "4R ベータ賞C3二",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "中穴EV＋ワイド保険（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202650121003",
-        "progress_pct": 12.0,
-        "multiplier": 0.6,
-        "profit": -400,
+        "latest_race_id": "202650121004",
+        "progress_pct": 8.0,
+        "multiplier": 0.4,
+        "profit": -600,
         "recent": [
           {
             "race_id": "202650121002",
@@ -2043,6 +2063,20 @@ window.K18_DATA = {
             "hit": false,
             "hits_detail": [
               "1強・単勝＆3連複（不的中）"
+            ]
+          },
+          {
+            "race_id": "202650121004",
+            "race_num": "4R",
+            "race_name": "ベータ賞C3二",
+            "label": "4R ベータ賞C3二",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "中穴EV＋ワイド保険（不的中）"
             ]
           }
         ]
@@ -2058,9 +2092,9 @@ window.K18_DATA = {
           "active_tracks": 2,
           "bust_tracks": 0,
           "total_init": 2000,
-          "total_balance": 1600,
-          "total_profit": -400,
-          "total_multiplier": 0.8
+          "total_balance": 1400,
+          "total_profit": -600,
+          "total_multiplier": 0.7
         },
         "tracks": [
           {
@@ -2092,14 +2126,14 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 600,
+            "balance": 400,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 1,
+            "races_bet": 2,
             "races_skipped": 2,
             "races_scheduled": 12,
             "hits": 0,
-            "total_stake": 400,
+            "total_stake": 600,
             "total_return": 0,
             "cleared_at": null,
             "history": [
@@ -2116,12 +2150,26 @@ window.K18_DATA = {
                 "hits_detail": [
                   "1強・単勝＆3連複（不的中）"
                 ]
+              },
+              {
+                "race_id": "202650121004",
+                "race_num": "4R",
+                "race_name": "ベータ賞C3二",
+                "label": "4R ベータ賞C3二",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202650121003",
-            "progress_pct": 12.0,
-            "multiplier": 0.6,
-            "profit": -400,
+            "latest_race_id": "202650121004",
+            "progress_pct": 8.0,
+            "multiplier": 0.4,
+            "profit": -600,
             "recent": [
               {
                 "race_id": "202650121002",
@@ -2135,6 +2183,20 @@ window.K18_DATA = {
                 "hit": false,
                 "hits_detail": [
                   "1強・単勝＆3連複（不的中）"
+                ]
+              },
+              {
+                "race_id": "202650121004",
+                "race_num": "4R",
+                "race_name": "ベータ賞C3二",
+                "label": "4R ベータ賞C3二",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
                 ]
               }
             ]
@@ -2168,14 +2230,14 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
-            "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り2R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 2R ステップアップ2026(2歳)（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+            "lead": "本日の園田（地方(オッズパーク)）は参戦2R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 4R ベータ賞C3二（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
             "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 600,
+            "balance": 400,
             "peak_balance": 1000,
-            "multiplier": 0.6,
-            "races_bet": 1,
+            "multiplier": 0.4,
+            "races_bet": 2,
             "races_skipped": 2,
             "hits": 0,
             "timeline": [
@@ -2192,9 +2254,23 @@ window.K18_DATA = {
                 "hits_detail": [
                   "1強・単勝＆3連複（不的中）"
                 ]
+              },
+              {
+                "race_id": "202650121004",
+                "race_num": "4R",
+                "race_name": "ベータ賞C3二",
+                "label": "4R ベータ賞C3二",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202650121003"
+            "latest_race_id": "202650121004"
           }
         ]
       },
@@ -8915,14 +8991,14 @@ window.K18_DATA = {
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
-        "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中0R・見送り2R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 2R ステップアップ2026(2歳)（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "headline": "📊【2026.12.10 園田】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+        "lead": "本日の園田（地方(オッズパーク)）は参戦2R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 4R ベータ賞C3二（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
         "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 600,
+        "balance": 400,
         "peak_balance": 1000,
-        "multiplier": 0.6,
-        "races_bet": 1,
+        "multiplier": 0.4,
+        "races_bet": 2,
         "races_skipped": 2,
         "hits": 0,
         "timeline": [
@@ -8939,9 +9015,23 @@ window.K18_DATA = {
             "hits_detail": [
               "1強・単勝＆3連複（不的中）"
             ]
+          },
+          {
+            "race_id": "202650121004",
+            "race_num": "4R",
+            "race_name": "ベータ賞C3二",
+            "label": "4R ベータ賞C3二",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": [
+              "中穴EV＋ワイド保険（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202650121003"
+        "latest_race_id": "202650121004"
       }
     ]
   },
@@ -241097,7 +241187,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "2"
         },
         {
           "waku": 4,
@@ -241167,7 +241258,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "1"
         },
         {
           "waku": 5,
@@ -241309,7 +241401,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -242282,16 +242375,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "04",
+        "03",
+        "06"
+      ],
+      "finish_positions": {
+        "04": "1",
+        "03": "2",
+        "06": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "04": 1550
+        },
+        "fukusho": {
+          "04": 270,
+          "03": 130,
+          "06": 420
+        },
+        "wakuren": {
+          "03-04": 1320
+        },
+        "wakutan": {},
+        "umaren": {
+          "03-04": 1220
+        },
+        "wide": {
+          "03-04": 460,
+          "04-06": 1510,
+          "03-06": 650
+        },
+        "umatan": {
+          "04-03": 6240
+        },
+        "sanrenpuku": {
+          "03-04-06": 3710
+        },
+        "sanrentan": {
+          "04-03-06": 36980
+        }
+      },
+      "tansho_payout": {
+        "04": 1550
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "中穴EV＋ワイド保険",
@@ -242316,7 +242449,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 200,
-        "balance_before": 600
+        "return": 0,
+        "balance_before": 600,
+        "balance_after": 400
       },
       "confidence_rank": {
         "rank": "A",
