@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.10 10:02 JST",
+  "generated_at": "2026.12.10 10:05 JST",
   "summary": {
     "total_races": 288,
     "settled_races": 264,
@@ -238176,7 +238176,7 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 2
         },
         {
           "waku": 2,
@@ -238243,7 +238243,7 @@
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 3
         },
         {
           "waku": 3,
@@ -238253,7 +238253,7 @@
           "kinryo": "57.0",
           "jockey": "丹羽克輝",
           "horse_weight": "155.3 10",
-          "odds": 155.3,
+          "odds": 1.0,
           "pop_rank": 10,
           "mark": "",
           "ai_score": 1.07,
@@ -238310,7 +238310,7 @@
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 1
         },
         {
           "waku": 4,
@@ -238854,7 +238854,28 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:04",
+          "odds": {
+            "03": 1.0
+          },
+          "pop": {
+            "01": 2,
+            "02": 3,
+            "03": 1,
+            "04": 4,
+            "05": 5,
+            "06": 6,
+            "07": 7,
+            "08": 8,
+            "09": 9,
+            "10": 10,
+            "11": 11
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -239841,7 +239862,7 @@
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 2
         },
         {
           "waku": 2,
@@ -239908,7 +239929,7 @@
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 3
         },
         {
           "waku": 3,
@@ -239918,7 +239939,7 @@
           "kinryo": "57.0",
           "jockey": "筒井勇介",
           "horse_weight": "92.9 11",
-          "odds": 92.9,
+          "odds": 1.0,
           "pop_rank": 11,
           "mark": "",
           "ai_score": 1.73,
@@ -239975,7 +239996,7 @@
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 1
         },
         {
           "waku": 4,
@@ -240519,7 +240540,28 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:04",
+          "odds": {
+            "03": 1.0
+          },
+          "pop": {
+            "01": 2,
+            "02": 3,
+            "03": 1,
+            "04": 4,
+            "05": 5,
+            "06": 6,
+            "07": 7,
+            "08": 8,
+            "09": 9,
+            "10": 10,
+            "11": 11
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
