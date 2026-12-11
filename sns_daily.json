@@ -29,8 +29,8 @@
       {
         "game_type": "LOTO5",
         "label": "園田 LOTO5（8R〜12R）",
-        "points": 36,
-        "cost": 3600,
+        "points": 18,
+        "cost": 1800,
         "status": "pending",
         "status_label": "発走待ち",
         "official_launched": null,
