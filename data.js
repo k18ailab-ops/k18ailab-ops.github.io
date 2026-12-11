@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.11 20:43 JST",
+  "generated_at": "2026.12.11 21:10 JST",
   "summary": {
     "total_races": 323,
     "settled_races": 323,
@@ -16451,6 +16451,14 @@ window.K18_DATA = {
   "portal_feed": {
     "note_articles": [
       {
+        "badge": "夜検証note",
+        "date": "2026.12.11 21:04",
+        "title": "【2026.12.11 競馬AIラボ】全レース正直検証レポート 本日回収率32.1%（的中5/9R）｜通算323R・通算回収率75.4%",
+        "summary": "競馬AIラボ（Hybrid AI v3.5）による 2026.12.11 の全予想・確定結果レポートです。 的中レースだけを切り抜かず、 不的中・見送り（ケン）も含めた全レースの成績を正直に公開 しています。 1. 本…",
+        "image": "https://assets.st-note.com/production/uploads/images/348134789/rectangle_large_type_2_46376a07a7fdece9df096833545e6f95.png?width=800",
+        "url": "https://note.com/k18ailab/n/nd5b69fe955e5"
+      },
+      {
         "badge": "note記事",
         "date": "2026.12.11 15:05",
         "title": "【2026 中日新聞杯(G3) 最終評価】明日12/12(土)開催！AI総合1〜3位と実力モデルが完全一致｜6枠12番ライヒスアドラーほか全解説",
@@ -16481,14 +16489,6 @@ window.K18_DATA = {
         "summary": "競馬AIラボ（Hybrid AI v3.3）による 2026.12.10 の全予想・確定結果レポートです。 的中レースだけを切り抜かず、 不的中・見送り（ケン）も含めた全レースの成績を正直に公開 しています。",
         "image": "https://assets.st-note.com/production/uploads/images/347643029/rectangle_large_type_2_382290bd17f210c147d06b2c6abbbaaa.png?width=800",
         "url": "https://note.com/k18ailab/n/nc54c17a54879"
-      },
-      {
-        "badge": "note記事",
-        "date": "2026.12.10 14:30",
-        "title": "【悲報】キャリーオーバー672万円の園田LOTO5、第1戦（8R）でいきなり9番が来て開始2分で終了しました😂｜ここからの園田・名古屋後半AI推奨馬を公開！",
-        "summary": "競馬AIラボ（K18）です！",
-        "image": "https://assets.st-note.com/production/uploads/images/347473284/rectangle_large_type_2_70611fed9a8fd77178b7f63955f01c86.png?width=800",
-        "url": "https://note.com/k18ailab/n/n333a076cc0c2"
       }
     ],
     "payout_flash": [
