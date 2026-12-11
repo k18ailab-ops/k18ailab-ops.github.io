@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.11 17:04 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 312,
+    "settled_races": 313,
     "bet_races": 156,
-    "skipped_races": 156,
-    "pending_races": 11,
+    "skipped_races": 157,
+    "pending_races": 10,
     "hits": 55,
     "plus_races": 23,
     "hit_rate": 35.3,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 84,
-      "skipped": 156,
+      "skipped": 157,
       "hits": 33,
       "hit_rate": 39.3,
       "invest": 59600,
@@ -2034,6 +2034,12 @@ window.K18_DATA = {
       "cum_roi": 75.4,
       "cum_profit": -25250,
       "tooltip": "#312 2026.12.11 (金) 園田12R｜累積回収率 75.4%（収支 -25,250円）"
+    },
+    {
+      "label": "名古屋9R",
+      "cum_roi": 75.4,
+      "cum_profit": -25250,
+      "tooltip": "#313 2026.12.11 (金) 名古屋9R｜累積回収率 75.4%（収支 -25,250円）"
     }
   ],
   "daily_series": [
@@ -2107,7 +2113,7 @@ window.K18_DATA = {
       "day_roi": 32.1,
       "cum_roi": 75.4,
       "cum_profit": -25250,
-      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/24R的中）"
+      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/25R的中）"
     }
   ],
   "track_stats": [
@@ -2168,7 +2174,7 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 56,
+      "races": 57,
       "hits": 4,
       "invest": 15400,
       "return": 5340,
@@ -2345,12 +2351,12 @@ window.K18_DATA = {
         "balance": 170,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 5,
+        "races_bet": 6,
         "races_skipped": 3,
         "races_scheduled": 12,
-        "hits": 2,
-        "total_stake": 1100,
-        "total_return": 270,
+        "hits": 3,
+        "total_stake": 1200,
+        "total_return": 370,
         "cleared_at": null,
         "history": [
           {
@@ -2417,9 +2423,23 @@ window.K18_DATA = {
             "hits_detail": [
               "複勝 07（¥100→¥120）"
             ]
+          },
+          {
+            "race_id": "202648121109",
+            "race_num": "9R",
+            "race_name": "B10組",
+            "label": "9R B10組",
+            "stake": 100,
+            "return": 100,
+            "delta": 0,
+            "balance": 170,
+            "hit": true,
+            "hits_detail": [
+              "複勝 02（¥100→¥100）"
+            ]
           }
         ],
-        "latest_race_id": "202648121108",
+        "latest_race_id": "202648121109",
         "progress_pct": 3.4,
         "multiplier": 0.17,
         "profit": -830,
@@ -2487,6 +2507,20 @@ window.K18_DATA = {
             "hit": true,
             "hits_detail": [
               "複勝 07（¥100→¥120）"
+            ]
+          },
+          {
+            "race_id": "202648121109",
+            "race_num": "9R",
+            "race_name": "B10組",
+            "label": "9R B10組",
+            "stake": 100,
+            "return": 100,
+            "delta": 0,
+            "balance": 170,
+            "hit": true,
+            "hits_detail": [
+              "複勝 02（¥100→¥100）"
             ]
           }
         ]
@@ -2823,12 +2857,12 @@ window.K18_DATA = {
             "balance": 170,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 5,
+            "races_bet": 6,
             "races_skipped": 3,
             "races_scheduled": 12,
-            "hits": 2,
-            "total_stake": 1100,
-            "total_return": 270,
+            "hits": 3,
+            "total_stake": 1200,
+            "total_return": 370,
             "cleared_at": null,
             "history": [
               {
@@ -2895,9 +2929,23 @@ window.K18_DATA = {
                 "hits_detail": [
                   "複勝 07（¥100→¥120）"
                 ]
+              },
+              {
+                "race_id": "202648121109",
+                "race_num": "9R",
+                "race_name": "B10組",
+                "label": "9R B10組",
+                "stake": 100,
+                "return": 100,
+                "delta": 0,
+                "balance": 170,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 02（¥100→¥100）"
+                ]
               }
             ],
-            "latest_race_id": "202648121108",
+            "latest_race_id": "202648121109",
             "progress_pct": 3.4,
             "multiplier": 0.17,
             "profit": -830,
@@ -2965,6 +3013,20 @@ window.K18_DATA = {
                 "hit": true,
                 "hits_detail": [
                   "複勝 07（¥100→¥120）"
+                ]
+              },
+              {
+                "race_id": "202648121109",
+                "race_num": "9R",
+                "race_name": "B10組",
+                "label": "9R B10組",
+                "stake": 100,
+                "return": 100,
+                "delta": 0,
+                "balance": 170,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 02（¥100→¥100）"
                 ]
               }
             ]
@@ -3251,15 +3313,15 @@ window.K18_DATA = {
             "status": "active",
             "tone_badge": "マイナス終了",
             "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥170（0.17倍・最高¥1,000）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中2R・見送り3R）で残高¥170（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦6R（的中3R・見送り3R）で残高¥170（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 5R C3組。賭け金¥200に対し払戻¥150（収支-50円）を叩き出し、残高を¥150まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
             "balance": 170,
             "peak_balance": 1000,
             "multiplier": 0.17,
-            "races_bet": 5,
+            "races_bet": 6,
             "races_skipped": 3,
-            "hits": 2,
+            "hits": 3,
             "timeline": [
               {
                 "race_id": "202648121101",
@@ -3325,9 +3387,23 @@ window.K18_DATA = {
                 "hits_detail": [
                   "複勝 07（¥100→¥120）"
                 ]
+              },
+              {
+                "race_id": "202648121109",
+                "race_num": "9R",
+                "race_name": "B10組",
+                "label": "9R B10組",
+                "stake": 100,
+                "return": 100,
+                "delta": 0,
+                "balance": 170,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 02（¥100→¥100）"
+                ]
               }
             ],
-            "latest_race_id": "202648121108"
+            "latest_race_id": "202648121109"
           },
           {
             "ymd": "20261211",
@@ -11222,15 +11298,15 @@ window.K18_DATA = {
         "status": "active",
         "tone_badge": "マイナス終了",
         "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥170（0.17倍・最高¥1,000）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦5R（的中2R・見送り3R）で残高¥170（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦6R（的中3R・見送り3R）で残高¥170（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 5R C3組。賭け金¥200に対し払戻¥150（収支-50円）を叩き出し、残高を¥150まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
         "balance": 170,
         "peak_balance": 1000,
         "multiplier": 0.17,
-        "races_bet": 5,
+        "races_bet": 6,
         "races_skipped": 3,
-        "hits": 2,
+        "hits": 3,
         "timeline": [
           {
             "race_id": "202648121101",
@@ -11296,9 +11372,23 @@ window.K18_DATA = {
             "hits_detail": [
               "複勝 07（¥100→¥120）"
             ]
+          },
+          {
+            "race_id": "202648121109",
+            "race_num": "9R",
+            "race_name": "B10組",
+            "label": "9R B10組",
+            "stake": 100,
+            "return": 100,
+            "delta": 0,
+            "balance": 170,
+            "hit": true,
+            "hits_detail": [
+              "複勝 02（¥100→¥100）"
+            ]
           }
         ],
-        "latest_race_id": "202648121108"
+        "latest_race_id": "202648121109"
       },
       {
         "ymd": "20261211",
@@ -310651,7 +310741,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 3,
@@ -310864,7 +310955,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -310936,7 +311028,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -312146,16 +312239,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "02",
+        "06",
+        "05"
+      ],
+      "finish_positions": {
+        "02": "1",
+        "06": "2",
+        "05": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "02": 190
+        },
+        "fukusho": {
+          "02": 100,
+          "06": 130,
+          "05": 100
+        },
+        "wakuren": {
+          "02-05": 160
+        },
+        "wakutan": {},
+        "umaren": {
+          "02-06": 710
+        },
+        "wide": {
+          "02-06": 180,
+          "02-05": 110,
+          "05-06": 150
+        },
+        "umatan": {
+          "02-06": 1050
+        },
+        "sanrenpuku": {
+          "02-05-06": 220
+        },
+        "sanrentan": {
+          "02-06-05": 1580
+        }
+      },
+      "tansho_payout": {
+        "02": 190
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "堅実・複勝＆ワイド",
@@ -312189,7 +312322,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 100,
-        "balance_before": 170
+        "return": 100,
+        "balance_before": 170,
+        "balance_after": 170
       },
       "confidence_rank": {
         "rank": "A",
