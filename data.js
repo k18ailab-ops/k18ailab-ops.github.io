@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.11 17:49 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 315,
+    "settled_races": 316,
     "bet_races": 156,
-    "skipped_races": 159,
-    "pending_races": 8,
+    "skipped_races": 160,
+    "pending_races": 7,
     "hits": 55,
     "plus_races": 23,
     "hit_rate": 35.3,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 84,
-      "skipped": 159,
+      "skipped": 160,
       "hits": 33,
       "hit_rate": 39.3,
       "invest": 59600,
@@ -2052,6 +2052,12 @@ window.K18_DATA = {
       "cum_roi": 75.4,
       "cum_profit": -25250,
       "tooltip": "#315 2026.12.11 (金) 名古屋10R｜累積回収率 75.4%（収支 -25,250円）"
+    },
+    {
+      "label": "金沢6R",
+      "cum_roi": 75.4,
+      "cum_profit": -25250,
+      "tooltip": "#316 2026.12.11 (金) 金沢6R｜累積回収率 75.4%（収支 -25,250円）"
     }
   ],
   "daily_series": [
@@ -2125,7 +2131,7 @@ window.K18_DATA = {
       "day_roi": 32.1,
       "cum_roi": 75.4,
       "cum_profit": -25250,
-      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/27R的中）"
+      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/28R的中）"
     }
   ],
   "track_stats": [
@@ -2195,7 +2201,7 @@ window.K18_DATA = {
     {
       "name": "金沢",
       "category": "NAR",
-      "races": 16,
+      "races": 17,
       "hits": 1,
       "invest": 7600,
       "return": 760,
@@ -2262,9 +2268,9 @@ window.K18_DATA = {
       "active_tracks": 2,
       "bust_tracks": 1,
       "total_init": 3000,
-      "total_balance": 1260,
-      "total_profit": -1740,
-      "total_multiplier": 0.42
+      "total_balance": 860,
+      "total_profit": -2140,
+      "total_multiplier": 0.29
     },
     "tracks": [
       {
@@ -2273,14 +2279,14 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 1040,
+        "balance": 640,
         "peak_balance": 1040,
         "status": "active",
-        "races_bet": 2,
+        "races_bet": 3,
         "races_skipped": 3,
         "races_scheduled": 11,
         "hits": 2,
-        "total_stake": 700,
+        "total_stake": 1100,
         "total_return": 740,
         "cleared_at": null,
         "history": [
@@ -2314,12 +2320,26 @@ window.K18_DATA = {
               "ワイド 02-06（¥100→¥140）",
               "ワイド 02-04（¥100→¥200）"
             ]
+          },
+          {
+            "race_id": "202646121106",
+            "race_num": "6R",
+            "race_name": "C24",
+            "label": "6R C24",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 640,
+            "hit": false,
+            "hits_detail": [
+              "堅実・複勝＆ワイド（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202646121105",
-        "progress_pct": 20.8,
-        "multiplier": 1.04,
-        "profit": 40,
+        "latest_race_id": "202646121106",
+        "progress_pct": 12.8,
+        "multiplier": 0.64,
+        "profit": -360,
         "recent": [
           {
             "race_id": "202646121101",
@@ -2350,6 +2370,20 @@ window.K18_DATA = {
               "複勝 02（¥100→¥100）",
               "ワイド 02-06（¥100→¥140）",
               "ワイド 02-04（¥100→¥200）"
+            ]
+          },
+          {
+            "race_id": "202646121106",
+            "race_num": "6R",
+            "race_name": "C24",
+            "label": "6R C24",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 640,
+            "hit": false,
+            "hits_detail": [
+              "堅実・複勝＆ワイド（不的中）"
             ]
           }
         ]
@@ -2768,9 +2802,9 @@ window.K18_DATA = {
           "active_tracks": 2,
           "bust_tracks": 1,
           "total_init": 3000,
-          "total_balance": 1260,
-          "total_profit": -1740,
-          "total_multiplier": 0.42
+          "total_balance": 860,
+          "total_profit": -2140,
+          "total_multiplier": 0.29
         },
         "tracks": [
           {
@@ -2779,14 +2813,14 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 1040,
+            "balance": 640,
             "peak_balance": 1040,
             "status": "active",
-            "races_bet": 2,
+            "races_bet": 3,
             "races_skipped": 3,
             "races_scheduled": 11,
             "hits": 2,
-            "total_stake": 700,
+            "total_stake": 1100,
             "total_return": 740,
             "cleared_at": null,
             "history": [
@@ -2820,12 +2854,26 @@ window.K18_DATA = {
                   "ワイド 02-06（¥100→¥140）",
                   "ワイド 02-04（¥100→¥200）"
                 ]
+              },
+              {
+                "race_id": "202646121106",
+                "race_num": "6R",
+                "race_name": "C24",
+                "label": "6R C24",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 640,
+                "hit": false,
+                "hits_detail": [
+                  "堅実・複勝＆ワイド（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202646121105",
-            "progress_pct": 20.8,
-            "multiplier": 1.04,
-            "profit": 40,
+            "latest_race_id": "202646121106",
+            "progress_pct": 12.8,
+            "multiplier": 0.64,
+            "profit": -360,
             "recent": [
               {
                 "race_id": "202646121101",
@@ -2856,6 +2904,20 @@ window.K18_DATA = {
                   "複勝 02（¥100→¥100）",
                   "ワイド 02-06（¥100→¥140）",
                   "ワイド 02-04（¥100→¥200）"
+                ]
+              },
+              {
+                "race_id": "202646121106",
+                "race_num": "6R",
+                "race_name": "C24",
+                "label": "6R C24",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 640,
+                "hit": false,
+                "hits_detail": [
+                  "堅実・複勝＆ワイド（不的中）"
                 ]
               }
             ]
@@ -3271,15 +3333,15 @@ window.K18_DATA = {
             "track": "金沢",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "プラス終了",
-            "headline": "📈【2026.12.11 金沢】プラス収支フィニッシュ！¥1,000 → ¥1,040（1.04倍）",
-            "lead": "本日の金沢（地方(オッズパーク)）は参戦2R（的中2R・見送り3R）で、軍資金¥1,000を¥1,040（1.04倍／最高¥1,040）まで伸ばしてプラス圏で終了しました。",
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥640（0.64倍・最高¥1,040）",
+            "lead": "本日の金沢（地方(オッズパーク)）は参戦3R（的中2R・見送り3R）で残高¥640（最高¥1,040）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 3R C27。賭け金¥300に対し払戻¥440（収支+140円）を叩き出し、残高を¥1,040まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1040,
+            "balance": 640,
             "peak_balance": 1040,
-            "multiplier": 1.04,
-            "races_bet": 2,
+            "multiplier": 0.64,
+            "races_bet": 3,
             "races_skipped": 3,
             "hits": 2,
             "timeline": [
@@ -3313,9 +3375,23 @@ window.K18_DATA = {
                   "ワイド 02-06（¥100→¥140）",
                   "ワイド 02-04（¥100→¥200）"
                 ]
+              },
+              {
+                "race_id": "202646121106",
+                "race_num": "6R",
+                "race_name": "C24",
+                "label": "6R C24",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 640,
+                "hit": false,
+                "hits_detail": [
+                  "堅実・複勝＆ワイド（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202646121105"
+            "latest_race_id": "202646121106"
           },
           {
             "ymd": "20261211",
@@ -11256,15 +11332,15 @@ window.K18_DATA = {
         "track": "金沢",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "プラス終了",
-        "headline": "📈【2026.12.11 金沢】プラス収支フィニッシュ！¥1,000 → ¥1,040（1.04倍）",
-        "lead": "本日の金沢（地方(オッズパーク)）は参戦2R（的中2R・見送り3R）で、軍資金¥1,000を¥1,040（1.04倍／最高¥1,040）まで伸ばしてプラス圏で終了しました。",
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥640（0.64倍・最高¥1,040）",
+        "lead": "本日の金沢（地方(オッズパーク)）は参戦3R（的中2R・見送り3R）で残高¥640（最高¥1,040）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 3R C27。賭け金¥300に対し払戻¥440（収支+140円）を叩き出し、残高を¥1,040まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1040,
+        "balance": 640,
         "peak_balance": 1040,
-        "multiplier": 1.04,
-        "races_bet": 2,
+        "multiplier": 0.64,
+        "races_bet": 3,
         "races_skipped": 3,
         "hits": 2,
         "timeline": [
@@ -11298,9 +11374,23 @@ window.K18_DATA = {
               "ワイド 02-06（¥100→¥140）",
               "ワイド 02-04（¥100→¥200）"
             ]
+          },
+          {
+            "race_id": "202646121106",
+            "race_num": "6R",
+            "race_name": "C24",
+            "label": "6R C24",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 640,
+            "hit": false,
+            "hits_detail": [
+              "堅実・複勝＆ワイド（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202646121105"
+        "latest_race_id": "202646121106"
       },
       {
         "ymd": "20261211",
@@ -298728,7 +298818,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 2,
@@ -298881,7 +298972,7 @@ window.K18_DATA = {
           "jockey": "浅野登生",
           "horse_weight": "425 (-6) 106.0 7",
           "odds": 121.3,
-          "pop_rank": 7,
+          "pop_rank": 6,
           "mark": "",
           "ai_score": 2.86,
           "ai_index": 35.0,
@@ -298942,7 +299033,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -299226,7 +299318,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "2"
         }
       ],
       "has_full_runners": true,
@@ -299820,16 +299913,54 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "01",
+        "08",
+        "04"
+      ],
+      "finish_positions": {
+        "01": "1",
+        "08": "2",
+        "04": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "01": 130
+        },
+        "fukusho": {
+          "01": 110,
+          "08": 170,
+          "04": 330
+        },
+        "wakuren": {},
+        "wakutan": {},
+        "umaren": {
+          "01-08": 600
+        },
+        "wide": {
+          "01-08": 240,
+          "01-04": 800,
+          "04-08": 2220
+        },
+        "umatan": {
+          "01-08": 840
+        },
+        "sanrenpuku": {
+          "01-04-08": 6070
+        },
+        "sanrentan": {
+          "01-08-04": 11460
+        }
+      },
+      "tansho_payout": {
+        "01": 130
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "堅実・複勝＆ワイド",
@@ -299863,7 +299994,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 400,
-        "balance_before": 1040
+        "return": 0,
+        "balance_before": 1040,
+        "balance_after": 640
       },
       "confidence_rank": {
         "rank": "A",
