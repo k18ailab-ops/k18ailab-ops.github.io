@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.11 10:06 JST",
+  "generated_at": "2026.12.11 10:07 JST",
   "summary": {
     "total_races": 323,
     "settled_races": 288,
@@ -282887,7 +282887,8 @@ window.K18_DATA = {
               "passing": "10-10-10-10",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -282956,7 +282957,8 @@ window.K18_DATA = {
               "passing": "11-12",
               "jra": true
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -283028,7 +283030,8 @@ window.K18_DATA = {
               "passing": "3-3-3-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -283099,7 +283102,8 @@ window.K18_DATA = {
               "passing": "",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -283170,7 +283174,8 @@ window.K18_DATA = {
               "passing": "11-11",
               "jra": true
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -283239,7 +283244,8 @@ window.K18_DATA = {
               "passing": "6-6-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -283308,7 +283314,8 @@ window.K18_DATA = {
               "passing": "6-6-5-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         }
       ],
       "has_full_runners": true,
@@ -285208,7 +285215,8 @@ window.K18_DATA = {
               "passing": "3-3-3-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -285279,7 +285287,8 @@ window.K18_DATA = {
               "passing": "8-8-9-9",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -285348,7 +285357,8 @@ window.K18_DATA = {
               "passing": "12-12-12-12",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -285419,7 +285429,8 @@ window.K18_DATA = {
               "passing": "4-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -285490,7 +285501,8 @@ window.K18_DATA = {
               "passing": "8-7-8-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -285559,7 +285571,8 @@ window.K18_DATA = {
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -285628,7 +285641,8 @@ window.K18_DATA = {
               "passing": "2-5",
               "jra": true
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 8,
@@ -285699,7 +285713,8 @@ window.K18_DATA = {
               "passing": "4-4-6-7",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         }
       ],
       "has_full_runners": true,
@@ -287614,7 +287629,8 @@ window.K18_DATA = {
               "passing": "5-3-3-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -287685,7 +287701,8 @@ window.K18_DATA = {
               "passing": "8-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -287756,7 +287773,8 @@ window.K18_DATA = {
               "passing": "5-5-4-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -287825,7 +287843,8 @@ window.K18_DATA = {
               "passing": "3-3-3-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -287894,7 +287913,8 @@ window.K18_DATA = {
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -287965,7 +287985,8 @@ window.K18_DATA = {
               "passing": "3-3-4-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -288034,7 +288055,8 @@ window.K18_DATA = {
               "passing": "5-5-4-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 8,
@@ -288106,7 +288128,8 @@ window.K18_DATA = {
               "passing": "1-2-3-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         }
       ],
       "has_full_runners": true,
@@ -289945,7 +289968,8 @@ window.K18_DATA = {
               "passing": "6-6-7-7",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -290014,7 +290038,8 @@ window.K18_DATA = {
               "passing": "7-7-8-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -290085,7 +290110,8 @@ window.K18_DATA = {
               "passing": "2-2-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -290154,7 +290180,8 @@ window.K18_DATA = {
               "passing": "6-6-5-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -290223,7 +290250,8 @@ window.K18_DATA = {
               "passing": "7-7-8-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -290295,7 +290323,8 @@ window.K18_DATA = {
               "passing": "7-8-7-7",
               "jra": true
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -290366,7 +290395,8 @@ window.K18_DATA = {
               "passing": "4-4-4-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 7,
@@ -290437,7 +290467,8 @@ window.K18_DATA = {
               "passing": "3-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 8,
@@ -290509,7 +290540,8 @@ window.K18_DATA = {
               "passing": "9-9-8-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 8,
@@ -290578,7 +290610,8 @@ window.K18_DATA = {
               "passing": "2-2-2-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 10
         }
       ],
       "has_full_runners": true,
@@ -294038,7 +294071,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 2
         },
         {
           "waku": 2,
@@ -294110,7 +294143,7 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 2
+          "pop": 3
         },
         {
           "waku": 3,
@@ -294182,7 +294215,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 4
         },
         {
           "waku": 4,
@@ -294254,7 +294287,7 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 4
+          "pop": 5
         },
         {
           "waku": 5,
@@ -294327,7 +294360,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 6
         },
         {
           "waku": 6,
@@ -294397,7 +294430,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 7
         },
         {
           "waku": 6,
@@ -294467,7 +294500,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 8
         },
         {
           "waku": 7,
@@ -294477,7 +294510,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "木之前葵",
           "horse_weight": "104.3 8",
-          "odds": 104.3,
+          "odds": 1.0,
           "pop_rank": 8,
           "mark": "",
           "ai_score": 2.39,
@@ -294537,7 +294570,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 8
+          "pop": 1
         },
         {
           "waku": 7,
@@ -294759,7 +294792,28 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:07",
+          "odds": {
+            "08": 1.0
+          },
+          "pop": {
+            "01": 2,
+            "02": 3,
+            "03": 4,
+            "04": 5,
+            "05": 6,
+            "06": 7,
+            "07": 8,
+            "08": 1,
+            "09": 9,
+            "10": 10,
+            "11": 11
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -296444,7 +296498,8 @@ window.K18_DATA = {
               "passing": "1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -296516,7 +296571,8 @@ window.K18_DATA = {
               "passing": "9-9-7",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -296587,7 +296643,8 @@ window.K18_DATA = {
               "passing": "7-4-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -296656,7 +296713,8 @@ window.K18_DATA = {
               "passing": "9-7-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -296728,7 +296786,8 @@ window.K18_DATA = {
               "passing": "4-4-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -296799,7 +296858,8 @@ window.K18_DATA = {
               "passing": "6-6-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 6,
@@ -296871,7 +296931,8 @@ window.K18_DATA = {
               "passing": "2-3-10",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 7,
@@ -296940,7 +297001,8 @@ window.K18_DATA = {
               "passing": "5-5-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 7,
@@ -297011,7 +297073,8 @@ window.K18_DATA = {
               "passing": "6-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 8,
@@ -297080,7 +297143,8 @@ window.K18_DATA = {
               "passing": "4-3-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 10
         },
         {
           "waku": 8,
@@ -297151,7 +297215,8 @@ window.K18_DATA = {
               "passing": "6-8-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 11
         }
       ],
       "has_full_runners": true,
@@ -298909,7 +298974,8 @@ window.K18_DATA = {
               "passing": "12-11-10",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -298980,7 +299046,8 @@ window.K18_DATA = {
               "passing": "10-11-9",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -299049,7 +299116,8 @@ window.K18_DATA = {
               "passing": "1-1-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -299118,7 +299186,8 @@ window.K18_DATA = {
               "passing": "5-5-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -299187,7 +299256,8 @@ window.K18_DATA = {
               "passing": "10-11-11",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 5,
@@ -299256,7 +299326,8 @@ window.K18_DATA = {
               "passing": "2-2-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 6,
@@ -299328,7 +299399,8 @@ window.K18_DATA = {
               "passing": "4-4-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 6,
@@ -299397,7 +299469,8 @@ window.K18_DATA = {
               "passing": "1-2-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 7,
@@ -299466,7 +299539,8 @@ window.K18_DATA = {
               "passing": "6-6-10",
               "jra": false
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 7,
@@ -299538,7 +299612,8 @@ window.K18_DATA = {
               "passing": "6-9-11",
               "jra": false
             }
-          ]
+          ],
+          "pop": 10
         },
         {
           "waku": 8,
@@ -299609,7 +299684,8 @@ window.K18_DATA = {
               "passing": "8-6-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 11
         },
         {
           "waku": 8,
@@ -299680,7 +299756,8 @@ window.K18_DATA = {
               "passing": "2-4-9",
               "jra": false
             }
-          ]
+          ],
+          "pop": 12
         }
       ],
       "has_full_runners": true,
