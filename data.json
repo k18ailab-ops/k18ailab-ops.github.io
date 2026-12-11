@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.11 01:20 JST",
+  "generated_at": "2026.12.11 09:01 JST",
   "summary": {
     "total_races": 323,
     "settled_races": 288,
@@ -14570,6 +14570,14 @@
   "portal_feed": {
     "note_articles": [
       {
+        "badge": "朝イチnote",
+        "date": "2026.12.11 09:01",
+        "title": "【2026.12.11(金) 競馬AIラボ】本日の注目3レース（◎最高AI勝率52.9%）＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
+        "summary": "おはようございます！競馬AIラボ（LightGBM v2.1）による 2026.12.11(金) の「朝の注目3レース」速報です。 朝時点の出馬表・過去レースDB（持ちタイム・コース適性・騎手/調教師成績・先行力）をも…",
+        "image": "https://assets.st-note.com/production/uploads/images/347837508/rectangle_large_type_2_b0b111ca2035daf7cd0d91e44fb26f0a.png?width=800",
+        "url": "https://note.com/k18ailab/n/n14a4f3fb3a4a"
+      },
+      {
         "badge": "note記事",
         "date": "2026.12.10 21:02",
         "title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率112.2%（的中5/7R）｜通算288R・通算回収率79.6%",
@@ -14600,14 +14608,6 @@
         "summary": "こんにちは！競馬AIラボ（Hybrid AI v3.1）です。 今週末 2026年12月13日（日） は、JRA唯一のダート1200m重賞 「第19回 カペラステークス（G3・中山ダ1200m）」 が開催されます！ 芝…",
         "image": "https://assets.st-note.com/production/uploads/images/347405674/rectangle_large_type_2_a371a43049be49d8497e3f6b47b08ce8.png?width=800",
         "url": "https://note.com/k18ailab/n/ndb547ab7d37b"
-      },
-      {
-        "badge": "note記事",
-        "date": "2026.12.10 11:38",
-        "title": "【2026 中日新聞杯(G3)】登録馬ベースAIデータ展望｜皐月賞3着ライヒスアドラー×波乱ハンデ戦の期待値ポイント",
-        "summary": "こんにちは！競馬AIラボ（Hybrid AI v3.1）です。 今週末 2026年12月12日（土） は、中京競馬場・芝2000mでハンデ重賞 「第62回 中日新聞杯（G3）」 が開催されます！ 「1番人気が長年勝ち切…",
-        "image": "https://assets.st-note.com/production/uploads/images/347403444/rectangle_large_type_2_321358c0c71af468383b4a12c5e562fb.png?width=800",
-        "url": "https://note.com/k18ailab/n/n6ade777ed035"
       }
     ],
     "payout_flash": [
@@ -276951,7 +276951,8 @@
               "passing": "7-7-7-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -277023,7 +277024,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -277094,7 +277096,8 @@
               "passing": "2-2-3-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -277163,7 +277166,8 @@
               "passing": "3-3-6-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -277214,7 +277218,8 @@
               "passing": "3-3-3",
               "jra": true
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -277283,7 +277288,8 @@
               "passing": "4-3-4-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -277344,7 +277350,8 @@
               "passing": "11-13",
               "jra": true
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 8,
@@ -277413,7 +277420,8 @@
               "passing": "10-10-11-10",
               "jra": true
             }
-          ]
+          ],
+          "pop": 8
         }
       ],
       "has_full_runners": true,
