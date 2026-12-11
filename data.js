@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.11 15:00 JST",
+  "generated_at": "2026.12.11 15:01 JST",
   "summary": {
     "total_races": 323,
     "settled_races": 302,
@@ -11011,7 +11011,7 @@ window.K18_DATA = {
         "label": "JRA WIN5（中山・中京・阪神）",
         "points": 1,
         "cost": 100,
-        "est_hit_prob_pct": 5.03,
+        "est_hit_prob_pct": 4.31,
         "settled_legs": 5,
         "hit_legs": 1,
         "status": "missed",
@@ -11140,20 +11140,13 @@ window.K18_DATA = {
             "post_time": "15:11",
             "picks": [
               {
-                "num": "15",
-                "name": "グランフォーブル",
-                "mark": "◎",
-                "odds": 52.5
+                "num": "06",
+                "name": "ファムエレガンテ",
+                "mark": "○",
+                "odds": 3.5
               }
             ],
             "candidates": [
-              {
-                "num": "15",
-                "name": "グランフォーブル",
-                "mark": "◎",
-                "odds": 52.5,
-                "prob": 0.55
-              },
               {
                 "num": "06",
                 "name": "ファムエレガンテ",
@@ -11176,11 +11169,18 @@ window.K18_DATA = {
                 "prob": 0.3618
               },
               {
-                "num": "07",
-                "name": "エコロエイト",
+                "num": "04",
+                "name": "ドンレパルス",
                 "mark": "",
-                "odds": 48.3,
-                "prob": 0.3582
+                "odds": 18.9,
+                "prob": 0.2036
+              },
+              {
+                "num": "12",
+                "name": "ポールセン",
+                "mark": "",
+                "odds": 9.6,
+                "prob": 0.1882
               }
             ],
             "pick_count": 1,
@@ -11269,13 +11269,6 @@ window.K18_DATA = {
                 "prob": 0.55
               },
               {
-                "num": "15",
-                "name": "ルヴァレドクール",
-                "mark": "○",
-                "odds": 64.6,
-                "prob": 0.5127
-              },
-              {
                 "num": "05",
                 "name": "シルバーレシオ",
                 "mark": "△",
@@ -11295,6 +11288,13 @@ window.K18_DATA = {
                 "mark": "",
                 "odds": 6.1,
                 "prob": 0.3509
+              },
+              {
+                "num": "10",
+                "name": "ロードクロンヌ",
+                "mark": "",
+                "odds": 11.1,
+                "prob": 0.2982
               }
             ],
             "pick_count": 1,
