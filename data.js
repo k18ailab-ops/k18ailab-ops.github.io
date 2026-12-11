@@ -2,17 +2,17 @@ window.K18_DATA = {
   "generated_at": "2026.12.11 13:34 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 296,
-    "bet_races": 149,
+    "settled_races": 297,
+    "bet_races": 150,
     "skipped_races": 147,
-    "pending_races": 27,
+    "pending_races": 26,
     "hits": 51,
     "plus_races": 23,
-    "hit_rate": 34.2,
-    "invest": 95800,
+    "hit_rate": 34.0,
+    "invest": 96800,
     "return": 75220,
-    "profit": -20580,
-    "roi": 78.5,
+    "profit": -21580,
+    "roi": 77.7,
     "tansho_roi": 68.7,
     "tansho_hits": 14
   },
@@ -20,12 +20,12 @@ window.K18_DATA = {
     "ymd": "20261211",
     "label": "12/11",
     "is_today": true,
-    "races": 2,
+    "races": 3,
     "hits": 1,
-    "invest": 2000,
+    "invest": 3000,
     "return": 560,
-    "profit": -1440,
-    "roi": 28.0
+    "profit": -2440,
+    "roi": 18.7
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@ window.K18_DATA = {
       "roi": 89.8
     },
     "NAR": {
-      "races": 77,
+      "races": 78,
       "skipped": 147,
       "hits": 29,
-      "hit_rate": 37.7,
-      "invest": 52600,
+      "hit_rate": 37.2,
+      "invest": 53600,
       "return": 36410,
-      "profit": -16190,
-      "roi": 69.2
+      "profit": -17190,
+      "roi": 67.9
     }
   },
   "race_series": [
@@ -1938,6 +1938,12 @@ window.K18_DATA = {
       "cum_roi": 78.5,
       "cum_profit": -20580,
       "tooltip": "#296 2026.12.11 (金) 園田6R｜累積回収率 78.5%（収支 -20,580円）"
+    },
+    {
+      "label": "名古屋3R",
+      "cum_roi": 77.7,
+      "cum_profit": -21580,
+      "tooltip": "#297 2026.12.11 (金) 名古屋3R｜累積回収率 77.7%（収支 -21,580円）"
     }
   ],
   "daily_series": [
@@ -2008,10 +2014,10 @@ window.K18_DATA = {
     {
       "ymd": "20261211",
       "label": "12/11",
-      "day_roi": 28.0,
-      "cum_roi": 78.5,
-      "cum_profit": -20580,
-      "tooltip": "12/11｜単日 28.0% / 累積 78.5%（1/8R的中）"
+      "day_roi": 18.7,
+      "cum_roi": 77.7,
+      "cum_profit": -21580,
+      "tooltip": "12/11｜単日 18.7% / 累積 77.7%（1/9R的中）"
     }
   ],
   "track_stats": [
@@ -2072,11 +2078,11 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 50,
+      "races": 51,
       "hits": 3,
-      "invest": 12400,
+      "invest": 13400,
       "return": 4570,
-      "roi": 36.9
+      "roi": 34.1
     },
     {
       "name": "水沢",
@@ -2117,16 +2123,16 @@ window.K18_DATA = {
     {
       "name": "馬連",
       "hits": 30,
-      "invest": 35000,
+      "invest": 35200,
       "return": 25060,
-      "roi": 71.6
+      "roi": 71.2
     },
     {
       "name": "ワイド",
       "hits": 15,
-      "invest": 12600,
+      "invest": 12700,
       "return": 5910,
-      "roi": 46.9
+      "roi": 46.5
     },
     {
       "name": "3連複",
@@ -2148,9 +2154,9 @@ window.K18_DATA = {
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 2180,
-      "total_profit": -820,
-      "total_multiplier": 0.73
+      "total_balance": 1980,
+      "total_profit": -1020,
+      "total_multiplier": 0.66
     },
     "tracks": [
       {
@@ -2175,55 +2181,6 @@ window.K18_DATA = {
         "multiplier": 1.0,
         "profit": 0,
         "recent": []
-      },
-      {
-        "ymd": "20261211",
-        "track": "名古屋",
-        "category": "NAR",
-        "init_balance": 1000,
-        "target_balance": 5000,
-        "balance": 600,
-        "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 1,
-        "races_skipped": 1,
-        "races_scheduled": 12,
-        "hits": 0,
-        "total_stake": 400,
-        "total_return": 0,
-        "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202648121101",
-            "race_num": "1R",
-            "race_name": "C5組",
-            "label": "1R C5組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          }
-        ],
-        "latest_race_id": "202648121102",
-        "progress_pct": 12.0,
-        "multiplier": 0.6,
-        "profit": -400,
-        "recent": [
-          {
-            "race_id": "202648121101",
-            "race_num": "1R",
-            "race_name": "C5組",
-            "label": "1R C5組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          }
-        ]
       },
       {
         "ymd": "20261211",
@@ -2335,6 +2292,79 @@ window.K18_DATA = {
             ]
           }
         ]
+      },
+      {
+        "ymd": "20261211",
+        "track": "名古屋",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 5000,
+        "balance": 400,
+        "peak_balance": 1000,
+        "status": "active",
+        "races_bet": 2,
+        "races_skipped": 1,
+        "races_scheduled": 12,
+        "hits": 0,
+        "total_stake": 600,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202648121101",
+            "race_num": "1R",
+            "race_name": "C5組",
+            "label": "1R C5組",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202648121103",
+            "race_num": "3R",
+            "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
+            "label": "3R ゆうとるるか 結婚お",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
+          }
+        ],
+        "latest_race_id": "202648121103",
+        "progress_pct": 8.0,
+        "multiplier": 0.4,
+        "profit": -600,
+        "recent": [
+          {
+            "race_id": "202648121101",
+            "race_num": "1R",
+            "race_name": "C5組",
+            "label": "1R C5組",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202648121103",
+            "race_num": "3R",
+            "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
+            "label": "3R ゆうとるるか 結婚お",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
+          }
+        ]
       }
     ],
     "days": [
@@ -2347,9 +2377,9 @@ window.K18_DATA = {
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 2180,
-          "total_profit": -820,
-          "total_multiplier": 0.73
+          "total_balance": 1980,
+          "total_profit": -1020,
+          "total_multiplier": 0.66
         },
         "tracks": [
           {
@@ -2374,55 +2404,6 @@ window.K18_DATA = {
             "multiplier": 1.0,
             "profit": 0,
             "recent": []
-          },
-          {
-            "ymd": "20261211",
-            "track": "名古屋",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 5000,
-            "balance": 600,
-            "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 1,
-            "races_skipped": 1,
-            "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 400,
-            "total_return": 0,
-            "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202648121101",
-                "race_num": "1R",
-                "race_name": "C5組",
-                "label": "1R C5組",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
-            "latest_race_id": "202648121102",
-            "progress_pct": 12.0,
-            "multiplier": 0.6,
-            "profit": -400,
-            "recent": [
-              {
-                "race_id": "202648121101",
-                "race_num": "1R",
-                "race_name": "C5組",
-                "label": "1R C5組",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": []
-              }
-            ]
           },
           {
             "ymd": "20261211",
@@ -2534,6 +2515,79 @@ window.K18_DATA = {
                 ]
               }
             ]
+          },
+          {
+            "ymd": "20261211",
+            "track": "名古屋",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 5000,
+            "balance": 400,
+            "peak_balance": 1000,
+            "status": "active",
+            "races_bet": 2,
+            "races_skipped": 1,
+            "races_scheduled": 12,
+            "hits": 0,
+            "total_stake": 600,
+            "total_return": 0,
+            "cleared_at": null,
+            "history": [
+              {
+                "race_id": "202648121101",
+                "race_num": "1R",
+                "race_name": "C5組",
+                "label": "1R C5組",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202648121103",
+                "race_num": "3R",
+                "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
+                "label": "3R ゆうとるるか 結婚お",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
+              }
+            ],
+            "latest_race_id": "202648121103",
+            "progress_pct": 8.0,
+            "multiplier": 0.4,
+            "profit": -600,
+            "recent": [
+              {
+                "race_id": "202648121101",
+                "race_num": "1R",
+                "race_name": "C5組",
+                "label": "1R C5組",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202648121103",
+                "race_num": "3R",
+                "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
+                "label": "3R ゆうとるるか 結婚お",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
+              }
+            ]
           }
         ],
         "reviews": [
@@ -2556,39 +2610,6 @@ window.K18_DATA = {
             "hits": 0,
             "timeline": [],
             "latest_race_id": "202646121101"
-          },
-          {
-            "ymd": "20261211",
-            "date_disp": "2026.12.11",
-            "track": "名古屋",
-            "category": "NAR",
-            "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C5組（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 600,
-            "peak_balance": 1000,
-            "multiplier": 0.6,
-            "races_bet": 1,
-            "races_skipped": 1,
-            "hits": 0,
-            "timeline": [
-              {
-                "race_id": "202648121101",
-                "race_num": "1R",
-                "race_name": "C5組",
-                "label": "1R C5組",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
-            "latest_race_id": "202648121102"
           },
           {
             "ymd": "20261211",
@@ -2653,6 +2674,51 @@ window.K18_DATA = {
               }
             ],
             "latest_race_id": "202650121106"
+          },
+          {
+            "ymd": "20261211",
+            "date_disp": "2026.12.11",
+            "track": "名古屋",
+            "category": "NAR",
+            "status": "active",
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦2R（的中0R・見送り1R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 3R ゆうとるるか 結婚おめでとう(2歳)（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+            "balance": 400,
+            "peak_balance": 1000,
+            "multiplier": 0.4,
+            "races_bet": 2,
+            "races_skipped": 1,
+            "hits": 0,
+            "timeline": [
+              {
+                "race_id": "202648121101",
+                "race_num": "1R",
+                "race_name": "C5組",
+                "label": "1R C5組",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202648121103",
+                "race_num": "3R",
+                "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
+                "label": "3R ゆうとるるか 結婚お",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
+              }
+            ],
+            "latest_race_id": "202648121103"
           }
         ]
       },
@@ -10377,39 +10443,6 @@ window.K18_DATA = {
       {
         "ymd": "20261211",
         "date_disp": "2026.12.11",
-        "track": "名古屋",
-        "category": "NAR",
-        "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦1R（的中0R・見送り1R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 1R C5組（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 600,
-        "peak_balance": 1000,
-        "multiplier": 0.6,
-        "races_bet": 1,
-        "races_skipped": 1,
-        "hits": 0,
-        "timeline": [
-          {
-            "race_id": "202648121101",
-            "race_num": "1R",
-            "race_name": "C5組",
-            "label": "1R C5組",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          }
-        ],
-        "latest_race_id": "202648121102"
-      },
-      {
-        "ymd": "20261211",
-        "date_disp": "2026.12.11",
         "track": "園田",
         "category": "NAR",
         "status": "active",
@@ -10470,6 +10503,51 @@ window.K18_DATA = {
           }
         ],
         "latest_race_id": "202650121106"
+      },
+      {
+        "ymd": "20261211",
+        "date_disp": "2026.12.11",
+        "track": "名古屋",
+        "category": "NAR",
+        "status": "active",
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦2R（的中0R・見送り1R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 3R ゆうとるるか 結婚おめでとう(2歳)（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+        "balance": 400,
+        "peak_balance": 1000,
+        "multiplier": 0.4,
+        "races_bet": 2,
+        "races_skipped": 1,
+        "hits": 0,
+        "timeline": [
+          {
+            "race_id": "202648121101",
+            "race_num": "1R",
+            "race_name": "C5組",
+            "label": "1R C5組",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202648121103",
+            "race_num": "3R",
+            "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
+            "label": "3R ゆうとるるか 結婚お",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
+          }
+        ],
+        "latest_race_id": "202648121103"
       }
     ]
   },
@@ -282202,7 +282280,7 @@ window.K18_DATA = {
           "jockey": "望月洵輝",
           "horse_weight": "476 (-2) 7.7 3",
           "odds": 3.5,
-          "pop_rank": 3,
+          "pop_rank": 2,
           "mark": "▲",
           "ai_score": 22.34,
           "ai_index": 41.1,
@@ -282261,7 +282339,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "3"
         },
         {
           "waku": 4,
@@ -282473,7 +282552,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 6,
@@ -282697,7 +282777,7 @@ window.K18_DATA = {
           "jockey": "丸野勝虎",
           "horse_weight": "464 (-4) 8.5 5",
           "odds": 10.8,
-          "pop_rank": 5,
+          "pop_rank": 4,
           "mark": "△",
           "ai_score": 18.33,
           "ai_index": 36.5,
@@ -282759,7 +282839,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -283583,23 +283664,65 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "06",
+        "10",
+        "03"
+      ],
+      "finish_positions": {
+        "06": "1",
+        "10": "2",
+        "03": "3"
+      },
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "06": 180
+        },
+        "fukusho": {
+          "06": 110,
+          "10": 140,
+          "03": 140
+        },
+        "wakuren": {
+          "05-07": 270
+        },
+        "wakutan": {},
+        "umaren": {
+          "06-10": 650
+        },
+        "wide": {
+          "06-10": 220,
+          "03-06": 270,
+          "03-10": 490
+        },
+        "umatan": {
+          "06-10": 1180
+        },
+        "sanrenpuku": {
+          "03-06-10": 1000
+        },
+        "sanrentan": {
+          "06-10-03": 5610
+        }
+      },
+      "tansho_payout": {
+        "06": 180
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥200（残高¥600から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 200,
-        "balance_before": 600
+        "return": 0,
+        "balance_before": 600,
+        "balance_after": 400
       },
       "confidence_rank": {
         "rank": "S",
