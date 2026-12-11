@@ -2,17 +2,17 @@
   "generated_at": "2026.12.11 12:50 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 293,
-    "bet_races": 148,
+    "settled_races": 294,
+    "bet_races": 149,
     "skipped_races": 145,
-    "pending_races": 30,
-    "hits": 50,
+    "pending_races": 29,
+    "hits": 51,
     "plus_races": 23,
-    "hit_rate": 33.8,
-    "invest": 94800,
-    "return": 74660,
-    "profit": -20140,
-    "roi": 78.8,
+    "hit_rate": 34.2,
+    "invest": 95800,
+    "return": 75220,
+    "profit": -20580,
+    "roi": 78.5,
     "tansho_roi": 68.7,
     "tansho_hits": 14
   },
@@ -20,12 +20,12 @@
     "ymd": "20261211",
     "label": "12/11",
     "is_today": true,
-    "races": 1,
-    "hits": 0,
-    "invest": 1000,
-    "return": 0,
-    "profit": -1000,
-    "roi": 0.0
+    "races": 2,
+    "hits": 1,
+    "invest": 2000,
+    "return": 560,
+    "profit": -1440,
+    "roi": 28.0
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@
       "roi": 89.8
     },
     "NAR": {
-      "races": 76,
+      "races": 77,
       "skipped": 145,
-      "hits": 28,
-      "hit_rate": 36.8,
-      "invest": 51600,
-      "return": 35850,
-      "profit": -15750,
-      "roi": 69.5
+      "hits": 29,
+      "hit_rate": 37.7,
+      "invest": 52600,
+      "return": 36410,
+      "profit": -16190,
+      "roi": 69.2
     }
   },
   "race_series": [
@@ -1920,6 +1920,12 @@
       "cum_roi": 78.8,
       "cum_profit": -20140,
       "tooltip": "#293 2026.12.11 (金) 名古屋1R｜累積回収率 78.8%（収支 -20,140円）"
+    },
+    {
+      "label": "園田5R",
+      "cum_roi": 78.5,
+      "cum_profit": -20580,
+      "tooltip": "#294 2026.12.11 (金) 園田5R｜累積回収率 78.5%（収支 -20,580円）"
     }
   ],
   "daily_series": [
@@ -1990,10 +1996,10 @@
     {
       "ymd": "20261211",
       "label": "12/11",
-      "day_roi": 0.0,
-      "cum_roi": 78.8,
-      "cum_profit": -20140,
-      "tooltip": "12/11｜単日 0.0% / 累積 78.8%（0/5R的中）"
+      "day_roi": 28.0,
+      "cum_roi": 78.5,
+      "cum_profit": -20580,
+      "tooltip": "12/11｜単日 28.0% / 累積 78.5%（1/6R的中）"
     }
   ],
   "track_stats": [
@@ -2036,11 +2042,11 @@
     {
       "name": "園田",
       "category": "NAR",
-      "races": 47,
-      "hits": 11,
-      "invest": 12600,
-      "return": 8400,
-      "roi": 66.7
+      "races": 48,
+      "hits": 12,
+      "invest": 13600,
+      "return": 8960,
+      "roi": 65.9
     },
     {
       "name": "阪神",
@@ -2106,9 +2112,9 @@
     {
       "name": "ワイド",
       "hits": 15,
-      "invest": 12400,
+      "invest": 12600,
       "return": 5910,
-      "roi": 47.7
+      "roi": 46.9
     },
     {
       "name": "3連複",
@@ -2130,66 +2136,11 @@
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 2660,
-      "total_profit": -340,
-      "total_multiplier": 0.89
+      "total_balance": 2480,
+      "total_profit": -520,
+      "total_multiplier": 0.83
     },
     "tracks": [
-      {
-        "ymd": "20261211",
-        "track": "園田",
-        "category": "NAR",
-        "init_balance": 1000,
-        "target_balance": 5000,
-        "balance": 1060,
-        "peak_balance": 1060,
-        "status": "active",
-        "races_bet": 1,
-        "races_skipped": 3,
-        "races_scheduled": 12,
-        "hits": 1,
-        "total_stake": 400,
-        "total_return": 460,
-        "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202650121103",
-            "race_num": "3R",
-            "race_name": "C2二",
-            "label": "3R C2二",
-            "stake": 400,
-            "return": 460,
-            "delta": 60,
-            "balance": 1060,
-            "hit": true,
-            "hits_detail": [
-              "複勝 02（¥200→¥220）",
-              "ワイド 02-08（¥100→¥240）"
-            ]
-          }
-        ],
-        "latest_race_id": "202650121104",
-        "progress_pct": 21.2,
-        "multiplier": 1.06,
-        "profit": 60,
-        "recent": [
-          {
-            "race_id": "202650121103",
-            "race_num": "3R",
-            "race_name": "C2二",
-            "label": "3R C2二",
-            "stake": 400,
-            "return": 460,
-            "delta": 60,
-            "balance": 1060,
-            "hit": true,
-            "hits_detail": [
-              "複勝 02（¥200→¥220）",
-              "ワイド 02-08（¥100→¥240）"
-            ]
-          }
-        ]
-      },
       {
         "ymd": "20261211",
         "track": "金沢",
@@ -2212,6 +2163,89 @@
         "multiplier": 1.0,
         "profit": 0,
         "recent": []
+      },
+      {
+        "ymd": "20261211",
+        "track": "園田",
+        "category": "NAR",
+        "init_balance": 1000,
+        "target_balance": 5000,
+        "balance": 880,
+        "peak_balance": 1060,
+        "status": "active",
+        "races_bet": 2,
+        "races_skipped": 3,
+        "races_scheduled": 12,
+        "hits": 2,
+        "total_stake": 800,
+        "total_return": 680,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202650121103",
+            "race_num": "3R",
+            "race_name": "C2二",
+            "label": "3R C2二",
+            "stake": 400,
+            "return": 460,
+            "delta": 60,
+            "balance": 1060,
+            "hit": true,
+            "hits_detail": [
+              "複勝 02（¥200→¥220）",
+              "ワイド 02-08（¥100→¥240）"
+            ]
+          },
+          {
+            "race_id": "202650121105",
+            "race_num": "5R",
+            "race_name": "プレアデス賞C2",
+            "label": "5R プレアデス賞C2",
+            "stake": 400,
+            "return": 220,
+            "delta": -180,
+            "balance": 880,
+            "hit": true,
+            "hits_detail": [
+              "複勝 04（¥400→560円）"
+            ]
+          }
+        ],
+        "latest_race_id": "202650121105",
+        "progress_pct": 17.6,
+        "multiplier": 0.88,
+        "profit": -120,
+        "recent": [
+          {
+            "race_id": "202650121103",
+            "race_num": "3R",
+            "race_name": "C2二",
+            "label": "3R C2二",
+            "stake": 400,
+            "return": 460,
+            "delta": 60,
+            "balance": 1060,
+            "hit": true,
+            "hits_detail": [
+              "複勝 02（¥200→¥220）",
+              "ワイド 02-08（¥100→¥240）"
+            ]
+          },
+          {
+            "race_id": "202650121105",
+            "race_num": "5R",
+            "race_name": "プレアデス賞C2",
+            "label": "5R プレアデス賞C2",
+            "stake": 400,
+            "return": 220,
+            "delta": -180,
+            "balance": 880,
+            "hit": true,
+            "hits_detail": [
+              "複勝 04（¥400→560円）"
+            ]
+          }
+        ]
       },
       {
         "ymd": "20261211",
@@ -2273,66 +2307,11 @@
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 2660,
-          "total_profit": -340,
-          "total_multiplier": 0.89
+          "total_balance": 2480,
+          "total_profit": -520,
+          "total_multiplier": 0.83
         },
         "tracks": [
-          {
-            "ymd": "20261211",
-            "track": "園田",
-            "category": "NAR",
-            "init_balance": 1000,
-            "target_balance": 5000,
-            "balance": 1060,
-            "peak_balance": 1060,
-            "status": "active",
-            "races_bet": 1,
-            "races_skipped": 3,
-            "races_scheduled": 12,
-            "hits": 1,
-            "total_stake": 400,
-            "total_return": 460,
-            "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202650121103",
-                "race_num": "3R",
-                "race_name": "C2二",
-                "label": "3R C2二",
-                "stake": 400,
-                "return": 460,
-                "delta": 60,
-                "balance": 1060,
-                "hit": true,
-                "hits_detail": [
-                  "複勝 02（¥200→¥220）",
-                  "ワイド 02-08（¥100→¥240）"
-                ]
-              }
-            ],
-            "latest_race_id": "202650121104",
-            "progress_pct": 21.2,
-            "multiplier": 1.06,
-            "profit": 60,
-            "recent": [
-              {
-                "race_id": "202650121103",
-                "race_num": "3R",
-                "race_name": "C2二",
-                "label": "3R C2二",
-                "stake": 400,
-                "return": 460,
-                "delta": 60,
-                "balance": 1060,
-                "hit": true,
-                "hits_detail": [
-                  "複勝 02（¥200→¥220）",
-                  "ワイド 02-08（¥100→¥240）"
-                ]
-              }
-            ]
-          },
           {
             "ymd": "20261211",
             "track": "金沢",
@@ -2355,6 +2334,89 @@
             "multiplier": 1.0,
             "profit": 0,
             "recent": []
+          },
+          {
+            "ymd": "20261211",
+            "track": "園田",
+            "category": "NAR",
+            "init_balance": 1000,
+            "target_balance": 5000,
+            "balance": 880,
+            "peak_balance": 1060,
+            "status": "active",
+            "races_bet": 2,
+            "races_skipped": 3,
+            "races_scheduled": 12,
+            "hits": 2,
+            "total_stake": 800,
+            "total_return": 680,
+            "cleared_at": null,
+            "history": [
+              {
+                "race_id": "202650121103",
+                "race_num": "3R",
+                "race_name": "C2二",
+                "label": "3R C2二",
+                "stake": 400,
+                "return": 460,
+                "delta": 60,
+                "balance": 1060,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 02（¥200→¥220）",
+                  "ワイド 02-08（¥100→¥240）"
+                ]
+              },
+              {
+                "race_id": "202650121105",
+                "race_num": "5R",
+                "race_name": "プレアデス賞C2",
+                "label": "5R プレアデス賞C2",
+                "stake": 400,
+                "return": 220,
+                "delta": -180,
+                "balance": 880,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 04（¥400→560円）"
+                ]
+              }
+            ],
+            "latest_race_id": "202650121105",
+            "progress_pct": 17.6,
+            "multiplier": 0.88,
+            "profit": -120,
+            "recent": [
+              {
+                "race_id": "202650121103",
+                "race_num": "3R",
+                "race_name": "C2二",
+                "label": "3R C2二",
+                "stake": 400,
+                "return": 460,
+                "delta": 60,
+                "balance": 1060,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 02（¥200→¥220）",
+                  "ワイド 02-08（¥100→¥240）"
+                ]
+              },
+              {
+                "race_id": "202650121105",
+                "race_num": "5R",
+                "race_name": "プレアデス賞C2",
+                "label": "5R プレアデス賞C2",
+                "stake": 400,
+                "return": 220,
+                "delta": -180,
+                "balance": 880,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 04（¥400→560円）"
+                ]
+              }
+            ]
           },
           {
             "ymd": "20261211",
@@ -2410,42 +2472,6 @@
           {
             "ymd": "20261211",
             "date_disp": "2026.12.11",
-            "track": "園田",
-            "category": "NAR",
-            "status": "active",
-            "tone_badge": "プラス終了",
-            "headline": "📈【2026.12.11 園田】プラス収支フィニッシュ！¥1,000 → ¥1,060（1.06倍）",
-            "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中1R・見送り3R）で、軍資金¥1,000を¥1,060（1.06倍／最高¥1,060）まで伸ばしてプラス圏で終了しました。",
-            "highlight": "勝負のハイライトは 3R C2二。賭け金¥400に対し払戻¥460（収支+60円）を叩き出し、残高を¥1,060まで押し上げました。",
-            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1060,
-            "peak_balance": 1060,
-            "multiplier": 1.06,
-            "races_bet": 1,
-            "races_skipped": 3,
-            "hits": 1,
-            "timeline": [
-              {
-                "race_id": "202650121103",
-                "race_num": "3R",
-                "race_name": "C2二",
-                "label": "3R C2二",
-                "stake": 400,
-                "return": 460,
-                "delta": 60,
-                "balance": 1060,
-                "hit": true,
-                "hits_detail": [
-                  "複勝 02（¥200→¥220）",
-                  "ワイド 02-08（¥100→¥240）"
-                ]
-              }
-            ],
-            "latest_race_id": "202650121104"
-          },
-          {
-            "ymd": "20261211",
-            "date_disp": "2026.12.11",
             "track": "金沢",
             "category": "NAR",
             "status": "active",
@@ -2462,6 +2488,56 @@
             "hits": 0,
             "timeline": [],
             "latest_race_id": "202646121101"
+          },
+          {
+            "ymd": "20261211",
+            "date_disp": "2026.12.11",
+            "track": "園田",
+            "category": "NAR",
+            "status": "active",
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.11 園田】振り返りレポート｜残高¥880（0.88倍・最高¥1,060）",
+            "lead": "本日の園田（地方(オッズパーク)）は参戦2R（的中2R・見送り3R）で残高¥880（最高¥1,060）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "勝負のハイライトは 3R C2二。賭け金¥400に対し払戻¥460（収支+60円）を叩き出し、残高を¥1,060まで押し上げました。",
+            "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+            "balance": 880,
+            "peak_balance": 1060,
+            "multiplier": 0.88,
+            "races_bet": 2,
+            "races_skipped": 3,
+            "hits": 2,
+            "timeline": [
+              {
+                "race_id": "202650121103",
+                "race_num": "3R",
+                "race_name": "C2二",
+                "label": "3R C2二",
+                "stake": 400,
+                "return": 460,
+                "delta": 60,
+                "balance": 1060,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 02（¥200→¥220）",
+                  "ワイド 02-08（¥100→¥240）"
+                ]
+              },
+              {
+                "race_id": "202650121105",
+                "race_num": "5R",
+                "race_name": "プレアデス賞C2",
+                "label": "5R プレアデス賞C2",
+                "stake": 400,
+                "return": 220,
+                "delta": -180,
+                "balance": 880,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 04（¥400→560円）"
+                ]
+              }
+            ],
+            "latest_race_id": "202650121105"
           },
           {
             "ymd": "20261211",
@@ -10199,42 +10275,6 @@
       {
         "ymd": "20261211",
         "date_disp": "2026.12.11",
-        "track": "園田",
-        "category": "NAR",
-        "status": "active",
-        "tone_badge": "プラス終了",
-        "headline": "📈【2026.12.11 園田】プラス収支フィニッシュ！¥1,000 → ¥1,060（1.06倍）",
-        "lead": "本日の園田（地方(オッズパーク)）は参戦1R（的中1R・見送り3R）で、軍資金¥1,000を¥1,060（1.06倍／最高¥1,060）まで伸ばしてプラス圏で終了しました。",
-        "highlight": "勝負のハイライトは 3R C2二。賭け金¥400に対し払戻¥460（収支+60円）を叩き出し、残高を¥1,060まで押し上げました。",
-        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1060,
-        "peak_balance": 1060,
-        "multiplier": 1.06,
-        "races_bet": 1,
-        "races_skipped": 3,
-        "hits": 1,
-        "timeline": [
-          {
-            "race_id": "202650121103",
-            "race_num": "3R",
-            "race_name": "C2二",
-            "label": "3R C2二",
-            "stake": 400,
-            "return": 460,
-            "delta": 60,
-            "balance": 1060,
-            "hit": true,
-            "hits_detail": [
-              "複勝 02（¥200→¥220）",
-              "ワイド 02-08（¥100→¥240）"
-            ]
-          }
-        ],
-        "latest_race_id": "202650121104"
-      },
-      {
-        "ymd": "20261211",
-        "date_disp": "2026.12.11",
         "track": "金沢",
         "category": "NAR",
         "status": "active",
@@ -10251,6 +10291,56 @@
         "hits": 0,
         "timeline": [],
         "latest_race_id": "202646121101"
+      },
+      {
+        "ymd": "20261211",
+        "date_disp": "2026.12.11",
+        "track": "園田",
+        "category": "NAR",
+        "status": "active",
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.11 園田】振り返りレポート｜残高¥880（0.88倍・最高¥1,060）",
+        "lead": "本日の園田（地方(オッズパーク)）は参戦2R（的中2R・見送り3R）で残高¥880（最高¥1,060）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "勝負のハイライトは 3R C2二。賭け金¥400に対し払戻¥460（収支+60円）を叩き出し、残高を¥1,060まで押し上げました。",
+        "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
+        "balance": 880,
+        "peak_balance": 1060,
+        "multiplier": 0.88,
+        "races_bet": 2,
+        "races_skipped": 3,
+        "hits": 2,
+        "timeline": [
+          {
+            "race_id": "202650121103",
+            "race_num": "3R",
+            "race_name": "C2二",
+            "label": "3R C2二",
+            "stake": 400,
+            "return": 460,
+            "delta": 60,
+            "balance": 1060,
+            "hit": true,
+            "hits_detail": [
+              "複勝 02（¥200→¥220）",
+              "ワイド 02-08（¥100→¥240）"
+            ]
+          },
+          {
+            "race_id": "202650121105",
+            "race_num": "5R",
+            "race_name": "プレアデス賞C2",
+            "label": "5R プレアデス賞C2",
+            "stake": 400,
+            "return": 220,
+            "delta": -180,
+            "balance": 880,
+            "hit": true,
+            "hits_detail": [
+              "複勝 04（¥400→560円）"
+            ]
+          }
+        ],
+        "latest_race_id": "202650121105"
       },
       {
         "ymd": "20261211",
@@ -14825,6 +14915,17 @@
     "payout_flash": [
       {
         "kind": "NAR",
+        "ymd": "20261211",
+        "date_disp": "2026.12.11 (金)",
+        "title": "園田 5R プレアデス賞C2",
+        "payout": 560,
+        "sub": "払戻 ¥560（回収率 56.0%）｜複勝 04（¥400→560円）",
+        "highlight": false,
+        "href": "",
+        "race_id": "202650121105"
+      },
+      {
+        "kind": "NAR",
         "ymd": "20261210",
         "date_disp": "2026.12.10 (木)",
         "title": "名古屋 2R C11組",
@@ -14943,17 +15044,6 @@
         "highlight": false,
         "href": "",
         "race_id": "202636120712"
-      },
-      {
-        "kind": "JRA",
-        "ymd": "20261206",
-        "date_disp": "2026.12.06 (日)",
-        "title": "中京 12R 鳴海特別",
-        "payout": 6700,
-        "sub": "払戻 ¥6,700（回収率 1116.7%）｜馬連 03-12（960円） / ワイド 05-12（1,070円） / 3連複 03-05-12（4,670円）",
-        "highlight": true,
-        "href": "",
-        "race_id": "202607040212"
       }
     ]
   },
@@ -287790,7 +287880,8 @@
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 5,
@@ -287933,7 +288024,8 @@
               "jra": true
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -288146,7 +288238,8 @@
               "jra": true
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -288919,23 +289012,67 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "top3": [
+        "04",
+        "09",
+        "06"
+      ],
+      "finish_positions": {
+        "04": "1",
+        "09": "2",
+        "06": "3"
+      },
+      "invest": 1000,
+      "return": 560,
+      "hit": true,
+      "hits": [
+        "複勝 04（¥400→560円）"
+      ],
+      "payouts": {
+        "tansho": {
+          "04": 220
+        },
+        "fukusho": {
+          "04": 140,
+          "09": 230,
+          "06": 240
+        },
+        "wakuren": {
+          "04-08": 1140
+        },
+        "wakutan": {},
+        "umaren": {
+          "04-09": 1300
+        },
+        "wide": {
+          "04-09": 470,
+          "04-06": 360,
+          "06-09": 1320
+        },
+        "umatan": {
+          "04-09": 1810
+        },
+        "sanrenpuku": {
+          "04-06-09": 2300
+        },
+        "sanrentan": {
+          "04-09-06": 10200
+        }
+      },
+      "tansho_payout": {
+        "04": 220
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥400（残高¥1,060から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 400,
-        "balance_before": 1060
+        "return": 220,
+        "balance_before": 1060,
+        "balance_after": 880
       },
       "confidence_rank": {
         "rank": "A",
