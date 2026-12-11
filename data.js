@@ -1,11 +1,11 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.11 20:09 JST",
+  "generated_at": "2026.12.11 20:10 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 321,
+    "settled_races": 322,
     "bet_races": 156,
-    "skipped_races": 165,
-    "pending_races": 2,
+    "skipped_races": 166,
+    "pending_races": 1,
     "hits": 55,
     "plus_races": 23,
     "hit_rate": 35.3,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 84,
-      "skipped": 165,
+      "skipped": 166,
       "hits": 33,
       "hit_rate": 39.3,
       "invest": 59600,
@@ -2088,6 +2088,12 @@ window.K18_DATA = {
       "cum_roi": 75.4,
       "cum_profit": -25250,
       "tooltip": "#321 2026.12.11 (金) 金沢9R｜累積回収率 75.4%（収支 -25,250円）"
+    },
+    {
+      "label": "金沢10R",
+      "cum_roi": 75.4,
+      "cum_profit": -25250,
+      "tooltip": "#322 2026.12.11 (金) 金沢10R｜累積回収率 75.4%（収支 -25,250円）"
     }
   ],
   "daily_series": [
@@ -2161,7 +2167,7 @@ window.K18_DATA = {
       "day_roi": 32.1,
       "cum_roi": 75.4,
       "cum_profit": -25250,
-      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/33R的中）"
+      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/34R的中）"
     }
   ],
   "track_stats": [
@@ -2231,7 +2237,7 @@ window.K18_DATA = {
     {
       "name": "金沢",
       "category": "NAR",
-      "races": 20,
+      "races": 21,
       "hits": 1,
       "invest": 7600,
       "return": 760,
@@ -2298,9 +2304,9 @@ window.K18_DATA = {
       "active_tracks": 1,
       "bust_tracks": 2,
       "total_init": 3000,
-      "total_balance": 1020,
-      "total_profit": -1980,
-      "total_multiplier": 0.34
+      "total_balance": 840,
+      "total_profit": -2160,
+      "total_multiplier": 0.28
     },
     "tracks": [
       {
@@ -2309,15 +2315,15 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 890,
+        "balance": 710,
         "peak_balance": 1040,
         "status": "active",
-        "races_bet": 4,
+        "races_bet": 5,
         "races_skipped": 5,
         "races_scheduled": 11,
-        "hits": 3,
-        "total_stake": 1300,
-        "total_return": 1190,
+        "hits": 4,
+        "total_stake": 1600,
+        "total_return": 1310,
         "cleared_at": null,
         "history": [
           {
@@ -2378,12 +2384,26 @@ window.K18_DATA = {
             "hits_detail": [
               "ワイド 02-08（¥100→¥450）"
             ]
+          },
+          {
+            "race_id": "202646121110",
+            "race_num": "10R",
+            "race_name": "金沢競馬は楽天競馬で投票!特別(A2)",
+            "label": "10R 金沢競馬は楽天競馬で",
+            "stake": 300,
+            "return": 120,
+            "delta": -180,
+            "balance": 710,
+            "hit": true,
+            "hits_detail": [
+              "複勝 07（¥100→¥120）"
+            ]
           }
         ],
-        "latest_race_id": "202646121109",
-        "progress_pct": 17.8,
-        "multiplier": 0.89,
-        "profit": -110,
+        "latest_race_id": "202646121110",
+        "progress_pct": 14.2,
+        "multiplier": 0.71,
+        "profit": -290,
         "recent": [
           {
             "race_id": "202646121101",
@@ -2442,6 +2462,20 @@ window.K18_DATA = {
             "hit": true,
             "hits_detail": [
               "ワイド 02-08（¥100→¥450）"
+            ]
+          },
+          {
+            "race_id": "202646121110",
+            "race_num": "10R",
+            "race_name": "金沢競馬は楽天競馬で投票!特別(A2)",
+            "label": "10R 金沢競馬は楽天競馬で",
+            "stake": 300,
+            "return": 120,
+            "delta": -180,
+            "balance": 710,
+            "hit": true,
+            "hits_detail": [
+              "複勝 07（¥100→¥120）"
             ]
           }
         ]
@@ -2892,9 +2926,9 @@ window.K18_DATA = {
           "active_tracks": 1,
           "bust_tracks": 2,
           "total_init": 3000,
-          "total_balance": 1020,
-          "total_profit": -1980,
-          "total_multiplier": 0.34
+          "total_balance": 840,
+          "total_profit": -2160,
+          "total_multiplier": 0.28
         },
         "tracks": [
           {
@@ -2903,15 +2937,15 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 890,
+            "balance": 710,
             "peak_balance": 1040,
             "status": "active",
-            "races_bet": 4,
+            "races_bet": 5,
             "races_skipped": 5,
             "races_scheduled": 11,
-            "hits": 3,
-            "total_stake": 1300,
-            "total_return": 1190,
+            "hits": 4,
+            "total_stake": 1600,
+            "total_return": 1310,
             "cleared_at": null,
             "history": [
               {
@@ -2972,12 +3006,26 @@ window.K18_DATA = {
                 "hits_detail": [
                   "ワイド 02-08（¥100→¥450）"
                 ]
+              },
+              {
+                "race_id": "202646121110",
+                "race_num": "10R",
+                "race_name": "金沢競馬は楽天競馬で投票!特別(A2)",
+                "label": "10R 金沢競馬は楽天競馬で",
+                "stake": 300,
+                "return": 120,
+                "delta": -180,
+                "balance": 710,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 07（¥100→¥120）"
+                ]
               }
             ],
-            "latest_race_id": "202646121109",
-            "progress_pct": 17.8,
-            "multiplier": 0.89,
-            "profit": -110,
+            "latest_race_id": "202646121110",
+            "progress_pct": 14.2,
+            "multiplier": 0.71,
+            "profit": -290,
             "recent": [
               {
                 "race_id": "202646121101",
@@ -3036,6 +3084,20 @@ window.K18_DATA = {
                 "hit": true,
                 "hits_detail": [
                   "ワイド 02-08（¥100→¥450）"
+                ]
+              },
+              {
+                "race_id": "202646121110",
+                "race_num": "10R",
+                "race_name": "金沢競馬は楽天競馬で投票!特別(A2)",
+                "label": "10R 金沢競馬は楽天競馬で",
+                "stake": 300,
+                "return": 120,
+                "delta": -180,
+                "balance": 710,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 07（¥100→¥120）"
                 ]
               }
             ]
@@ -3484,16 +3546,16 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥890（0.89倍・最高¥1,040）",
-            "lead": "本日の金沢（地方(オッズパーク)）は参戦4R（的中3R・見送り5R）で残高¥890（最高¥1,040）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥710（0.71倍・最高¥1,040）",
+            "lead": "本日の金沢（地方(オッズパーク)）は参戦5R（的中4R・見送り5R）で残高¥710（最高¥1,040）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 9R ポインセチア特別(B1)。賭け金¥200に対し払戻¥450（収支+250円）を叩き出し、残高を¥890まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 890,
+            "balance": 710,
             "peak_balance": 1040,
-            "multiplier": 0.89,
-            "races_bet": 4,
+            "multiplier": 0.71,
+            "races_bet": 5,
             "races_skipped": 5,
-            "hits": 3,
+            "hits": 4,
             "timeline": [
               {
                 "race_id": "202646121101",
@@ -3553,9 +3615,23 @@ window.K18_DATA = {
                 "hits_detail": [
                   "ワイド 02-08（¥100→¥450）"
                 ]
+              },
+              {
+                "race_id": "202646121110",
+                "race_num": "10R",
+                "race_name": "金沢競馬は楽天競馬で投票!特別(A2)",
+                "label": "10R 金沢競馬は楽天競馬で",
+                "stake": 300,
+                "return": 120,
+                "delta": -180,
+                "balance": 710,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 07（¥100→¥120）"
+                ]
               }
             ],
-            "latest_race_id": "202646121109"
+            "latest_race_id": "202646121110"
           },
           {
             "ymd": "20261211",
@@ -11525,16 +11601,16 @@ window.K18_DATA = {
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥890（0.89倍・最高¥1,040）",
-        "lead": "本日の金沢（地方(オッズパーク)）は参戦4R（的中3R・見送り5R）で残高¥890（最高¥1,040）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥710（0.71倍・最高¥1,040）",
+        "lead": "本日の金沢（地方(オッズパーク)）は参戦5R（的中4R・見送り5R）で残高¥710（最高¥1,040）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 9R ポインセチア特別(B1)。賭け金¥200に対し払戻¥450（収支+250円）を叩き出し、残高を¥890まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 890,
+        "balance": 710,
         "peak_balance": 1040,
-        "multiplier": 0.89,
-        "races_bet": 4,
+        "multiplier": 0.71,
+        "races_bet": 5,
         "races_skipped": 5,
-        "hits": 3,
+        "hits": 4,
         "timeline": [
           {
             "race_id": "202646121101",
@@ -11594,9 +11670,23 @@ window.K18_DATA = {
             "hits_detail": [
               "ワイド 02-08（¥100→¥450）"
             ]
+          },
+          {
+            "race_id": "202646121110",
+            "race_num": "10R",
+            "race_name": "金沢競馬は楽天競馬で投票!特別(A2)",
+            "label": "10R 金沢競馬は楽天競馬で",
+            "stake": 300,
+            "return": 120,
+            "delta": -180,
+            "balance": 710,
+            "hit": true,
+            "hits_detail": [
+              "複勝 07（¥100→¥120）"
+            ]
           }
         ],
-        "latest_race_id": "202646121109"
+        "latest_race_id": "202646121110"
       },
       {
         "ymd": "20261211",
@@ -318092,7 +318182,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "2"
         },
         {
           "waku": 5,
@@ -318304,7 +318395,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -318374,7 +318466,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 8,
@@ -319088,16 +319181,58 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "07",
+        "04",
+        "08"
+      ],
+      "finish_positions": {
+        "07": "1",
+        "04": "2",
+        "08": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "07": 170
+        },
+        "fukusho": {
+          "07": 120,
+          "04": 710,
+          "08": 190
+        },
+        "wakuren": {
+          "04-07": 3660
+        },
+        "wakutan": {
+          "07-04": 5180
+        },
+        "umaren": {
+          "04-07": 3650
+        },
+        "wide": {
+          "04-07": 1030,
+          "07-08": 260,
+          "04-08": 1830
+        },
+        "umatan": {
+          "07-04": 4420
+        },
+        "sanrenpuku": {
+          "04-07-08": 5110
+        },
+        "sanrentan": {
+          "07-04-08": 19520
+        }
+      },
+      "tansho_payout": {
+        "07": 170
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "堅実・複勝＆ワイド",
@@ -319131,7 +319266,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 300,
-        "balance_before": 890
+        "return": 120,
+        "balance_before": 890,
+        "balance_after": 710
       },
       "confidence_rank": {
         "rank": "A",
