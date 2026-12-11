@@ -2,16 +2,16 @@ window.K18_DATA = {
   "generated_at": "2026.12.11 14:50 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 301,
-    "bet_races": 153,
+    "settled_races": 302,
+    "bet_races": 154,
     "skipped_races": 148,
-    "pending_races": 22,
-    "hits": 52,
+    "pending_races": 21,
+    "hits": 53,
     "plus_races": 23,
-    "hit_rate": 34.0,
-    "invest": 99800,
-    "return": 75990,
-    "profit": -23810,
+    "hit_rate": 34.4,
+    "invest": 100800,
+    "return": 76750,
+    "profit": -24050,
     "roi": 76.1,
     "tansho_roi": 68.7,
     "tansho_hits": 14
@@ -20,12 +20,12 @@ window.K18_DATA = {
     "ymd": "20261211",
     "label": "12/11",
     "is_today": true,
-    "races": 6,
-    "hits": 2,
-    "invest": 6000,
-    "return": 1330,
-    "profit": -4670,
-    "roi": 22.2
+    "races": 7,
+    "hits": 3,
+    "invest": 7000,
+    "return": 2090,
+    "profit": -4910,
+    "roi": 29.9
   },
   "top_hits": [
     {
@@ -152,14 +152,14 @@ window.K18_DATA = {
       "roi": 89.8
     },
     "NAR": {
-      "races": 81,
+      "races": 82,
       "skipped": 148,
-      "hits": 30,
-      "hit_rate": 37.0,
-      "invest": 56600,
-      "return": 37180,
-      "profit": -19420,
-      "roi": 65.7
+      "hits": 31,
+      "hit_rate": 37.8,
+      "invest": 57600,
+      "return": 37940,
+      "profit": -19660,
+      "roi": 65.9
     }
   },
   "race_series": [
@@ -1968,6 +1968,12 @@ window.K18_DATA = {
       "cum_roi": 76.1,
       "cum_profit": -23810,
       "tooltip": "#301 2026.12.11 (金) 名古屋5R｜累積回収率 76.1%（収支 -23,810円）"
+    },
+    {
+      "label": "金沢1R",
+      "cum_roi": 76.1,
+      "cum_profit": -24050,
+      "tooltip": "#302 2026.12.11 (金) 金沢1R｜累積回収率 76.1%（収支 -24,050円）"
     }
   ],
   "daily_series": [
@@ -2038,10 +2044,10 @@ window.K18_DATA = {
     {
       "ymd": "20261211",
       "label": "12/11",
-      "day_roi": 22.2,
+      "day_roi": 29.9,
       "cum_roi": 76.1,
-      "cum_profit": -23810,
-      "tooltip": "12/11｜単日 22.2% / 累積 76.1%（2/13R的中）"
+      "cum_profit": -24050,
+      "tooltip": "12/11｜単日 29.9% / 累積 76.1%（3/14R的中）"
     }
   ],
   "track_stats": [
@@ -2109,6 +2115,15 @@ window.K18_DATA = {
       "roi": 34.7
     },
     {
+      "name": "金沢",
+      "category": "NAR",
+      "races": 12,
+      "hits": 1,
+      "invest": 7600,
+      "return": 760,
+      "roi": 10.0
+    },
+    {
       "name": "水沢",
       "category": "NAR",
       "races": 36,
@@ -2123,15 +2138,6 @@ window.K18_DATA = {
       "races": 24,
       "hits": 0,
       "invest": 1000,
-      "return": 0,
-      "roi": 0.0
-    },
-    {
-      "name": "金沢",
-      "category": "NAR",
-      "races": 11,
-      "hits": 0,
-      "invest": 6600,
       "return": 0,
       "roi": 0.0
     }
@@ -2153,10 +2159,10 @@ window.K18_DATA = {
     },
     {
       "name": "ワイド",
-      "hits": 16,
-      "invest": 13100,
+      "hits": 17,
+      "invest": 13300,
       "return": 5910,
-      "roi": 45.1
+      "roi": 44.4
     },
     {
       "name": "3連複",
@@ -2178,9 +2184,9 @@ window.K18_DATA = {
       "active_tracks": 3,
       "bust_tracks": 0,
       "total_init": 3000,
-      "total_balance": 1650,
-      "total_profit": -1350,
-      "total_multiplier": 0.55
+      "total_balance": 1550,
+      "total_profit": -1450,
+      "total_multiplier": 0.52
     },
     "tracks": [
       {
@@ -2189,22 +2195,54 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 1000,
+        "balance": 900,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 0,
+        "races_bet": 1,
         "races_skipped": 0,
         "races_scheduled": 11,
-        "hits": 0,
-        "total_stake": 0,
-        "total_return": 0,
+        "hits": 1,
+        "total_stake": 400,
+        "total_return": 300,
         "cleared_at": null,
-        "history": [],
+        "history": [
+          {
+            "race_id": "202646121101",
+            "race_num": "1R",
+            "race_name": "松尾幸治様社長賞受賞記念杯(C2)",
+            "label": "1R 松尾幸治様社長賞受賞",
+            "stake": 400,
+            "return": 300,
+            "delta": -100,
+            "balance": 900,
+            "hit": true,
+            "hits_detail": [
+              "複勝 06（¥400→400円）",
+              "ワイド 06-07（¥300→360円）"
+            ]
+          }
+        ],
         "latest_race_id": "202646121101",
-        "progress_pct": 20.0,
-        "multiplier": 1.0,
-        "profit": 0,
-        "recent": []
+        "progress_pct": 18.0,
+        "multiplier": 0.9,
+        "profit": -100,
+        "recent": [
+          {
+            "race_id": "202646121101",
+            "race_num": "1R",
+            "race_name": "松尾幸治様社長賞受賞記念杯(C2)",
+            "label": "1R 松尾幸治様社長賞受賞",
+            "stake": 400,
+            "return": 300,
+            "delta": -100,
+            "balance": 900,
+            "hit": true,
+            "hits_detail": [
+              "複勝 06（¥400→400円）",
+              "ワイド 06-07（¥300→360円）"
+            ]
+          }
+        ]
       },
       {
         "ymd": "20261211",
@@ -2509,9 +2547,9 @@ window.K18_DATA = {
           "active_tracks": 3,
           "bust_tracks": 0,
           "total_init": 3000,
-          "total_balance": 1650,
-          "total_profit": -1350,
-          "total_multiplier": 0.55
+          "total_balance": 1550,
+          "total_profit": -1450,
+          "total_multiplier": 0.52
         },
         "tracks": [
           {
@@ -2520,22 +2558,54 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 1000,
+            "balance": 900,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 0,
+            "races_bet": 1,
             "races_skipped": 0,
             "races_scheduled": 11,
-            "hits": 0,
-            "total_stake": 0,
-            "total_return": 0,
+            "hits": 1,
+            "total_stake": 400,
+            "total_return": 300,
             "cleared_at": null,
-            "history": [],
+            "history": [
+              {
+                "race_id": "202646121101",
+                "race_num": "1R",
+                "race_name": "松尾幸治様社長賞受賞記念杯(C2)",
+                "label": "1R 松尾幸治様社長賞受賞",
+                "stake": 400,
+                "return": 300,
+                "delta": -100,
+                "balance": 900,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 06（¥400→400円）",
+                  "ワイド 06-07（¥300→360円）"
+                ]
+              }
+            ],
             "latest_race_id": "202646121101",
-            "progress_pct": 20.0,
-            "multiplier": 1.0,
-            "profit": 0,
-            "recent": []
+            "progress_pct": 18.0,
+            "multiplier": 0.9,
+            "profit": -100,
+            "recent": [
+              {
+                "race_id": "202646121101",
+                "race_num": "1R",
+                "race_name": "松尾幸治様社長賞受賞記念杯(C2)",
+                "label": "1R 松尾幸治様社長賞受賞",
+                "stake": 400,
+                "return": 300,
+                "delta": -100,
+                "balance": 900,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 06（¥400→400円）",
+                  "ワイド 06-07（¥300→360円）"
+                ]
+              }
+            ]
           },
           {
             "ymd": "20261211",
@@ -2837,18 +2907,34 @@ window.K18_DATA = {
             "track": "金沢",
             "category": "NAR",
             "status": "active",
-            "tone_badge": "発走待機中",
-            "headline": "⏳【2026.12.11 金沢】本日の5,000円チャレンジ待機中（全11R予定・¥1,000スタート）",
-            "lead": "本日（2026.12.11）の金沢（地方(オッズパーク)）は全11Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
-            "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+            "tone_badge": "マイナス終了",
+            "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥900（0.90倍・最高¥1,000）",
+            "lead": "本日の金沢（地方(オッズパーク)）は参戦1R（的中1R・見送り0R）で残高¥900（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "勝負のハイライトは 1R 松尾幸治様社長賞受賞記念杯(C2)。賭け金¥400に対し払戻¥300（収支-100円）を叩き出し、残高を¥900まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 1000,
+            "balance": 900,
             "peak_balance": 1000,
-            "multiplier": 1.0,
-            "races_bet": 0,
+            "multiplier": 0.9,
+            "races_bet": 1,
             "races_skipped": 0,
-            "hits": 0,
-            "timeline": [],
+            "hits": 1,
+            "timeline": [
+              {
+                "race_id": "202646121101",
+                "race_num": "1R",
+                "race_name": "松尾幸治様社長賞受賞記念杯(C2)",
+                "label": "1R 松尾幸治様社長賞受賞",
+                "stake": 400,
+                "return": 300,
+                "delta": -100,
+                "balance": 900,
+                "hit": true,
+                "hits_detail": [
+                  "複勝 06（¥400→400円）",
+                  "ワイド 06-07（¥300→360円）"
+                ]
+              }
+            ],
             "latest_race_id": "202646121101"
           },
           {
@@ -10720,18 +10806,34 @@ window.K18_DATA = {
         "track": "金沢",
         "category": "NAR",
         "status": "active",
-        "tone_badge": "発走待機中",
-        "headline": "⏳【2026.12.11 金沢】本日の5,000円チャレンジ待機中（全11R予定・¥1,000スタート）",
-        "lead": "本日（2026.12.11）の金沢（地方(オッズパーク)）は全11Rを予定しています。軍資金¥1,000からスタートし、各レース発走15分前の直前オッズでEV期待値プラスのレースだけを厳選して¥5,000を目指します。",
-        "highlight": "まもなく発走開始です。各レース確定ごとに残高推移をリアルタイム更新し、終了後に夜の振り返り記事へ自動切替されます。",
+        "tone_badge": "マイナス終了",
+        "headline": "📊【2026.12.11 金沢】振り返りレポート｜残高¥900（0.90倍・最高¥1,000）",
+        "lead": "本日の金沢（地方(オッズパーク)）は参戦1R（的中1R・見送り0R）で残高¥900（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "勝負のハイライトは 1R 松尾幸治様社長賞受賞記念杯(C2)。賭け金¥400に対し払戻¥300（収支-100円）を叩き出し、残高を¥900まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 1000,
+        "balance": 900,
         "peak_balance": 1000,
-        "multiplier": 1.0,
-        "races_bet": 0,
+        "multiplier": 0.9,
+        "races_bet": 1,
         "races_skipped": 0,
-        "hits": 0,
-        "timeline": [],
+        "hits": 1,
+        "timeline": [
+          {
+            "race_id": "202646121101",
+            "race_num": "1R",
+            "race_name": "松尾幸治様社長賞受賞記念杯(C2)",
+            "label": "1R 松尾幸治様社長賞受賞",
+            "stake": 400,
+            "return": 300,
+            "delta": -100,
+            "balance": 900,
+            "hit": true,
+            "hits_detail": [
+              "複勝 06（¥400→400円）",
+              "ワイド 06-07（¥300→360円）"
+            ]
+          }
+        ],
         "latest_race_id": "202646121101"
       },
       {
@@ -15444,6 +15546,17 @@ window.K18_DATA = {
         "kind": "NAR",
         "ymd": "20261211",
         "date_disp": "2026.12.11 (金)",
+        "title": "金沢 1R 松尾幸治様社長賞受賞記念杯(C2)",
+        "payout": 760,
+        "sub": "払戻 ¥760（回収率 76.0%）｜複勝 06（¥400→400円） / ワイド 06-07（¥300→360円）",
+        "highlight": false,
+        "href": "",
+        "race_id": "202646121101"
+      },
+      {
+        "kind": "NAR",
+        "ymd": "20261211",
+        "date_disp": "2026.12.11 (金)",
         "title": "園田 5R プレアデス賞C2",
         "payout": 560,
         "sub": "払戻 ¥560（回収率 56.0%）｜複勝 04（¥400→560円）",
@@ -15549,17 +15662,6 @@ window.K18_DATA = {
         "highlight": false,
         "href": "five_detail.html?id=LOTO5_20261208_水沢",
         "race_id": ""
-      },
-      {
-        "kind": "NAR",
-        "ymd": "20261207",
-        "date_disp": "2026.12.07 (月)",
-        "title": "佐賀 4R C2ー10組",
-        "payout": 2580,
-        "sub": "払戻 ¥2,580（回収率 258.0%）｜馬連 03-09（¥200→2,580円）",
-        "highlight": true,
-        "href": "",
-        "race_id": "202655120704"
       }
     ]
   },
@@ -276612,7 +276714,7 @@ window.K18_DATA = {
           "jockey": "魚住謙心",
           "horse_weight": "419 (-5) 23.2 5",
           "odds": 27.6,
-          "pop_rank": 5,
+          "pop_rank": 4,
           "mark": "",
           "ai_score": 11.61,
           "ai_index": 35.0,
@@ -276673,7 +276775,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "2"
         },
         {
           "waku": 4,
@@ -276889,7 +276992,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 7,
@@ -276961,7 +277065,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "3"
         },
         {
           "waku": 8,
@@ -277638,23 +277743,66 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
-      "return": 0,
-      "hit": false,
-      "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "top3": [
+        "06",
+        "03",
+        "07"
+      ],
+      "finish_positions": {
+        "06": "1",
+        "03": "2",
+        "07": "3"
+      },
+      "invest": 1000,
+      "return": 760,
+      "hit": true,
+      "hits": [
+        "複勝 06（¥400→400円）",
+        "ワイド 06-07（¥300→360円）"
+      ],
+      "payouts": {
+        "tansho": {
+          "06": 200
+        },
+        "fukusho": {
+          "06": 100,
+          "03": 120,
+          "07": 100
+        },
+        "wakuren": {},
+        "wakutan": {},
+        "umaren": {
+          "03-06": 1620
+        },
+        "wide": {
+          "03-06": 240,
+          "06-07": 120,
+          "03-07": 260
+        },
+        "umatan": {
+          "06-03": 2000
+        },
+        "sanrenpuku": {
+          "03-06-07": 290
+        },
+        "sanrentan": {
+          "06-03-07": 3340
+        }
+      },
+      "tansho_payout": {
+        "06": 200
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥400（残高¥1,000から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 400,
-        "balance_before": 1000
+        "return": 300,
+        "balance_before": 1000,
+        "balance_after": 900
       },
       "confidence_rank": {
         "rank": "A",
