@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.11 09:01 JST",
+  "generated_at": "2026.12.11 09:02 JST",
   "summary": {
     "total_races": 323,
     "settled_races": 288,
@@ -272780,7 +272780,8 @@
               "passing": "7-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -272849,7 +272850,8 @@
               "passing": "",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -272920,7 +272922,8 @@
               "passing": "6-6-7-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -272989,7 +272992,8 @@
               "passing": "12-12",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -273060,7 +273064,8 @@
               "passing": "6-7-6-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -273131,7 +273136,8 @@
               "passing": "7-6-5-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -273200,7 +273206,8 @@
               "passing": "4-4-7-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 7,
@@ -273269,7 +273276,8 @@
               "passing": "5-5-5-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 8,
@@ -273338,7 +273346,8 @@
               "passing": "2-1-2-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 8,
@@ -273367,7 +273376,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 10
         }
       ],
       "has_full_runners": true,
@@ -274910,7 +274920,8 @@
               "passing": "8-9-8-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -274981,7 +274992,8 @@
               "passing": "7-7-9-9",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -275052,7 +275064,8 @@
               "passing": "5-5-6-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -275123,7 +275136,8 @@
               "passing": "3-3-3-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -275194,7 +275208,8 @@
               "passing": "3-4-8-9",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -275265,7 +275280,8 @@
               "passing": "3-3-1-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -275337,7 +275353,8 @@
               "passing": "1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 8,
@@ -275408,7 +275425,8 @@
               "passing": "8-9-9-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         }
       ],
       "has_full_runners": true,
@@ -279026,7 +279044,8 @@
               "passing": "8-8-8-7",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -279095,7 +279114,8 @@
               "passing": "8-8-7-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -279164,7 +279184,8 @@
               "passing": "3-3-3-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -279235,7 +279256,8 @@
               "passing": "6-6-8-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -279304,7 +279326,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -279373,7 +279396,8 @@
               "passing": "6-7-8-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -279442,7 +279466,8 @@
               "passing": "12-12-10-10",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 7,
@@ -279513,7 +279538,8 @@
               "passing": "6-6-4-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 8,
@@ -279584,7 +279610,8 @@
               "passing": "2-2-2-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 8,
@@ -279653,7 +279680,8 @@
               "passing": "8-7-7-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 10
         }
       ],
       "has_full_runners": true,
@@ -281149,7 +281177,8 @@
               "passing": "2-2-3-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -281218,7 +281247,8 @@
               "passing": "10-10",
               "jra": true
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -281269,7 +281299,8 @@
               "passing": "4-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -281341,7 +281372,8 @@
               "passing": "7-7",
               "jra": true
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -281410,7 +281442,8 @@
               "passing": "5-7",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -281482,7 +281515,8 @@
               "passing": "4-3",
               "jra": true
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -281551,7 +281585,8 @@
               "passing": "3-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 7,
@@ -281620,7 +281655,8 @@
               "passing": "1-2-2-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 8,
@@ -281691,7 +281727,8 @@
               "passing": "2-3",
               "jra": true
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 8,
@@ -281762,7 +281799,8 @@
               "passing": "3-2-5-10",
               "jra": false
             }
-          ]
+          ],
+          "pop": 10
         }
       ],
       "has_full_runners": true,
@@ -283298,7 +283336,8 @@
               "passing": "9-9-9-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -283370,7 +283409,8 @@
               "passing": "1-1-2-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -283439,7 +283479,8 @@
               "passing": "7-7-7-7",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -283510,7 +283551,8 @@
               "passing": "8-7-7-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -283581,7 +283623,8 @@
               "passing": "6-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 5,
@@ -283650,7 +283693,8 @@
               "passing": "1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 6,
@@ -283709,7 +283753,8 @@
               "passing": "1-1-3-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 6,
@@ -283751,7 +283796,8 @@
               "passing": "5-5-5-4",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 7,
@@ -283822,7 +283868,8 @@
               "passing": "9-8",
               "jra": false
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 7,
@@ -283864,7 +283911,8 @@
               "passing": "4-4-3-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 10
         },
         {
           "waku": 8,
@@ -283923,7 +283971,8 @@
               "passing": "5-5-5-5",
               "jra": false
             }
-          ]
+          ],
+          "pop": 11
         },
         {
           "waku": 8,
@@ -283994,7 +284043,8 @@
               "passing": "8-7",
               "jra": false
             }
-          ]
+          ],
+          "pop": 12
         }
       ],
       "has_full_runners": true,
