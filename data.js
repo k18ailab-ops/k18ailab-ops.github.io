@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.11 09:23 JST",
+  "generated_at": "2026.12.11 10:03 JST",
   "summary": {
     "total_races": 323,
     "settled_races": 288,
@@ -272691,13 +272691,15 @@ window.K18_DATA = {
           "mark": "◎",
           "num": "06",
           "horse": "ナリタボニー",
-          "note": "AIv3.3 勝率59.4%/複勝91.2%・EV0.83｜単勝1.4倍・近走6-3-3-6（南部楓馬）"
+          "note": "AIv3.3 勝率59.4%/複勝91.2%・EV0.83｜単勝1.4倍・近走6-3-3-6（南部楓馬）",
+          "odds": 186.4
         },
         {
           "mark": "○",
           "num": "10",
           "horse": "マリアウェリナ",
-          "note": "AIv3.3 勝率22.8%/複勝71.1%・EV0.80｜単勝3.5倍・近走初出走/データ少（小谷哲平）"
+          "note": "AIv3.3 勝率22.8%/複勝71.1%・EV0.80｜単勝3.5倍・近走初出走/データ少（小谷哲平）",
+          "odds": 1.0
         },
         {
           "mark": "▲",
@@ -272781,7 +272783,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 4
         },
         {
           "waku": 2,
@@ -272791,7 +272793,7 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "佐々木世",
           "horse_weight": "76.9 8",
-          "odds": 76.9,
+          "odds": 186.4,
           "pop_rank": 8,
           "mark": "",
           "ai_score": 2.17,
@@ -272923,7 +272925,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 5
         },
         {
           "waku": 4,
@@ -272993,7 +272995,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 6
         },
         {
           "waku": 5,
@@ -273065,7 +273067,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 5
+          "pop": 7
         },
         {
           "waku": 6,
@@ -273075,7 +273077,7 @@ window.K18_DATA = {
           "kinryo": "52.0",
           "jockey": "南部楓馬",
           "horse_weight": "1.4 1",
-          "odds": 1.4,
+          "odds": 186.4,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 82.17,
@@ -273137,7 +273139,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 3
         },
         {
           "waku": 7,
@@ -273207,7 +273209,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 8
         },
         {
           "waku": 7,
@@ -273277,7 +273279,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 8
+          "pop": 9
         },
         {
           "waku": 8,
@@ -273347,7 +273349,7 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 9
+          "pop": 10
         },
         {
           "waku": 8,
@@ -273357,7 +273359,7 @@ window.K18_DATA = {
           "kinryo": "54.0",
           "jockey": "小谷哲平",
           "horse_weight": "3.5 2",
-          "odds": 3.5,
+          "odds": 1.0,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 40.57,
@@ -273377,7 +273379,7 @@ window.K18_DATA = {
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 10
+          "pop": 1
         }
       ],
       "has_full_runners": true,
@@ -273385,7 +273387,29 @@ window.K18_DATA = {
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "10:02",
+          "odds": {
+            "02": 186.4,
+            "06": 186.4,
+            "10": 1.0
+          },
+          "pop": {
+            "01": 4,
+            "02": 2,
+            "03": 5,
+            "04": 6,
+            "05": 7,
+            "06": 3,
+            "07": 8,
+            "08": 9,
+            "09": 10,
+            "10": 1
+          },
+          "fuku": {}
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
