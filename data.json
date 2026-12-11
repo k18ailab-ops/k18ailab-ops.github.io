@@ -2,10 +2,10 @@
   "generated_at": "2026.12.11 16:50 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 311,
+    "settled_races": 312,
     "bet_races": 156,
-    "skipped_races": 155,
-    "pending_races": 12,
+    "skipped_races": 156,
+    "pending_races": 11,
     "hits": 55,
     "plus_races": 23,
     "hit_rate": 35.3,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 84,
-      "skipped": 155,
+      "skipped": 156,
       "hits": 33,
       "hit_rate": 39.3,
       "invest": 59600,
@@ -2028,6 +2028,12 @@
       "cum_roi": 75.4,
       "cum_profit": -25250,
       "tooltip": "#311 2026.12.11 (金) 金沢4R｜累積回収率 75.4%（収支 -25,250円）"
+    },
+    {
+      "label": "園田12R",
+      "cum_roi": 75.4,
+      "cum_profit": -25250,
+      "tooltip": "#312 2026.12.11 (金) 園田12R｜累積回収率 75.4%（収支 -25,250円）"
     }
   ],
   "daily_series": [
@@ -2101,7 +2107,7 @@
       "day_roi": 32.1,
       "cum_roi": 75.4,
       "cum_profit": -25250,
-      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/23R的中）"
+      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/24R的中）"
     }
   ],
   "track_stats": [
@@ -2144,7 +2150,7 @@
     {
       "name": "園田",
       "category": "NAR",
-      "races": 54,
+      "races": 55,
       "hits": 14,
       "invest": 16600,
       "return": 9760,
@@ -2615,7 +2621,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650121111",
+        "latest_race_id": "202650121112",
         "progress_pct": 1.0,
         "multiplier": 0.05,
         "profit": -950,
@@ -3093,7 +3099,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650121111",
+            "latest_race_id": "202650121112",
             "progress_pct": 1.0,
             "multiplier": 0.05,
             "profit": -950,
@@ -3454,7 +3460,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202650121111"
+            "latest_race_id": "202650121112"
           }
         ]
       },
@@ -11425,7 +11431,7 @@
             ]
           }
         ],
-        "latest_race_id": "202650121111"
+        "latest_race_id": "202650121112"
       }
     ]
   },
@@ -11755,7 +11761,7 @@
         "points": 18,
         "cost": 1800,
         "est_hit_prob_pct": 8.83,
-        "settled_legs": 4,
+        "settled_legs": 5,
         "hit_legs": 0,
         "status": "missed",
         "status_label": "終了（0/5R的中）",
@@ -12071,19 +12077,24 @@
               }
             ],
             "pick_count": 3,
-            "settled": false,
-            "winner": null,
+            "settled": true,
+            "winner": "09",
             "hit": false
           }
         ],
         "track": "園田",
-        "official_launched": null,
-        "official_payout": null,
-        "winning_tickets": null,
-        "carryover_next": 0,
+        "official_launched": true,
+        "official_payout": 0,
+        "winning_tickets": 0,
+        "sales_yen": 2615000,
+        "sales_tickets": 26711,
+        "carryover_prev": 0,
+        "carryover_next": 1830500,
+        "winning_combo": "07-09-04-04-09",
+        "payout_source": "オッズパーク公式",
         "actual_return": 0,
-        "profit": null,
-        "roi_pct": null
+        "profit": -1800,
+        "roi_pct": 0.0
       },
       {
         "ticket_id": "LOTO5_20261210_園田",
@@ -15907,12 +15918,12 @@
       "roi_pct": 0.0
     },
     "loto5_summary": {
-      "total_games": 11,
+      "total_games": 12,
       "perfect_hits": 1,
-      "total_cost": 5200,
+      "total_cost": 7000,
       "total_return": 25630,
-      "profit": 20430,
-      "roi_pct": 492.9
+      "profit": 18630,
+      "roi_pct": 366.1
     }
   },
   "portal_feed": {
@@ -16015,6 +16026,17 @@
         "race_id": "202650121110"
       },
       {
+        "kind": "LOTO5",
+        "ymd": "20261211",
+        "date_disp": "2026.12.11",
+        "title": "園田 LOTO5（8R〜12R）",
+        "payout": 0,
+        "sub": "的中なし（0口・キャリーオーバー）",
+        "highlight": false,
+        "href": "five_detail.html?id=LOTO5_20261211_園田",
+        "race_id": ""
+      },
+      {
         "kind": "NAR",
         "ymd": "20261210",
         "date_disp": "2026.12.10 (木)",
@@ -16079,17 +16101,6 @@
         "highlight": false,
         "href": "",
         "race_id": "202650121010"
-      },
-      {
-        "kind": "LOTO5",
-        "ymd": "20261209",
-        "date_disp": "2026.12.09",
-        "title": "園田 LOTO5（8R〜12R）",
-        "payout": 0,
-        "sub": "的中なし（0口・キャリーオーバー）",
-        "highlight": false,
-        "href": "five_detail.html?id=LOTO5_20261209_園田",
-        "race_id": ""
       }
     ]
   },
@@ -323243,7 +323254,7 @@
           "jockey": "吉村智洋",
           "horse_weight": "432 (-4) 4.9 3",
           "odds": 5.0,
-          "pop_rank": 3,
+          "pop_rank": 2,
           "mark": "○",
           "ai_score": 31.06,
           "ai_index": 93.1,
@@ -323304,7 +323315,8 @@
               "jra": true
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "3"
         },
         {
           "waku": 4,
@@ -323660,7 +323672,8 @@
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "2"
         },
         {
           "waku": 8,
@@ -323671,7 +323684,7 @@
           "jockey": "下原理",
           "horse_weight": "481 (+6) 3.8 2",
           "odds": 5.1,
-          "pop_rank": 2,
+          "pop_rank": 3,
           "mark": "△",
           "ai_score": 27.87,
           "ai_index": 85.0,
@@ -323732,7 +323745,8 @@
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -324492,16 +324506,56 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "09",
+        "08",
+        "03"
+      ],
+      "finish_positions": {
+        "09": "1",
+        "08": "2",
+        "03": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "09": 510
+        },
+        "fukusho": {
+          "09": 130,
+          "08": 110,
+          "03": 140
+        },
+        "wakuren": {
+          "07-08": 540
+        },
+        "wakutan": {},
+        "umaren": {
+          "08-09": 720
+        },
+        "wide": {
+          "08-09": 300,
+          "03-09": 340,
+          "03-08": 320
+        },
+        "umatan": {
+          "09-08": 2010
+        },
+        "sanrenpuku": {
+          "03-08-09": 1000
+        },
+        "sanrentan": {
+          "09-08-03": 6210
+        }
+      },
+      "tansho_payout": {
+        "09": 510
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
