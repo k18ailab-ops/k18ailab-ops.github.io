@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.11 18:49 JST",
   "summary": {
     "total_races": 323,
-    "settled_races": 318,
+    "settled_races": 319,
     "bet_races": 156,
-    "skipped_races": 162,
-    "pending_races": 5,
+    "skipped_races": 163,
+    "pending_races": 4,
     "hits": 55,
     "plus_races": 23,
     "hit_rate": 35.3,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 84,
-      "skipped": 162,
+      "skipped": 163,
       "hits": 33,
       "hit_rate": 39.3,
       "invest": 59600,
@@ -2070,6 +2070,12 @@ window.K18_DATA = {
       "cum_roi": 75.4,
       "cum_profit": -25250,
       "tooltip": "#318 2026.12.11 (金) 金沢7R｜累積回収率 75.4%（収支 -25,250円）"
+    },
+    {
+      "label": "名古屋12R",
+      "cum_roi": 75.4,
+      "cum_profit": -25250,
+      "tooltip": "#319 2026.12.11 (金) 名古屋12R｜累積回収率 75.4%（収支 -25,250円）"
     }
   ],
   "daily_series": [
@@ -2143,7 +2149,7 @@ window.K18_DATA = {
       "day_roi": 32.1,
       "cum_roi": 75.4,
       "cum_profit": -25250,
-      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/30R的中）"
+      "tooltip": "12/11｜単日 32.1% / 累積 75.4%（5/31R的中）"
     }
   ],
   "track_stats": [
@@ -2204,7 +2210,7 @@ window.K18_DATA = {
     {
       "name": "名古屋",
       "category": "NAR",
-      "races": 59,
+      "races": 60,
       "hits": 4,
       "invest": 15400,
       "return": 5340,
@@ -2277,12 +2283,12 @@ window.K18_DATA = {
     "summary": {
       "total_tracks": 3,
       "cleared_tracks": 0,
-      "active_tracks": 2,
-      "bust_tracks": 1,
+      "active_tracks": 1,
+      "bust_tracks": 2,
       "total_init": 3000,
-      "total_balance": 870,
-      "total_profit": -2130,
-      "total_multiplier": 0.29
+      "total_balance": 770,
+      "total_profit": -2230,
+      "total_multiplier": 0.26
     },
     "tracks": [
       {
@@ -2406,14 +2412,14 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 180,
+        "balance": 80,
         "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 7,
+        "status": "bust",
+        "races_bet": 8,
         "races_skipped": 4,
         "races_scheduled": 12,
         "hits": 4,
-        "total_stake": 1300,
+        "total_stake": 1400,
         "total_return": 480,
         "cleared_at": null,
         "history": [
@@ -2509,25 +2515,27 @@ window.K18_DATA = {
             "hits_detail": [
               "複勝 09（¥100→¥110）"
             ]
+          },
+          {
+            "race_id": "202648121112",
+            "race_num": "12R",
+            "race_name": "金シャチ最終戦(C)",
+            "label": "12R 金シャチ最終戦(C)",
+            "stake": 100,
+            "return": 0,
+            "delta": -100,
+            "balance": 80,
+            "hit": false,
+            "hits_detail": [
+              "中穴EV＋ワイド保険（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202648121111",
-        "progress_pct": 3.6,
-        "multiplier": 0.18,
-        "profit": -820,
+        "latest_race_id": "202648121112",
+        "progress_pct": 1.6,
+        "multiplier": 0.08,
+        "profit": -920,
         "recent": [
-          {
-            "race_id": "202648121103",
-            "race_num": "3R",
-            "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
-            "label": "3R ゆうとるるか 結婚お",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
-          },
           {
             "race_id": "202648121104",
             "race_num": "4R",
@@ -2595,6 +2603,20 @@ window.K18_DATA = {
             "hit": true,
             "hits_detail": [
               "複勝 09（¥100→¥110）"
+            ]
+          },
+          {
+            "race_id": "202648121112",
+            "race_num": "12R",
+            "race_name": "金シャチ最終戦(C)",
+            "label": "12R 金シャチ最終戦(C)",
+            "stake": 100,
+            "return": 0,
+            "delta": -100,
+            "balance": 80,
+            "hit": false,
+            "hits_detail": [
+              "中穴EV＋ワイド保険（不的中）"
             ]
           }
         ]
@@ -2827,12 +2849,12 @@ window.K18_DATA = {
         "summary": {
           "total_tracks": 3,
           "cleared_tracks": 0,
-          "active_tracks": 2,
-          "bust_tracks": 1,
+          "active_tracks": 1,
+          "bust_tracks": 2,
           "total_init": 3000,
-          "total_balance": 870,
-          "total_profit": -2130,
-          "total_multiplier": 0.29
+          "total_balance": 770,
+          "total_profit": -2230,
+          "total_multiplier": 0.26
         },
         "tracks": [
           {
@@ -2956,14 +2978,14 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 180,
+            "balance": 80,
             "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 7,
+            "status": "bust",
+            "races_bet": 8,
             "races_skipped": 4,
             "races_scheduled": 12,
             "hits": 4,
-            "total_stake": 1300,
+            "total_stake": 1400,
             "total_return": 480,
             "cleared_at": null,
             "history": [
@@ -3059,25 +3081,27 @@ window.K18_DATA = {
                 "hits_detail": [
                   "複勝 09（¥100→¥110）"
                 ]
+              },
+              {
+                "race_id": "202648121112",
+                "race_num": "12R",
+                "race_name": "金シャチ最終戦(C)",
+                "label": "12R 金シャチ最終戦(C)",
+                "stake": 100,
+                "return": 0,
+                "delta": -100,
+                "balance": 80,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202648121111",
-            "progress_pct": 3.6,
-            "multiplier": 0.18,
-            "profit": -820,
+            "latest_race_id": "202648121112",
+            "progress_pct": 1.6,
+            "multiplier": 0.08,
+            "profit": -920,
             "recent": [
-              {
-                "race_id": "202648121103",
-                "race_num": "3R",
-                "race_name": "ゆうとるるか 結婚おめでとう(2歳)",
-                "label": "3R ゆうとるるか 結婚お",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
-              },
               {
                 "race_id": "202648121104",
                 "race_num": "4R",
@@ -3145,6 +3169,20 @@ window.K18_DATA = {
                 "hit": true,
                 "hits_detail": [
                   "複勝 09（¥100→¥110）"
+                ]
+              },
+              {
+                "race_id": "202648121112",
+                "race_num": "12R",
+                "race_name": "金シャチ最終戦(C)",
+                "label": "12R 金シャチ最終戦(C)",
+                "stake": 100,
+                "return": 0,
+                "delta": -100,
+                "balance": 80,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
                 ]
               }
             ]
@@ -3442,16 +3480,16 @@ window.K18_DATA = {
             "date_disp": "2026.12.11",
             "track": "名古屋",
             "category": "NAR",
-            "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥180（0.18倍・最高¥1,000）",
-            "lead": "本日の名古屋（地方(オッズパーク)）は参戦7R（的中4R・見送り4R）で残高¥180（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.11 名古屋】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+            "lead": "本日の名古屋（地方(オッズパーク)）は参戦8R（的中4R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
             "highlight": "勝負のハイライトは 5R C3組。賭け金¥200に対し払戻¥150（収支-50円）を叩き出し、残高を¥150まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 180,
+            "balance": 80,
             "peak_balance": 1000,
-            "multiplier": 0.18,
-            "races_bet": 7,
+            "multiplier": 0.08,
+            "races_bet": 8,
             "races_skipped": 4,
             "hits": 4,
             "timeline": [
@@ -3547,9 +3585,23 @@ window.K18_DATA = {
                 "hits_detail": [
                   "複勝 09（¥100→¥110）"
                 ]
+              },
+              {
+                "race_id": "202648121112",
+                "race_num": "12R",
+                "race_name": "金シャチ最終戦(C)",
+                "label": "12R 金シャチ最終戦(C)",
+                "stake": 100,
+                "return": 0,
+                "delta": -100,
+                "balance": 80,
+                "hit": false,
+                "hits_detail": [
+                  "中穴EV＋ワイド保険（不的中）"
+                ]
               }
             ],
-            "latest_race_id": "202648121111"
+            "latest_race_id": "202648121112"
           },
           {
             "ymd": "20261211",
@@ -11455,16 +11507,16 @@ window.K18_DATA = {
         "date_disp": "2026.12.11",
         "track": "名古屋",
         "category": "NAR",
-        "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.11 名古屋】振り返りレポート｜残高¥180（0.18倍・最高¥1,000）",
-        "lead": "本日の名古屋（地方(オッズパーク)）は参戦7R（的中4R・見送り4R）で残高¥180（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "status": "bust",
+        "tone_badge": "資金尽き",
+        "headline": "📝【2026.12.11 名古屋】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+        "lead": "本日の名古屋（地方(オッズパーク)）は参戦8R（的中4R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
         "highlight": "勝負のハイライトは 5R C3組。賭け金¥200に対し払戻¥150（収支-50円）を叩き出し、残高を¥150まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 180,
+        "balance": 80,
         "peak_balance": 1000,
-        "multiplier": 0.18,
-        "races_bet": 7,
+        "multiplier": 0.08,
+        "races_bet": 8,
         "races_skipped": 4,
         "hits": 4,
         "timeline": [
@@ -11560,9 +11612,23 @@ window.K18_DATA = {
             "hits_detail": [
               "複勝 09（¥100→¥110）"
             ]
+          },
+          {
+            "race_id": "202648121112",
+            "race_num": "12R",
+            "race_name": "金シャチ最終戦(C)",
+            "label": "12R 金シャチ最終戦(C)",
+            "stake": 100,
+            "return": 0,
+            "delta": -100,
+            "balance": 80,
+            "hit": false,
+            "hits_detail": [
+              "中穴EV＋ワイド保険（不的中）"
+            ]
           }
         ],
-        "latest_race_id": "202648121111"
+        "latest_race_id": "202648121112"
       },
       {
         "ymd": "20261211",
@@ -325244,7 +325310,7 @@ window.K18_DATA = {
           "jockey": "大畑雅章",
           "horse_weight": "446 (0) 3.8 2",
           "odds": 3.8,
-          "pop_rank": 1,
+          "pop_rank": 2,
           "mark": "○",
           "ai_score": 32.03,
           "ai_index": 96.1,
@@ -325305,7 +325371,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "2"
         },
         {
           "waku": 3,
@@ -325809,7 +325876,7 @@ window.K18_DATA = {
           "jockey": "望月洵輝",
           "horse_weight": "440 (-1) 6.2 3",
           "odds": 6.4,
-          "pop_rank": 3,
+          "pop_rank": 4,
           "mark": "▲",
           "ai_score": 22.0,
           "ai_index": 70.7,
@@ -325870,7 +325937,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -325953,7 +326021,7 @@ window.K18_DATA = {
           "jockey": "近藤颯羽",
           "horse_weight": "430 (-3) 9.2 5",
           "odds": 3.6,
-          "pop_rank": 4,
+          "pop_rank": 1,
           "mark": "△",
           "ai_score": 16.71,
           "ai_index": 57.3,
@@ -326015,7 +326083,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "3"
         }
       ],
       "has_full_runners": true,
@@ -326801,16 +326870,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "10",
+        "02",
+        "12"
+      ],
+      "finish_positions": {
+        "10": "1",
+        "02": "2",
+        "12": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "10": 640
+        },
+        "fukusho": {
+          "10": 170,
+          "02": 150,
+          "12": 190
+        },
+        "wakuren": {
+          "02-07": 1140
+        },
+        "wakutan": {},
+        "umaren": {
+          "02-10": 1210
+        },
+        "wide": {
+          "02-10": 320,
+          "10-12": 680,
+          "02-12": 670
+        },
+        "umatan": {
+          "10-02": 2800
+        },
+        "sanrenpuku": {
+          "02-10-12": 3560
+        },
+        "sanrentan": {
+          "10-02-12": 19140
+        }
+      },
+      "tansho_payout": {
+        "10": 640
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "中穴EV＋ワイド保険",
@@ -326835,7 +326944,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 100,
-        "balance_before": 180
+        "return": 0,
+        "balance_before": 180,
+        "balance_after": 80
       },
       "confidence_rank": {
         "rank": "B",
