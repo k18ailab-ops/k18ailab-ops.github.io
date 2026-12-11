@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=20261212010601" />
+  <link rel="stylesheet" href="./style.css?v=20261212025527" />
 </head>
 <body class="portal-body">
   <!-- ポータル 2段ヘッダー（1段目：ブランド＆SNS / 2段目：ブルーメインタブバー） -->
@@ -22,7 +22,7 @@
           <img src="./k18_icon.png?v=20261209" alt="K18 競馬AIラボ" width="42" height="42" class="portal-brand-icon" />
           <div class="portal-brand-text">
             <strong>競馬AIラボ <span class="portal-k18-badge">K18</span></strong>
-            <span>JRA中央全10場 × 地方オッズパーク平地9場｜Hybrid AI v3.5</span>
+            <span>JRA中央全10場 × 地方オッズパーク平地9場｜Hybrid AI v3.6</span>
           </div>
         </a>
         <div class="portal-top-right">
@@ -276,7 +276,7 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-eyebrow">HYBRID AI v3.5 ANALYTICS</span>
+            <span class="section-eyebrow">HYBRID AI v3.6 ANALYTICS</span>
             <h2>🤖 AIモデル分析 ＆ 回収率ダッシュボード</h2>
           </div>
         </div>
@@ -284,12 +284,12 @@
         <!-- AIモデル概要カード -->
         <div class="ai-model-banner card">
           <div class="ai-model-left">
-            <span class="ai-model-pill">Hybrid AI v3.5（6,967R学習・118特徴量・4系統13モデル＋プロ馬券術融合）</span>
-            <h3>LightGBM × CatBoost × XGBoost × MLP 4系統13モデル＋ハイブリッド網張り馬券術</h3>
-            <p>6,967レース／76,000頭超のデータ（118特徴量：危険人気馬減点スコア・馬体重-20kg消し・400m距離短縮・芝→ダ替わり・血統適性・騎手直近20戦好調度）から4系統13モデルで学習。複数券種に少点数で網を張るハイブリッド重ね当て馬券術＆WIN5攻略ロジックを融合しています。</p>
+            <span class="ai-model-pill">Hybrid AI v3.6（7,002R学習・124特徴量・4系統13モデル＋オッズ断層＆コンボ集中）</span>
+            <h3>LightGBM × CatBoost × XGBoost × MLP 4系統13モデル＋オッズ断層コンボ馬券術</h3>
+            <p>7,002レース超のデータ（124特徴量：オッズ断層構造・ダート砂かぶり／道悪先行・危険人気馬減点・馬体重-20kg消し・400m距離短縮・血統適性・騎手直近20戦好調度）から4系統13モデルで学習。オッズ断層によるレース選別とトリガミ完全排除コンボ配分で的中率・回収率を最大化します。</p>
           </div>
           <div class="ai-model-specs">
-            <div><span>学習特徴量</span><strong>118特徴量</strong></div>
+            <div><span>学習特徴量</span><strong>124特徴量</strong></div>
             <div><span>モデル構成</span><strong>Win / Top3 / Ability</strong></div>
             <div><span>自動更新</span><strong>毎日02:30 DB＋週次再学習</strong></div>
             <div><span>検証方針</span><strong>不的中・見送り全公開</strong></div>
@@ -536,7 +536,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>競馬AIラボ（K18）</strong> — Hybrid AI v3.5（6,967R学習・118特徴量・4系統13モデル）中央JRA全10場＋地方オッズパーク平地9場
+        <strong>競馬AIラボ（K18）</strong> — Hybrid AI v3.6（7,002R学習・124特徴量・4系統13モデル）中央JRA全10場＋地方オッズパーク平地9場
       </div>
       <div class="footer-note">
         ※本サイトはAI分析結果の公開であり、的中や利益を保証するものではありません。馬券購入は自己責任でお願いします（20歳未満の購入不可）。
@@ -544,7 +544,7 @@
     </div>
   </footer>
 
-  <script src="./data.js?v=20261212010601"></script>
-  <script src="./app.js?v=20261212010601"></script>
+  <script src="./data.js?v=20261212025527"></script>
+  <script src="./app.js?v=20261212025527"></script>
 </body>
 </html>
