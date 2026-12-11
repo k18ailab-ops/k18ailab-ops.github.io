@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.11 09:04 JST",
+  "generated_at": "2026.12.11 09:06 JST",
   "summary": {
     "total_races": 323,
     "settled_races": 288,
@@ -290574,7 +290574,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -290643,7 +290644,8 @@
               "passing": "11-12-12-12",
               "jra": false
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -290712,7 +290714,8 @@
               "passing": "6-7-4-2",
               "jra": false
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -290784,7 +290787,8 @@
               "passing": "4-3-3-3",
               "jra": false
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 5,
@@ -290853,7 +290857,8 @@
               "passing": "5-5-3-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -290924,7 +290929,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -290995,7 +291001,8 @@
               "passing": "3-3-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 8,
@@ -291064,7 +291071,8 @@
               "passing": "8-8-6-6",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 8,
@@ -291133,7 +291141,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 9
         }
       ],
       "has_full_runners": true,
