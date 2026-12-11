@@ -1,23 +1,23 @@
 {
   "updated_at": null,
-  "target_ymd": "20261210",
-  "target_date": "2026.12.10",
+  "target_ymd": "20261211",
+  "target_date": "2026.12.11",
   "site_url": "https://k18ailab-ops.github.io/",
   "note_markdown_url": "https://k18ailab-ops.github.io/note_daily.md",
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
-  "note_title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率112.2%（的中5/7R）｜LightGBM全成績",
+  "note_title": "【2026.12.11 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/0R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 24,
-    "bet_races": 7,
-    "skipped_races": 17,
-    "hits": 5,
-    "invest": 5800,
-    "return": 6510,
-    "profit": 710,
-    "roi": 112.2
+    "total_races": 1,
+    "bet_races": 0,
+    "skipped_races": 1,
+    "hits": 0,
+    "invest": 0,
+    "return": 0,
+    "profit": 0,
+    "roi": 0.0
   },
   "total_summary": {
-    "settled_races": 288,
+    "settled_races": 289,
     "hits": 50,
     "invest": 93800,
     "return": 74660,
@@ -29,16 +29,16 @@
       {
         "game_type": "LOTO5",
         "label": "園田 LOTO5（8R〜12R）",
-        "points": 12,
-        "cost": 1200,
-        "status": "missed",
-        "status_label": "終了（3/5R的中）",
-        "official_launched": true,
-        "official_payout": 710500,
-        "winning_tickets": 26,
+        "points": 36,
+        "cost": 3600,
+        "status": "pending",
+        "status_label": "発走待ち",
+        "official_launched": null,
+        "official_payout": null,
+        "winning_tickets": null,
         "actual_return": 0,
-        "profit": -1200,
-        "roi_pct": 0.0
+        "profit": null,
+        "roi_pct": null
       }
     ],
     "win5_summary": {
@@ -58,64 +58,7 @@
       "roi_pct": 492.9
     }
   },
-  "top_hits": [
-    {
-      "race_id": "202648121002",
-      "track": "名古屋",
-      "race_num": "2R",
-      "race_name": "C11組",
-      "top3": [
-        "03",
-        "10",
-        "01"
-      ],
-      "invest": 600,
-      "return": 2400,
-      "roi": 400.0,
-      "hits": [
-        "単勝 03（¥200→2,400円）"
-      ],
-      "bet_plan": "【v3.1 C穴特化🔥／¥600】単勝 03(¥200) ／ ワイド 03-11(¥100) ／ 馬連 03-11(¥100) ／ ワイド 03-09(¥100) ／ 馬連 03-09(¥100)"
-    },
-    {
-      "race_id": "202648121004",
-      "track": "名古屋",
-      "race_num": "4R",
-      "race_name": "C9組",
-      "top3": [
-        "08",
-        "11",
-        "04"
-      ],
-      "invest": 1000,
-      "return": 1280,
-      "roi": 128.0,
-      "hits": [
-        "複勝 11（¥400→440円）",
-        "ワイド 04-11（¥300→840円）"
-      ],
-      "bet_plan": "【v3.3 B本線堅実📡急落／¥1,000】複勝 11(¥400) ／ ワイド 07-11(¥300) ／ ワイド 04-11(¥300)"
-    },
-    {
-      "race_id": "202650121011",
-      "track": "園田",
-      "race_num": "11R",
-      "race_name": "兵庫馬事畜産特別A2B1",
-      "top3": [
-        "01",
-        "02",
-        "12"
-      ],
-      "invest": 1000,
-      "return": 1050,
-      "roi": 105.0,
-      "hits": [
-        "複勝 02（¥400→480円）",
-        "ワイド 01-02（¥300→570円）"
-      ],
-      "bet_plan": "【v3.3 B本線堅実📡急落／¥1,000】複勝 02(¥400) ／ ワイド 01-02(¥300) ／ ワイド 02-07(¥300)"
-    }
-  ],
-  "instagram_caption": "📊【2026.12.10 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：112.2%（的中 5/7R）\n■ 投資 ¥5,800 → 払戻 ¥6,510（+710円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n🎯 園田 LOTO5（8R〜12R）：終了（3/5R的中）（公式払戻 ¥710,500）\n■ 通算回収率：79.6%（投資¥93,800 → 払戻¥74,660）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
-  "x_post_text": "📊2026.12.10 競馬AI検証レポート\n的中：5/7R｜回収率：112.2%\n投資¥5,800→払戻¥6,510（+710円）\n🏆 最高払戻：名古屋2R ¥2,400（400.0%）\n🎯 園田 LOTO5（8R〜12R）：終了（3/5R的中）（公式払戻 ¥710,500）\n通算回収率：79.6%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
+  "top_hits": [],
+  "instagram_caption": "📊【2026.12.11 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/0R）\n■ 投資 ¥0 → 払戻 ¥0（+0円）\n■ 通算回収率：79.6%（投資¥93,800 → 払戻¥74,660）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
+  "x_post_text": "📊2026.12.11 競馬AI検証レポート\n的中：0/0R｜回収率：0.0%\n投資¥0→払戻¥0（+0円）\n通算回収率：79.6%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
 }
