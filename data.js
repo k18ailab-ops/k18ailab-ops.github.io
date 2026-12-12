@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.12 13:20 JST",
+  "generated_at": "2026.12.12 13:21 JST",
   "summary": {
     "total_races": 383,
     "settled_races": 342,
@@ -369869,38 +369869,34 @@ window.K18_DATA = {
       "race_num": "8R",
       "race_num_int": 8,
       "race_name": "3歳以上1勝クラス",
-      "course": "13:35発走 / ダ1200m 右 / 予報 稍 / 直線：弱向風",
+      "course": "13:35発走 / ダ1200m 右 / 予報 良 / 直線：弱向風",
       "post_time": "13:35",
       "is_main": false,
       "upcoming": false,
       "picks": [
         {
           "mark": "◎",
-          "num": "09",
-          "horse": "キャンドルマス",
-          "note": "AIv3.5 勝率11.2%/複勝30.6%｜単勝オッズ確認中・近走9-4-4-9（北村友）",
-          "odds": 34.1
+          "num": "04",
+          "horse": "アーリントンロウ",
+          "note": "AIv3.6 勝率29.5%/複勝54.2%・EV0.91｜単勝3.1倍・近走8-4-4-6（◇今村）"
         },
         {
           "mark": "○",
           "num": "03",
           "horse": "ヴィエントデコラ",
-          "note": "AIv3.5 勝率9.6%/複勝30.2%｜単勝オッズ確認中・近走3-5-9-11（坂井）",
-          "odds": 3.7
+          "note": "AIv3.6 勝率24.4%/複勝54.5%・EV0.90｜単勝3.7倍・近走3-5-9-11（坂井）"
         },
         {
           "mark": "▲",
-          "num": "04",
-          "horse": "アーリントンロウ",
-          "note": "AIv3.5 勝率9.5%/複勝27.8%｜単勝オッズ確認中・近走8-4-4-6（◇今村）",
-          "odds": 3.1
+          "num": "05",
+          "horse": "モズオサキニ",
+          "note": "AIv3.6 勝率10.9%/複勝31.9%・EV1.12｜単勝10.3倍・近走7-1-2-9（田口）"
         },
         {
           "mark": "△",
-          "num": "05",
-          "horse": "モズオサキニ",
-          "note": "AIv3.5 勝率9.4%/複勝29.3%｜単勝オッズ確認中・近走7-1-2-9（田口）",
-          "odds": 10.3
+          "num": "01",
+          "horse": "ワイドデコラシオン",
+          "note": "AIv3.6 勝率7.3%/複勝33.3%・EV0.48｜単勝6.6倍・近走2-3-6-2（松若）"
         }
       ],
       "runners": [
@@ -369911,17 +369907,17 @@ window.K18_DATA = {
           "sex_age": "牡4",
           "kinryo": "58.0",
           "jockey": "松若",
-          "horse_weight": "",
+          "horse_weight": "518 (0)",
           "odds": 6.6,
-          "pop_rank": 15,
-          "mark": "",
-          "ai_score": 14.92,
-          "ai_index": 80.0,
-          "ai_rank": 9,
-          "pred_win_prob": 0.0883,
-          "pred_top3_prob": 0.2436,
-          "ev_win": null,
-          "ev_abil": null,
+          "pop_rank": 3,
+          "mark": "△",
+          "ai_score": 15.58,
+          "ai_index": 44.7,
+          "ai_rank": 4,
+          "pred_win_prob": 0.0726,
+          "pred_top3_prob": 0.3328,
+          "ev_win": 0.479,
+          "ev_abil": 0.658,
           "abil_rank": 5,
           "is_ana_pick": false,
           "ana_reasons": [
@@ -369974,8 +369970,7 @@ window.K18_DATA = {
               "passing": "5-5",
               "jra": true
             }
-          ],
-          "pop": 3
+          ]
         },
         {
           "waku": 2,
@@ -369984,17 +369979,17 @@ window.K18_DATA = {
           "sex_age": "牡3",
           "kinryo": "57.0",
           "jockey": "菱田",
-          "horse_weight": "",
+          "horse_weight": "488 (-10)",
           "odds": 8.4,
-          "pop_rank": 15,
+          "pop_rank": 4,
           "mark": "",
-          "ai_score": 14.28,
-          "ai_index": 77.2,
-          "ai_rank": 10,
-          "pred_win_prob": 0.0829,
-          "pred_top3_prob": 0.2395,
-          "ev_win": null,
-          "ev_abil": null,
+          "ai_score": 13.17,
+          "ai_index": 40.1,
+          "ai_rank": 5,
+          "pred_win_prob": 0.0648,
+          "pred_top3_prob": 0.2675,
+          "ev_win": 0.544,
+          "ev_abil": 0.169,
           "abil_rank": 10,
           "is_ana_pick": false,
           "ana_reasons": [
@@ -370046,8 +370041,7 @@ window.K18_DATA = {
               "passing": "2-2",
               "jra": true
             }
-          ],
-          "pop": 4
+          ]
         },
         {
           "waku": 3,
@@ -370056,17 +370050,17 @@ window.K18_DATA = {
           "sex_age": "セ3",
           "kinryo": "57.0",
           "jockey": "坂井",
-          "horse_weight": "",
+          "horse_weight": "454 (+2)",
           "odds": 3.7,
-          "pop_rank": 15,
+          "pop_rank": 2,
           "mark": "○",
-          "ai_score": 17.14,
-          "ai_index": 89.7,
+          "ai_score": 38.03,
+          "ai_index": 87.4,
           "ai_rank": 2,
-          "pred_win_prob": 0.0958,
-          "pred_top3_prob": 0.3025,
-          "ev_win": null,
-          "ev_abil": null,
+          "pred_win_prob": 0.2441,
+          "pred_top3_prob": 0.5448,
+          "ev_win": 0.903,
+          "ev_abil": 1.024,
           "abil_rank": 1,
           "is_ana_pick": false,
           "ana_reasons": [
@@ -370118,8 +370112,7 @@ window.K18_DATA = {
               "passing": "5-5-6-7",
               "jra": true
             }
-          ],
-          "pop": 2
+          ]
         },
         {
           "waku": 4,
@@ -370128,18 +370121,18 @@ window.K18_DATA = {
           "sex_age": "牡4",
           "kinryo": "56.0",
           "jockey": "◇今村",
-          "horse_weight": "",
+          "horse_weight": "518 (-4)",
           "odds": 3.1,
-          "pop_rank": 15,
-          "mark": "▲",
-          "ai_score": 16.5,
-          "ai_index": 86.9,
-          "ai_rank": 4,
-          "pred_win_prob": 0.0954,
-          "pred_top3_prob": 0.2783,
-          "ev_win": null,
-          "ev_abil": null,
-          "abil_rank": 2,
+          "pop_rank": 1,
+          "mark": "◎",
+          "ai_score": 43.06,
+          "ai_index": 97.0,
+          "ai_rank": 1,
+          "pred_win_prob": 0.295,
+          "pred_top3_prob": 0.5423,
+          "ev_win": 0.914,
+          "ev_abil": 0.459,
+          "abil_rank": 3,
           "is_ana_pick": false,
           "ana_reasons": [
             "鞍上強化",
@@ -370191,8 +370184,7 @@ window.K18_DATA = {
               "passing": "4-4",
               "jra": true
             }
-          ],
-          "pop": 1
+          ]
         },
         {
           "waku": 5,
@@ -370201,18 +370193,18 @@ window.K18_DATA = {
           "sex_age": "牝3",
           "kinryo": "55.0",
           "jockey": "田口",
-          "horse_weight": "",
+          "horse_weight": "452 (-8)",
           "odds": 10.3,
-          "pop_rank": 15,
-          "mark": "△",
-          "ai_score": 16.77,
-          "ai_index": 88.1,
+          "pop_rank": 5,
+          "mark": "▲",
+          "ai_score": 18.84,
+          "ai_index": 50.9,
           "ai_rank": 3,
-          "pred_win_prob": 0.0944,
-          "pred_top3_prob": 0.2934,
-          "ev_win": null,
-          "ev_abil": null,
-          "abil_rank": 3,
+          "pred_win_prob": 0.1087,
+          "pred_top3_prob": 0.3186,
+          "ev_win": 1.12,
+          "ev_abil": 1.237,
+          "abil_rank": 4,
           "is_ana_pick": false,
           "ana_reasons": [
             "前走ハイレベル"
@@ -370263,8 +370255,7 @@ window.K18_DATA = {
               "passing": "11-11",
               "jra": true
             }
-          ],
-          "pop": 5
+          ]
         },
         {
           "waku": 6,
@@ -370273,17 +370264,17 @@ window.K18_DATA = {
           "sex_age": "牝3",
           "kinryo": "52.0",
           "jockey": "▲和田陽",
-          "horse_weight": "",
+          "horse_weight": "444 (0)",
           "odds": 19.8,
-          "pop_rank": 15,
+          "pop_rank": 8,
           "mark": "",
-          "ai_score": 13.5,
-          "ai_index": 73.8,
-          "ai_rank": 11,
-          "pred_win_prob": 0.0775,
-          "pred_top3_prob": 0.23,
-          "ev_win": null,
-          "ev_abil": null,
+          "ai_score": 7.25,
+          "ai_index": 35.0,
+          "ai_rank": 9,
+          "pred_win_prob": 0.0293,
+          "pred_top3_prob": 0.1729,
+          "ev_win": 0.581,
+          "ev_abil": 0.603,
           "abil_rank": 9,
           "is_ana_pick": false,
           "ana_reasons": [
@@ -370335,8 +370326,7 @@ window.K18_DATA = {
               "passing": "6-6",
               "jra": true
             }
-          ],
-          "pop": 8
+          ]
         },
         {
           "waku": 6,
@@ -370345,21 +370335,20 @@ window.K18_DATA = {
           "sex_age": "牝3",
           "kinryo": "55.0",
           "jockey": "国分恭",
-          "horse_weight": "",
+          "horse_weight": "454 (0)",
           "odds": 12.6,
-          "pop_rank": 15,
+          "pop_rank": 7,
           "mark": "",
-          "ai_score": 15.91,
-          "ai_index": 84.3,
+          "ai_score": 11.85,
+          "ai_index": 37.6,
           "ai_rank": 6,
-          "pred_win_prob": 0.0851,
-          "pred_top3_prob": 0.2958,
-          "ev_win": null,
-          "ev_abil": null,
-          "abil_rank": 7,
+          "pred_win_prob": 0.0596,
+          "pred_top3_prob": 0.2357,
+          "ev_win": 0.751,
+          "ev_abil": 0.513,
+          "abil_rank": 8,
           "is_ana_pick": false,
           "ana_reasons": [
-            "芝→ダ替",
             "叩き2戦目"
           ],
           "is_jra_drop": false,
@@ -370408,8 +370397,7 @@ window.K18_DATA = {
               "passing": "8-7",
               "jra": true
             }
-          ],
-          "pop": 7
+          ]
         },
         {
           "waku": 7,
@@ -370418,18 +370406,18 @@ window.K18_DATA = {
           "sex_age": "牡3",
           "kinryo": "57.0",
           "jockey": "古川吉",
-          "horse_weight": "",
+          "horse_weight": "496 (-4)",
           "odds": 26.3,
-          "pop_rank": 15,
+          "pop_rank": 9,
           "mark": "",
-          "ai_score": 15.35,
-          "ai_index": 81.9,
+          "ai_score": 8.38,
+          "ai_index": 35.0,
           "ai_rank": 8,
-          "pred_win_prob": 0.0882,
-          "pred_top3_prob": 0.2612,
-          "ev_win": null,
-          "ev_abil": null,
-          "abil_rank": 8,
+          "pred_win_prob": 0.0454,
+          "pred_top3_prob": 0.1536,
+          "ev_win": 1.195,
+          "ev_abil": 1.178,
+          "abil_rank": 6,
           "is_ana_pick": false,
           "ana_reasons": [
             "叩き2戦目"
@@ -370480,8 +370468,7 @@ window.K18_DATA = {
               "passing": "3-3",
               "jra": true
             }
-          ],
-          "pop": 9
+          ]
         },
         {
           "waku": 7,
@@ -370490,20 +370477,21 @@ window.K18_DATA = {
           "sex_age": "牡5",
           "kinryo": "58.0",
           "jockey": "北村友",
-          "horse_weight": "",
+          "horse_weight": "500 (+4)",
           "odds": 34.1,
-          "pop_rank": 15,
-          "mark": "◎",
-          "ai_score": 18.82,
-          "ai_index": 97.0,
-          "ai_rank": 1,
-          "pred_win_prob": 0.1118,
-          "pred_top3_prob": 0.3055,
-          "ev_win": null,
-          "ev_abil": null,
-          "abil_rank": 4,
-          "is_ana_pick": false,
+          "pop_rank": 10,
+          "mark": "",
+          "ai_score": 6.13,
+          "ai_index": 35.0,
+          "ai_rank": 10,
+          "pred_win_prob": 0.0303,
+          "pred_top3_prob": 0.1241,
+          "ev_win": 1.034,
+          "ev_abil": 5.632,
+          "abil_rank": 2,
+          "is_ana_pick": true,
           "ana_reasons": [
+            "実力2位×10人気",
             "前走ハイレベル"
           ],
           "is_jra_drop": false,
@@ -370552,8 +370540,7 @@ window.K18_DATA = {
               "passing": "9-7",
               "jra": true
             }
-          ],
-          "pop": 10
+          ]
         },
         {
           "waku": 8,
@@ -370562,17 +370549,17 @@ window.K18_DATA = {
           "sex_age": "牡5",
           "kinryo": "55.0",
           "jockey": "▲大久保",
-          "horse_weight": "",
+          "horse_weight": "486 (+6)",
           "odds": 69.4,
-          "pop_rank": 15,
+          "pop_rank": 11,
           "mark": "",
-          "ai_score": 16.02,
-          "ai_index": 84.8,
-          "ai_rank": 5,
-          "pred_win_prob": 0.0886,
-          "pred_top3_prob": 0.2865,
-          "ev_win": null,
-          "ev_abil": null,
+          "ai_score": 2.37,
+          "ai_index": 35.0,
+          "ai_rank": 11,
+          "pred_win_prob": 0.0107,
+          "pred_top3_prob": 0.0521,
+          "ev_win": 0.743,
+          "ev_abil": 0.807,
           "abil_rank": 11,
           "is_ana_pick": false,
           "ana_reasons": [
@@ -370624,8 +370611,7 @@ window.K18_DATA = {
               "passing": "7-7",
               "jra": true
             }
-          ],
-          "pop": 11
+          ]
         },
         {
           "waku": 8,
@@ -370634,18 +370620,18 @@ window.K18_DATA = {
           "sex_age": "牝3",
           "kinryo": "55.0",
           "jockey": "幸",
-          "horse_weight": "",
+          "horse_weight": "428 (-4)",
           "odds": 11.9,
-          "pop_rank": 15,
+          "pop_rank": 6,
           "mark": "",
-          "ai_score": 15.78,
-          "ai_index": 83.8,
+          "ai_score": 10.32,
+          "ai_index": 35.0,
           "ai_rank": 7,
-          "pred_win_prob": 0.0919,
-          "pred_top3_prob": 0.2636,
-          "ev_win": null,
-          "ev_abil": null,
-          "abil_rank": 6,
+          "pred_win_prob": 0.0393,
+          "pred_top3_prob": 0.2556,
+          "ev_win": 0.468,
+          "ev_abil": 0.506,
+          "abil_rank": 7,
           "is_ana_pick": false,
           "ana_reasons": [],
           "is_jra_drop": false,
@@ -370694,15 +370680,58 @@ window.K18_DATA = {
               "passing": "4-4",
               "jra": true
             }
-          ],
-          "pop": 6
+          ]
         }
       ],
       "has_full_runners": true,
-      "bet_plan": "【出馬表 先行公開】直前オッズ（JRA発走15分前／地方5〜7分前）で最終EV買い目を自動確定します",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "preliminary": true,
+      "bet_plan": "【v3.6 S特選／¥1,000】単勝 05(¥200) ／ 馬単 05→03(¥100) ／ 馬単 05→04(¥100) ／ 馬連 03-05(¥100) ／ 馬連 04-05(¥100) ／ ワイド 03-05(¥200) ／ 3連複 03-04-05(¥100) ／ 3連複 03-05-09(¥100)",
+      "bet_plan_fallback": "単勝 05 ／ 馬連 03-05,04-05 ／ ワイド 03-05 ／ 3連複 03-04-05,03-05-09",
+      "bets": {
+        "tansho": [
+          "05"
+        ],
+        "fukusho": [],
+        "umaren": [
+          [
+            "03",
+            "05"
+          ],
+          [
+            "04",
+            "05"
+          ]
+        ],
+        "wide": [
+          [
+            "03",
+            "05"
+          ]
+        ],
+        "umatan": [
+          [
+            "05",
+            "03"
+          ],
+          [
+            "05",
+            "04"
+          ]
+        ],
+        "sanrenpuku": [
+          [
+            "03",
+            "04",
+            "05"
+          ],
+          [
+            "03",
+            "05",
+            "09"
+          ]
+        ],
+        "sanrentan": []
+      },
+      "preliminary": false,
       "odds_history": [
         {
           "ts": "11:43",
@@ -371724,13 +371753,15 @@ window.K18_DATA = {
       "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "pending",
-        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
+        "mode": "normal",
+        "strategy": "通常EVハイブリッド",
+        "label": "通常予想と同じ買い目で勝負（残高35%ケリー複利）",
+        "tickets": []
       },
       "confidence_rank": {
-        "rank": "予",
-        "label": "先行公開",
-        "cls": "pre"
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
