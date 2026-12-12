@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.12 02:55 JST",
+  "generated_at": "2026.12.12 09:10 JST",
   "summary": {
     "total_races": 383,
     "settled_races": 323,
@@ -16259,6 +16259,14 @@
   "portal_feed": {
     "note_articles": [
       {
+        "badge": "朝イチnote",
+        "date": "2026.12.12 09:02",
+        "title": "【2026.12.12(土) 競馬AIラボ】本日の注目3レース（◎最高AI勝率12.9%）＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
+        "summary": "おはようございます！競馬AIラボ（LightGBM v2.1）による 2026.12.12(土) の「朝の注目3レース」速報です。 朝時点の出馬表・過去レースDB（持ちタイム・コース適性・騎手/調教師成績・先行力）をも…",
+        "image": "https://assets.st-note.com/production/uploads/images/348327985/rectangle_large_type_2_ed1b1f43bc9887eec7aa6ea31225e8f9.png?width=800",
+        "url": "https://note.com/k18ailab/n/n163ebec15a0b"
+      },
+      {
         "badge": "夜検証note",
         "date": "2026.12.11 21:04",
         "title": "【2026.12.11 競馬AIラボ】全レース正直検証レポート 本日回収率32.1%（的中5/9R）｜通算323R・通算回収率75.4%",
@@ -16289,14 +16297,6 @@
         "summary": "おはようございます！競馬AIラボ（LightGBM v2.1）による 2026.12.11(金) の「朝の注目3レース」速報です。 朝時点の出馬表・過去レースDB（持ちタイム・コース適性・騎手/調教師成績・先行力）をも…",
         "image": "https://assets.st-note.com/production/uploads/images/347837508/rectangle_large_type_2_b0b111ca2035daf7cd0d91e44fb26f0a.png?width=800",
         "url": "https://note.com/k18ailab/n/n14a4f3fb3a4a"
-      },
-      {
-        "badge": "note記事",
-        "date": "2026.12.10 21:02",
-        "title": "【2026.12.10 競馬AIラボ】回収率100%超え達成！ 本日回収率112.2%（的中5/7R）｜通算288R・通算回収率79.6%",
-        "summary": "競馬AIラボ（Hybrid AI v3.3）による 2026.12.10 の全予想・確定結果レポートです。 的中レースだけを切り抜かず、 不的中・見送り（ケン）も含めた全レースの成績を正直に公開 しています。",
-        "image": "https://assets.st-note.com/production/uploads/images/347643029/rectangle_large_type_2_382290bd17f210c147d06b2c6abbbaaa.png?width=800",
-        "url": "https://note.com/k18ailab/n/nc54c17a54879"
       }
     ],
     "payout_flash": [
