@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026.12.12 11:14 JST",
+  "generated_at": "2026.12.12 11:18 JST",
   "summary": {
     "total_races": 383,
     "settled_races": 332,
@@ -340422,25 +340422,29 @@
           "mark": "◎",
           "num": "08",
           "horse": "ヴォルシエル",
-          "note": "AIv3.6 勝率8.6%/複勝16.3%｜単勝オッズ確認中・近走5（横山武）"
+          "note": "AIv3.6 勝率8.6%/複勝16.3%｜単勝オッズ確認中・近走5（横山武）",
+          "odds": 21.9
         },
         {
           "mark": "○",
           "num": "07",
           "horse": "ハントクス",
-          "note": "AIv3.6 勝率7.5%/複勝18.3%｜単勝オッズ確認中・近走7（◇小林美）"
+          "note": "AIv3.6 勝率7.5%/複勝18.3%｜単勝オッズ確認中・近走7（◇小林美）",
+          "odds": 17.6
         },
         {
           "mark": "▲",
           "num": "06",
           "horse": "ジオロジー",
-          "note": "AIv3.6 勝率7.3%/複勝19.4%｜単勝オッズ確認中・近走6-3（嶋田）"
+          "note": "AIv3.6 勝率7.3%/複勝19.4%｜単勝オッズ確認中・近走6-3（嶋田）",
+          "odds": 17.1
         },
         {
           "mark": "△",
           "num": "02",
           "horse": "レイコック",
-          "note": "AIv3.6 勝率7.0%/複勝18.1%｜単勝オッズ確認中・近走2（戸崎圭）"
+          "note": "AIv3.6 勝率7.0%/複勝18.1%｜単勝オッズ確認中・近走2（戸崎圭）",
+          "odds": 3.8
         }
       ],
       "runners": [
@@ -340452,7 +340456,7 @@
           "kinryo": "56.0",
           "jockey": "木幡巧",
           "horse_weight": "484 (-8)",
-          "odds": 99.9,
+          "odds": 4.6,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.32,
@@ -340511,7 +340515,8 @@
               "passing": "10-10-6-7",
               "jra": true
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 1,
@@ -340521,7 +340526,7 @@
           "kinryo": "56.0",
           "jockey": "戸崎圭",
           "horse_weight": "516 (0)",
-          "odds": 99.9,
+          "odds": 3.8,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 11.55,
@@ -340553,7 +340558,8 @@
               "passing": "4-5-6",
               "jra": true
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -340563,7 +340569,7 @@
           "kinryo": "56.0",
           "jockey": "田辺",
           "horse_weight": "492 (0)",
-          "odds": 99.9,
+          "odds": 6.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.79,
@@ -340614,7 +340620,8 @@
               "passing": "5-5-5-5",
               "jra": true
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 2,
@@ -340624,7 +340631,7 @@
           "kinryo": "56.0",
           "jockey": "菅原明",
           "horse_weight": "430 (-8)",
-          "odds": 99.9,
+          "odds": 36.7,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.38,
@@ -340663,7 +340670,8 @@
               "passing": "4-6-7-5",
               "jra": true
             }
-          ]
+          ],
+          "pop": 14
         },
         {
           "waku": 3,
@@ -340673,7 +340681,7 @@
           "kinryo": "56.0",
           "jockey": "マーカンド",
           "horse_weight": "512 (+4)",
-          "odds": 99.9,
+          "odds": 13.8,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 8.39,
@@ -340702,7 +340710,8 @@
               "passing": "7-6-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 3,
@@ -340712,7 +340721,7 @@
           "kinryo": "56.0",
           "jockey": "嶋田",
           "horse_weight": "516 (-10)",
-          "odds": 99.9,
+          "odds": 17.1,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 12.1,
@@ -340753,7 +340762,8 @@
               "passing": "4-4-4-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 4,
@@ -340763,7 +340773,7 @@
           "kinryo": "53.0",
           "jockey": "◇小林美",
           "horse_weight": "428 (-2)",
-          "odds": 99.9,
+          "odds": 17.6,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 12.13,
@@ -340795,7 +340805,8 @@
               "passing": "9-9-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 4,
@@ -340805,7 +340816,7 @@
           "kinryo": "56.0",
           "jockey": "横山武",
           "horse_weight": "510 (+4)",
-          "odds": 99.9,
+          "odds": 21.9,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 12.63,
@@ -340837,7 +340848,8 @@
               "passing": "10-10-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 11
         },
         {
           "waku": 5,
@@ -340847,7 +340859,7 @@
           "kinryo": "52.0",
           "jockey": "▲遠藤",
           "horse_weight": "418 (-8)",
-          "odds": 99.9,
+          "odds": 181.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 8.05,
@@ -340898,7 +340910,8 @@
               "passing": "11-11",
               "jra": true
             }
-          ]
+          ],
+          "pop": 18
         },
         {
           "waku": 5,
@@ -340908,7 +340921,7 @@
           "kinryo": "56.0",
           "jockey": "石橋脩",
           "horse_weight": "466 (+10)",
-          "odds": 99.9,
+          "odds": 56.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.29,
@@ -340967,7 +340980,8 @@
               "passing": "9-9-10",
               "jra": true
             }
-          ]
+          ],
+          "pop": 16
         },
         {
           "waku": 6,
@@ -340977,7 +340991,7 @@
           "kinryo": "53.0",
           "jockey": "▲佐藤",
           "horse_weight": "426 (+12)",
-          "odds": 99.9,
+          "odds": 163.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 8.38,
@@ -341018,7 +341032,8 @@
               "passing": "10-10",
               "jra": true
             }
-          ]
+          ],
+          "pop": 17
         },
         {
           "waku": 6,
@@ -341028,7 +341043,7 @@
           "kinryo": "56.0",
           "jockey": "横山琉",
           "horse_weight": "406 (0)",
-          "odds": 99.9,
+          "odds": 36.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 8.75,
@@ -341067,7 +341082,8 @@
               "passing": "1-1-1",
               "jra": true
             }
-          ]
+          ],
+          "pop": 13
         },
         {
           "waku": 7,
@@ -341077,7 +341093,7 @@
           "kinryo": "55.0",
           "jockey": "荻野極",
           "horse_weight": "438 (+4)",
-          "odds": 99.9,
+          "odds": 14.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.28,
@@ -341108,7 +341124,8 @@
               "passing": "3-3-3",
               "jra": true
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -341118,7 +341135,7 @@
           "kinryo": "55.0",
           "jockey": "丹内",
           "horse_weight": "424 (0)",
-          "odds": 99.9,
+          "odds": 11.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.04,
@@ -341181,7 +341198,8 @@
               "passing": "5-3-4-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 7,
@@ -341191,7 +341209,7 @@
           "kinryo": "56.0",
           "jockey": "大野",
           "horse_weight": "530 (+24)",
-          "odds": 99.9,
+          "odds": 21.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 6.4,
@@ -341232,7 +341250,8 @@
               "passing": "3-3-3",
               "jra": true
             }
-          ]
+          ],
+          "pop": 10
         },
         {
           "waku": 8,
@@ -341242,7 +341261,7 @@
           "kinryo": "56.0",
           "jockey": "原",
           "horse_weight": "498 (-8)",
-          "odds": 99.9,
+          "odds": 28.3,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 8.5,
@@ -341293,7 +341312,8 @@
               "passing": "4-7-10-10",
               "jra": true
             }
-          ]
+          ],
+          "pop": 12
         },
         {
           "waku": 8,
@@ -341303,7 +341323,7 @@
           "kinryo": "56.0",
           "jockey": "三浦",
           "horse_weight": "486 (-2)",
-          "odds": 99.9,
+          "odds": 47.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.65,
@@ -341335,7 +341355,8 @@
               "passing": "9-9-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 15
         },
         {
           "waku": 8,
@@ -341345,7 +341366,7 @@
           "kinryo": "55.0",
           "jockey": "武藤",
           "horse_weight": "438 (-4)",
-          "odds": 99.9,
+          "odds": 21.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 8.37,
@@ -341386,7 +341407,8 @@
               "passing": "11-9-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 9
         }
       ],
       "has_full_runners": true,
@@ -341402,7 +341424,71 @@
         "sanrentan": []
       },
       "preliminary": false,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 4.6,
+            "02": 3.8,
+            "03": 6.5,
+            "04": 36.7,
+            "05": 13.8,
+            "06": 17.1,
+            "07": 17.6,
+            "08": 21.9,
+            "09": 181.1,
+            "10": 56.1,
+            "11": 163.5,
+            "12": 36.2,
+            "13": 14.4,
+            "14": 11.4,
+            "15": 21.5,
+            "16": 28.3,
+            "17": 47.2,
+            "18": 21.4
+          },
+          "pop": {
+            "01": 2,
+            "02": 1,
+            "03": 3,
+            "04": 14,
+            "05": 5,
+            "06": 7,
+            "07": 8,
+            "08": 11,
+            "09": 18,
+            "10": 16,
+            "11": 17,
+            "12": 13,
+            "13": 6,
+            "14": 4,
+            "15": 10,
+            "16": 12,
+            "17": 15,
+            "18": 9
+          },
+          "fuku": {
+            "01": 3.0,
+            "02": 1.6,
+            "03": 1.9,
+            "04": 6.1,
+            "05": 3.5,
+            "06": 3.8,
+            "07": 3.6,
+            "08": 6.1,
+            "09": 27.7,
+            "10": 7.6,
+            "11": 21.4,
+            "12": 6.5,
+            "13": 4.3,
+            "14": 2.6,
+            "15": 5.7,
+            "16": 4.4,
+            "17": 11.0,
+            "18": 3.2
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -341442,25 +341528,29 @@
           "mark": "◎",
           "num": "16",
           "horse": "スターリーグロウ",
-          "note": "AIv3.5 勝率7.5%/複勝17.9%｜単勝オッズ確認中・近走2（西村淳）"
+          "note": "AIv3.5 勝率7.5%/複勝17.9%｜単勝オッズ確認中・近走2（西村淳）",
+          "odds": 6.1
         },
         {
           "mark": "○",
           "num": "03",
           "horse": "テラレガル",
-          "note": "AIv3.5 勝率7.0%/複勝22.2%｜単勝オッズ確認中・近走4-4（横山典）"
+          "note": "AIv3.5 勝率7.0%/複勝22.2%｜単勝オッズ確認中・近走4-4（横山典）",
+          "odds": 2.7
         },
         {
           "mark": "▲",
           "num": "08",
           "horse": "コスモエルバイト",
-          "note": "AIv3.5 勝率6.9%/複勝16.5%｜単勝オッズ確認中・近走16（斎藤）"
+          "note": "AIv3.5 勝率6.9%/複勝16.5%｜単勝オッズ確認中・近走16（斎藤）",
+          "odds": 64.4
         },
         {
           "mark": "△",
           "num": "07",
           "horse": "ペプチドヘドウィグ",
-          "note": "AIv3.5 勝率6.8%/複勝22.6%｜単勝オッズ確認中・近走2（松山）"
+          "note": "AIv3.5 勝率6.8%/複勝22.6%｜単勝オッズ確認中・近走2（松山）",
+          "odds": 4.0
         }
       ],
       "runners": [
@@ -341472,7 +341562,7 @@
           "kinryo": "56.0",
           "jockey": "吉村",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 43.6,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.62,
@@ -341503,7 +341593,8 @@
               "passing": "2-3-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 10
         },
         {
           "waku": 1,
@@ -341513,7 +341604,7 @@
           "kinryo": "56.0",
           "jockey": "秋山稔",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 131.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.72,
@@ -341544,7 +341635,8 @@
               "passing": "9-10",
               "jra": true
             }
-          ]
+          ],
+          "pop": 13
         },
         {
           "waku": 2,
@@ -341554,7 +341646,7 @@
           "kinryo": "56.0",
           "jockey": "横山典",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 2.7,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 12.54,
@@ -341595,7 +341687,8 @@
               "passing": "6-7-8",
               "jra": true
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 2,
@@ -341605,7 +341698,7 @@
           "kinryo": "55.0",
           "jockey": "菊沢",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 54.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.79,
@@ -341654,7 +341747,8 @@
               "passing": "11-14-14",
               "jra": true
             }
-          ]
+          ],
+          "pop": 11
         },
         {
           "waku": 3,
@@ -341664,7 +341758,7 @@
           "kinryo": "53.0",
           "jockey": "△柴田裕",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 39.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.25,
@@ -341693,7 +341787,8 @@
               "passing": "8-10",
               "jra": true
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 3,
@@ -341703,7 +341798,7 @@
           "kinryo": "56.0",
           "jockey": "キング",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 6.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.1,
@@ -341734,7 +341829,8 @@
               "passing": "11-11",
               "jra": true
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 4,
@@ -341744,7 +341840,7 @@
           "kinryo": "55.0",
           "jockey": "松山",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 4.0,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 12.41,
@@ -341776,7 +341872,8 @@
               "passing": "2-2",
               "jra": true
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 4,
@@ -341786,7 +341883,7 @@
           "kinryo": "55.0",
           "jockey": "斎藤",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 64.4,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 11.0,
@@ -341817,7 +341914,8 @@
               "passing": "17-16",
               "jra": true
             }
-          ]
+          ],
+          "pop": 12
         },
         {
           "waku": 5,
@@ -341827,7 +341925,7 @@
           "kinryo": "53.0",
           "jockey": "▲河原田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 11.8,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.45,
@@ -341859,7 +341957,8 @@
               "passing": "6-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 5,
@@ -341869,7 +341968,7 @@
           "kinryo": "53.0",
           "jockey": "▲森田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 197.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.18,
@@ -341900,7 +341999,8 @@
               "passing": "12-11",
               "jra": true
             }
-          ]
+          ],
+          "pop": 16
         },
         {
           "waku": 6,
@@ -341910,7 +342010,7 @@
           "kinryo": "53.0",
           "jockey": "△石田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 148.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.73,
@@ -341942,7 +342042,8 @@
               "passing": "5-3-4-8",
               "jra": true
             }
-          ]
+          ],
+          "pop": 14
         },
         {
           "waku": 6,
@@ -341952,7 +342053,7 @@
           "kinryo": "55.0",
           "jockey": "浜中",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 26.0,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.58,
@@ -341983,7 +342084,8 @@
               "passing": "4-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 7,
@@ -341993,7 +342095,7 @@
           "kinryo": "54.0",
           "jockey": "☆田山",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 24.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.68,
@@ -342022,7 +342124,8 @@
               "passing": "10-10-7-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 7,
@@ -342032,7 +342135,7 @@
           "kinryo": "54.0",
           "jockey": "△石神道",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 149.3,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.44,
@@ -342063,7 +342166,8 @@
               "passing": "15-14",
               "jra": true
             }
-          ]
+          ],
+          "pop": 15
         },
         {
           "waku": 8,
@@ -342073,7 +342177,7 @@
           "kinryo": "53.0",
           "jockey": "◇永島",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 19.8,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.55,
@@ -342105,7 +342209,8 @@
               "passing": "14-13-3-3",
               "jra": true
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 8,
@@ -342115,7 +342220,7 @@
           "kinryo": "56.0",
           "jockey": "西村淳",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 6.1,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 11.96,
@@ -342147,7 +342252,8 @@
               "passing": "5-5",
               "jra": true
             }
-          ]
+          ],
+          "pop": 3
         }
       ],
       "has_full_runners": true,
@@ -342155,7 +342261,65 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 43.6,
+            "02": 131.1,
+            "03": 2.7,
+            "04": 54.2,
+            "05": 39.2,
+            "06": 6.4,
+            "07": 4.0,
+            "08": 64.4,
+            "09": 11.8,
+            "10": 197.1,
+            "11": 148.5,
+            "12": 26.0,
+            "13": 24.5,
+            "14": 149.3,
+            "15": 19.8,
+            "16": 6.1
+          },
+          "pop": {
+            "01": 10,
+            "02": 13,
+            "03": 1,
+            "04": 11,
+            "05": 9,
+            "06": 4,
+            "07": 2,
+            "08": 12,
+            "09": 5,
+            "10": 16,
+            "11": 14,
+            "12": 8,
+            "13": 7,
+            "14": 15,
+            "15": 6,
+            "16": 3
+          },
+          "fuku": {
+            "01": 6.3,
+            "02": 18.3,
+            "03": 1.3,
+            "04": 9.1,
+            "05": 4.8,
+            "06": 2.0,
+            "07": 1.4,
+            "08": 10.8,
+            "09": 3.0,
+            "10": 19.5,
+            "11": 19.1,
+            "12": 3.4,
+            "13": 3.4,
+            "14": 17.0,
+            "15": 3.0,
+            "16": 1.8
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -343804,25 +343968,29 @@
           "mark": "◎",
           "num": "12",
           "horse": "エリカリヴァプール",
-          "note": "AIv3.5 勝率7.4%/複勝19.5%｜単勝オッズ確認中・近走初出走/データ少（北村友）"
+          "note": "AIv3.5 勝率7.4%/複勝19.5%｜単勝オッズ確認中・近走初出走/データ少（北村友）",
+          "odds": 7.8
         },
         {
           "mark": "○",
           "num": "04",
           "horse": "ドラゴングレイス",
-          "note": "AIv3.5 勝率7.4%/複勝22.1%｜単勝オッズ確認中・近走初出走/データ少（川田）"
+          "note": "AIv3.5 勝率7.4%/複勝22.1%｜単勝オッズ確認中・近走初出走/データ少（川田）",
+          "odds": 3.7
         },
         {
           "mark": "▲",
           "num": "09",
           "horse": "ランスオブボニー",
-          "note": "AIv3.5 勝率7.2%/複勝21.0%｜単勝オッズ確認中・近走初出走/データ少（武豊）"
+          "note": "AIv3.5 勝率7.2%/複勝21.0%｜単勝オッズ確認中・近走初出走/データ少（武豊）",
+          "odds": 3.5
         },
         {
           "mark": "△",
           "num": "15",
           "horse": "テンルミネスレディ",
-          "note": "AIv3.5 勝率7.0%/複勝18.3%｜単勝オッズ確認中・近走初出走/データ少（松若）"
+          "note": "AIv3.5 勝率7.0%/複勝18.3%｜単勝オッズ確認中・近走初出走/データ少（松若）",
+          "odds": 13.6
         }
       ],
       "runners": [
@@ -343834,7 +344002,7 @@
           "kinryo": "53.0",
           "jockey": "◇今村",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 13.8,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.94,
@@ -343851,7 +344019,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 6
         },
         {
           "waku": 2,
@@ -343861,7 +344030,7 @@
           "kinryo": "55.0",
           "jockey": "吉田隼",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 56.6,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.48,
@@ -343878,7 +344047,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 13
         },
         {
           "waku": 2,
@@ -343888,7 +344058,7 @@
           "kinryo": "56.0",
           "jockey": "国分恭",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 104.7,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.51,
@@ -343905,7 +344075,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 15
         },
         {
           "waku": 3,
@@ -343915,7 +344086,7 @@
           "kinryo": "55.0",
           "jockey": "川田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 3.7,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 12.96,
@@ -343932,7 +344103,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -343942,7 +344114,7 @@
           "kinryo": "55.0",
           "jockey": "高倉",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 50.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.79,
@@ -343959,7 +344131,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 11
         },
         {
           "waku": 4,
@@ -343969,7 +344142,7 @@
           "kinryo": "56.0",
           "jockey": "角田和",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 51.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.4,
@@ -343986,7 +344159,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 12
         },
         {
           "waku": 4,
@@ -343996,7 +344170,7 @@
           "kinryo": "55.0",
           "jockey": "Ｍデムーロ",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 17.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 12.05,
@@ -344013,7 +344187,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 7
         },
         {
           "waku": 5,
@@ -344023,7 +344198,7 @@
           "kinryo": "55.0",
           "jockey": "小崎",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 35.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.73,
@@ -344040,7 +344215,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 9
         },
         {
           "waku": 5,
@@ -344050,7 +344226,7 @@
           "kinryo": "55.0",
           "jockey": "武豊",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 3.5,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 12.51,
@@ -344067,7 +344243,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 1
         },
         {
           "waku": 6,
@@ -344077,7 +344254,7 @@
           "kinryo": "52.0",
           "jockey": "▲和田陽",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 76.8,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.93,
@@ -344094,7 +344271,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 14
         },
         {
           "waku": 6,
@@ -344104,7 +344282,7 @@
           "kinryo": "55.0",
           "jockey": "幸",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 26.8,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.34,
@@ -344121,7 +344299,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 8
         },
         {
           "waku": 7,
@@ -344131,7 +344310,7 @@
           "kinryo": "55.0",
           "jockey": "北村友",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 7.8,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 12.3,
@@ -344148,7 +344327,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 4
         },
         {
           "waku": 7,
@@ -344158,7 +344338,7 @@
           "kinryo": "55.0",
           "jockey": "菱田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 37.0,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.51,
@@ -344175,7 +344355,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 10
         },
         {
           "waku": 8,
@@ -344185,7 +344366,7 @@
           "kinryo": "55.0",
           "jockey": "田口",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 5.0,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.98,
@@ -344202,7 +344383,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 3
         },
         {
           "waku": 8,
@@ -344212,7 +344394,7 @@
           "kinryo": "55.0",
           "jockey": "松若",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 13.6,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 11.56,
@@ -344229,7 +344411,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 5
         }
       ],
       "has_full_runners": true,
@@ -344237,7 +344420,62 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 13.8,
+            "02": 56.6,
+            "03": 104.7,
+            "04": 3.7,
+            "05": 50.1,
+            "06": 51.1,
+            "07": 17.5,
+            "08": 35.4,
+            "09": 3.5,
+            "10": 76.8,
+            "11": 26.8,
+            "12": 7.8,
+            "13": 37.0,
+            "14": 5.0,
+            "15": 13.6
+          },
+          "pop": {
+            "01": 6,
+            "02": 13,
+            "03": 15,
+            "04": 2,
+            "05": 11,
+            "06": 12,
+            "07": 7,
+            "08": 9,
+            "09": 1,
+            "10": 14,
+            "11": 8,
+            "12": 4,
+            "13": 10,
+            "14": 3,
+            "15": 5
+          },
+          "fuku": {
+            "01": 3.1,
+            "02": 8.9,
+            "03": 12.2,
+            "04": 1.6,
+            "05": 7.4,
+            "06": 7.9,
+            "07": 3.4,
+            "08": 2.9,
+            "09": 1.8,
+            "10": 10.1,
+            "11": 4.6,
+            "12": 2.7,
+            "13": 5.7,
+            "14": 1.5,
+            "15": 3.4
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -344276,25 +344514,29 @@
           "mark": "◎",
           "num": "15",
           "horse": "サトミノライガ",
-          "note": "AIv3.5 勝率6.9%/複勝17.7%｜単勝オッズ確認中・近走初出走/データ少（津村）"
+          "note": "AIv3.5 勝率6.9%/複勝17.7%｜単勝オッズ確認中・近走初出走/データ少（津村）",
+          "odds": 38.1
         },
         {
           "mark": "○",
           "num": "12",
           "horse": "イシュバランケ",
-          "note": "AIv3.5 勝率6.9%/複勝19.4%｜単勝オッズ確認中・近走初出走/データ少（横山武）"
+          "note": "AIv3.5 勝率6.9%/複勝19.4%｜単勝オッズ確認中・近走初出走/データ少（横山武）",
+          "odds": 7.7
         },
         {
           "mark": "▲",
           "num": "04",
           "horse": "ルージュアルシーヴ",
-          "note": "AIv3.5 勝率6.9%/複勝21.5%｜単勝オッズ確認中・近走初出走/データ少（戸崎圭）"
+          "note": "AIv3.5 勝率6.9%/複勝21.5%｜単勝オッズ確認中・近走初出走/データ少（戸崎圭）",
+          "odds": 3.5
         },
         {
           "mark": "△",
           "num": "14",
           "horse": "レイシャル",
-          "note": "AIv3.5 勝率6.6%/複勝17.5%｜単勝オッズ確認中・近走初出走/データ少（三浦）"
+          "note": "AIv3.5 勝率6.6%/複勝17.5%｜単勝オッズ確認中・近走初出走/データ少（三浦）",
+          "odds": 34.7
         }
       ],
       "runners": [
@@ -344306,7 +344548,7 @@
           "kinryo": "56.0",
           "jockey": "木幡巧",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 25.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.69,
@@ -344323,7 +344565,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 8
         },
         {
           "waku": 1,
@@ -344333,7 +344576,7 @@
           "kinryo": "56.0",
           "jockey": "大野",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 4.9,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.49,
@@ -344350,7 +344593,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 2
         },
         {
           "waku": 2,
@@ -344360,7 +344604,7 @@
           "kinryo": "55.0",
           "jockey": "横山琉",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 31.0,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.57,
@@ -344377,7 +344621,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 9
         },
         {
           "waku": 2,
@@ -344387,7 +344632,7 @@
           "kinryo": "55.0",
           "jockey": "戸崎圭",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 3.5,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 12.27,
@@ -344404,7 +344649,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 1
         },
         {
           "waku": 3,
@@ -344414,7 +344660,7 @@
           "kinryo": "56.0",
           "jockey": "原",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 63.9,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.19,
@@ -344431,7 +344677,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 15
         },
         {
           "waku": 3,
@@ -344441,7 +344688,7 @@
           "kinryo": "52.0",
           "jockey": "武藤",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 5.9,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 9.98,
@@ -344458,7 +344705,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 3
         },
         {
           "waku": 4,
@@ -344468,7 +344716,7 @@
           "kinryo": "52.0",
           "jockey": "▲遠藤",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 62.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.42,
@@ -344485,7 +344733,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 14
         },
         {
           "waku": 4,
@@ -344495,7 +344744,7 @@
           "kinryo": "55.0",
           "jockey": "丹内",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 54.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.12,
@@ -344512,7 +344761,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 13
         },
         {
           "waku": 5,
@@ -344522,7 +344772,7 @@
           "kinryo": "55.0",
           "jockey": "菅原明",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 10.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.49,
@@ -344539,7 +344789,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 6
         },
         {
           "waku": 5,
@@ -344549,7 +344800,7 @@
           "kinryo": "55.0",
           "jockey": "内田博",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 71.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.7,
@@ -344566,7 +344817,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 16
         },
         {
           "waku": 6,
@@ -344576,7 +344828,7 @@
           "kinryo": "56.0",
           "jockey": "田辺",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 18.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.05,
@@ -344593,7 +344845,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 7
         },
         {
           "waku": 6,
@@ -344603,7 +344856,7 @@
           "kinryo": "56.0",
           "jockey": "横山武",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 7.7,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 11.74,
@@ -344620,7 +344873,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 4
         },
         {
           "waku": 7,
@@ -344630,7 +344884,7 @@
           "kinryo": "55.0",
           "jockey": "荻野極",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 9.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 11.34,
@@ -344647,7 +344901,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 5
         },
         {
           "waku": 7,
@@ -344657,7 +344912,7 @@
           "kinryo": "55.0",
           "jockey": "三浦",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 34.7,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 10.95,
@@ -344674,7 +344929,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 10
         },
         {
           "waku": 8,
@@ -344684,7 +344940,7 @@
           "kinryo": "56.0",
           "jockey": "津村",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 38.1,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 11.35,
@@ -344701,7 +344957,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 11
         },
         {
           "waku": 8,
@@ -344711,7 +344968,7 @@
           "kinryo": "55.0",
           "jockey": "石橋脩",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 49.9,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 10.64,
@@ -344728,7 +344985,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 12
         }
       ],
       "has_full_runners": true,
@@ -344736,7 +344994,65 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 25.5,
+            "02": 4.9,
+            "03": 31.0,
+            "04": 3.5,
+            "05": 63.9,
+            "06": 5.9,
+            "07": 62.2,
+            "08": 54.2,
+            "09": 10.5,
+            "10": 71.1,
+            "11": 18.5,
+            "12": 7.7,
+            "13": 9.1,
+            "14": 34.7,
+            "15": 38.1,
+            "16": 49.9
+          },
+          "pop": {
+            "01": 8,
+            "02": 2,
+            "03": 9,
+            "04": 1,
+            "05": 15,
+            "06": 3,
+            "07": 14,
+            "08": 13,
+            "09": 6,
+            "10": 16,
+            "11": 7,
+            "12": 4,
+            "13": 5,
+            "14": 10,
+            "15": 11,
+            "16": 12
+          },
+          "fuku": {
+            "01": 4.6,
+            "02": 1.7,
+            "03": 5.1,
+            "04": 1.6,
+            "05": 10.1,
+            "06": 2.5,
+            "07": 9.6,
+            "08": 8.0,
+            "09": 2.3,
+            "10": 10.5,
+            "11": 3.5,
+            "12": 2.2,
+            "13": 2.8,
+            "14": 6.1,
+            "15": 7.9,
+            "16": 7.9
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -344775,25 +345091,29 @@
           "mark": "◎",
           "num": "02",
           "horse": "ベルノアール",
-          "note": "AIv3.5 勝率10.3%/複勝29.5%｜単勝オッズ確認中・近走初出走/データ少（岩田望）"
+          "note": "AIv3.5 勝率10.3%/複勝29.5%｜単勝オッズ確認中・近走初出走/データ少（岩田望）",
+          "odds": 10.3
         },
         {
           "mark": "○",
           "num": "11",
           "horse": "ダノンブルーバード",
-          "note": "AIv3.5 勝率10.1%/複勝26.3%｜単勝オッズ確認中・近走初出走/データ少（松山）"
+          "note": "AIv3.5 勝率10.1%/複勝26.3%｜単勝オッズ確認中・近走初出走/データ少（松山）",
+          "odds": 8.3
         },
         {
           "mark": "▲",
           "num": "03",
           "horse": "ジャスティンモナコ",
-          "note": "AIv3.5 勝率9.6%/複勝28.7%｜単勝オッズ確認中・近走初出走/データ少（ルメール）"
+          "note": "AIv3.5 勝率9.6%/複勝28.7%｜単勝オッズ確認中・近走初出走/データ少（ルメール）",
+          "odds": 2.0
         },
         {
           "mark": "△",
           "num": "10",
           "horse": "ジキトウライ",
-          "note": "AIv3.5 勝率9.2%/複勝26.2%｜単勝オッズ確認中・近走初出走/データ少（斎藤）"
+          "note": "AIv3.5 勝率9.2%/複勝26.2%｜単勝オッズ確認中・近走初出走/データ少（斎藤）",
+          "odds": 24.3
         }
       ],
       "runners": [
@@ -344805,7 +345125,7 @@
           "kinryo": "54.0",
           "jockey": "☆田山",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 30.0,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 14.32,
@@ -344822,7 +345142,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 10
         },
         {
           "waku": 2,
@@ -344832,7 +345153,7 @@
           "kinryo": "55.0",
           "jockey": "岩田望",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 10.3,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 17.73,
@@ -344849,7 +345170,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 4
         },
         {
           "waku": 3,
@@ -344859,7 +345181,7 @@
           "kinryo": "56.0",
           "jockey": "ルメール",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 2.0,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 16.74,
@@ -344876,7 +345198,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 1
         },
         {
           "waku": 4,
@@ -344886,7 +345209,7 @@
           "kinryo": "55.0",
           "jockey": "佐々木",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 22.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 16.27,
@@ -344903,7 +345226,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 8
         },
         {
           "waku": 5,
@@ -344913,7 +345237,7 @@
           "kinryo": "56.0",
           "jockey": "キング",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 12.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 14.64,
@@ -344930,7 +345254,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -344940,7 +345265,7 @@
           "kinryo": "56.0",
           "jockey": "西塚",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 4.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 15.9,
@@ -344957,7 +345282,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 2
         },
         {
           "waku": 6,
@@ -344967,7 +345293,7 @@
           "kinryo": "56.0",
           "jockey": "高杉",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 19.6,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 14.88,
@@ -344984,7 +345310,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 6
         },
         {
           "waku": 7,
@@ -344994,7 +345321,7 @@
           "kinryo": "55.0",
           "jockey": "西村淳",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 47.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 16.06,
@@ -345011,7 +345338,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 11
         },
         {
           "waku": 7,
@@ -345021,7 +345349,7 @@
           "kinryo": "56.0",
           "jockey": "丸山",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 21.9,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 16.04,
@@ -345038,7 +345366,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 7
         },
         {
           "waku": 8,
@@ -345048,7 +345377,7 @@
           "kinryo": "55.0",
           "jockey": "斎藤",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 24.3,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 15.76,
@@ -345065,7 +345394,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 9
         },
         {
           "waku": 8,
@@ -345075,7 +345405,7 @@
           "kinryo": "56.0",
           "jockey": "松山",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 8.3,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 16.66,
@@ -345092,7 +345422,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 3
         }
       ],
       "has_full_runners": true,
@@ -345100,7 +345431,50 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 30.0,
+            "02": 10.3,
+            "03": 2.0,
+            "04": 22.1,
+            "05": 12.4,
+            "06": 4.4,
+            "07": 19.6,
+            "08": 47.2,
+            "09": 21.9,
+            "10": 24.3,
+            "11": 8.3
+          },
+          "pop": {
+            "01": 10,
+            "02": 4,
+            "03": 1,
+            "04": 8,
+            "05": 5,
+            "06": 2,
+            "07": 6,
+            "08": 11,
+            "09": 7,
+            "10": 9,
+            "11": 3
+          },
+          "fuku": {
+            "01": 5.0,
+            "02": 2.2,
+            "03": 1.2,
+            "04": 1.8,
+            "05": 2.8,
+            "06": 1.5,
+            "07": 3.4,
+            "08": 6.6,
+            "09": 2.8,
+            "10": 4.5,
+            "11": 2.2
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -346533,25 +346907,29 @@
           "mark": "◎",
           "num": "03",
           "horse": "ジーティーイーリス",
-          "note": "AIv3.5 勝率10.9%/複勝31.3%｜単勝オッズ確認中・近走初出走/データ少（坂井）"
+          "note": "AIv3.5 勝率10.9%/複勝31.3%｜単勝オッズ確認中・近走初出走/データ少（坂井）",
+          "odds": 1.8
         },
         {
           "mark": "○",
           "num": "06",
           "horse": "アサカラゴキゲン",
-          "note": "AIv3.5 勝率10.8%/複勝31.2%｜単勝オッズ確認中・近走初出走/データ少（松若）"
+          "note": "AIv3.5 勝率10.8%/複勝31.2%｜単勝オッズ確認中・近走初出走/データ少（松若）",
+          "odds": 11.0
         },
         {
           "mark": "▲",
           "num": "10",
           "horse": "シーオーツー",
-          "note": "AIv3.5 勝率10.5%/複勝27.5%｜単勝オッズ確認中・近走初出走/データ少（角田和）"
+          "note": "AIv3.5 勝率10.5%/複勝27.5%｜単勝オッズ確認中・近走初出走/データ少（角田和）",
+          "odds": 32.4
         },
         {
           "mark": "△",
           "num": "07",
           "horse": "エイヨーベルベット",
-          "note": "AIv3.5 勝率10.0%/複勝28.9%｜単勝オッズ確認中・近走初出走/データ少（菱田）"
+          "note": "AIv3.5 勝率10.0%/複勝28.9%｜単勝オッズ確認中・近走初出走/データ少（菱田）",
+          "odds": 53.0
         }
       ],
       "runners": [
@@ -346563,7 +346941,7 @@
           "kinryo": "56.0",
           "jockey": "田口",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 7.7,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 16.49,
@@ -346580,7 +346958,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 3
         },
         {
           "waku": 2,
@@ -346590,7 +346969,7 @@
           "kinryo": "52.0",
           "jockey": "▲和田陽",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 7.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 17.37,
@@ -346607,7 +346986,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -346617,7 +346997,7 @@
           "kinryo": "55.0",
           "jockey": "坂井",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 1.8,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 18.76,
@@ -346634,7 +347014,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 1
         },
         {
           "waku": 4,
@@ -346644,7 +347025,7 @@
           "kinryo": "55.0",
           "jockey": "吉田隼",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 23.7,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 18.01,
@@ -346661,7 +347042,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 8
         },
         {
           "waku": 5,
@@ -346671,7 +347053,7 @@
           "kinryo": "55.0",
           "jockey": "川須",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 11.3,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 17.08,
@@ -346688,7 +347070,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 6
         },
         {
           "waku": 6,
@@ -346698,7 +347081,7 @@
           "kinryo": "56.0",
           "jockey": "松若",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 11.0,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 18.6,
@@ -346715,7 +347098,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 5
         },
         {
           "waku": 7,
@@ -346725,7 +347109,7 @@
           "kinryo": "55.0",
           "jockey": "菱田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 53.0,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 17.2,
@@ -346742,7 +347126,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 10
         },
         {
           "waku": 7,
@@ -346752,7 +347137,7 @@
           "kinryo": "55.0",
           "jockey": "古川吉",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 9.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 17.19,
@@ -346769,7 +347154,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 4
         },
         {
           "waku": 8,
@@ -346779,7 +347165,7 @@
           "kinryo": "56.0",
           "jockey": "太宰",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 16.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 16.87,
@@ -346796,7 +347182,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 7
         },
         {
           "waku": 8,
@@ -346806,7 +347193,7 @@
           "kinryo": "55.0",
           "jockey": "角田和",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 32.4,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 17.43,
@@ -346823,7 +347210,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 9
         }
       ],
       "has_full_runners": true,
@@ -346831,7 +347219,47 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 7.7,
+            "02": 7.4,
+            "03": 1.8,
+            "04": 23.7,
+            "05": 11.3,
+            "06": 11.0,
+            "07": 53.0,
+            "08": 9.4,
+            "09": 16.4,
+            "10": 32.4
+          },
+          "pop": {
+            "01": 3,
+            "02": 2,
+            "03": 1,
+            "04": 8,
+            "05": 6,
+            "06": 5,
+            "07": 10,
+            "08": 4,
+            "09": 7,
+            "10": 9
+          },
+          "fuku": {
+            "01": 1.7,
+            "02": 2.5,
+            "03": 1.1,
+            "04": 3.4,
+            "05": 2.1,
+            "06": 2.1,
+            "07": 4.5,
+            "08": 2.0,
+            "09": 2.5,
+            "10": 4.2
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -346870,25 +347298,29 @@
           "mark": "◎",
           "num": "04",
           "horse": "ケイツーグルデン",
-          "note": "AIv3.5 勝率12.0%/複勝34.9%｜単勝オッズ確認中・近走初出走/データ少（横山武）"
+          "note": "AIv3.5 勝率12.0%/複勝34.9%｜単勝オッズ確認中・近走初出走/データ少（横山武）",
+          "odds": 3.2
         },
         {
           "mark": "○",
           "num": "01",
           "horse": "ヴィクトリーリフト",
-          "note": "AIv3.5 勝率11.9%/複勝34.5%｜単勝オッズ確認中・近走初出走/データ少（プーシャン）"
+          "note": "AIv3.5 勝率11.9%/複勝34.5%｜単勝オッズ確認中・近走初出走/データ少（プーシャン）",
+          "odds": 5.5
         },
         {
           "mark": "▲",
           "num": "02",
           "horse": "ベブレンハイム",
-          "note": "AIv3.5 勝率11.5%/複勝35.2%｜単勝オッズ確認中・近走初出走/データ少（田辺）"
+          "note": "AIv3.5 勝率11.5%/複勝35.2%｜単勝オッズ確認中・近走初出走/データ少（田辺）",
+          "odds": 3.8
         },
         {
           "mark": "△",
           "num": "08",
           "horse": "ルクスヴェリタス",
-          "note": "AIv3.5 勝率11.2%/複勝33.6%｜単勝オッズ確認中・近走初出走/データ少（原）"
+          "note": "AIv3.5 勝率11.2%/複勝33.6%｜単勝オッズ確認中・近走初出走/データ少（原）",
+          "odds": 8.9
         }
       ],
       "runners": [
@@ -346900,7 +347332,7 @@
           "kinryo": "56.0",
           "jockey": "プーシャン",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 5.5,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 20.55,
@@ -346917,7 +347349,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 4
         },
         {
           "waku": 2,
@@ -346927,7 +347360,7 @@
           "kinryo": "56.0",
           "jockey": "田辺",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 3.8,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 20.31,
@@ -346944,7 +347377,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 2
         },
         {
           "waku": 3,
@@ -346954,7 +347388,7 @@
           "kinryo": "55.0",
           "jockey": "三浦",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 10.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 19.44,
@@ -346971,7 +347405,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 6
         },
         {
           "waku": 4,
@@ -346981,7 +347416,7 @@
           "kinryo": "56.0",
           "jockey": "横山武",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 3.2,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 20.74,
@@ -346998,7 +347433,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 1
         },
         {
           "waku": 5,
@@ -347008,7 +347444,7 @@
           "kinryo": "56.0",
           "jockey": "大野",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 33.0,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 19.11,
@@ -347025,7 +347461,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 8
         },
         {
           "waku": 6,
@@ -347035,7 +347472,7 @@
           "kinryo": "55.0",
           "jockey": "柴田大",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 21.3,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 18.53,
@@ -347052,7 +347489,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 7
         },
         {
           "waku": 7,
@@ -347062,7 +347500,7 @@
           "kinryo": "56.0",
           "jockey": "丹内",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 5.3,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 19.17,
@@ -347079,7 +347517,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 3
         },
         {
           "waku": 8,
@@ -347089,7 +347528,7 @@
           "kinryo": "56.0",
           "jockey": "原",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 8.9,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 19.61,
@@ -347106,7 +347545,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 5
         },
         {
           "waku": 8,
@@ -347116,7 +347556,7 @@
           "kinryo": "56.0",
           "jockey": "原田和",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 34.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 17.53,
@@ -347133,7 +347573,8 @@
           "has_pace": false,
           "has_close": false,
           "ranks": [],
-          "pasts": []
+          "pasts": [],
+          "pop": 9
         }
       ],
       "has_full_runners": true,
@@ -347141,7 +347582,44 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 5.5,
+            "02": 3.8,
+            "03": 10.5,
+            "04": 3.2,
+            "05": 33.0,
+            "06": 21.3,
+            "07": 5.3,
+            "08": 8.9,
+            "09": 34.5
+          },
+          "pop": {
+            "01": 4,
+            "02": 2,
+            "03": 6,
+            "04": 1,
+            "05": 8,
+            "06": 7,
+            "07": 3,
+            "08": 5,
+            "09": 9
+          },
+          "fuku": {
+            "01": 1.9,
+            "02": 1.4,
+            "03": 2.3,
+            "04": 1.4,
+            "05": 3.7,
+            "06": 2.8,
+            "07": 1.7,
+            "08": 1.9,
+            "09": 4.2
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
@@ -347180,25 +347658,29 @@
           "mark": "◎",
           "num": "08",
           "horse": "ガールズデイアウト",
-          "note": "AIv3.5 勝率9.5%/複勝27.6%｜単勝オッズ確認中・近走11-2-3-5（岩田望）"
+          "note": "AIv3.5 勝率9.5%/複勝27.6%｜単勝オッズ確認中・近走11-2-3-5（岩田望）",
+          "odds": 3.3
         },
         {
           "mark": "○",
           "num": "04",
           "horse": "オヤツノジカン",
-          "note": "AIv3.5 勝率8.9%/複勝27.0%｜単勝オッズ確認中・近走8-12-3-1（斎藤）"
+          "note": "AIv3.5 勝率8.9%/複勝27.0%｜単勝オッズ確認中・近走8-12-3-1（斎藤）",
+          "odds": 15.2
         },
         {
           "mark": "▲",
           "num": "03",
           "horse": "トゥインクルピカ",
-          "note": "AIv3.5 勝率8.8%/複勝25.5%｜単勝オッズ確認中・近走15-1-11-3（横山和）"
+          "note": "AIv3.5 勝率8.8%/複勝25.5%｜単勝オッズ確認中・近走15-1-11-3（横山和）",
+          "odds": 27.6
         },
         {
           "mark": "△",
           "num": "10",
           "horse": "バレンシア",
-          "note": "AIv3.5 勝率8.8%/複勝22.1%｜単勝オッズ確認中・近走11-10-14-7（西塚）"
+          "note": "AIv3.5 勝率8.8%/複勝22.1%｜単勝オッズ確認中・近走11-10-14-7（西塚）",
+          "odds": 38.0
         }
       ],
       "runners": [
@@ -347210,7 +347692,7 @@
           "kinryo": "56.0",
           "jockey": "キング",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 4.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 12.86,
@@ -347271,7 +347753,8 @@
               "passing": "10-8-10-11",
               "jra": true
             }
-          ]
+          ],
+          "pop": 2
         },
         {
           "waku": 2,
@@ -347281,7 +347764,7 @@
           "kinryo": "55.0",
           "jockey": "佐々木",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 8.2,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 14.18,
@@ -347342,7 +347825,8 @@
               "passing": "6-6",
               "jra": true
             }
-          ]
+          ],
+          "pop": 4
         },
         {
           "waku": 3,
@@ -347352,7 +347836,7 @@
           "kinryo": "55.0",
           "jockey": "横山和",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 27.6,
           "pop_rank": 15,
           "mark": "▲",
           "ai_score": 15.21,
@@ -347413,7 +347897,8 @@
               "passing": "1-1-1-1",
               "jra": true
             }
-          ]
+          ],
+          "pop": 10
         },
         {
           "waku": 4,
@@ -347423,7 +347908,7 @@
           "kinryo": "55.0",
           "jockey": "斎藤",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 15.2,
           "pop_rank": 15,
           "mark": "○",
           "ai_score": 15.68,
@@ -347482,7 +347967,8 @@
               "passing": "4-5-4-2",
               "jra": true
             }
-          ]
+          ],
+          "pop": 7
         },
         {
           "waku": 5,
@@ -347492,7 +347978,7 @@
           "kinryo": "56.0",
           "jockey": "丸田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 20.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 13.46,
@@ -347551,7 +348037,8 @@
               "passing": "11-11-11-12",
               "jra": true
             }
-          ]
+          ],
+          "pop": 9
         },
         {
           "waku": 5,
@@ -347561,7 +348048,7 @@
           "kinryo": "54.0",
           "jockey": "△柴田裕",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 11.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 15.96,
@@ -347622,7 +348109,8 @@
               "passing": "9-10-9-9",
               "jra": true
             }
-          ]
+          ],
+          "pop": 5
         },
         {
           "waku": 6,
@@ -347632,7 +348120,7 @@
           "kinryo": "55.0",
           "jockey": "小沢",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 5.8,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 15.83,
@@ -347693,7 +348181,8 @@
               "passing": "8-8",
               "jra": true
             }
-          ]
+          ],
+          "pop": 3
         },
         {
           "waku": 6,
@@ -347703,7 +348192,7 @@
           "kinryo": "56.0",
           "jockey": "岩田望",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 3.3,
           "pop_rank": 15,
           "mark": "◎",
           "ai_score": 16.43,
@@ -347764,7 +348253,8 @@
               "passing": "5-5-5-4",
               "jra": true
             }
-          ]
+          ],
+          "pop": 1
         },
         {
           "waku": 7,
@@ -347774,7 +348264,7 @@
           "kinryo": "53.0",
           "jockey": "▲河原田",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 19.1,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 13.97,
@@ -347837,7 +348327,8 @@
               "passing": "1-1-1-1",
               "jra": false
             }
-          ]
+          ],
+          "pop": 8
         },
         {
           "waku": 7,
@@ -347847,7 +348338,7 @@
           "kinryo": "56.0",
           "jockey": "西塚",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 38.0,
           "pop_rank": 15,
           "mark": "△",
           "ai_score": 14.29,
@@ -347906,7 +348397,8 @@
               "passing": "6-5-5-5",
               "jra": true
             }
-          ]
+          ],
+          "pop": 12
         },
         {
           "waku": 8,
@@ -347916,7 +348408,7 @@
           "kinryo": "55.0",
           "jockey": "高杉",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 11.5,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 13.69,
@@ -347977,7 +348469,8 @@
               "passing": "12-12-13-13",
               "jra": true
             }
-          ]
+          ],
+          "pop": 6
         },
         {
           "waku": 8,
@@ -347987,7 +348480,7 @@
           "kinryo": "56.0",
           "jockey": "菊沢",
           "horse_weight": "",
-          "odds": 99.9,
+          "odds": 29.4,
           "pop_rank": 15,
           "mark": "",
           "ai_score": 13.46,
@@ -348048,7 +348541,8 @@
               "passing": "10-11",
               "jra": true
             }
-          ]
+          ],
+          "pop": 11
         }
       ],
       "has_full_runners": true,
@@ -348056,7 +348550,53 @@
       "bet_plan_fallback": "",
       "bets": {},
       "preliminary": true,
-      "odds_history": [],
+      "odds_history": [
+        {
+          "ts": "11:18",
+          "odds": {
+            "01": 4.5,
+            "02": 8.2,
+            "03": 27.6,
+            "04": 15.2,
+            "05": 20.4,
+            "06": 11.1,
+            "07": 5.8,
+            "08": 3.3,
+            "09": 19.1,
+            "10": 38.0,
+            "11": 11.5,
+            "12": 29.4
+          },
+          "pop": {
+            "01": 2,
+            "02": 4,
+            "03": 10,
+            "04": 7,
+            "05": 9,
+            "06": 5,
+            "07": 3,
+            "08": 1,
+            "09": 8,
+            "10": 12,
+            "11": 6,
+            "12": 11
+          },
+          "fuku": {
+            "01": 1.6,
+            "02": 2.7,
+            "03": 5.2,
+            "04": 3.5,
+            "05": 3.3,
+            "06": 2.7,
+            "07": 1.5,
+            "08": 1.6,
+            "09": 4.6,
+            "10": 4.6,
+            "11": 3.0,
+            "12": 6.2
+          }
+        }
+      ],
       "settled": false,
       "cancelled": false,
       "top3": [],
