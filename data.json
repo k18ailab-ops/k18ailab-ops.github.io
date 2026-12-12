@@ -2,10 +2,10 @@
   "generated_at": "2026.12.12 17:19 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 368,
+    "settled_races": 369,
     "bet_races": 178,
-    "skipped_races": 190,
-    "pending_races": 15,
+    "skipped_races": 191,
+    "pending_races": 14,
     "hits": 57,
     "plus_races": 25,
     "hit_rate": 32.0,
@@ -153,7 +153,7 @@
     },
     "NAR": {
       "races": 86,
-      "skipped": 174,
+      "skipped": 175,
       "hits": 34,
       "hit_rate": 39.5,
       "invest": 60800,
@@ -2370,6 +2370,12 @@
       "cum_roi": 65.0,
       "cum_profit": -42780,
       "tooltip": "#368 2026.12.12 (土) 佐賀5R｜累積回収率 65.0%（収支 -42,780円）"
+    },
+    {
+      "label": "高知5R",
+      "cum_roi": 65.0,
+      "cum_profit": -42780,
+      "tooltip": "#369 2026.12.12 (土) 高知5R｜累積回収率 65.0%（収支 -42,780円）"
     }
   ],
   "daily_series": [
@@ -2451,7 +2457,7 @@
       "day_roi": 10.6,
       "cum_roi": 65.0,
       "cum_profit": -42780,
-      "tooltip": "12/12｜単日 10.6% / 累積 65.0%（2/45R的中）"
+      "tooltip": "12/12｜単日 10.6% / 累積 65.0%（2/46R的中）"
     }
   ],
   "track_stats": [
@@ -2539,7 +2545,7 @@
     {
       "name": "高知",
       "category": "NAR",
-      "races": 28,
+      "races": 29,
       "hits": 0,
       "invest": 1600,
       "return": 0,
@@ -2716,7 +2722,7 @@
         "peak_balance": 1000,
         "status": "active",
         "races_bet": 2,
-        "races_skipped": 2,
+        "races_skipped": 3,
         "races_scheduled": 12,
         "hits": 0,
         "total_stake": 600,
@@ -2750,7 +2756,7 @@
             ]
           }
         ],
-        "latest_race_id": "202654121204",
+        "latest_race_id": "202654121205",
         "progress_pct": 8.0,
         "multiplier": 0.4,
         "profit": -600,
@@ -3313,7 +3319,7 @@
             "peak_balance": 1000,
             "status": "active",
             "races_bet": 2,
-            "races_skipped": 2,
+            "races_skipped": 3,
             "races_scheduled": 12,
             "hits": 0,
             "total_stake": 600,
@@ -3347,7 +3353,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202654121204",
+            "latest_race_id": "202654121205",
             "progress_pct": 8.0,
             "multiplier": 0.4,
             "profit": -600,
@@ -3846,14 +3852,14 @@
             "status": "active",
             "tone_badge": "マイナス終了",
             "headline": "📊【2026.12.12 高知】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-            "lead": "本日の高知（地方(オッズパーク)）は参戦2R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "lead": "本日の高知（地方(オッズパーク)）は参戦2R（的中0R・見送り3R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "本日は的中レースに恵まれず、最終参戦の 4R C3ー4（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
             "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
             "balance": 400,
             "peak_balance": 1000,
             "multiplier": 0.4,
             "races_bet": 2,
-            "races_skipped": 2,
+            "races_skipped": 3,
             "hits": 0,
             "timeline": [
               {
@@ -3883,7 +3889,7 @@
                 ]
               }
             ],
-            "latest_race_id": "202654121204"
+            "latest_race_id": "202654121205"
           },
           {
             "ymd": "20261212",
@@ -12858,14 +12864,14 @@
         "status": "active",
         "tone_badge": "マイナス終了",
         "headline": "📊【2026.12.12 高知】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
-        "lead": "本日の高知（地方(オッズパーク)）は参戦2R（的中0R・見送り2R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "lead": "本日の高知（地方(オッズパーク)）は参戦2R（的中0R・見送り3R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "本日は的中レースに恵まれず、最終参戦の 4R C3ー4（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
         "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
         "balance": 400,
         "peak_balance": 1000,
         "multiplier": 0.4,
         "races_bet": 2,
-        "races_skipped": 2,
+        "races_skipped": 3,
         "hits": 0,
         "timeline": [
           {
@@ -12895,7 +12901,7 @@
             ]
           }
         ],
-        "latest_race_id": "202654121204"
+        "latest_race_id": "202654121205"
       },
       {
         "ymd": "20261212",
@@ -359372,7 +359378,8 @@
               "jra": false
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -359654,7 +359661,8 @@
               "jra": false
             }
           ],
-          "pop": 10
+          "pop": 10,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -359724,7 +359732,8 @@
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "3"
         },
         {
           "waku": 8,
@@ -360534,16 +360543,56 @@
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "09",
+        "05",
+        "10"
+      ],
+      "finish_positions": {
+        "09": "1",
+        "05": "2",
+        "10": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "09": 16000
+        },
+        "fukusho": {
+          "09": 1670,
+          "05": 890,
+          "10": 240
+        },
+        "wakuren": {
+          "05-07": 23960
+        },
+        "wakutan": {},
+        "umaren": {
+          "05-09": 189040
+        },
+        "wide": {
+          "05-09": 30480,
+          "09-10": 4910,
+          "05-10": 2810
+        },
+        "umatan": {
+          "09-05": 344330
+        },
+        "sanrenpuku": {
+          "05-09-10": 126730
+        },
+        "sanrentan": {
+          "09-05-10": 3925300
+        }
+      },
+      "tansho_payout": {
+        "09": 16000
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
