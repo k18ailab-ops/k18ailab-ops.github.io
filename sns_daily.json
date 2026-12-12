@@ -7,9 +7,9 @@
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
   "note_title": "【2026.12.12 競馬AIラボ】全レース正直検証レポート 本日回収率10.2%（的中2/23R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 54,
+    "total_races": 55,
     "bet_races": 23,
-    "skipped_races": 31,
+    "skipped_races": 32,
     "hits": 2,
     "invest": 20200,
     "return": 2070,
@@ -17,7 +17,7 @@
     "roi": 10.2
   },
   "total_summary": {
-    "settled_races": 377,
+    "settled_races": 378,
     "hits": 57,
     "invest": 123000,
     "return": 79620,
@@ -32,7 +32,7 @@
         "points": 3,
         "cost": 300,
         "status": "missed",
-        "status_label": "終了（1/5R的中）",
+        "status_label": "終了（2/5R的中）",
         "official_launched": null,
         "official_payout": null,
         "winning_tickets": null,
