@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026.12.12 16:10 JST",
+  "generated_at": "2026.12.12 16:11 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 361,
+    "settled_races": 362,
     "bet_races": 176,
-    "skipped_races": 185,
-    "pending_races": 22,
+    "skipped_races": 186,
+    "pending_races": 21,
     "hits": 57,
     "plus_races": 25,
     "hit_rate": 32.4,
@@ -143,7 +143,7 @@
   "category_stats": {
     "JRA": {
       "races": 90,
-      "skipped": 15,
+      "skipped": 16,
       "hits": 23,
       "hit_rate": 25.6,
       "invest": 60000,
@@ -2328,6 +2328,12 @@
       "cum_roi": 65.9,
       "cum_profit": -41180,
       "tooltip": "#361 2026.12.12 (土) 佐賀3R｜累積回収率 65.9%（収支 -41,180円）"
+    },
+    {
+      "label": "阪神12R",
+      "cum_roi": 65.9,
+      "cum_profit": -41180,
+      "tooltip": "#362 2026.12.12 (土) 阪神12R｜累積回収率 65.9%（収支 -41,180円）"
     }
   ],
   "daily_series": [
@@ -2409,7 +2415,7 @@
       "day_roi": 11.5,
       "cum_roi": 65.9,
       "cum_profit": -41180,
-      "tooltip": "12/12｜単日 11.5% / 累積 65.9%（2/38R的中）"
+      "tooltip": "12/12｜単日 11.5% / 累積 65.9%（2/39R的中）"
     }
   ],
   "track_stats": [
@@ -2461,7 +2467,7 @@
     {
       "name": "阪神",
       "category": "JRA",
-      "races": 35,
+      "races": 36,
       "hits": 12,
       "invest": 21600,
       "return": 9120,
@@ -3019,7 +3025,7 @@
             "hits_detail": []
           }
         ],
-        "latest_race_id": "202609050311",
+        "latest_race_id": "202609050312",
         "progress_pct": 0.0,
         "multiplier": 0.0,
         "profit": -1000,
@@ -3558,7 +3564,7 @@
                 "hits_detail": []
               }
             ],
-            "latest_race_id": "202609050311",
+            "latest_race_id": "202609050312",
             "progress_pct": 0.0,
             "multiplier": 0.0,
             "profit": -1000,
@@ -3917,7 +3923,7 @@
                 "hits_detail": []
               }
             ],
-            "latest_race_id": "202609050311"
+            "latest_race_id": "202609050312"
           }
         ]
       },
@@ -12900,7 +12906,7 @@
             "hits_detail": []
           }
         ],
-        "latest_race_id": "202609050311"
+        "latest_race_id": "202609050312"
       }
     ]
   },
@@ -409991,7 +409997,7 @@
           "kinryo": "56.0",
           "jockey": "北村友",
           "horse_weight": "446 (-10)",
-          "odds": 45.3,
+          "odds": 43.5,
           "pop_rank": 8,
           "mark": "",
           "ai_score": 7.26,
@@ -410054,7 +410060,8 @@
               "jra": true
             }
           ],
-          "pop": 8
+          "pop": 8,
+          "finish_pos": "9"
         },
         {
           "waku": 2,
@@ -410064,8 +410071,8 @@
           "kinryo": "56.0",
           "jockey": "田口",
           "horse_weight": "496 (-10)",
-          "odds": 23.9,
-          "pop_rank": 5,
+          "odds": 21.0,
+          "pop_rank": 6,
           "mark": "",
           "ai_score": 8.19,
           "ai_index": 35.0,
@@ -410126,7 +410133,8 @@
               "jra": true
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "6"
         },
         {
           "waku": 3,
@@ -410136,8 +410144,8 @@
           "kinryo": "56.0",
           "jockey": "古川吉",
           "horse_weight": "422 (-2)",
-          "odds": 11.0,
-          "pop_rank": 4,
+          "odds": 13.1,
+          "pop_rank": 5,
           "mark": "△",
           "ai_score": 13.08,
           "ai_index": 37.1,
@@ -410196,7 +410204,8 @@
               "jra": true
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "4"
         },
         {
           "waku": 4,
@@ -410206,7 +410215,7 @@
           "kinryo": "56.0",
           "jockey": "幸",
           "horse_weight": "476 (+2)",
-          "odds": 32.5,
+          "odds": 36.7,
           "pop_rank": 7,
           "mark": "",
           "ai_score": 7.32,
@@ -410268,7 +410277,8 @@
               "jra": true
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "7"
         },
         {
           "waku": 5,
@@ -410278,8 +410288,8 @@
           "kinryo": "56.0",
           "jockey": "坂井",
           "horse_weight": "430 (-4)",
-          "odds": 15.1,
-          "pop_rank": 6,
+          "odds": 10.4,
+          "pop_rank": 4,
           "mark": "",
           "ai_score": 9.96,
           "ai_index": 35.0,
@@ -410341,7 +410351,8 @@
               "jra": true
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "3"
         },
         {
           "waku": 6,
@@ -410351,8 +410362,8 @@
           "kinryo": "55.0",
           "jockey": "小崎",
           "horse_weight": "508 (0)",
-          "odds": 2.4,
-          "pop_rank": 2,
+          "odds": 2.2,
+          "pop_rank": 1,
           "mark": "◎",
           "ai_score": 48.58,
           "ai_index": 97.0,
@@ -410413,7 +410424,8 @@
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "5"
         },
         {
           "waku": 7,
@@ -410423,8 +410435,8 @@
           "kinryo": "55.0",
           "jockey": "川田",
           "horse_weight": "482 (-2)",
-          "odds": 3.0,
-          "pop_rank": 1,
+          "odds": 3.4,
+          "pop_rank": 2,
           "mark": "○",
           "ai_score": 47.83,
           "ai_index": 95.7,
@@ -410483,7 +410495,8 @@
               "jra": true
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 8,
@@ -410493,7 +410506,7 @@
           "kinryo": "56.0",
           "jockey": "国分恭",
           "horse_weight": "424 (-8)",
-          "odds": 139.3,
+          "odds": 307.5,
           "pop_rank": 9,
           "mark": "",
           "ai_score": 2.19,
@@ -410553,7 +410566,8 @@
               "jra": true
             }
           ],
-          "pop": 9
+          "pop": 9,
+          "finish_pos": "8"
         },
         {
           "waku": 8,
@@ -410563,7 +410577,7 @@
           "kinryo": "56.0",
           "jockey": "松若",
           "horse_weight": "464 (-8)",
-          "odds": 3.9,
+          "odds": 4.1,
           "pop_rank": 3,
           "mark": "▲",
           "ai_score": 30.6,
@@ -410626,7 +410640,8 @@
               "jra": true
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "2"
         }
       ],
       "has_full_runners": true,
@@ -411508,20 +411523,66 @@
           }
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "07",
+        "09",
+        "05"
+      ],
+      "finish_positions": {
+        "07": "1",
+        "09": "2",
+        "05": "3",
+        "03": "4",
+        "06": "5",
+        "02": "6",
+        "04": "7",
+        "08": "8",
+        "01": "9"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "07": 340
+        },
+        "fukusho": {
+          "07": 130,
+          "09": 140,
+          "05": 210
+        },
+        "wakuren": {
+          "07-08": 660
+        },
+        "wakutan": {},
+        "umaren": {
+          "07-09": 660
+        },
+        "wide": {
+          "07-09": 270,
+          "05-07": 420,
+          "05-09": 530
+        },
+        "umatan": {
+          "07-09": 1190
+        },
+        "sanrenpuku": {
+          "05-07-09": 1740
+        },
+        "sanrentan": {
+          "07-09-05": 5430
+        }
+      },
+      "tansho_payout": {
+        "07": 340
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "堅実・複勝＆ワイド",
-        "label": "（本日の阪神チャレンジ終了済み／参考¥400配分）複勝 06：¥200 ／ ワイド 06-07：¥100 ／ ワイド 06-09：¥100",
+        "label": "【的中重視型】複勝 06(50%) ＋ ワイド 06-07(30%) / 06-09(20%)",
         "tickets": [
           {
             "type": "fukusho",
@@ -411529,7 +411590,7 @@
               "06"
             ],
             "weight": 0.5,
-            "est_odds": 1.45
+            "est_odds": 1.38
           },
           {
             "type": "wide",
