@@ -1,5 +1,5 @@
 window.K18_DATA = {
-  "generated_at": "2026.12.12 10:54 JST",
+  "generated_at": "2026.12.12 11:00 JST",
   "summary": {
     "total_races": 383,
     "settled_races": 330,
@@ -339550,7 +339550,7 @@ window.K18_DATA = {
           "sex_age": "牡4",
           "kinryo": "60.0",
           "jockey": "江田勇",
-          "horse_weight": "",
+          "horse_weight": "476 (0)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "▲",
@@ -339619,7 +339619,7 @@ window.K18_DATA = {
           "sex_age": "牡4",
           "kinryo": "60.0",
           "jockey": "大江圭",
-          "horse_weight": "",
+          "horse_weight": "478 (0)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "",
@@ -339688,7 +339688,7 @@ window.K18_DATA = {
           "sex_age": "牡4",
           "kinryo": "60.0",
           "jockey": "上野",
-          "horse_weight": "",
+          "horse_weight": "470 (0)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "◎",
@@ -339757,7 +339757,7 @@ window.K18_DATA = {
           "sex_age": "セ4",
           "kinryo": "60.0",
           "jockey": "五十嵐",
-          "horse_weight": "",
+          "horse_weight": "448 (0)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "",
@@ -339826,7 +339826,7 @@ window.K18_DATA = {
           "sex_age": "セ4",
           "kinryo": "58.0",
           "jockey": "△坂口",
-          "horse_weight": "",
+          "horse_weight": "454 (-4)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "○",
@@ -339895,7 +339895,7 @@ window.K18_DATA = {
           "sex_age": "牡7",
           "kinryo": "60.0",
           "jockey": "小野寺",
-          "horse_weight": "",
+          "horse_weight": "490 (-10)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "",
@@ -339964,7 +339964,7 @@ window.K18_DATA = {
           "sex_age": "牡6",
           "kinryo": "57.0",
           "jockey": "▲井上",
-          "horse_weight": "",
+          "horse_weight": "526 (+2)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "",
@@ -340033,7 +340033,7 @@ window.K18_DATA = {
           "sex_age": "牡6",
           "kinryo": "60.0",
           "jockey": "小牧加",
-          "horse_weight": "",
+          "horse_weight": "522 (+10)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "△",
@@ -340102,7 +340102,7 @@ window.K18_DATA = {
           "sex_age": "牝5",
           "kinryo": "58.0",
           "jockey": "難波",
-          "horse_weight": "",
+          "horse_weight": "498 (-2)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "",
@@ -340171,7 +340171,7 @@ window.K18_DATA = {
           "sex_age": "牡7",
           "kinryo": "60.0",
           "jockey": "黒岩",
-          "horse_weight": "",
+          "horse_weight": "490 (+2)",
           "odds": 99.9,
           "pop_rank": 15,
           "mark": "",
@@ -340235,10 +340235,44 @@ window.K18_DATA = {
         }
       ],
       "has_full_runners": true,
-      "bet_plan": "【出馬表 先行公開】直前オッズ（JRA発走15分前／地方5〜7分前）で最終EV買い目を自動確定します",
-      "bet_plan_fallback": "",
-      "bets": {},
-      "preliminary": true,
+      "bet_plan": "【混戦型】馬連BOX 03-05-01 ／ ワイド 03-08 ／ 3連複 03-05-01,08（計6点）",
+      "bet_plan_fallback": "馬連 03-05,01-03,01-05 ／ ワイド 03-08 ／ 3連複 01-03-05,03-05-08",
+      "bets": {
+        "tansho": [],
+        "umaren": [
+          [
+            "03",
+            "05"
+          ],
+          [
+            "01",
+            "03"
+          ],
+          [
+            "01",
+            "05"
+          ]
+        ],
+        "wide": [
+          [
+            "03",
+            "08"
+          ]
+        ],
+        "sanrenpuku": [
+          [
+            "01",
+            "03",
+            "05"
+          ],
+          [
+            "03",
+            "05",
+            "08"
+          ]
+        ]
+      },
+      "preliminary": false,
       "odds_history": [],
       "settled": false,
       "cancelled": false,
@@ -340251,13 +340285,17 @@ window.K18_DATA = {
       "payouts": {},
       "tansho_payout": null,
       "challenge_pick": {
-        "mode": "pending",
-        "label": "出馬表 先行公開中（直前オッズでAI最適買い目を自動確定）"
+        "mode": "normal",
+        "strategy": "通常EVハイブリッド",
+        "label": "合計 ¥400（残高¥1,000から投資｜通常予想と同じ買い目）",
+        "tickets": [],
+        "stake": 400,
+        "balance_before": 1000
       },
       "confidence_rank": {
-        "rank": "予",
-        "label": "先行公開",
-        "cls": "pre"
+        "rank": "A",
+        "label": "A（勝負レース）",
+        "cls": "a"
       }
     },
     {
