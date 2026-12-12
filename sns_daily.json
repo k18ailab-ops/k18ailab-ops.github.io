@@ -5,24 +5,24 @@
   "site_url": "https://k18ailab-ops.github.io/",
   "note_markdown_url": "https://k18ailab-ops.github.io/note_daily.md",
   "note_cover_image_url": "https://k18ailab-ops.github.io/note_daily_cover.png",
-  "note_title": "【2026.12.12 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/4R）｜LightGBM全成績",
+  "note_title": "【2026.12.12 競馬AIラボ】全レース正直検証レポート 本日回収率0.0%（的中0/5R）｜LightGBM全成績",
   "daily_summary": {
-    "total_races": 15,
-    "bet_races": 4,
+    "total_races": 16,
+    "bet_races": 5,
     "skipped_races": 11,
     "hits": 0,
-    "invest": 3200,
+    "invest": 4200,
     "return": 0,
-    "profit": -3200,
+    "profit": -4200,
     "roi": 0.0
   },
   "total_summary": {
-    "settled_races": 338,
+    "settled_races": 339,
     "hits": 55,
-    "invest": 106000,
+    "invest": 107000,
     "return": 77550,
-    "profit": -28450,
-    "roi": 73.2
+    "profit": -29450,
+    "roi": 72.5
   },
   "five_race_results": {
     "day_games": [
@@ -59,6 +59,6 @@
     }
   },
   "top_hits": [],
-  "instagram_caption": "📊【2026.12.12 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/4R）\n■ 投資 ¥3,200 → 払戻 ¥0（-3,200円）\n■ 通算回収率：73.2%（投資¥106,000 → 払戻¥77,550）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
-  "x_post_text": "📊2026.12.12 競馬AI検証レポート\n的中：0/4R｜回収率：0.0%\n投資¥3,200→払戻¥0（-3,200円）\n通算回収率：73.2%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
+  "instagram_caption": "📊【2026.12.12 競馬AIラボ 検証レポート】\n\n■ 本日の回収率：0.0%（的中 0/5R）\n■ 投資 ¥4,200 → 払戻 ¥0（-4,200円）\n■ 通算回収率：72.5%（投資¥107,000 → 払戻¥77,550）\n\n不的中・見送りも含めた全レース成績・WIN5/LOTO5払戻・無料馬柱（JRA＋オッズパーク平地9場）はプロフィールのHPからリアルタイム公開中👇\n▶ https://k18ailab-ops.github.io/\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #回収率公開 #オッズパーク #WIN5 #LOTO5",
+  "x_post_text": "📊2026.12.12 競馬AI検証レポート\n的中：0/5R｜回収率：0.0%\n投資¥4,200→払戻¥0（-4,200円）\n通算回収率：72.5%\n\n不的中含む全成績＆WIN5/LOTO5👇\nhttps://k18ailab-ops.github.io/\n#競馬予想 #競馬AI #回収率公開"
 }
