@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.12 18:54 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 374,
+    "settled_races": 375,
     "bet_races": 178,
-    "skipped_races": 196,
-    "pending_races": 9,
+    "skipped_races": 197,
+    "pending_races": 8,
     "hits": 57,
     "plus_races": 25,
     "hit_rate": 32.0,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 86,
-      "skipped": 180,
+      "skipped": 181,
       "hits": 34,
       "hit_rate": 39.5,
       "invest": 60800,
@@ -2406,6 +2406,12 @@ window.K18_DATA = {
       "cum_roi": 65.0,
       "cum_profit": -42780,
       "tooltip": "#374 2026.12.12 (土) 佐賀8R｜累積回収率 65.0%（収支 -42,780円）"
+    },
+    {
+      "label": "高知8R",
+      "cum_roi": 65.0,
+      "cum_profit": -42780,
+      "tooltip": "#375 2026.12.12 (土) 高知8R｜累積回収率 65.0%（収支 -42,780円）"
     }
   ],
   "daily_series": [
@@ -2487,7 +2493,7 @@ window.K18_DATA = {
       "day_roi": 10.6,
       "cum_roi": 65.0,
       "cum_profit": -42780,
-      "tooltip": "12/12｜単日 10.6% / 累積 65.0%（2/51R的中）"
+      "tooltip": "12/12｜単日 10.6% / 累積 65.0%（2/52R的中）"
     }
   ],
   "track_stats": [
@@ -2575,7 +2581,7 @@ window.K18_DATA = {
     {
       "name": "高知",
       "category": "NAR",
-      "races": 31,
+      "races": 32,
       "hits": 0,
       "invest": 1600,
       "return": 0,
@@ -2780,7 +2786,7 @@ window.K18_DATA = {
         "peak_balance": 1000,
         "status": "active",
         "races_bet": 3,
-        "races_skipped": 4,
+        "races_skipped": 5,
         "races_scheduled": 12,
         "hits": 1,
         "total_stake": 800,
@@ -2829,7 +2835,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202654121207",
+        "latest_race_id": "202654121208",
         "progress_pct": 10.2,
         "multiplier": 0.51,
         "profit": -490,
@@ -3435,7 +3441,7 @@ window.K18_DATA = {
             "peak_balance": 1000,
             "status": "active",
             "races_bet": 3,
-            "races_skipped": 4,
+            "races_skipped": 5,
             "races_scheduled": 12,
             "hits": 1,
             "total_stake": 800,
@@ -3484,7 +3490,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202654121207",
+            "latest_race_id": "202654121208",
             "progress_pct": 10.2,
             "multiplier": 0.51,
             "profit": -490,
@@ -4012,14 +4018,14 @@ window.K18_DATA = {
             "status": "active",
             "tone_badge": "マイナス終了",
             "headline": "📊【2026.12.12 高知】振り返りレポート｜残高¥510（0.51倍・最高¥1,000）",
-            "lead": "本日の高知（地方(オッズパーク)）は参戦3R（的中1R・見送り4R）で残高¥510（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "lead": "本日の高知（地方(オッズパーク)）は参戦3R（的中1R・見送り5R）で残高¥510（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 7R C1ー5。賭け金¥200に対し払戻¥310（収支+110円）を叩き出し、残高を¥510まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
             "balance": 510,
             "peak_balance": 1000,
             "multiplier": 0.51,
             "races_bet": 3,
-            "races_skipped": 4,
+            "races_skipped": 5,
             "hits": 1,
             "timeline": [
               {
@@ -4064,7 +4070,7 @@ window.K18_DATA = {
                 ]
               }
             ],
-            "latest_race_id": "202654121207"
+            "latest_race_id": "202654121208"
           },
           {
             "ymd": "20261212",
@@ -13053,14 +13059,14 @@ window.K18_DATA = {
         "status": "active",
         "tone_badge": "マイナス終了",
         "headline": "📊【2026.12.12 高知】振り返りレポート｜残高¥510（0.51倍・最高¥1,000）",
-        "lead": "本日の高知（地方(オッズパーク)）は参戦3R（的中1R・見送り4R）で残高¥510（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "lead": "本日の高知（地方(オッズパーク)）は参戦3R（的中1R・見送り5R）で残高¥510（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 7R C1ー5。賭け金¥200に対し払戻¥310（収支+110円）を叩き出し、残高を¥510まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
         "balance": 510,
         "peak_balance": 1000,
         "multiplier": 0.51,
         "races_bet": 3,
-        "races_skipped": 4,
+        "races_skipped": 5,
         "hits": 1,
         "timeline": [
           {
@@ -13105,7 +13111,7 @@ window.K18_DATA = {
             ]
           }
         ],
-        "latest_race_id": "202654121207"
+        "latest_race_id": "202654121208"
       },
       {
         "ymd": "20261212",
@@ -386876,7 +386882,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 4,
@@ -386946,7 +386953,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -387228,7 +387236,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 3
+          "pop": 3,
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -388180,16 +388189,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "03",
+        "08",
+        "04"
+      ],
+      "finish_positions": {
+        "03": "1",
+        "08": "2",
+        "04": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "03": 200
+        },
+        "fukusho": {
+          "03": 130,
+          "08": 200,
+          "04": 210
+        },
+        "wakuren": {
+          "03-07": 220
+        },
+        "wakutan": {},
+        "umaren": {
+          "03-08": 950
+        },
+        "wide": {
+          "03-08": 280,
+          "03-04": 410,
+          "04-08": 580
+        },
+        "umatan": {
+          "03-08": 1110
+        },
+        "sanrenpuku": {
+          "03-04-08": 1750
+        },
+        "sanrentan": {
+          "03-08-04": 5520
+        }
+      },
+      "tansho_payout": {
+        "03": 200
+      },
       "challenge_pick": {
         "mode": "skip",
         "label": "通常予想・5,000円チャレンジともに見送り（完全ケン）",
