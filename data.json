@@ -2,17 +2,17 @@
   "generated_at": "2026.12.12 12:14 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 335,
-    "bet_races": 158,
+    "settled_races": 336,
+    "bet_races": 159,
     "skipped_races": 177,
-    "pending_races": 48,
+    "pending_races": 47,
     "hits": 55,
     "plus_races": 23,
-    "hit_rate": 34.8,
-    "invest": 104400,
+    "hit_rate": 34.6,
+    "invest": 105400,
     "return": 77550,
-    "profit": -26850,
-    "roi": 74.3,
+    "profit": -27850,
+    "roi": 73.6,
     "tansho_roi": 68.7,
     "tansho_hits": 14
   },
@@ -20,11 +20,11 @@
     "ymd": "20261212",
     "label": "12/12",
     "is_today": true,
-    "races": 2,
+    "races": 3,
     "hits": 0,
-    "invest": 1600,
+    "invest": 2600,
     "return": 0,
-    "profit": -1600,
+    "profit": -2600,
     "roi": 0.0
   },
   "top_hits": [
@@ -142,14 +142,14 @@
   ],
   "category_stats": {
     "JRA": {
-      "races": 74,
+      "races": 75,
       "skipped": 10,
       "hits": 22,
-      "hit_rate": 29.7,
-      "invest": 44800,
+      "hit_rate": 29.3,
+      "invest": 45800,
       "return": 38810,
-      "profit": -5990,
-      "roi": 86.6
+      "profit": -6990,
+      "roi": 84.7
     },
     "NAR": {
       "races": 84,
@@ -2172,6 +2172,12 @@
       "cum_roi": 74.3,
       "cum_profit": -26850,
       "tooltip": "#335 2026.12.12 (土) 中京4R｜累積回収率 74.3%（収支 -26,850円）"
+    },
+    {
+      "label": "阪神5R",
+      "cum_roi": 73.6,
+      "cum_profit": -27850,
+      "tooltip": "#336 2026.12.12 (土) 阪神5R｜累積回収率 73.6%（収支 -27,850円）"
     }
   ],
   "daily_series": [
@@ -2251,9 +2257,9 @@
       "ymd": "20261212",
       "label": "12/12",
       "day_roi": 0.0,
-      "cum_roi": 74.3,
-      "cum_profit": -26850,
-      "tooltip": "12/12｜単日 0.0% / 累積 74.3%（0/12R的中）"
+      "cum_roi": 73.6,
+      "cum_profit": -27850,
+      "tooltip": "12/12｜単日 0.0% / 累積 73.6%（0/13R的中）"
     }
   ],
   "track_stats": [
@@ -2305,11 +2311,11 @@
     {
       "name": "阪神",
       "category": "JRA",
-      "races": 28,
+      "races": 29,
       "hits": 11,
-      "invest": 15000,
+      "invest": 16000,
       "return": 7940,
-      "roi": 52.9
+      "roi": 49.6
     },
     {
       "name": "名古屋",
@@ -2373,9 +2379,9 @@
     {
       "name": "3連複",
       "hits": 16,
-      "invest": 24500,
+      "invest": 24800,
       "return": 31490,
-      "roi": 128.5
+      "roi": 127.0
     }
   ],
   "track_challenge": {
@@ -2390,9 +2396,9 @@
       "active_tracks": 5,
       "bust_tracks": 0,
       "total_init": 5000,
-      "total_balance": 4200,
-      "total_profit": -800,
-      "total_multiplier": 0.84
+      "total_balance": 4000,
+      "total_profit": -1000,
+      "total_multiplier": 0.8
     },
     "tracks": [
       {
@@ -2519,14 +2525,14 @@
         "category": "JRA",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 600,
+        "balance": 400,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 1,
+        "races_bet": 2,
         "races_skipped": 3,
         "races_scheduled": 12,
         "hits": 0,
-        "total_stake": 400,
+        "total_stake": 600,
         "total_return": 0,
         "cleared_at": null,
         "history": [
@@ -2541,12 +2547,24 @@
             "balance": 600,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202609050305",
+            "race_num": "5R",
+            "race_name": "2歳新馬",
+            "label": "5R 2歳新馬",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202609050304",
-        "progress_pct": 12.0,
-        "multiplier": 0.6,
-        "profit": -400,
+        "latest_race_id": "202609050305",
+        "progress_pct": 8.0,
+        "multiplier": 0.4,
+        "profit": -600,
         "recent": [
           {
             "race_id": "202609050304",
@@ -2557,6 +2575,18 @@
             "return": 0,
             "delta": -400,
             "balance": 600,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202609050305",
+            "race_num": "5R",
+            "race_name": "2歳新馬",
+            "label": "5R 2歳新馬",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
             "hit": false,
             "hits_detail": []
           }
@@ -2573,9 +2603,9 @@
           "active_tracks": 5,
           "bust_tracks": 0,
           "total_init": 5000,
-          "total_balance": 4200,
-          "total_profit": -800,
-          "total_multiplier": 0.84
+          "total_balance": 4000,
+          "total_profit": -1000,
+          "total_multiplier": 0.8
         },
         "tracks": [
           {
@@ -2702,14 +2732,14 @@
             "category": "JRA",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 600,
+            "balance": 400,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 1,
+            "races_bet": 2,
             "races_skipped": 3,
             "races_scheduled": 12,
             "hits": 0,
-            "total_stake": 400,
+            "total_stake": 600,
             "total_return": 0,
             "cleared_at": null,
             "history": [
@@ -2724,12 +2754,24 @@
                 "balance": 600,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202609050305",
+                "race_num": "5R",
+                "race_name": "2歳新馬",
+                "label": "5R 2歳新馬",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202609050304",
-            "progress_pct": 12.0,
-            "multiplier": 0.6,
-            "profit": -400,
+            "latest_race_id": "202609050305",
+            "progress_pct": 8.0,
+            "multiplier": 0.4,
+            "profit": -600,
             "recent": [
               {
                 "race_id": "202609050304",
@@ -2740,6 +2782,18 @@
                 "return": 0,
                 "delta": -400,
                 "balance": 600,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202609050305",
+                "race_num": "5R",
+                "race_name": "2歳新馬",
+                "label": "5R 2歳新馬",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
                 "hit": false,
                 "hits_detail": []
               }
@@ -2847,14 +2901,14 @@
             "category": "JRA",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.12 阪神】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
-            "lead": "本日の阪神（中央(JRA)）は参戦1R（的中0R・見送り3R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 4R 3歳以上障害未勝利（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "headline": "📊【2026.12.12 阪神】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+            "lead": "本日の阪神（中央(JRA)）は参戦2R（的中0R・見送り3R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 5R 2歳新馬（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
             "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 600,
+            "balance": 400,
             "peak_balance": 1000,
-            "multiplier": 0.6,
-            "races_bet": 1,
+            "multiplier": 0.4,
+            "races_bet": 2,
             "races_skipped": 3,
             "hits": 0,
             "timeline": [
@@ -2869,9 +2923,21 @@
                 "balance": 600,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202609050305",
+                "race_num": "5R",
+                "race_name": "2歳新馬",
+                "label": "5R 2歳新馬",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202609050304"
+            "latest_race_id": "202609050305"
           }
         ]
       },
@@ -11652,14 +11718,14 @@
         "category": "JRA",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.12 阪神】振り返りレポート｜残高¥600（0.60倍・最高¥1,000）",
-        "lead": "本日の阪神（中央(JRA)）は参戦1R（的中0R・見送り3R）で残高¥600（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 4R 3歳以上障害未勝利（賭¥400）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "headline": "📊【2026.12.12 阪神】振り返りレポート｜残高¥400（0.40倍・最高¥1,000）",
+        "lead": "本日の阪神（中央(JRA)）は参戦2R（的中0R・見送り3R）で残高¥400（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 5R 2歳新馬（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
         "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 600,
+        "balance": 400,
         "peak_balance": 1000,
-        "multiplier": 0.6,
-        "races_bet": 1,
+        "multiplier": 0.4,
+        "races_bet": 2,
         "races_skipped": 3,
         "hits": 0,
         "timeline": [
@@ -11674,9 +11740,21 @@
             "balance": 600,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202609050305",
+            "race_num": "5R",
+            "race_name": "2歳新馬",
+            "label": "5R 2歳新馬",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202609050304"
+        "latest_race_id": "202609050305"
       }
     ]
   },
@@ -346060,8 +346138,8 @@
           "kinryo": "55.0",
           "jockey": "Ｍデムーロ",
           "horse_weight": "418 (0)",
-          "odds": 18.0,
-          "pop_rank": 7,
+          "odds": 15.0,
+          "pop_rank": 5,
           "mark": "",
           "ai_score": 8.49,
           "ai_index": 35.0,
@@ -346078,7 +346156,8 @@
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "2"
         },
         {
           "waku": 5,
@@ -346116,8 +346195,8 @@
           "kinryo": "55.0",
           "jockey": "武豊",
           "horse_weight": "422 (0)",
-          "odds": 8.2,
-          "pop_rank": 1,
+          "odds": 8.3,
+          "pop_rank": 4,
           "mark": "◎",
           "ai_score": 36.8,
           "ai_index": 97.0,
@@ -346134,7 +346213,8 @@
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "5"
         },
         {
           "waku": 6,
@@ -346144,7 +346224,7 @@
           "kinryo": "52.0",
           "jockey": "▲和田陽",
           "horse_weight": "436 (0)",
-          "odds": 127.2,
+          "odds": 176.9,
           "pop_rank": 14,
           "mark": "",
           "ai_score": 2.04,
@@ -346162,7 +346242,8 @@
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 14
+          "pop": 14,
+          "finish_pos": "1"
         },
         {
           "waku": 6,
@@ -346172,7 +346253,7 @@
           "kinryo": "55.0",
           "jockey": "幸",
           "horse_weight": "432 (0)",
-          "odds": 30.6,
+          "odds": 36.4,
           "pop_rank": 8,
           "mark": "",
           "ai_score": 7.06,
@@ -346190,7 +346271,8 @@
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 8
+          "pop": 8,
+          "finish_pos": "4"
         },
         {
           "waku": 7,
@@ -346200,8 +346282,8 @@
           "kinryo": "55.0",
           "jockey": "北村友",
           "horse_weight": "460 (0)",
-          "odds": 3.5,
-          "pop_rank": 4,
+          "odds": 3.1,
+          "pop_rank": 2,
           "mark": "△",
           "ai_score": 18.45,
           "ai_index": 56.1,
@@ -346218,7 +346300,8 @@
           "has_close": false,
           "ranks": [],
           "pasts": [],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "3"
         },
         {
           "waku": 7,
@@ -347578,23 +347661,67 @@
           }
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "10",
+        "07",
+        "12"
+      ],
+      "finish_positions": {
+        "10": "1",
+        "07": "2",
+        "12": "3",
+        "11": "4",
+        "09": "5"
+      },
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "10": 17690
+        },
+        "fukusho": {
+          "10": 2460,
+          "07": 340,
+          "12": 160
+        },
+        "wakuren": {
+          "04-06": 8550
+        },
+        "wakutan": {},
+        "umaren": {
+          "07-10": 69730
+        },
+        "wide": {
+          "07-10": 15030,
+          "10-12": 6210,
+          "07-12": 830
+        },
+        "umatan": {
+          "10-07": 157890
+        },
+        "sanrenpuku": {
+          "07-10-12": 66090
+        },
+        "sanrentan": {
+          "10-07-12": 1113880
+        }
+      },
+      "tansho_payout": {
+        "10": 17690
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥200（残高¥600から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 200,
-        "balance_before": 600
+        "return": 0,
+        "balance_before": 600,
+        "balance_after": 400
       },
       "confidence_rank": {
         "rank": "S",
