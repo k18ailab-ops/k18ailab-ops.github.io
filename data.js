@@ -2,29 +2,29 @@ window.K18_DATA = {
   "generated_at": "2026.12.12 13:34 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 343,
-    "bet_races": 164,
+    "settled_races": 344,
+    "bet_races": 165,
     "skipped_races": 179,
-    "pending_races": 40,
+    "pending_races": 39,
     "hits": 55,
     "plus_races": 23,
-    "hit_rate": 33.5,
-    "invest": 110000,
+    "hit_rate": 33.3,
+    "invest": 111000,
     "return": 77550,
-    "profit": -32450,
-    "roi": 70.5,
-    "tansho_roi": 65.2,
+    "profit": -33450,
+    "roi": 69.9,
+    "tansho_roi": 63.7,
     "tansho_hits": 14
   },
   "today_summary": {
     "ymd": "20261212",
     "label": "12/12",
     "is_today": true,
-    "races": 8,
+    "races": 9,
     "hits": 0,
-    "invest": 7200,
+    "invest": 8200,
     "return": 0,
-    "profit": -7200,
+    "profit": -8200,
     "roi": 0.0
   },
   "top_hits": [
@@ -142,14 +142,14 @@ window.K18_DATA = {
   ],
   "category_stats": {
     "JRA": {
-      "races": 80,
+      "races": 81,
       "skipped": 12,
       "hits": 22,
-      "hit_rate": 27.5,
-      "invest": 50400,
+      "hit_rate": 27.2,
+      "invest": 51400,
       "return": 38810,
-      "profit": -11590,
-      "roi": 77.0
+      "profit": -12590,
+      "roi": 75.5
     },
     "NAR": {
       "races": 84,
@@ -2220,6 +2220,12 @@ window.K18_DATA = {
       "cum_roi": 70.5,
       "cum_profit": -32450,
       "tooltip": "#343 2026.12.12 (土) 中山7R｜累積回収率 70.5%（収支 -32,450円）"
+    },
+    {
+      "label": "中京7R",
+      "cum_roi": 69.9,
+      "cum_profit": -33450,
+      "tooltip": "#344 2026.12.12 (土) 中京7R｜累積回収率 69.9%（収支 -33,450円）"
     }
   ],
   "daily_series": [
@@ -2299,9 +2305,9 @@ window.K18_DATA = {
       "ymd": "20261212",
       "label": "12/12",
       "day_roi": 0.0,
-      "cum_roi": 70.5,
-      "cum_profit": -32450,
-      "tooltip": "12/12｜単日 0.0% / 累積 70.5%（0/20R的中）"
+      "cum_roi": 69.9,
+      "cum_profit": -33450,
+      "tooltip": "12/12｜単日 0.0% / 累積 69.9%（0/21R的中）"
     }
   ],
   "track_stats": [
@@ -2335,11 +2341,11 @@ window.K18_DATA = {
     {
       "name": "中京",
       "category": "JRA",
-      "races": 30,
+      "races": 31,
       "hits": 3,
-      "invest": 16400,
+      "invest": 17400,
       "return": 13040,
-      "roi": 79.5
+      "roi": 74.9
     },
     {
       "name": "園田",
@@ -2400,30 +2406,30 @@ window.K18_DATA = {
     {
       "name": "単勝",
       "hits": 14,
-      "invest": 4000,
+      "invest": 4100,
       "return": 2610,
-      "roi": 65.2
+      "roi": 63.7
     },
     {
       "name": "馬連",
       "hits": 30,
-      "invest": 36500,
+      "invest": 36700,
       "return": 25060,
-      "roi": 68.7
+      "roi": 68.3
     },
     {
       "name": "ワイド",
       "hits": 19,
-      "invest": 14000,
+      "invest": 14100,
       "return": 5910,
-      "roi": 42.2
+      "roi": 41.9
     },
     {
       "name": "3連複",
       "hits": 16,
-      "invest": 25900,
+      "invest": 26100,
       "return": 31490,
-      "roi": 121.6
+      "roi": 120.7
     }
   ],
   "track_challenge": {
@@ -2438,9 +2444,9 @@ window.K18_DATA = {
       "active_tracks": 4,
       "bust_tracks": 1,
       "total_init": 5000,
-      "total_balance": 2710,
-      "total_profit": -2290,
-      "total_multiplier": 0.54
+      "total_balance": 2510,
+      "total_profit": -2490,
+      "total_multiplier": 0.5
     },
     "tracks": [
       {
@@ -2568,14 +2574,14 @@ window.K18_DATA = {
         "category": "JRA",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 310,
+        "balance": 110,
         "peak_balance": 1000,
         "status": "active",
-        "races_bet": 3,
+        "races_bet": 4,
         "races_skipped": 3,
         "races_scheduled": 12,
         "hits": 1,
-        "total_stake": 800,
+        "total_stake": 1000,
         "total_return": 110,
         "cleared_at": null,
         "history": [
@@ -2616,12 +2622,24 @@ window.K18_DATA = {
             "balance": 310,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202607040307",
+            "race_num": "7R",
+            "race_name": "3歳以上1勝クラス",
+            "label": "7R 3歳以上1勝クラス",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 110,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202607040306",
-        "progress_pct": 6.2,
-        "multiplier": 0.31,
-        "profit": -690,
+        "latest_race_id": "202607040307",
+        "progress_pct": 2.2,
+        "multiplier": 0.11,
+        "profit": -890,
         "recent": [
           {
             "race_id": "202607040304",
@@ -2658,6 +2676,18 @@ window.K18_DATA = {
             "return": 0,
             "delta": -200,
             "balance": 310,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202607040307",
+            "race_num": "7R",
+            "race_name": "3歳以上1勝クラス",
+            "label": "7R 3歳以上1勝クラス",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 110,
             "hit": false,
             "hits_detail": []
           }
@@ -2795,9 +2825,9 @@ window.K18_DATA = {
           "active_tracks": 4,
           "bust_tracks": 1,
           "total_init": 5000,
-          "total_balance": 2710,
-          "total_profit": -2290,
-          "total_multiplier": 0.54
+          "total_balance": 2510,
+          "total_profit": -2490,
+          "total_multiplier": 0.5
         },
         "tracks": [
           {
@@ -2925,14 +2955,14 @@ window.K18_DATA = {
             "category": "JRA",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 310,
+            "balance": 110,
             "peak_balance": 1000,
             "status": "active",
-            "races_bet": 3,
+            "races_bet": 4,
             "races_skipped": 3,
             "races_scheduled": 12,
             "hits": 1,
-            "total_stake": 800,
+            "total_stake": 1000,
             "total_return": 110,
             "cleared_at": null,
             "history": [
@@ -2973,12 +3003,24 @@ window.K18_DATA = {
                 "balance": 310,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202607040307",
+                "race_num": "7R",
+                "race_name": "3歳以上1勝クラス",
+                "label": "7R 3歳以上1勝クラス",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 110,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202607040306",
-            "progress_pct": 6.2,
-            "multiplier": 0.31,
-            "profit": -690,
+            "latest_race_id": "202607040307",
+            "progress_pct": 2.2,
+            "multiplier": 0.11,
+            "profit": -890,
             "recent": [
               {
                 "race_id": "202607040304",
@@ -3015,6 +3057,18 @@ window.K18_DATA = {
                 "return": 0,
                 "delta": -200,
                 "balance": 310,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202607040307",
+                "race_num": "7R",
+                "race_name": "3歳以上1勝クラス",
+                "label": "7R 3歳以上1勝クラス",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 110,
                 "hit": false,
                 "hits_detail": []
               }
@@ -3235,14 +3289,14 @@ window.K18_DATA = {
             "category": "JRA",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.12 中京】振り返りレポート｜残高¥310（0.31倍・最高¥1,000）",
-            "lead": "本日の中京（中央(JRA)）は参戦3R（的中1R・見送り3R）で残高¥310（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "headline": "📊【2026.12.12 中京】振り返りレポート｜残高¥110（0.11倍・最高¥1,000）",
+            "lead": "本日の中京（中央(JRA)）は参戦4R（的中1R・見送り3R）で残高¥110（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 5R 2歳新馬。賭け金¥200に対し払戻¥110（収支-90円）を叩き出し、残高を¥510まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 310,
+            "balance": 110,
             "peak_balance": 1000,
-            "multiplier": 0.31,
-            "races_bet": 3,
+            "multiplier": 0.11,
+            "races_bet": 4,
             "races_skipped": 3,
             "hits": 1,
             "timeline": [
@@ -3283,9 +3337,21 @@ window.K18_DATA = {
                 "balance": 310,
                 "hit": false,
                 "hits_detail": []
+              },
+              {
+                "race_id": "202607040307",
+                "race_num": "7R",
+                "race_name": "3歳以上1勝クラス",
+                "label": "7R 3歳以上1勝クラス",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 110,
+                "hit": false,
+                "hits_detail": []
               }
             ],
-            "latest_race_id": "202607040306"
+            "latest_race_id": "202607040307"
           },
           {
             "ymd": "20261212",
@@ -12127,14 +12193,14 @@ window.K18_DATA = {
         "category": "JRA",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.12 中京】振り返りレポート｜残高¥310（0.31倍・最高¥1,000）",
-        "lead": "本日の中京（中央(JRA)）は参戦3R（的中1R・見送り3R）で残高¥310（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "headline": "📊【2026.12.12 中京】振り返りレポート｜残高¥110（0.11倍・最高¥1,000）",
+        "lead": "本日の中京（中央(JRA)）は参戦4R（的中1R・見送り3R）で残高¥110（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 5R 2歳新馬。賭け金¥200に対し払戻¥110（収支-90円）を叩き出し、残高を¥510まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 310,
+        "balance": 110,
         "peak_balance": 1000,
-        "multiplier": 0.31,
-        "races_bet": 3,
+        "multiplier": 0.11,
+        "races_bet": 4,
         "races_skipped": 3,
         "hits": 1,
         "timeline": [
@@ -12175,9 +12241,21 @@ window.K18_DATA = {
             "balance": 310,
             "hit": false,
             "hits_detail": []
+          },
+          {
+            "race_id": "202607040307",
+            "race_num": "7R",
+            "race_name": "3歳以上1勝クラス",
+            "label": "7R 3歳以上1勝クラス",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 110,
+            "hit": false,
+            "hits_detail": []
           }
         ],
-        "latest_race_id": "202607040306"
+        "latest_race_id": "202607040307"
       },
       {
         "ymd": "20261212",
@@ -366286,8 +366364,8 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "岩田望",
           "horse_weight": "510 (-10)",
-          "odds": 6.3,
-          "pop_rank": 3,
+          "odds": 6.6,
+          "pop_rank": 2,
           "mark": "▲",
           "ai_score": 18.5,
           "ai_index": 51.2,
@@ -366346,7 +366424,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "1"
         },
         {
           "waku": 4,
@@ -366429,8 +366508,8 @@ window.K18_DATA = {
           "kinryo": "57.0",
           "jockey": "西村淳",
           "horse_weight": "468 (+2)",
-          "odds": 18.8,
-          "pop_rank": 8,
+          "odds": 14.9,
+          "pop_rank": 6,
           "mark": "",
           "ai_score": 7.79,
           "ai_index": 35.0,
@@ -366489,7 +366568,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -366499,8 +366579,8 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "ルメール",
           "horse_weight": "470 (0)",
-          "odds": 12.4,
-          "pop_rank": 6,
+          "odds": 11.7,
+          "pop_rank": 5,
           "mark": "○",
           "ai_score": 16.71,
           "ai_index": 47.7,
@@ -366562,7 +366642,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "5"
         },
         {
           "waku": 5,
@@ -366687,7 +366768,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "4"
         },
         {
           "waku": 6,
@@ -366697,7 +366779,7 @@ window.K18_DATA = {
           "kinryo": "58.0",
           "jockey": "富田",
           "horse_weight": "480 (-6)",
-          "odds": 16.4,
+          "odds": 16.3,
           "pop_rank": 7,
           "mark": "",
           "ai_score": 10.11,
@@ -366759,7 +366841,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -368759,23 +368842,67 @@ window.K18_DATA = {
           }
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "06",
+        "12",
+        "08"
+      ],
+      "finish_positions": {
+        "06": "1",
+        "12": "2",
+        "08": "3",
+        "11": "4",
+        "09": "5"
+      },
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "06": 660
+        },
+        "fukusho": {
+          "06": 260,
+          "12": 320,
+          "08": 410
+        },
+        "wakuren": {
+          "03-06": 580
+        },
+        "wakutan": {},
+        "umaren": {
+          "06-12": 4380
+        },
+        "wide": {
+          "06-12": 1220,
+          "06-08": 1120,
+          "08-12": 1570
+        },
+        "umatan": {
+          "06-12": 8800
+        },
+        "sanrenpuku": {
+          "06-08-12": 12730
+        },
+        "sanrentan": {
+          "06-12-08": 66560
+        }
+      },
+      "tansho_payout": {
+        "06": 660
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥200（残高¥310から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 200,
-        "balance_before": 310
+        "return": 0,
+        "balance_before": 310,
+        "balance_after": 110
       },
       "confidence_rank": {
         "rank": "A",
