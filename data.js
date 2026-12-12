@@ -2,10 +2,10 @@ window.K18_DATA = {
   "generated_at": "2026.12.12 17:43 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 369,
+    "settled_races": 370,
     "bet_races": 178,
-    "skipped_races": 191,
-    "pending_races": 14,
+    "skipped_races": 192,
+    "pending_races": 13,
     "hits": 57,
     "plus_races": 25,
     "hit_rate": 32.0,
@@ -153,7 +153,7 @@ window.K18_DATA = {
     },
     "NAR": {
       "races": 86,
-      "skipped": 175,
+      "skipped": 176,
       "hits": 34,
       "hit_rate": 39.5,
       "invest": 60800,
@@ -2376,6 +2376,12 @@ window.K18_DATA = {
       "cum_roi": 65.0,
       "cum_profit": -42780,
       "tooltip": "#369 2026.12.12 (土) 高知5R｜累積回収率 65.0%（収支 -42,780円）"
+    },
+    {
+      "label": "佐賀6R",
+      "cum_roi": 65.0,
+      "cum_profit": -42780,
+      "tooltip": "#370 2026.12.12 (土) 佐賀6R｜累積回収率 65.0%（収支 -42,780円）"
     }
   ],
   "daily_series": [
@@ -2457,7 +2463,7 @@ window.K18_DATA = {
       "day_roi": 10.6,
       "cum_roi": 65.0,
       "cum_profit": -42780,
-      "tooltip": "12/12｜単日 10.6% / 累積 65.0%（2/46R的中）"
+      "tooltip": "12/12｜単日 10.6% / 累積 65.0%（2/47R的中）"
     }
   ],
   "track_stats": [
@@ -2473,7 +2479,7 @@ window.K18_DATA = {
     {
       "name": "佐賀",
       "category": "NAR",
-      "races": 40,
+      "races": 41,
       "hits": 2,
       "invest": 2600,
       "return": 3470,
@@ -2594,9 +2600,9 @@ window.K18_DATA = {
       "active_tracks": 2,
       "bust_tracks": 3,
       "total_init": 5000,
-      "total_balance": 1310,
-      "total_profit": -3690,
-      "total_multiplier": 0.26
+      "total_balance": 1200,
+      "total_profit": -3800,
+      "total_multiplier": 0.24
     },
     "tracks": [
       {
@@ -2605,15 +2611,15 @@ window.K18_DATA = {
         "category": "NAR",
         "init_balance": 1000,
         "target_balance": 5000,
-        "balance": 900,
+        "balance": 790,
         "peak_balance": 1190,
         "status": "active",
-        "races_bet": 3,
+        "races_bet": 4,
         "races_skipped": 2,
         "races_scheduled": 12,
-        "hits": 2,
-        "total_stake": 1100,
-        "total_return": 1000,
+        "hits": 3,
+        "total_stake": 1400,
+        "total_return": 1190,
         "cleared_at": null,
         "history": [
           {
@@ -2659,12 +2665,26 @@ window.K18_DATA = {
               "ワイド 01-06（¥100→¥250）",
               "ワイド 06-10（¥100→¥160）"
             ]
+          },
+          {
+            "race_id": "202655121206",
+            "race_num": "6R",
+            "race_name": "アンドロメダ座特選(C2)",
+            "label": "6R アンドロメダ座特選(",
+            "stake": 300,
+            "return": 190,
+            "delta": -110,
+            "balance": 790,
+            "hit": true,
+            "hits_detail": [
+              "ワイド 04-12（¥100→¥190）"
+            ]
           }
         ],
-        "latest_race_id": "202655121205",
-        "progress_pct": 18.0,
-        "multiplier": 0.9,
-        "profit": -100,
+        "latest_race_id": "202655121206",
+        "progress_pct": 15.8,
+        "multiplier": 0.79,
+        "profit": -210,
         "recent": [
           {
             "race_id": "202655121201",
@@ -2708,6 +2728,20 @@ window.K18_DATA = {
             "hits_detail": [
               "ワイド 01-06（¥100→¥250）",
               "ワイド 06-10（¥100→¥160）"
+            ]
+          },
+          {
+            "race_id": "202655121206",
+            "race_num": "6R",
+            "race_name": "アンドロメダ座特選(C2)",
+            "label": "6R アンドロメダ座特選(",
+            "stake": 300,
+            "return": 190,
+            "delta": -110,
+            "balance": 790,
+            "hit": true,
+            "hits_detail": [
+              "ワイド 04-12（¥100→¥190）"
             ]
           }
         ]
@@ -3191,9 +3225,9 @@ window.K18_DATA = {
           "active_tracks": 2,
           "bust_tracks": 3,
           "total_init": 5000,
-          "total_balance": 1310,
-          "total_profit": -3690,
-          "total_multiplier": 0.26
+          "total_balance": 1200,
+          "total_profit": -3800,
+          "total_multiplier": 0.24
         },
         "tracks": [
           {
@@ -3202,15 +3236,15 @@ window.K18_DATA = {
             "category": "NAR",
             "init_balance": 1000,
             "target_balance": 5000,
-            "balance": 900,
+            "balance": 790,
             "peak_balance": 1190,
             "status": "active",
-            "races_bet": 3,
+            "races_bet": 4,
             "races_skipped": 2,
             "races_scheduled": 12,
-            "hits": 2,
-            "total_stake": 1100,
-            "total_return": 1000,
+            "hits": 3,
+            "total_stake": 1400,
+            "total_return": 1190,
             "cleared_at": null,
             "history": [
               {
@@ -3256,12 +3290,26 @@ window.K18_DATA = {
                   "ワイド 01-06（¥100→¥250）",
                   "ワイド 06-10（¥100→¥160）"
                 ]
+              },
+              {
+                "race_id": "202655121206",
+                "race_num": "6R",
+                "race_name": "アンドロメダ座特選(C2)",
+                "label": "6R アンドロメダ座特選(",
+                "stake": 300,
+                "return": 190,
+                "delta": -110,
+                "balance": 790,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 04-12（¥100→¥190）"
+                ]
               }
             ],
-            "latest_race_id": "202655121205",
-            "progress_pct": 18.0,
-            "multiplier": 0.9,
-            "profit": -100,
+            "latest_race_id": "202655121206",
+            "progress_pct": 15.8,
+            "multiplier": 0.79,
+            "profit": -210,
             "recent": [
               {
                 "race_id": "202655121201",
@@ -3305,6 +3353,20 @@ window.K18_DATA = {
                 "hits_detail": [
                   "ワイド 01-06（¥100→¥250）",
                   "ワイド 06-10（¥100→¥160）"
+                ]
+              },
+              {
+                "race_id": "202655121206",
+                "race_num": "6R",
+                "race_name": "アンドロメダ座特選(C2)",
+                "label": "6R アンドロメダ座特選(",
+                "stake": 300,
+                "return": 190,
+                "delta": -110,
+                "balance": 790,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 04-12（¥100→¥190）"
                 ]
               }
             ]
@@ -3786,16 +3848,16 @@ window.K18_DATA = {
             "category": "NAR",
             "status": "active",
             "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.12 佐賀】振り返りレポート｜残高¥900（0.90倍・最高¥1,190）",
-            "lead": "本日の佐賀（地方(オッズパーク)）は参戦3R（的中2R・見送り2R）で残高¥900（最高¥1,190）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+            "headline": "📊【2026.12.12 佐賀】振り返りレポート｜残高¥790（0.79倍・最高¥1,190）",
+            "lead": "本日の佐賀（地方(オッズパーク)）は参戦4R（的中3R・見送り2R）で残高¥790（最高¥1,190）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
             "highlight": "勝負のハイライトは 1R 2歳ー8組。賭け金¥400に対し払戻¥590（収支+190円）を叩き出し、残高を¥1,190まで押し上げました。",
             "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-            "balance": 900,
+            "balance": 790,
             "peak_balance": 1190,
-            "multiplier": 0.9,
-            "races_bet": 3,
+            "multiplier": 0.79,
+            "races_bet": 4,
             "races_skipped": 2,
-            "hits": 2,
+            "hits": 3,
             "timeline": [
               {
                 "race_id": "202655121201",
@@ -3840,9 +3902,23 @@ window.K18_DATA = {
                   "ワイド 01-06（¥100→¥250）",
                   "ワイド 06-10（¥100→¥160）"
                 ]
+              },
+              {
+                "race_id": "202655121206",
+                "race_num": "6R",
+                "race_name": "アンドロメダ座特選(C2)",
+                "label": "6R アンドロメダ座特選(",
+                "stake": 300,
+                "return": 190,
+                "delta": -110,
+                "balance": 790,
+                "hit": true,
+                "hits_detail": [
+                  "ワイド 04-12（¥100→¥190）"
+                ]
               }
             ],
-            "latest_race_id": "202655121205"
+            "latest_race_id": "202655121206"
           },
           {
             "ymd": "20261212",
@@ -12798,16 +12874,16 @@ window.K18_DATA = {
         "category": "NAR",
         "status": "active",
         "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.12 佐賀】振り返りレポート｜残高¥900（0.90倍・最高¥1,190）",
-        "lead": "本日の佐賀（地方(オッズパーク)）は参戦3R（的中2R・見送り2R）で残高¥900（最高¥1,190）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
+        "headline": "📊【2026.12.12 佐賀】振り返りレポート｜残高¥790（0.79倍・最高¥1,190）",
+        "lead": "本日の佐賀（地方(オッズパーク)）は参戦4R（的中3R・見送り2R）で残高¥790（最高¥1,190）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
         "highlight": "勝負のハイライトは 1R 2歳ー8組。賭け金¥400に対し払戻¥590（収支+190円）を叩き出し、残高を¥1,190まで押し上げました。",
         "takeaway": "毎日¥1,000リセットの公平なルールで、明日も発走15分前の直前オッズから高EVレースだけを厳選します。",
-        "balance": 900,
+        "balance": 790,
         "peak_balance": 1190,
-        "multiplier": 0.9,
-        "races_bet": 3,
+        "multiplier": 0.79,
+        "races_bet": 4,
         "races_skipped": 2,
-        "hits": 2,
+        "hits": 3,
         "timeline": [
           {
             "race_id": "202655121201",
@@ -12852,9 +12928,23 @@ window.K18_DATA = {
               "ワイド 01-06（¥100→¥250）",
               "ワイド 06-10（¥100→¥160）"
             ]
+          },
+          {
+            "race_id": "202655121206",
+            "race_num": "6R",
+            "race_name": "アンドロメダ座特選(C2)",
+            "label": "6R アンドロメダ座特選(",
+            "stake": 300,
+            "return": 190,
+            "delta": -110,
+            "balance": 790,
+            "hit": true,
+            "hits_detail": [
+              "ワイド 04-12（¥100→¥190）"
+            ]
           }
         ],
-        "latest_race_id": "202655121205"
+        "latest_race_id": "202655121206"
       },
       {
         "ymd": "20261212",
@@ -365617,7 +365707,7 @@ window.K18_DATA = {
           "jockey": "松井伸也",
           "horse_weight": "502 (-3) 3.1 2",
           "odds": 2.2,
-          "pop_rank": 2,
+          "pop_rank": 1,
           "mark": "○",
           "ai_score": 36.0,
           "ai_index": 81.9,
@@ -365680,7 +365770,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 5,
@@ -365983,7 +366074,7 @@ window.K18_DATA = {
           "jockey": "加茂飛翔",
           "horse_weight": "438 (0) 23.6 7",
           "odds": 21.7,
-          "pop_rank": 7,
+          "pop_rank": 6,
           "mark": "",
           "ai_score": 6.99,
           "ai_index": 35.0,
@@ -366045,7 +366136,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 6
+          "pop": 6,
+          "finish_pos": "2"
         },
         {
           "waku": 7,
@@ -366200,7 +366292,7 @@ window.K18_DATA = {
           "jockey": "山口勲",
           "horse_weight": "530 (-3) 2.6 1",
           "odds": 3.4,
-          "pop_rank": 1,
+          "pop_rank": 2,
           "mark": "◎",
           "ai_score": 44.12,
           "ai_index": 97.0,
@@ -366261,7 +366353,8 @@ window.K18_DATA = {
               "jra": false
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "3"
         }
       ],
       "has_full_runners": true,
@@ -367047,16 +367140,56 @@ window.K18_DATA = {
           "fuku": {}
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
+      "top3": [
+        "04",
+        "09",
+        "12"
+      ],
+      "finish_positions": {
+        "04": "1",
+        "09": "2",
+        "12": "3"
+      },
       "invest": 0,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "04": 220
+        },
+        "fukusho": {
+          "04": 120,
+          "09": 340,
+          "12": 140
+        },
+        "wakuren": {
+          "04-07": 3270
+        },
+        "wakutan": {},
+        "umaren": {
+          "04-09": 5020
+        },
+        "wide": {
+          "04-09": 910,
+          "04-12": 190,
+          "09-12": 900
+        },
+        "umatan": {
+          "04-09": 5580
+        },
+        "sanrenpuku": {
+          "04-09-12": 3120
+        },
+        "sanrentan": {
+          "04-09-12": 18700
+        }
+      },
+      "tansho_payout": {
+        "04": 220
+      },
       "challenge_pick": {
         "mode": "challenge_only",
         "strategy": "上位拮抗・ワイド＆馬連",
@@ -367091,7 +367224,9 @@ window.K18_DATA = {
           }
         ],
         "stake": 300,
-        "balance_before": 900
+        "return": 190,
+        "balance_before": 900,
+        "balance_after": 790
       },
       "confidence_rank": {
         "rank": "B",
