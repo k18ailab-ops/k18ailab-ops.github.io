@@ -2,17 +2,17 @@ window.K18_DATA = {
   "generated_at": "2026.12.12 15:40 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 357,
-    "bet_races": 175,
+    "settled_races": 358,
+    "bet_races": 176,
     "skipped_races": 182,
-    "pending_races": 26,
+    "pending_races": 25,
     "hits": 57,
     "plus_races": 25,
-    "hit_rate": 32.6,
-    "invest": 119800,
+    "hit_rate": 32.4,
+    "invest": 120800,
     "return": 79620,
-    "profit": -40180,
-    "roi": 66.5,
+    "profit": -41180,
+    "roi": 65.9,
     "tansho_roi": 53.3,
     "tansho_hits": 15
   },
@@ -20,12 +20,12 @@ window.K18_DATA = {
     "ymd": "20261212",
     "label": "12/12",
     "is_today": true,
-    "races": 19,
+    "races": 20,
     "hits": 2,
-    "invest": 17000,
+    "invest": 18000,
     "return": 2070,
-    "profit": -14930,
-    "roi": 12.2
+    "profit": -15930,
+    "roi": 11.5
   },
   "top_hits": [
     {
@@ -142,14 +142,14 @@ window.K18_DATA = {
   ],
   "category_stats": {
     "JRA": {
-      "races": 89,
+      "races": 90,
       "skipped": 14,
       "hits": 23,
-      "hit_rate": 25.8,
-      "invest": 59000,
+      "hit_rate": 25.6,
+      "invest": 60000,
       "return": 39990,
-      "profit": -19010,
-      "roi": 67.8
+      "profit": -20010,
+      "roi": 66.6
     },
     "NAR": {
       "races": 86,
@@ -2304,6 +2304,12 @@ window.K18_DATA = {
       "cum_roi": 66.5,
       "cum_profit": -40180,
       "tooltip": "#357 2026.12.12 (土) 佐賀2R｜累積回収率 66.5%（収支 -40,180円）"
+    },
+    {
+      "label": "中山11R",
+      "cum_roi": 65.9,
+      "cum_profit": -41180,
+      "tooltip": "#358 2026.12.12 (土) 中山11R｜累積回収率 65.9%（収支 -41,180円）"
     }
   ],
   "daily_series": [
@@ -2382,10 +2388,10 @@ window.K18_DATA = {
     {
       "ymd": "20261212",
       "label": "12/12",
-      "day_roi": 12.2,
-      "cum_roi": 66.5,
-      "cum_profit": -40180,
-      "tooltip": "12/12｜単日 12.2% / 累積 66.5%（2/34R的中）"
+      "day_roi": 11.5,
+      "cum_roi": 65.9,
+      "cum_profit": -41180,
+      "tooltip": "12/12｜単日 11.5% / 累積 65.9%（2/35R的中）"
     }
   ],
   "track_stats": [
@@ -2410,11 +2416,11 @@ window.K18_DATA = {
     {
       "name": "中山",
       "category": "JRA",
-      "races": 34,
+      "races": 35,
       "hits": 8,
-      "invest": 17000,
+      "invest": 18000,
       "return": 17830,
-      "roi": 104.9
+      "roi": 99.1
     },
     {
       "name": "中京",
@@ -2505,9 +2511,9 @@ window.K18_DATA = {
     {
       "name": "3連複",
       "hits": 16,
-      "invest": 27600,
+      "invest": 27900,
       "return": 31490,
-      "roi": 114.1
+      "roi": 112.9
     }
   ],
   "track_challenge": {
@@ -2519,12 +2525,12 @@ window.K18_DATA = {
     "summary": {
       "total_tracks": 5,
       "cleared_tracks": 0,
-      "active_tracks": 3,
-      "bust_tracks": 2,
+      "active_tracks": 2,
+      "bust_tracks": 3,
       "total_init": 5000,
-      "total_balance": 2000,
-      "total_profit": -3000,
-      "total_multiplier": 0.4
+      "total_balance": 1800,
+      "total_profit": -3200,
+      "total_multiplier": 0.36
     },
     "tracks": [
       {
@@ -2626,103 +2632,6 @@ window.K18_DATA = {
             "return": 0,
             "delta": -400,
             "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          }
-        ]
-      },
-      {
-        "ymd": "20261212",
-        "track": "中山",
-        "category": "JRA",
-        "init_balance": 1000,
-        "target_balance": 5000,
-        "balance": 200,
-        "peak_balance": 1000,
-        "status": "active",
-        "races_bet": 3,
-        "races_skipped": 7,
-        "races_scheduled": 12,
-        "hits": 0,
-        "total_stake": 800,
-        "total_return": 0,
-        "cleared_at": null,
-        "history": [
-          {
-            "race_id": "202606050305",
-            "race_num": "5R",
-            "race_name": "2歳新馬",
-            "label": "5R 2歳新馬",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202606050306",
-            "race_num": "6R",
-            "race_name": "2歳新馬",
-            "label": "6R 2歳新馬",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202606050309",
-            "race_num": "9R",
-            "race_name": "黒松賞",
-            "label": "9R 黒松賞",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 200,
-            "hit": false,
-            "hits_detail": []
-          }
-        ],
-        "latest_race_id": "202606050310",
-        "progress_pct": 4.0,
-        "multiplier": 0.2,
-        "profit": -800,
-        "recent": [
-          {
-            "race_id": "202606050305",
-            "race_num": "5R",
-            "race_name": "2歳新馬",
-            "label": "5R 2歳新馬",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202606050306",
-            "race_num": "6R",
-            "race_name": "2歳新馬",
-            "label": "6R 2歳新馬",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202606050309",
-            "race_num": "9R",
-            "race_name": "黒松賞",
-            "label": "9R 黒松賞",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 200,
             "hit": false,
             "hits_detail": []
           }
@@ -2879,6 +2788,127 @@ window.K18_DATA = {
       },
       {
         "ymd": "20261212",
+        "track": "中山",
+        "category": "JRA",
+        "init_balance": 1000,
+        "target_balance": 5000,
+        "balance": 0,
+        "peak_balance": 1000,
+        "status": "bust",
+        "races_bet": 4,
+        "races_skipped": 7,
+        "races_scheduled": 12,
+        "hits": 0,
+        "total_stake": 1000,
+        "total_return": 0,
+        "cleared_at": null,
+        "history": [
+          {
+            "race_id": "202606050305",
+            "race_num": "5R",
+            "race_name": "2歳新馬",
+            "label": "5R 2歳新馬",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050306",
+            "race_num": "6R",
+            "race_name": "2歳新馬",
+            "label": "6R 2歳新馬",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050309",
+            "race_num": "9R",
+            "race_name": "黒松賞",
+            "label": "9R 黒松賞",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 200,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050311",
+            "race_num": "11R",
+            "race_name": "常総S",
+            "label": "11R 常総S",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false,
+            "hits_detail": []
+          }
+        ],
+        "latest_race_id": "202606050311",
+        "progress_pct": 0.0,
+        "multiplier": 0.0,
+        "profit": -1000,
+        "recent": [
+          {
+            "race_id": "202606050305",
+            "race_num": "5R",
+            "race_name": "2歳新馬",
+            "label": "5R 2歳新馬",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050306",
+            "race_num": "6R",
+            "race_name": "2歳新馬",
+            "label": "6R 2歳新馬",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050309",
+            "race_num": "9R",
+            "race_name": "黒松賞",
+            "label": "9R 黒松賞",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 200,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050311",
+            "race_num": "11R",
+            "race_name": "常総S",
+            "label": "11R 常総S",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false,
+            "hits_detail": []
+          }
+        ]
+      },
+      {
+        "ymd": "20261212",
         "track": "阪神",
         "category": "JRA",
         "init_balance": 1000,
@@ -3006,12 +3036,12 @@ window.K18_DATA = {
         "summary": {
           "total_tracks": 5,
           "cleared_tracks": 0,
-          "active_tracks": 3,
-          "bust_tracks": 2,
+          "active_tracks": 2,
+          "bust_tracks": 3,
           "total_init": 5000,
-          "total_balance": 2000,
-          "total_profit": -3000,
-          "total_multiplier": 0.4
+          "total_balance": 1800,
+          "total_profit": -3200,
+          "total_multiplier": 0.36
         },
         "tracks": [
           {
@@ -3113,103 +3143,6 @@ window.K18_DATA = {
                 "return": 0,
                 "delta": -400,
                 "balance": 600,
-                "hit": false,
-                "hits_detail": []
-              }
-            ]
-          },
-          {
-            "ymd": "20261212",
-            "track": "中山",
-            "category": "JRA",
-            "init_balance": 1000,
-            "target_balance": 5000,
-            "balance": 200,
-            "peak_balance": 1000,
-            "status": "active",
-            "races_bet": 3,
-            "races_skipped": 7,
-            "races_scheduled": 12,
-            "hits": 0,
-            "total_stake": 800,
-            "total_return": 0,
-            "cleared_at": null,
-            "history": [
-              {
-                "race_id": "202606050305",
-                "race_num": "5R",
-                "race_name": "2歳新馬",
-                "label": "5R 2歳新馬",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202606050306",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202606050309",
-                "race_num": "9R",
-                "race_name": "黒松賞",
-                "label": "9R 黒松賞",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 200,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
-            "latest_race_id": "202606050310",
-            "progress_pct": 4.0,
-            "multiplier": 0.2,
-            "profit": -800,
-            "recent": [
-              {
-                "race_id": "202606050305",
-                "race_num": "5R",
-                "race_name": "2歳新馬",
-                "label": "5R 2歳新馬",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202606050306",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202606050309",
-                "race_num": "9R",
-                "race_name": "黒松賞",
-                "label": "9R 黒松賞",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 200,
                 "hit": false,
                 "hits_detail": []
               }
@@ -3359,6 +3292,127 @@ window.K18_DATA = {
                 "return": 0,
                 "delta": -100,
                 "balance": 10,
+                "hit": false,
+                "hits_detail": []
+              }
+            ]
+          },
+          {
+            "ymd": "20261212",
+            "track": "中山",
+            "category": "JRA",
+            "init_balance": 1000,
+            "target_balance": 5000,
+            "balance": 0,
+            "peak_balance": 1000,
+            "status": "bust",
+            "races_bet": 4,
+            "races_skipped": 7,
+            "races_scheduled": 12,
+            "hits": 0,
+            "total_stake": 1000,
+            "total_return": 0,
+            "cleared_at": null,
+            "history": [
+              {
+                "race_id": "202606050305",
+                "race_num": "5R",
+                "race_name": "2歳新馬",
+                "label": "5R 2歳新馬",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050306",
+                "race_num": "6R",
+                "race_name": "2歳新馬",
+                "label": "6R 2歳新馬",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050309",
+                "race_num": "9R",
+                "race_name": "黒松賞",
+                "label": "9R 黒松賞",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 200,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050311",
+                "race_num": "11R",
+                "race_name": "常総S",
+                "label": "11R 常総S",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": []
+              }
+            ],
+            "latest_race_id": "202606050311",
+            "progress_pct": 0.0,
+            "multiplier": 0.0,
+            "profit": -1000,
+            "recent": [
+              {
+                "race_id": "202606050305",
+                "race_num": "5R",
+                "race_name": "2歳新馬",
+                "label": "5R 2歳新馬",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050306",
+                "race_num": "6R",
+                "race_name": "2歳新馬",
+                "label": "6R 2歳新馬",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050309",
+                "race_num": "9R",
+                "race_name": "黒松賞",
+                "label": "9R 黒松賞",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 200,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050311",
+                "race_num": "11R",
+                "race_name": "常総S",
+                "label": "11R 常総S",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 0,
                 "hit": false,
                 "hits_detail": []
               }
@@ -3559,63 +3613,6 @@ window.K18_DATA = {
           {
             "ymd": "20261212",
             "date_disp": "2026.12.12",
-            "track": "中山",
-            "category": "JRA",
-            "status": "active",
-            "tone_badge": "マイナス終了",
-            "headline": "📊【2026.12.12 中山】振り返りレポート｜残高¥200（0.20倍・最高¥1,000）",
-            "lead": "本日の中山（中央(JRA)）は参戦3R（的中0R・見送り7R）で残高¥200（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-            "highlight": "本日は的中レースに恵まれず、最終参戦の 9R 黒松賞（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-            "balance": 200,
-            "peak_balance": 1000,
-            "multiplier": 0.2,
-            "races_bet": 3,
-            "races_skipped": 7,
-            "hits": 0,
-            "timeline": [
-              {
-                "race_id": "202606050305",
-                "race_num": "5R",
-                "race_name": "2歳新馬",
-                "label": "5R 2歳新馬",
-                "stake": 400,
-                "return": 0,
-                "delta": -400,
-                "balance": 600,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202606050306",
-                "race_num": "6R",
-                "race_name": "2歳新馬",
-                "label": "6R 2歳新馬",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 400,
-                "hit": false,
-                "hits_detail": []
-              },
-              {
-                "race_id": "202606050309",
-                "race_num": "9R",
-                "race_name": "黒松賞",
-                "label": "9R 黒松賞",
-                "stake": 200,
-                "return": 0,
-                "delta": -200,
-                "balance": 200,
-                "hit": false,
-                "hits_detail": []
-              }
-            ],
-            "latest_race_id": "202606050310"
-          },
-          {
-            "ymd": "20261212",
-            "date_disp": "2026.12.12",
             "track": "中京",
             "category": "JRA",
             "status": "bust",
@@ -3695,6 +3692,75 @@ window.K18_DATA = {
               }
             ],
             "latest_race_id": "202607040310"
+          },
+          {
+            "ymd": "20261212",
+            "date_disp": "2026.12.12",
+            "track": "中山",
+            "category": "JRA",
+            "status": "bust",
+            "tone_badge": "資金尽き",
+            "headline": "📝【2026.12.12 中山】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+            "lead": "本日の中山（中央(JRA)）は参戦4R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+            "highlight": "本日は的中レースに恵まれず、最終参戦の 11R 常総S（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+            "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+            "balance": 0,
+            "peak_balance": 1000,
+            "multiplier": 0.0,
+            "races_bet": 4,
+            "races_skipped": 7,
+            "hits": 0,
+            "timeline": [
+              {
+                "race_id": "202606050305",
+                "race_num": "5R",
+                "race_name": "2歳新馬",
+                "label": "5R 2歳新馬",
+                "stake": 400,
+                "return": 0,
+                "delta": -400,
+                "balance": 600,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050306",
+                "race_num": "6R",
+                "race_name": "2歳新馬",
+                "label": "6R 2歳新馬",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 400,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050309",
+                "race_num": "9R",
+                "race_name": "黒松賞",
+                "label": "9R 黒松賞",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 200,
+                "hit": false,
+                "hits_detail": []
+              },
+              {
+                "race_id": "202606050311",
+                "race_num": "11R",
+                "race_name": "常総S",
+                "label": "11R 常総S",
+                "stake": 200,
+                "return": 0,
+                "delta": -200,
+                "balance": 0,
+                "hit": false,
+                "hits_detail": []
+              }
+            ],
+            "latest_race_id": "202606050311"
           },
           {
             "ymd": "20261212",
@@ -12516,63 +12582,6 @@ window.K18_DATA = {
       {
         "ymd": "20261212",
         "date_disp": "2026.12.12",
-        "track": "中山",
-        "category": "JRA",
-        "status": "active",
-        "tone_badge": "マイナス終了",
-        "headline": "📊【2026.12.12 中山】振り返りレポート｜残高¥200（0.20倍・最高¥1,000）",
-        "lead": "本日の中山（中央(JRA)）は参戦3R（的中0R・見送り7R）で残高¥200（最高¥1,000）。期待値基準を満たすレースに絞りつつも、あと一歩噛み合わない展開となりました。",
-        "highlight": "本日は的中レースに恵まれず、最終参戦の 9R 黒松賞（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
-        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
-        "balance": 200,
-        "peak_balance": 1000,
-        "multiplier": 0.2,
-        "races_bet": 3,
-        "races_skipped": 7,
-        "hits": 0,
-        "timeline": [
-          {
-            "race_id": "202606050305",
-            "race_num": "5R",
-            "race_name": "2歳新馬",
-            "label": "5R 2歳新馬",
-            "stake": 400,
-            "return": 0,
-            "delta": -400,
-            "balance": 600,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202606050306",
-            "race_num": "6R",
-            "race_name": "2歳新馬",
-            "label": "6R 2歳新馬",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 400,
-            "hit": false,
-            "hits_detail": []
-          },
-          {
-            "race_id": "202606050309",
-            "race_num": "9R",
-            "race_name": "黒松賞",
-            "label": "9R 黒松賞",
-            "stake": 200,
-            "return": 0,
-            "delta": -200,
-            "balance": 200,
-            "hit": false,
-            "hits_detail": []
-          }
-        ],
-        "latest_race_id": "202606050310"
-      },
-      {
-        "ymd": "20261212",
-        "date_disp": "2026.12.12",
         "track": "中京",
         "category": "JRA",
         "status": "bust",
@@ -12652,6 +12661,75 @@ window.K18_DATA = {
           }
         ],
         "latest_race_id": "202607040310"
+      },
+      {
+        "ymd": "20261212",
+        "date_disp": "2026.12.12",
+        "track": "中山",
+        "category": "JRA",
+        "status": "bust",
+        "tone_badge": "資金尽き",
+        "headline": "📝【2026.12.12 中山】厳しく資金尽き（¥0）｜最高¥1,000からの敗因検証",
+        "lead": "本日の中山（中央(JRA)）は参戦4R（的中0R）と波に乗れず、最終的に軍資金が尽きました（最高到達¥1,000）。不的中も隠さず正直に振り返り、翌日の¥1,000リセットで巻き返しを図ります。",
+        "highlight": "本日は的中レースに恵まれず、最終参戦の 11R 常総S（賭¥200）も不的中。次開催日のリセット¥1,000でリベンジを狙います。",
+        "takeaway": "オッズの歪みを狙った中穴軸が惜しくも不発。データ蓄積＆週次再学習で精度をさらに磨きます。",
+        "balance": 0,
+        "peak_balance": 1000,
+        "multiplier": 0.0,
+        "races_bet": 4,
+        "races_skipped": 7,
+        "hits": 0,
+        "timeline": [
+          {
+            "race_id": "202606050305",
+            "race_num": "5R",
+            "race_name": "2歳新馬",
+            "label": "5R 2歳新馬",
+            "stake": 400,
+            "return": 0,
+            "delta": -400,
+            "balance": 600,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050306",
+            "race_num": "6R",
+            "race_name": "2歳新馬",
+            "label": "6R 2歳新馬",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 400,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050309",
+            "race_num": "9R",
+            "race_name": "黒松賞",
+            "label": "9R 黒松賞",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 200,
+            "hit": false,
+            "hits_detail": []
+          },
+          {
+            "race_id": "202606050311",
+            "race_num": "11R",
+            "race_name": "常総S",
+            "label": "11R 常総S",
+            "stake": 200,
+            "return": 0,
+            "delta": -200,
+            "balance": 0,
+            "hit": false,
+            "hits_detail": []
+          }
+        ],
+        "latest_race_id": "202606050311"
       },
       {
         "ymd": "20261212",
@@ -400931,7 +401009,7 @@ window.K18_DATA = {
           "kinryo": "58.0",
           "jockey": "横山琉",
           "horse_weight": "462 (+6)",
-          "odds": 5.1,
+          "odds": 5.2,
           "pop_rank": 2,
           "mark": "○",
           "ai_score": 21.92,
@@ -400991,7 +401069,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 2
+          "pop": 2,
+          "finish_pos": "2"
         },
         {
           "waku": 3,
@@ -401071,8 +401150,8 @@ window.K18_DATA = {
           "kinryo": "58.0",
           "jockey": "田辺",
           "horse_weight": "488 (+2)",
-          "odds": 49.2,
-          "pop_rank": 11,
+          "odds": 39.6,
+          "pop_rank": 12,
           "mark": "",
           "ai_score": 6.43,
           "ai_index": 35.0,
@@ -401133,7 +401212,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 10
+          "pop": 10,
+          "finish_pos": "4"
         },
         {
           "waku": 4,
@@ -401143,7 +401223,7 @@ window.K18_DATA = {
           "kinryo": "56.0",
           "jockey": "木幡巧",
           "horse_weight": "450 (0)",
-          "odds": 15.0,
+          "odds": 13.7,
           "pop_rank": 5,
           "mark": "",
           "ai_score": 9.6,
@@ -401205,7 +401285,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 5
+          "pop": 5,
+          "finish_pos": "3"
         },
         {
           "waku": 5,
@@ -401277,7 +401358,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "1"
         },
         {
           "waku": 5,
@@ -401287,8 +401369,8 @@ window.K18_DATA = {
           "kinryo": "55.0",
           "jockey": "柴田大",
           "horse_weight": "436 (+6)",
-          "odds": 21.0,
-          "pop_rank": 7,
+          "odds": 26.0,
+          "pop_rank": 8,
           "mark": "",
           "ai_score": 7.78,
           "ai_index": 35.0,
@@ -401349,7 +401431,8 @@ window.K18_DATA = {
               "jra": true
             }
           ],
-          "pop": 7
+          "pop": 7,
+          "finish_pos": "5"
         },
         {
           "waku": 6,
@@ -403178,23 +403261,67 @@ window.K18_DATA = {
           }
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "09",
+        "05",
+        "08"
+      ],
+      "finish_positions": {
+        "09": "1",
+        "05": "2",
+        "08": "3",
+        "07": "4",
+        "10": "5"
+      },
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "09": 190
+        },
+        "fukusho": {
+          "09": 120,
+          "05": 150,
+          "08": 260
+        },
+        "wakuren": {
+          "03-05": 560
+        },
+        "wakutan": {},
+        "umaren": {
+          "05-09": 670
+        },
+        "wide": {
+          "05-09": 290,
+          "08-09": 580,
+          "05-08": 680
+        },
+        "umatan": {
+          "09-05": 810
+        },
+        "sanrenpuku": {
+          "05-08-09": 2470
+        },
+        "sanrentan": {
+          "09-05-08": 5900
+        }
+      },
+      "tansho_payout": {
+        "09": 190
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
         "label": "合計 ¥200（残高¥200から投資｜通常予想と同じ買い目）",
         "tickets": [],
         "stake": 200,
-        "balance_before": 200
+        "return": 0,
+        "balance_before": 200,
+        "balance_after": 0
       },
       "confidence_rank": {
         "rank": "A",
