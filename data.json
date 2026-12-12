@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026.12.12 16:23 JST",
+  "generated_at": "2026.12.12 16:24 JST",
   "summary": {
     "total_races": 383,
-    "settled_races": 363,
-    "bet_races": 176,
+    "settled_races": 364,
+    "bet_races": 177,
     "skipped_races": 187,
-    "pending_races": 20,
+    "pending_races": 19,
     "hits": 57,
     "plus_races": 25,
-    "hit_rate": 32.4,
-    "invest": 120800,
+    "hit_rate": 32.2,
+    "invest": 121800,
     "return": 79620,
-    "profit": -41180,
-    "roi": 65.9,
+    "profit": -42180,
+    "roi": 65.4,
     "tansho_roi": 53.3,
     "tansho_hits": 15
   },
@@ -20,12 +20,12 @@
     "ymd": "20261212",
     "label": "12/12",
     "is_today": true,
-    "races": 20,
+    "races": 21,
     "hits": 2,
-    "invest": 18000,
+    "invest": 19000,
     "return": 2070,
-    "profit": -15930,
-    "roi": 11.5
+    "profit": -16930,
+    "roi": 10.9
   },
   "top_hits": [
     {
@@ -142,14 +142,14 @@
   ],
   "category_stats": {
     "JRA": {
-      "races": 90,
+      "races": 91,
       "skipped": 16,
       "hits": 23,
-      "hit_rate": 25.6,
-      "invest": 60000,
+      "hit_rate": 25.3,
+      "invest": 61000,
       "return": 39990,
-      "profit": -20010,
-      "roi": 66.6
+      "profit": -21010,
+      "roi": 65.6
     },
     "NAR": {
       "races": 86,
@@ -2340,6 +2340,12 @@
       "cum_roi": 65.9,
       "cum_profit": -41180,
       "tooltip": "#363 2026.12.12 (土) 高知3R｜累積回収率 65.9%（収支 -41,180円）"
+    },
+    {
+      "label": "中山12R",
+      "cum_roi": 65.4,
+      "cum_profit": -42180,
+      "tooltip": "#364 2026.12.12 (土) 中山12R｜累積回収率 65.4%（収支 -42,180円）"
     }
   ],
   "daily_series": [
@@ -2418,10 +2424,10 @@
     {
       "ymd": "20261212",
       "label": "12/12",
-      "day_roi": 11.5,
-      "cum_roi": 65.9,
-      "cum_profit": -41180,
-      "tooltip": "12/12｜単日 11.5% / 累積 65.9%（2/40R的中）"
+      "day_roi": 10.9,
+      "cum_roi": 65.4,
+      "cum_profit": -42180,
+      "tooltip": "12/12｜単日 10.9% / 累積 65.4%（2/41R的中）"
     }
   ],
   "track_stats": [
@@ -2446,11 +2452,11 @@
     {
       "name": "中山",
       "category": "JRA",
-      "races": 35,
+      "races": 36,
       "hits": 8,
-      "invest": 18000,
+      "invest": 19000,
       "return": 17830,
-      "roi": 99.1
+      "roi": 93.8
     },
     {
       "name": "中京",
@@ -2541,9 +2547,9 @@
     {
       "name": "3連複",
       "hits": 16,
-      "invest": 27900,
+      "invest": 28200,
       "return": 31490,
-      "roi": 112.9
+      "roi": 111.7
     }
   ],
   "track_challenge": {
@@ -2910,7 +2916,7 @@
             "hits_detail": []
           }
         ],
-        "latest_race_id": "202606050311",
+        "latest_race_id": "202606050312",
         "progress_pct": 0.0,
         "multiplier": 0.0,
         "profit": -1000,
@@ -3449,7 +3455,7 @@
                 "hits_detail": []
               }
             ],
-            "latest_race_id": "202606050311",
+            "latest_race_id": "202606050312",
             "progress_pct": 0.0,
             "multiplier": 0.0,
             "profit": -1000,
@@ -3860,7 +3866,7 @@
                 "hits_detail": []
               }
             ],
-            "latest_race_id": "202606050311"
+            "latest_race_id": "202606050312"
           },
           {
             "ymd": "20261212",
@@ -12843,7 +12849,7 @@
             "hits_detail": []
           }
         ],
-        "latest_race_id": "202606050311"
+        "latest_race_id": "202606050312"
       },
       {
         "ymd": "20261212",
@@ -412739,8 +412745,8 @@
           "kinryo": "56.0",
           "jockey": "石川",
           "horse_weight": "516 (+10)",
-          "odds": 38.8,
-          "pop_rank": 5,
+          "odds": 51.4,
+          "pop_rank": 9,
           "mark": "△",
           "ai_score": 11.54,
           "ai_index": 35.0,
@@ -412799,7 +412805,8 @@
               "jra": true
             }
           ],
-          "pop": 9
+          "pop": 9,
+          "finish_pos": "4"
         },
         {
           "waku": 1,
@@ -413019,8 +413026,8 @@
           "kinryo": "57.0",
           "jockey": "マーカンド",
           "horse_weight": "478 (-4)",
-          "odds": 81.5,
-          "pop_rank": 9,
+          "odds": 104.7,
+          "pop_rank": 11,
           "mark": "",
           "ai_score": 4.43,
           "ai_index": 35.0,
@@ -413081,7 +413088,8 @@
               "jra": true
             }
           ],
-          "pop": 11
+          "pop": 11,
+          "finish_pos": "3"
         },
         {
           "waku": 3,
@@ -413375,7 +413383,7 @@
           "kinryo": "57.0",
           "jockey": "戸崎圭",
           "horse_weight": "504 (-2)",
-          "odds": 1.8,
+          "odds": 1.7,
           "pop_rank": 1,
           "mark": "◎",
           "ai_score": 54.4,
@@ -413437,7 +413445,8 @@
               "jra": true
             }
           ],
-          "pop": 1
+          "pop": 1,
+          "finish_pos": "2"
         },
         {
           "waku": 6,
@@ -413447,8 +413456,8 @@
           "kinryo": "58.0",
           "jockey": "大野",
           "horse_weight": "490 (-2)",
-          "odds": 174.1,
-          "pop_rank": 15,
+          "odds": 180.3,
+          "pop_rank": 13,
           "mark": "",
           "ai_score": 2.32,
           "ai_index": 35.0,
@@ -413507,7 +413516,8 @@
               "jra": true
             }
           ],
-          "pop": 14
+          "pop": 14,
+          "finish_pos": "5"
         },
         {
           "waku": 6,
@@ -413805,8 +413815,8 @@
           "kinryo": "57.0",
           "jockey": "荻野極",
           "horse_weight": "496 (+4)",
-          "odds": 10.7,
-          "pop_rank": 2,
+          "odds": 8.3,
+          "pop_rank": 3,
           "mark": "○",
           "ai_score": 30.8,
           "ai_index": 61.4,
@@ -413867,7 +413877,8 @@
               "jra": true
             }
           ],
-          "pop": 4
+          "pop": 4,
+          "finish_pos": "1"
         }
       ],
       "has_full_runners": true,
@@ -415269,16 +415280,58 @@
           }
         }
       ],
-      "settled": false,
+      "settled": true,
       "cancelled": false,
-      "top3": [],
-      "finish_positions": {},
-      "invest": 0,
+      "top3": [
+        "16",
+        "10",
+        "05"
+      ],
+      "finish_positions": {
+        "16": "1",
+        "10": "2",
+        "05": "3",
+        "01": "4",
+        "11": "5"
+      },
+      "invest": 1000,
       "return": 0,
       "hit": false,
       "hits": [],
-      "payouts": {},
-      "tansho_payout": null,
+      "payouts": {
+        "tansho": {
+          "16": 830
+        },
+        "fukusho": {
+          "16": 240,
+          "10": 120,
+          "05": 1250
+        },
+        "wakuren": {
+          "05-08": 320
+        },
+        "wakutan": {},
+        "umaren": {
+          "10-16": 490
+        },
+        "wide": {
+          "10-16": 330,
+          "05-16": 4500,
+          "05-10": 1770
+        },
+        "umatan": {
+          "16-10": 1700
+        },
+        "sanrenpuku": {
+          "05-10-16": 6610
+        },
+        "sanrentan": {
+          "16-10-05": 39600
+        }
+      },
+      "tansho_payout": {
+        "16": 830
+      },
       "challenge_pick": {
         "mode": "normal",
         "strategy": "通常EVハイブリッド",
