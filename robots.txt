@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://k18ailab-ops.github.io/sitemap.xml

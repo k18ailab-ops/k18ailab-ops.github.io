@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WIN5・LOTO5 払戻＆予想詳細｜競馬AIラボ</title>
+  <meta name="description" content="競馬AIラボ（Hybrid AI v3.8）による中央WIN5・地方オッズパークLOTO5の公式払戻金・総当選口数（票数）・発売金額・キャリーオーバー・5レース完全内訳。不的中・見送りも含めた正直検証レポートです。" />
+  <link rel="icon" type="image/png" href="./k18_icon.png?v=202612080952" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="競馬AIラボ（K18AIラボ / K18AILab）" />
+  <meta property="og:title" content="WIN5・LOTO5 払戻＆予想詳細｜競馬AIラボ" />
+  <meta property="og:description" content="Hybrid AI v3.8による中央WIN5・地方オッズパークLOTO5の払戻・予想詳細。不的中・見送りも含めた正直検証。" />
+  <meta property="og:url" content="https://k18ailab-ops.github.io/five_detail.html" />
+  <meta property="og:image" content="https://k18ailab-ops.github.io/k18_x_header.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@K18AILab" />
+  <meta name="twitter:title" content="WIN5・LOTO5 払戻＆予想詳細｜競馬AIラボ" />
+  <meta name="twitter:description" content="Hybrid AI v3.8によるWIN5・LOTO5の払戻・予想詳細。不的中・見送りも含めた正直検証。" />
+  <meta name="twitter:image" content="https://k18ailab-ops.github.io/k18_x_header.png" />
+  <link rel="canonical" href="https://k18ailab-ops.github.io/five_detail.html" />
+  <link rel="stylesheet" href="./style.css?v=20261220011443" />
+  <link rel="stylesheet" href="./style_v2.css?v=20261220011443" />
+  <style>
+    .fd-wrap { padding: 26px 0 60px; }
+    .fd-crumb {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .fd-back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.15s;
+    }
+    .fd-back-btn:hover { border-color: var(--blue); color: var(--blue); }
+
+    .fd-hero {
+      background: linear-gradient(135deg, #0b1220 0%, #162238 60%, #1e293b 100%);
+      color: #f8fafc;
+      border-radius: 16px;
+      padding: 24px 26px;
+      border: 1px solid rgba(251, 191, 36, 0.25);
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(11, 18, 32, 0.16);
+    }
+    .fd-hero.perfect {
+      border: 2px solid #f59e0b;
+      box-shadow: 0 12px 32px rgba(245, 158, 11, 0.22);
+    }
+    .fd-hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .fd-hero-badges { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .fd-hero-title { margin: 0; font-size: 24px; font-weight: 900; color: #fff; line-height: 1.3; }
+    .fd-hero-sub { font-size: 12.5px; color: #94a3b8; margin-top: 4px; }
+
+    .fd-payout-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .fd-stat-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 13px 15px;
+    }
+    .fd-stat-box.highlight-gold {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(251, 191, 36, 0.1));
+      border-color: rgba(251, 191, 36, 0.55);
+    }
+    .fd-stat-lbl {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-bottom: 4px;
+    }
+    .fd-stat-val {
+      display: block;
+      font-size: 22px;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.2;
+    }
+    .fd-stat-val.gold { color: #fde047; }
+    .fd-stat-val.pos { color: #34d399; }
+    .fd-stat-val.neg { color: #fda4af; }
+    .fd-stat-note {
+      display: block;
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 4px;
+    }
+
+    .fd-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 12.5px;
+      color: #cbd5e1;
+    }
+    .fd-meta-strip strong { color: #fff; font-weight: 800; }
+
+    .fd-section-title {
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--ink);
+      margin: 22px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .fd-legs-table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .fd-legs-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+    }
+    .fd-legs-table th {
+      background: #f8fafc;
+      color: var(--text-sub);
+      font-size: 11.5px;
+      font-weight: 800;
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .fd-legs-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 13px;
+      vertical-align: middle;
+    }
+    .fd-legs-table tr:last-child td { border-bottom: none; }
+    .fd-legs-table tr.hit { background: #f0fdf7; }
+    .fd-legs-table tr.miss { background: #fff; }
+    .fd-leg-badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 900;
+      background: var(--ink);
+      color: #fde68a;
+    }
+    .fd-picks-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .fd-result-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .fd-result-pill.hit { background: #dcfce7; color: #047857; }
+    .fd-result-pill.miss { background: #f1f5f9; color: #64748b; }
+    .fd-result-pill.pending { background: var(--blue-soft); color: var(--blue); }
+
+    .fd-other-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 10px;
+    }
+    .fd-other-card {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--ink);
+      transition: all 0.14s;
+    }
+    .fd-other-card:hover { border-color: var(--blue); transform: translateY(-2px); }
+    .fd-other-card.active { border: 2px solid var(--ink); background: #f8fafc; }
+    .fd-other-card.perfect { border-color: #f59e0b; background: #fffdf2; }
+    .fd-other-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 11px; }
+    .fd-other-title { font-size: 13.5px; font-weight: 900; }
+    .fd-other-pay { font-size: 12px; font-weight: 800; color: var(--text-sub); }
+    .fd-other-pay.gold { color: #b45309; }
+
+    .fd-cnt-group {
+      display: inline-flex;
+      gap: 3px;
+      background: #f1f5f9;
+      padding: 2px;
+      border-radius: 8px;
+    }
+    .fd-cnt-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .fd-cnt-btn.active {
+      background: var(--ink);
+      color: #fde68a;
+    }
+    .fd-cnt-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+    @media (max-width: 860px) {
+      .fd-payout-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .fd-payout-grid { grid-template-columns: 1fr; }
+      .fd-hero-title { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-emblem" src="./k18_icon.png?v=202612080952" alt="K18 競馬AIラボ" width="40" height="40" style="border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px rgba(245,185,55,0.65);" />
+        <div class="brand-text">
+          <span class="brand-name">競馬AIラボ</span>
+          <span class="brand-sub">WIN5・LOTO5 払戻＆予想詳細</span>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html#win5-loto5" class="nav-link">WIN5/LOTO5一覧</a>
+        <a href="index.html#track-challenge" class="nav-link">5,000円挑戦</a>
+        <a href="index.html#race-viewer" class="nav-link">出馬表</a>
+        <a href="index.html#performance" class="nav-link">回収率</a>
+      </nav>
+      <div class="header-meta">
+        <span class="update-badge" id="lastUpdatedBadge">読込中...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container fd-wrap">
+    <div class="fd-crumb">
+      <a class="fd-back-btn" href="index.html#win5-loto5">← トップページの WIN5 / LOTO5 一覧へ戻る</a>
+      <span class="rv-date" id="fdSourceNote"></span>
+    </div>
+
+    <div id="fdMain">
+      <div class="empty-box">払戻・詳細データを読み込み中です...</div>
+    </div>
+
+    <h2 class="fd-section-title">📋 他の WIN5・LOTO5 開催回を見る</h2>
+    <div class="fd-other-grid" id="fdOtherList"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>競馬AIラボ</strong> — 中央JRA＋地方オッズパーク AIデータ分析（全的中・不的中・公式払戻を公開）
+      </div>
+      <div class="footer-note">
+        ※本サイトはAI分析結果の公開であり、的中や利益を保証するものではありません。馬券購入は自己責任でお願いします（20歳未満の購入不可）。
+      </div>
+    </div>
+  </footer>
+
+  <script src="./data.js?v=20261220011443"></script>
+  <script>
+    (function () {
+      function esc(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+      function fmtYen(n) {
+        return '¥' + Number(n || 0).toLocaleString('ja-JP');
+      }
+      function fmtSignedYen(n) {
+        const v = Number(n || 0);
+        return (v >= 0 ? '+¥' : '-¥') + Math.abs(v).toLocaleString('ja-JP');
+      }
+      async function loadData() {
+        try {
+          const res = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
+          if (res.ok) return await res.json();
+        } catch (e) {}
+        if (window.K18_SITE_DATA) return window.K18_SITE_DATA;
+        throw new Error('データの読み込みに失敗しました');
+      }
+
+      let currentData = null;
+      let baseTicket = null;
+      let currentMode = 'auto'; // 'auto' | number | 'custom'
+      let customCounts = [1, 1, 1, 1, 1];
+
+      function computeCountsForBudget(g, budget) {
+        const legs = g.legs || [];
+        if (budget === 'auto') {
+          return legs.map((lg) => Math.max(1, Number(lg.pick_count || (lg.picks || []).length || 1)));
+        }
+        const maxPts = Math.max(1, Math.min(500, parseInt(budget, 10) || 36));
+        const candsList = legs.map((lg) => (Array.isArray(lg.candidates) && lg.candidates.length ? lg.candidates : lg.picks || []).slice(0, 5));
+        const counts = candsList.map((c) => (c.length > 0 ? 1 : 0));
+        const prod = (arr) => arr.reduce((a, b) => a * Math.max(1, b), 1);
+        const sumProb = (cands, k) => {
+          let s = 0;
+          for (let i = 0; i < Math.min(k, cands.length); i++) s += Math.max(0.01, Number(cands[i].prob || 0.08));
+          return Math.min(0.96, Math.max(0.02, s));
+        };
+        while (true) {
+          const curPts = prod(counts);
+          let bestIdx = -1;
+          let bestScore = -1;
+          for (let i = 0; i < legs.length; i++) {
+            const c = counts[i];
+            if (c >= candsList[i].length || c >= 5) continue;
+            if ((curPts / Math.max(1, c)) * (c + 1) > maxPts) continue;
+            const gain = Math.log(sumProb(candsList[i], c + 1) / sumProb(candsList[i], c)) / Math.log((c + 1) / Math.max(1, c));
+            if (gain > bestScore) {
+              bestScore = gain;
+              bestIdx = i;
+            }
+          }
+          if (bestIdx === -1) break;
+          counts[bestIdx] += 1;
+        }
+        return counts;
+      }
+
+      function buildTicketFromCounts(g, counts) {
+        const legs = g.legs || [];
+        let combProb = 1.0;
+        let settledLegs = 0;
+        let hitLegs = 0;
+        const newLegs = legs.map((lg, i) => {
+          const cands = (Array.isArray(lg.candidates) && lg.candidates.length ? lg.candidates : lg.picks || []).slice(0, 5);
+          const k = Math.max(1, Math.min(cands.length || 1, counts[i] || 1));
+          const chosen = cands.slice(0, k);
+          let sp = 0;
+          chosen.forEach((h) => (sp += Math.max(0.01, Number(h.prob || 0.08))));
+          combProb *= Math.min(0.96, Math.max(0.02, sp));
+          const chosenNums = chosen.map((h) => String(h.num).padStart(2, '0'));
+          let isHit = false;
+          if (lg.settled && lg.winner) {
+            settledLegs += 1;
+            isHit = chosenNums.includes(String(lg.winner).padStart(2, '0'));
+            if (isHit) hitLegs += 1;
+          }
+          return { ...lg, picks: chosen, pick_count: k, hit: isHit, max_cands: cands.length || 1 };
+        });
+        const pts = newLegs.reduce((a, lg) => a * Math.max(1, lg.pick_count), 1);
+        const cost = pts * 100;
+        const allSettled = settledLegs === 5;
+        let status = 'pending';
+        let statusLabel = '発走待ち';
+        if (allSettled && hitLegs === 5) {
+          status = 'perfect';
+          statusLabel = '🏆 5重勝 完全的中！';
+        } else if (settledLegs > 0 && hitLegs < settledLegs) {
+          status = 'missed';
+          statusLabel = `終了（${hitLegs}/5R的中）`;
+        } else if (settledLegs > 0) {
+          status = 'alive';
+          statusLabel = `🔥 ${hitLegs}/5R突破中！`;
+        }
+        const isOff = g.official_launched === true;
+        const actualRet = isOff && status === 'perfect' ? Number(g.official_payout || 0) : 0;
+        const profit = isOff && allSettled ? actualRet - cost : null;
+        const roiPct = isOff && allSettled && cost > 0 ? Math.round((actualRet / cost) * 1000) / 10 : null;
+        return {
+          ...g,
+          points: pts,
+          cost,
+          est_hit_prob_pct: Math.round(combProb * 10000) / 100,
+          settled_legs: settledLegs,
+          hit_legs: hitLegs,
+          status,
+          status_label: statusLabel,
+          actual_return: actualRet,
+          profit,
+          roi_pct: roiPct,
+          legs: newLegs,
+        };
+      }
+
+      function renderDetail(data, targetId, initialPts) {
+        currentData = data;
+        const fg = data.five_race_games || {};
+        const allGames = [...(fg.win5 || []), ...(fg.loto5 || [])];
+        allGames.sort((a, b) => (b.ymd || '').localeCompare(a.ymd || '') || (a.game_type || '').localeCompare(b.game_type || ''));
+
+        const badge = document.getElementById('lastUpdatedBadge');
+        if (badge) badge.textContent = `更新: ${data.generated_at || '-'}`;
+
+        if (!allGames.length) {
+          document.getElementById('fdMain').innerHTML = '<div class="empty-box">WIN5 / LOTO5 のデータがまだありません。</div>';
+          return;
+        }
+
+        baseTicket = allGames.find((x) => x.ticket_id === targetId) || allGames[0];
+        if (initialPts && initialPts !== 'auto' && Number.isFinite(parseInt(initialPts, 10))) {
+          currentMode = Math.max(1, Math.min(500, parseInt(initialPts, 10)));
+        } else {
+          currentMode = 'auto';
+        }
+        customCounts = computeCountsForBudget(baseTicket, currentMode);
+        renderCurrentTicket(allGames);
+      }
+
+      function renderCurrentTicket(allGames) {
+        const data = currentData;
+        const g = currentMode === 'auto' ? buildTicketFromCounts(baseTicket, computeCountsForBudget(baseTicket, 'auto')) : buildTicketFromCounts(baseTicket, customCounts);
+        const unit = g.game_type === 'WIN5' ? '票' : '口';
+        const typeCls = g.game_type === 'WIN5' ? 'jra' : 'nar';
+        const isOfficial = g.official_launched === true;
+        const isUnlaunched = g.official_launched === false;
+        const isPerfect = g.status === 'perfect' && isOfficial;
+
+        const srcNote = document.getElementById('fdSourceNote');
+        if (srcNote) {
+          srcNote.textContent = g.payout_source ? `公式配当データ元：${g.payout_source}` : '';
+        }
+
+        let officialPayDisp = '確定待ち';
+        let officialPaySub = '全5レース確定後に自動取得します';
+        let ticketsDisp = '—';
+        let ticketsSub = `総当選${unit}数`;
+
+        if (isOfficial) {
+          const pay = Number(g.official_payout || 0);
+          const tks = g.winning_tickets;
+          if (pay === 0 && tks === 0) {
+            officialPayDisp = '¥0（的中なし）';
+            officialPaySub = g.carryover_next > 0 ? `次回キャリーオーバー ${fmtYen(g.carryover_next)}` : 'キャリーオーバー発生';
+            ticketsDisp = `0${unit}`;
+            ticketsSub = '当選なし（キャリーオーバー）';
+          } else {
+            officialPayDisp = fmtYen(pay);
+            officialPaySub = `公式1${unit}あたり払戻金${g.status === 'perfect' ? '（AI的中！）' : '（AIは不的中）'}`;
+            ticketsDisp = tks !== null && tks !== undefined ? `${Number(tks).toLocaleString()}${unit}` : '—';
+            ticketsSub = `全国で ${ticketsDisp} が5重勝的中`;
+          }
+        } else if (isUnlaunched) {
+          officialPayDisp = '非発売';
+          officialPaySub = '当日はオッズパーク LOTO5 非発売開催（AI 5R参考集計）';
+          ticketsDisp = '—';
+          ticketsSub = '公式LOTO5発売なし';
+        }
+
+        const aiRetDisp = isOfficial ? fmtYen(g.actual_return || 0) : '—';
+        const aiProf = g.profit !== null && g.profit !== undefined ? g.profit : -Number(g.cost || 0);
+        const aiProfDisp = isOfficial ? fmtSignedYen(aiProf) : '対象外';
+        const aiProfCls = isOfficial ? (aiProf > 0 ? 'pos' : aiProf < 0 ? 'neg' : '') : '';
+        const aiRoiSub = isOfficial
+          ? `投資 ${fmtYen(g.cost)}（${g.points}点） / 回収率 ${Number(g.roi_pct || 0).toFixed(1)}%`
+          : `投資想定 ${fmtYen(g.cost)}（${g.points}点）`;
+
+        const metaItems = [];
+        if (g.winning_combo) {
+          metaItems.push(`<span>公式的中馬番：<strong>${esc(g.winning_combo)}</strong></span>`);
+        }
+        if (g.sales_yen !== null && g.sales_yen !== undefined) {
+          metaItems.push(`<span>発売金額：<strong>${fmtYen(g.sales_yen)}</strong></span>`);
+        }
+        if (g.sales_tickets !== null && g.sales_tickets !== undefined) {
+          metaItems.push(`<span>発売${unit}数：<strong>${Number(g.sales_tickets).toLocaleString()}${unit}</strong></span>`);
+        }
+        if (isOfficial) {
+          metaItems.push(`<span>前回CO：<strong>${fmtYen(g.carryover_prev || 0)}</strong></span>`);
+          metaItems.push(`<span>次回CO：<strong>${fmtYen(g.carryover_next || 0)}</strong></span>`);
+        }
+        metaItems.push(`<span>理論的中率：<strong>${Number(g.est_hit_prob_pct || 0).toFixed(1)}%</strong></span>`);
+
+        const raceById = {};
+        (data.races || []).forEach((r) => {
+          raceById[r.race_id] = r;
+        });
+
+        const rowsHtml = (g.legs || [])
+          .map((lg, idx) => {
+            const rowCls = lg.settled ? (lg.hit ? 'hit' : 'miss') : 'pending';
+            const picksHtml = (lg.picks || [])
+              .map((p) => {
+                const isWin = lg.settled && lg.winner === p.num;
+                const oddsTxt = p.odds ? ` (${p.odds}倍)` : '';
+                return `<span class="fg-pick ${isWin ? 'win' : ''}"><b>${esc(p.num)}</b> ${esc(p.name || '')}${esc(oddsTxt)}</span>`;
+              })
+              .join('');
+
+            let winnerName = '';
+            const fullRace = raceById[lg.race_id];
+            if (fullRace && lg.winner) {
+              const winRunner = (fullRace.runners || []).find((x) => String(x.num).padStart(2, '0') === String(lg.winner).padStart(2, '0'));
+              if (winRunner) winnerName = winRunner.name || '';
+            }
+
+            const resHtml = lg.settled
+              ? lg.hit
+                ? `<span class="fd-result-pill hit">✅ 的中｜1着 ${esc(lg.winner)} ${esc(winnerName)}</span>`
+                : `<span class="fd-result-pill miss">✕ 不的中｜1着 ${esc(lg.winner || '-')} ${esc(winnerName)}</span>`
+              : `<span class="fd-result-pill pending">発走前（${esc(lg.post_time || '-')}）</span>`;
+
+            const maxC = Math.min(5, lg.max_cands || 1);
+            const cntBtns = [1, 2, 3, 4, 5]
+              .map((n) => `<button type="button" class="fd-cnt-btn ${lg.pick_count === n ? 'active' : ''}" data-leg-idx="${idx}" data-leg-cnt="${n}" ${n > maxC ? 'disabled' : ''}>${n}頭</button>`)
+              .join('');
+
+            return `
+              <tr class="${rowCls}">
+                <td><span class="fd-leg-badge">${lg.leg_no}R目</span></td>
+                <td>
+                  <strong>${esc(lg.track)} ${esc(lg.race_num)}</strong>
+                  <div style="font-size:11.5px;color:var(--text-muted);">${esc(lg.post_time || '')}発走</div>
+                </td>
+                <td><strong>${esc(lg.race_name)}</strong></td>
+                <td><div class="fd-cnt-group">${cntBtns}</div></td>
+                <td><div class="fd-picks-inline">${picksHtml}</div></td>
+                <td>${resHtml}</td>
+              </tr>
+            `;
+          })
+          .join('');
+
+        const presets = [
+          { v: 'auto', lbl: 'AI自動', sub: '' },
+          { v: 4, lbl: '4点', sub: '¥400' },
+          { v: 8, lbl: '8点', sub: '¥800' },
+          { v: 16, lbl: '16点', sub: '¥1,600' },
+          { v: 36, lbl: '36点', sub: '¥3,600' },
+          { v: 72, lbl: '72点', sub: '¥7,200' },
+          { v: 108, lbl: '108点', sub: '¥10,800' },
+        ];
+        const presetHtml = presets
+          .map((p) => `<button type="button" class="five-budget-btn ${String(currentMode) === String(p.v) ? 'active' : ''}" data-fd-budget="${p.v}">${p.lbl}${p.sub ? `<span>${p.sub}</span>` : ''}</button>`)
+          .join('');
+
+        document.title = `${g.date_disp} ${g.label} 払戻＆詳細｜競馬AIラボ`;
+        document.getElementById('fdMain').innerHTML = `
+          <div class="five-budget-bar" role="group" aria-label="点数上限のカスタマイズ">
+            <span class="five-budget-lbl">点数シミュレーション:</span>
+            <div class="five-budget-btns">${presetHtml}</div>
+            <div class="five-budget-custom">
+              <label for="fdBudgetInput">自由指定</label>
+              <input type="number" id="fdBudgetInput" min="1" max="500" step="1" placeholder="例: 24" value="${typeof currentMode === 'number' ? currentMode : ''}" />
+              <span>点</span>
+              <button type="button" id="fdBudgetApply" class="five-budget-apply">適用</button>
+            </div>
+          </div>
+
+          <section class="fd-hero ${isPerfect ? 'perfect' : ''}">
+            <div class="fd-hero-top">
+              <div>
+                <div class="fd-hero-badges">
+                  <span class="ch-cat ${typeCls}">${esc(g.game_type)}</span>
+                  <span class="rv-date" style="color:#cbd5e1;">${esc(g.date_disp)}</span>
+                  <span class="fg-status ${esc(g.status)}">${esc(g.status_label)}</span>
+                </div>
+                <h1 class="fd-hero-title">${esc(g.label)}</h1>
+                <div class="fd-hero-sub">フォーメーション ${g.legs.map((x) => x.pick_count).join(' × ')} ＝ <strong>${g.points}点（投資 ${fmtYen(g.cost)}）</strong>｜的中レース ${g.hit_legs}/${g.settled_legs || 5}R</div>
+              </div>
+            </div>
+
+            <div class="fd-payout-grid">
+              <div class="fd-stat-box highlight-gold">
+                <span class="fd-stat-lbl">公式払戻金（1${unit}あたり）</span>
+                <strong class="fd-stat-val gold">${esc(officialPayDisp)}</strong>
+                <span class="fd-stat-note">${esc(officialPaySub)}</span>
+              </div>
+              <div class="fd-stat-box">
+                <span class="fd-stat-lbl">総当選${unit}数（何${unit}的中？）</span>
+                <strong class="fd-stat-val">${esc(ticketsDisp)}</strong>
+                <span class="fd-stat-note">${esc(ticketsSub)}</span>
+              </div>
+              <div class="fd-stat-box">
+                <span class="fd-stat-lbl">AI 払戻金</span>
+                <strong class="fd-stat-val ${isPerfect ? 'gold' : ''}">${esc(aiRetDisp)}</strong>
+                <span class="fd-stat-note">${isPerfect ? '🏆 5重勝 完全的中！' : isOfficial ? 'AI買い目は不的中（払戻 ¥0）' : '—'}</span>
+              </div>
+              <div class="fd-stat-box">
+                <span class="fd-stat-lbl">AI 収支</span>
+                <strong class="fd-stat-val ${aiProfCls}">${esc(aiProfDisp)}</strong>
+                <span class="fd-stat-note">${esc(aiRoiSub)}</span>
+              </div>
+            </div>
+
+            <div class="fd-meta-strip">
+              ${metaItems.join('')}
+            </div>
+          </section>
+
+          <h2 class="fd-section-title">🎯 対象5レース AI選出馬＆頭数カスタム（1R〜5Rごとに自由調整可能）</h2>
+          <div class="fd-legs-table-wrap">
+            <table class="fd-legs-table">
+              <thead>
+                <tr>
+                  <th>順</th>
+                  <th>競馬場・R</th>
+                  <th>レース名</th>
+                  <th>選出頭数</th>
+                  <th>AI選出馬（フォーメーション）</th>
+                  <th>1着結果・判定</th>
+                </tr>
+              </thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+          </div>
+        `;
+
+        // 予算プリセット・自由入力・各R頭数調整のイベント登録
+        document.querySelectorAll('[data-fd-budget]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const v = btn.dataset.fdBudget;
+            currentMode = v === 'auto' ? 'auto' : Math.max(1, Math.min(500, parseInt(v, 10)));
+            customCounts = computeCountsForBudget(baseTicket, currentMode);
+            renderCurrentTicket(allGames);
+          });
+        });
+        document.getElementById('fdBudgetApply')?.addEventListener('click', () => {
+          const n = parseInt(document.getElementById('fdBudgetInput')?.value || '', 10);
+          if (!Number.isFinite(n) || n < 1) return;
+          currentMode = Math.min(500, n);
+          customCounts = computeCountsForBudget(baseTicket, currentMode);
+          renderCurrentTicket(allGames);
+        });
+        document.querySelectorAll('.fd-cnt-btn[data-leg-idx]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = parseInt(btn.dataset.legIdx, 10);
+            const cnt = parseInt(btn.dataset.legCnt, 10);
+            if (!Number.isFinite(idx) || !Number.isFinite(cnt)) return;
+            currentMode = 'custom';
+            customCounts[idx] = cnt;
+            renderCurrentTicket(allGames);
+          });
+        });
+
+        // 他の開催回一覧
+        document.getElementById('fdOtherList').innerHTML = allGames
+          .map((item) => {
+            const u = item.game_type === 'WIN5' ? '票' : '口';
+            const activeCls = item.ticket_id === g.ticket_id ? 'active' : '';
+            const perfCls = item.status === 'perfect' ? 'perfect' : '';
+            let payLine = '発走待ち／未確定';
+            let payCls = '';
+            if (item.official_launched === true) {
+              const p = Number(item.official_payout || 0);
+              const t = item.winning_tickets;
+              const tStr = t !== null && t !== undefined ? `${Number(t).toLocaleString()}${u}` : '-';
+              payLine = p === 0 && t === 0 ? `的中なし（0${u}・CO）` : `公式払戻 ${fmtYen(p)}（${tStr}的中）`;
+              if (item.status === 'perfect') payCls = 'gold';
+            } else if (item.official_launched === false) {
+              payLine = '当日LOTO5非発売（参考）';
+            }
+            return `
+              <a class="fd-other-card ${activeCls} ${perfCls}" href="five_detail.html?id=${encodeURIComponent(item.ticket_id)}">
+                <div class="fd-other-top">
+                  <span class="ch-cat ${item.game_type === 'WIN5' ? 'jra' : 'nar'}">${esc(item.game_type)}</span>
+                  <span class="rv-date">${esc(item.date_disp)}</span>
+                  <span class="fg-status ${esc(item.status)}">${esc(item.status_label)}</span>
+                </div>
+                <div class="fd-other-title">${esc(item.label)}</div>
+                <div class="fd-other-pay ${payCls}">${esc(payLine)}</div>
+              </a>
+            `;
+          })
+          .join('');
+      }
+
+      loadData()
+        .then((data) => {
+          const params = new URLSearchParams(window.location.search);
+          renderDetail(data, params.get('id') || '', params.get('pts') || 'auto');
+        })
+        .catch((err) => {
+          document.getElementById('fdMain').innerHTML = `<div class="empty-box">読み込みエラー: ${esc(err.message)}</div>`;
+        });
+    })();
+  </script>
+  <script src="./analytics.js?v=20261220011443"></script>
+</body>
+</html>
