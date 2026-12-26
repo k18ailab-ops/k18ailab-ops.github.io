@@ -1,0 +1,11 @@
+{
+  "ymd": "20261227",
+  "updated_at": "2026-12-27T00:00:27+09:00",
+  "daily_stop_loss": {
+    "reached": false,
+    "day_profit": 0,
+    "threshold": -3000,
+    "all_remaining_skipped": false
+  },
+  "races": {}
+}
