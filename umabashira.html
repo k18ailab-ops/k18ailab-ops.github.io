@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>馬柱｜競馬AIラボ K18</title>
+<meta name="description" content="専門家7人＋所長の印つきAI馬柱。不的中も見送りも全部見せる、競馬AIラボ K18">
+<link rel="canonical" href="https://k18ailab.com/umabashira.html">
+<meta property="og:site_name" content="競馬AIラボ K18">
+<meta property="og:title" content="馬柱｜競馬AIラボ K18">
+<meta property="og:description" content="専門家7人＋所長の印つきAI馬柱。不的中も見送りも全部見せる、競馬AIラボ K18">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://k18ailab.com/umabashira.html">
+<meta property="og:image" content="https://k18ailab.com/og_k18_2027.png?v=20270101">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://k18ailab.com/og_k18_2027.png?v=20270101">
+<link rel="icon" href="favicon.ico?v=20270101" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=20270101">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=20270101">
+<link rel="stylesheet" href="style.css?v=20270103003334">
+<style>
+  .uma-head-meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12.5px;color:#40506b;margin-top:6px}
+  .uma-head-meta span{background:#eef4fc;border:1px solid #d5e3f5;border-radius:999px;padding:2px 9px;font-weight:700}
+  .pace-box{margin-top:12px;padding:10px 12px;background:#f8fbff;border:1px solid #d5e3f5;border-radius:10px}
+  .pace-title{font-size:12px;font-weight:800;color:#0a2a57;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+  .pace-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+  .pace-col{background:#fff;border:1px solid #dbe4f2;border-radius:8px;padding:6px 4px}
+  .pace-col small{display:block;font-size:10.5px;font-weight:800;color:#5b6b84;margin-bottom:4px}
+  .pace-nums{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;min-height:20px}
+  .pnum{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#0b3b7a;color:#fff;font-size:11px;font-weight:800}
+
+  .uma-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:10px 0}
+  .uma-legend{font-size:11.5px;color:#40506b;display:flex;flex-wrap:wrap;gap:6px 10px;font-weight:700}
+  .uma-legend b{color:#d92323}
+  .toggle-btn{border:1.5px solid #0b3b7a;background:#0b3b7a;color:#fff;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;cursor:pointer}
+  .toggle-btn.off{background:#fff;color:#0b3b7a}
+
+  /* 馬柱テーブル：ページ全体は375px縦積み、馬名側左固定＋印列のみ横スクロール可 */
+  .uma-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #dbe4f2;border-radius:12px;background:#fff}
+  .uma-table{width:100%;border-collapse:separate;border-spacing:0;font-size:12.5px}
+  .uma-table th{background:#0a2f63;color:#fff;padding:7px 4px;text-align:center;font-size:11px;white-space:nowrap;border-bottom:1px solid #1e4b8f}
+  .uma-table td{padding:7px 4px;border-bottom:1px solid #edf1f7;vertical-align:middle}
+  .uma-table .sticky-col{position:sticky;left:0;z-index:2;background:#fff;box-shadow:2px 0 6px rgba(10,47,99,.07)}
+  .uma-table thead .sticky-col{z-index:3;background:#0a2f63;text-align:left;padding-left:8px}
+
+  .horse-cell{display:flex;align-items:stretch;gap:6px;min-width:168px;max-width:188px;cursor:pointer}
+  .waku-bar{width:22px;flex:none;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:12px;line-height:1.1;border:1px solid rgba(0,0,0,.15)}
+  .waku-bar.cont{border-top-left-radius:0;border-top-right-radius:0;opacity:.92}
+  .w1{background:#ffffff;color:#111827}
+  .w2{background:#1f2937;color:#ffffff}
+  .w3{background:#dc2626;color:#ffffff}
+  .w4{background:#2563eb;color:#ffffff}
+  .w5{background:#facc15;color:#111827}
+  .w6{background:#16a34a;color:#ffffff}
+  .w7{background:#f97316;color:#ffffff}
+  .w8{background:#ec4899;color:#ffffff}
+
+  .h-main{min-width:0;flex:1}
+  .h-top{display:flex;align-items:baseline;gap:4px}
+  .h-num{font-weight:900;font-size:13px;color:#0a2a57}
+  .h-name{font-weight:800;font-size:13px;color:#0a2a57;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .h-tap-hint{font-size:10px;color:#6b7c99;margin-left:2px}
+  .h-ai-row{display:flex;align-items:baseline;gap:6px;margin-top:2px;flex-wrap:wrap}
+  .ai-idx{font-size:17px;font-weight:900;color:#d92323;line-height:1.1}
+  .ai-idx small{font-size:10px;font-weight:700;color:#5b6b84;margin-right:2px}
+  .odds-txt{font-size:11.5px;font-weight:700;color:#17233b}
+  .odds-txt .ai-est{font-size:10px;background:#eef4fc;color:#0b3b7a;padding:1px 4px;border-radius:4px;margin-right:2px}
+  .h-jockey{font-size:10.5px;color:#5b6b84;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  .exp-th{min-width:46px}
+  .exp-head{display:flex;flex-direction:column;align-items:center;gap:2px}
+  .exp-head img{width:34px;height:34px;border-radius:50%;object-fit:contain;background:transparent}
+  .exp-head span{font-size:9.5px;font-weight:800;line-height:1.1}
+  .exp-head .sub-pill{font-size:9px;background:#b02a6b;color:#fff;padding:1px 5px;border-radius:999px}
+  .mark-cell{text-align:center;font-size:18px;font-weight:900;min-width:46px}
+  .mark-cell.m-honmei{color:#d92323}
+  .mark-cell.m-taiko{color:#1d6fd1}
+  .mark-cell.m-tanana{color:#0a7a42}
+  .mark-cell.m-renka{color:#c2610a}
+  .mark-cell.m-none{color:#94a3b8;font-size:12px;font-weight:700}
+  .marks-hidden .exp-col{display:none}
+
+  /* 馬名タップで縦に開く前走〜4走前アコーディオン（375pxで右端切れなし折り返し対応） */
+  .detail-row{display:none;background:#f8fbff}
+  .detail-row.open{display:table-row}
+  .detail-box{position:sticky;left:0;width:calc(100vw - 26px);max-width:732px;box-sizing:border-box;padding:10px;border-left:4px solid #1d6fd1;background:#f8fbff;overflow-wrap:anywhere;word-break:break-word}
+  .detail-meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12px;color:#17233b;margin-bottom:8px;line-height:1.45}
+  .detail-meta span{max-width:100%}
+  .detail-meta span b{color:#0a2a57}
+  .past-list{display:flex;flex-direction:column;gap:6px}
+  .past-item{background:#fff;border:1px solid #dbe4f2;border-radius:8px;padding:7px 9px;font-size:12px}
+  .past-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:800;color:#0a2a57}
+  .past-rank{display:inline-block;min-width:24px;text-align:center;padding:1px 6px;border-radius:6px;background:#eef4fc;color:#0a2a57}
+  .past-rank.r1{background:#d92323;color:#fff}
+  .past-rank.r23{background:#1d6fd1;color:#fff}
+  .past-sub{font-size:11.5px;color:#5b6b84;margin-top:3px}
+</style>
+</head><body>
+<header><div class="head"><div class="logo"><img src="assets/logo_mark.png" alt="競馬AIラボ K18"></div><div><h1>競馬AIラボ K18</h1><div class="sub">KEIBA AI LABO K18</div></div>
+<a class="member" href="https://note.com/k18ailab" target="_blank" rel="noopener noreferrer">メンバーシップ</a></div>
+<p class="catch">不的中も見送りも全部見せる、AI予想の正直検証</p></header>
+<nav><div class="in"><a href="index.html">トップ</a><a href="races.html" class="on">レース一覧</a><a href="seiseki.html">成績</a><a href="gojushou.html">5重勝</a><a href="tokubetsu.html">特別企画</a></div></nav>
+<main class="wrap">
+  <p class="note" data-updated-at>更新日時: 読み込み中…</p>
+  <p style="margin:6px 0"><a href="races.html" style="font-size:13px;font-weight:700">‹ レース一覧へ戻る</a></p>
+
+  <section class="card red" id="umaHeader">
+    <p class="muted">馬柱データを読み込み中…</p>
+  </section>
+
+  <div class="uma-toolbar">
+    <div class="uma-legend">
+      <span><b>◎</b>本命</span>
+      <span><b style="color:#1d6fd1">○</b>対抗</span>
+      <span><b style="color:#0a7a42">▲</b>単穴</span>
+      <span><b style="color:#c2610a">△</b>連下</span>
+      <span><b>解説</b>=印なし解説担当</span>
+    </div>
+    <button type="button" class="toggle-btn" id="btnToggleMarks">印を隠す</button>
+  </div>
+
+  <p class="muted" style="margin:4px 2px 8px">※馬名をタップすると前走〜4走前・騎手/調教師・馬体重推移が縦に開きます。</p>
+
+  <div class="uma-scroll" id="umaTableWrap">
+    <p class="muted" style="padding:16px">読み込み中…</p>
+  </div>
+
+  <section class="card" id="umaResultCard" style="display:none;"></section>
+</main>
+<footer><div class="sns-links"><a href="https://note.com/k18ailab" target="_blank" rel="noopener noreferrer">note</a><a href="https://x.com/K18AILab" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/k18ailab/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/@k18ailab" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.tiktok.com/@k18ailab" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+<p>競馬AIラボ K18 ／ k18ailab.com</p></footer>
+<script src="data.js?v=20270103003334"></script>
+<script src="app.js?v=20270103003334"></script>
+<script src="umabashira.js?v=20270103003334"></script>
+  <script src="./analytics.js?v=20270103003334"></script>
+</body></html>

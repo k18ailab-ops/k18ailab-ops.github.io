@@ -1,0 +1,491 @@
+{
+  "updated_at": "2027-01-02T08:16:41.989345+09:00",
+  "target_ymd": "20270102",
+  "target_date": "2027.01.02(土)",
+  "site_url": "https://k18ailab-ops.github.io/",
+  "note_morning_url": "https://k18ailab-ops.github.io/note_morning.md",
+  "note_cover_image_url": "https://k18ailab-ops.github.io/note_morning_cover.png",
+  "note_title": "【2027.01.02(土) 競馬AIラボ】本日の注目3レース＆WIN5/LOTO5予想｜発走15分前に最終EV買い目公開",
+  "picks": [
+    {
+      "race_id": "202750010211",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "11R",
+      "race_name": "新春賞重賞",
+      "surface": "ダ",
+      "distance": 1870,
+      "post_time": "16:12",
+      "field_size": 8,
+      "has_odds": true,
+      "margin": 10.3,
+      "top3": [
+        {
+          "mark": "◎",
+          "horse_num": 2,
+          "horse_name": "ゴッドフェンサー",
+          "jockey_name": "吉村智洋",
+          "odds": 2.3,
+          "pred_win_prob": 0.3296,
+          "pred_top3_prob": 0.6948,
+          "horse_prev_runs": 11
+        },
+        {
+          "mark": "○",
+          "horse_num": 5,
+          "horse_name": "カンピオーネ",
+          "jockey_name": "廣瀬航",
+          "odds": 3.7,
+          "pred_win_prob": 0.2265,
+          "pred_top3_prob": 0.5919,
+          "horse_prev_runs": 12
+        },
+        {
+          "mark": "▲",
+          "horse_num": 6,
+          "horse_name": "マルカイグアス",
+          "jockey_name": "山本咲希",
+          "odds": 5.1,
+          "pred_win_prob": 0.1438,
+          "pred_top3_prob": 0.531,
+          "horse_prev_runs": 14
+        }
+      ]
+    },
+    {
+      "race_id": "202750010212",
+      "category": "NAR",
+      "track": "園田",
+      "race_num": "12R",
+      "race_name": "C1",
+      "surface": "ダ",
+      "distance": 1230,
+      "post_time": "16:45",
+      "field_size": 12,
+      "has_odds": true,
+      "margin": 7.8,
+      "top3": [
+        {
+          "mark": "◎",
+          "horse_num": 10,
+          "horse_name": "コースタルロード",
+          "jockey_name": "下原理",
+          "odds": 3.5,
+          "pred_win_prob": 0.2099,
+          "pred_top3_prob": 0.48,
+          "horse_prev_runs": 5
+        },
+        {
+          "mark": "○",
+          "horse_num": 5,
+          "horse_name": "マイネルゼーロス",
+          "jockey_name": "小谷哲平",
+          "odds": 4.9,
+          "pred_win_prob": 0.1323,
+          "pred_top3_prob": 0.3721,
+          "horse_prev_runs": 17
+        },
+        {
+          "mark": "▲",
+          "horse_num": 8,
+          "horse_name": "エルピーゾ",
+          "jockey_name": "新庄海誠",
+          "odds": 5.3,
+          "pred_win_prob": 0.1306,
+          "pred_top3_prob": 0.3782,
+          "horse_prev_runs": 22
+        }
+      ]
+    },
+    {
+      "race_id": "202745010212",
+      "category": "NAR",
+      "track": "川崎",
+      "race_num": "12R",
+      "race_name": "坊主めくり賞(C1)",
+      "surface": "ダ",
+      "distance": 2000,
+      "post_time": "17:10",
+      "field_size": 14,
+      "has_odds": true,
+      "margin": 7.1,
+      "top3": [
+        {
+          "mark": "◎",
+          "horse_num": 9,
+          "horse_name": "ミノリクン",
+          "jockey_name": "和田譲治",
+          "odds": 5.2,
+          "pred_win_prob": 0.1785,
+          "pred_top3_prob": 0.448,
+          "horse_prev_runs": 12
+        },
+        {
+          "mark": "○",
+          "horse_num": 14,
+          "horse_name": "ワタシデイイデスカ",
+          "jockey_name": "藤本現暉",
+          "odds": 7.1,
+          "pred_win_prob": 0.1076,
+          "pred_top3_prob": 0.3203,
+          "horse_prev_runs": 16
+        },
+        {
+          "mark": "▲",
+          "horse_num": 2,
+          "horse_name": "ナリノボガート",
+          "jockey_name": "町田直希",
+          "odds": 6.6,
+          "pred_win_prob": 0.1049,
+          "pred_top3_prob": 0.3024,
+          "horse_prev_runs": 19
+        }
+      ]
+    }
+  ],
+  "five_race_forecasts": {
+    "win5": [],
+    "loto5": [
+      {
+        "ticket_id": "LOTO5_20270102_園田",
+        "game_type": "LOTO5",
+        "ymd": "20270102",
+        "date_disp": "2027.01.02",
+        "label": "園田 LOTO5（8R〜12R）",
+        "points": 27,
+        "cost": 2700,
+        "est_hit_prob_pct": 2.22,
+        "settled_legs": 0,
+        "hit_legs": 0,
+        "status": "pending",
+        "status_label": "発走待ち",
+        "legs": [
+          {
+            "leg_no": 1,
+            "race_id": "202750010208",
+            "track": "園田",
+            "race_num": "8R",
+            "race_name": "今年もネット投票は楽天で賞C2一",
+            "post_time": "14:30",
+            "picks": [
+              {
+                "num": "09",
+                "name": "ベルラフィネ",
+                "mark": "◎",
+                "odds": 3.5
+              },
+              {
+                "num": "11",
+                "name": "トゥルージョワ",
+                "mark": "○",
+                "odds": 4.7
+              },
+              {
+                "num": "04",
+                "name": "サンライズマーク",
+                "mark": "▲",
+                "odds": 4.6
+              }
+            ],
+            "candidates": [
+              {
+                "num": "09",
+                "name": "ベルラフィネ",
+                "mark": "◎",
+                "odds": 3.5,
+                "prob": 0.2053
+              },
+              {
+                "num": "11",
+                "name": "トゥルージョワ",
+                "mark": "○",
+                "odds": 4.7,
+                "prob": 0.1772
+              },
+              {
+                "num": "04",
+                "name": "サンライズマーク",
+                "mark": "▲",
+                "odds": 4.6,
+                "prob": 0.1695
+              },
+              {
+                "num": "07",
+                "name": "ミヤジケリー",
+                "mark": "△",
+                "odds": 6.6,
+                "prob": 0.1367
+              },
+              {
+                "num": "10",
+                "name": "エイユーマックス",
+                "mark": "☆",
+                "odds": 5.9,
+                "prob": 0.1095
+              }
+            ],
+            "pick_count": 3,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 2,
+            "race_id": "202750010209",
+            "track": "園田",
+            "race_num": "9R",
+            "race_name": "新春 田口貫太☆来場記念3歳オープン",
+            "post_time": "15:05",
+            "picks": [
+              {
+                "num": "01",
+                "name": "ヒノエゴールド",
+                "mark": "◎",
+                "odds": 2.9
+              }
+            ],
+            "candidates": [
+              {
+                "num": "01",
+                "name": "ヒノエゴールド",
+                "mark": "◎",
+                "odds": 2.9,
+                "prob": 0.3108
+              },
+              {
+                "num": "03",
+                "name": "オリザレコルト",
+                "mark": "○",
+                "odds": 4.0,
+                "prob": 0.1991
+              },
+              {
+                "num": "07",
+                "name": "モズキングダム",
+                "mark": "▲",
+                "odds": 5.3,
+                "prob": 0.1214
+              },
+              {
+                "num": "02",
+                "name": "ブリエテーション",
+                "mark": "△",
+                "odds": 8.8,
+                "prob": 0.1056
+              },
+              {
+                "num": "06",
+                "name": "ワンライトマン",
+                "mark": "☆",
+                "odds": 7.6,
+                "prob": 0.0846
+              }
+            ],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 3,
+            "race_id": "202750010210",
+            "track": "園田",
+            "race_num": "10R",
+            "race_name": "新春 岩田康誠☆来場記念B1B2",
+            "post_time": "15:36",
+            "picks": [
+              {
+                "num": "11",
+                "name": "ジェイエルバース",
+                "mark": "◎",
+                "odds": 2.3
+              }
+            ],
+            "candidates": [
+              {
+                "num": "11",
+                "name": "ジェイエルバース",
+                "mark": "◎",
+                "odds": 2.3,
+                "prob": 0.3905
+              },
+              {
+                "num": "03",
+                "name": "サンウイキョウ",
+                "mark": "○",
+                "odds": 4.1,
+                "prob": 0.1858
+              },
+              {
+                "num": "10",
+                "name": "ゴッドアマベル",
+                "mark": "▲",
+                "odds": 4.7,
+                "prob": 0.1507
+              },
+              {
+                "num": "08",
+                "name": "スマッシュヒット",
+                "mark": "△",
+                "odds": 5.0,
+                "prob": 0.1314
+              },
+              {
+                "num": "05",
+                "name": "アジムット",
+                "mark": "☆",
+                "odds": 23.9,
+                "prob": 0.0491
+              }
+            ],
+            "pick_count": 1,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 4,
+            "race_id": "202750010211",
+            "track": "園田",
+            "race_num": "11R",
+            "race_name": "新春賞重賞",
+            "post_time": "16:12",
+            "picks": [
+              {
+                "num": "02",
+                "name": "ゴッドフェンサー",
+                "mark": "◎",
+                "odds": 2.3
+              },
+              {
+                "num": "05",
+                "name": "カンピオーネ",
+                "mark": "○",
+                "odds": 3.7
+              },
+              {
+                "num": "06",
+                "name": "マルカイグアス",
+                "mark": "▲",
+                "odds": 5.1
+              }
+            ],
+            "candidates": [
+              {
+                "num": "02",
+                "name": "ゴッドフェンサー",
+                "mark": "◎",
+                "odds": 2.3,
+                "prob": 0.3296
+              },
+              {
+                "num": "05",
+                "name": "カンピオーネ",
+                "mark": "○",
+                "odds": 3.7,
+                "prob": 0.2265
+              },
+              {
+                "num": "06",
+                "name": "マルカイグアス",
+                "mark": "▲",
+                "odds": 5.1,
+                "prob": 0.1438
+              },
+              {
+                "num": "01",
+                "name": "オマツリオトコ",
+                "mark": "△",
+                "odds": 6.4,
+                "prob": 0.1245
+              },
+              {
+                "num": "03",
+                "name": "タガノエスコート",
+                "mark": "☆",
+                "odds": 13.3,
+                "prob": 0.0747
+              }
+            ],
+            "pick_count": 3,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          },
+          {
+            "leg_no": 5,
+            "race_id": "202750010212",
+            "track": "園田",
+            "race_num": "12R",
+            "race_name": "C1",
+            "post_time": "16:45",
+            "picks": [
+              {
+                "num": "10",
+                "name": "コースタルロード",
+                "mark": "◎",
+                "odds": 3.5
+              },
+              {
+                "num": "05",
+                "name": "マイネルゼーロス",
+                "mark": "○",
+                "odds": 4.9
+              },
+              {
+                "num": "08",
+                "name": "エルピーゾ",
+                "mark": "▲",
+                "odds": 5.3
+              }
+            ],
+            "candidates": [
+              {
+                "num": "10",
+                "name": "コースタルロード",
+                "mark": "◎",
+                "odds": 3.5,
+                "prob": 0.2099
+              },
+              {
+                "num": "05",
+                "name": "マイネルゼーロス",
+                "mark": "○",
+                "odds": 4.9,
+                "prob": 0.1323
+              },
+              {
+                "num": "08",
+                "name": "エルピーゾ",
+                "mark": "▲",
+                "odds": 5.3,
+                "prob": 0.1306
+              },
+              {
+                "num": "09",
+                "name": "バルデラマ",
+                "mark": "△",
+                "odds": 6.9,
+                "prob": 0.1245
+              },
+              {
+                "num": "04",
+                "name": "リオンセーラス",
+                "mark": "☆",
+                "odds": 9.2,
+                "prob": 0.0958
+              }
+            ],
+            "pick_count": 3,
+            "settled": false,
+            "winner": null,
+            "hit": false
+          }
+        ],
+        "track": "園田"
+      }
+    ]
+  },
+  "x_post_text": "☀️【1/2(土) 競馬AIラボ 朝の注目3レース】\n① 園田11R 新春賞重賞(16:12)\n　◎02 ゴッドフェンサー(吉村智洋)\n② 園田12R C1(16:45)\n　◎10 コースタルロード(下原理)\n③ 川崎12R 坊主めくり賞(C1)(17:10)\n　◎09 ミノリクン(和田譲治)\n🎯園田 LOTO5（8R〜12R） 27点予想も公開中\n\n最終買い目(¥1,000 EV判定)＆WIN5/LOTO5はHPで無料公開👇\nhttps://k18ailab-ops.github.io/?utm_source=x&utm_medium=social&utm_campaign=morning_20270102&utm_content=top\n#競馬予想 #競馬AI #地方競馬 #中央競馬",
+  "instagram_caption": "☀️【2027.01.02(土) 競馬AIラボ｜朝の注目3レース】\n\n■ 園田11R 新春賞重賞（16:12発走）\n◎ 02 ゴッドフェンサー（吉村智洋）\n○ 05 カンピオーネ（廣瀬航）\n\n■ 園田12R C1（16:45発走）\n◎ 10 コースタルロード（下原理）\n○ 05 マイネルゼーロス（小谷哲平）\n\n■ 川崎12R 坊主めくり賞(C1)（17:10発走）\n◎ 09 ミノリクン（和田譲治）\n○ 14 ワタシデイイデスカ（藤本現暉）\n\n🎯【本日の WIN5 / LOTO5 朝イチAIフォーメーション】\n・園田 LOTO5（8R〜12R）（27点 / ¥2,700）：09/11/04 × 01 × 11 × 02/05/06 × 10/05/08\n\n最終的な買い目（1レース¥1,000 EV判定）と全レース無料馬柱は、発走15分前にプロフィールの公式HPへ自動公開📊\n▶ https://k18ailab-ops.github.io/?utm_source=instagram&utm_medium=feed&utm_campaign=morning_20270102&utm_content=top\n\n※データ分析の参考情報であり利益を保証するものではありません（20歳未満購入不可）。\n#競馬予想 #競馬AI #地方競馬 #中央競馬 #オッズパーク #WIN5 #LOTO5"
+}

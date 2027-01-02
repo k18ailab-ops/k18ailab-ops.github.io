@@ -1,0 +1,4755 @@
+/* ==========================================================================
+   競馬AIラボ（K18）v2 — デザインシステム（非公開リニューアル版）
+   ========================================================================== */
+:root {
+  --sp-green: #168265;
+  --sp-green-hover: #126b53;
+  --sp-green-dark: #072b27;
+  --sp-green-soft: #eaf6f2;
+  --sp-navy: #0a1618;
+  --sp-charcoal: #1f2937;
+  --sp-gray-band: #e9ecef;
+  --sp-gray-light: #f3f4f6;
+  --sp-border: #d8dee4;
+  --sp-coral: #e85d75;
+  --sp-amber: #f59e0b;
+  --sp-turf: #168265;
+  --sp-dirt: #9a5b25;
+  --sp-jump: #1f2937;
+  --sp-sat: #2563eb;
+  --sp-sun: #dc2626;
+}
+
+.v2-body {
+  background: #ffffff;
+  color: #111827;
+}
+
+.v2-container {
+  width: min(1184px, 95vw);
+  margin: 0 auto;
+}
+
+/* ---------- 2段固定ヘッダー ---------- */
+.v2-header {
+  position: sticky;
+  top: 0;
+  z-index: 120;
+  box-shadow: 0 2px 10px rgba(7, 43, 39, 0.14);
+}
+
+.v2-header-top {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.v2-header-top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+  padding: 6px 0;
+}
+
+.v2-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #111827;
+}
+
+.v2-brand-icon {
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.v2-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.v2-brand-text strong, .v2-brand-title {
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.v2-brand-badge {
+  background: var(--sp-green);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 800;
+}
+
+.v2-brand-text span {
+  font-size: 0.72rem;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.v2-preview-tag {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.v2-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.v2-updated-pill {
+  font-size: 0.74rem;
+  color: #4b5563;
+  background: #f3f4f6;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.v2-btn-amber {
+  background: #f59e0b;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.v2-btn-amber:hover { background: #d97706; }
+
+.v2-btn-dark {
+  background: #1f2937;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.v2-btn-dark:hover { background: #111827; }
+
+.v2-btn-cta {
+  background: var(--sp-coral);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.v2-btn-cta:hover { background: #d6455f; }
+
+.v2-nav-bar {
+  background: var(--sp-green-dark);
+}
+
+.v2-nav-inner {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-height: 38px;
+}
+.v2-nav-inner::-webkit-scrollbar { display: none; }
+
+.v2-nav-tab.portal-tab {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.v2-nav-tab.portal-tab:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.v2-nav-tab.portal-tab.active {
+  background: var(--sp-green);
+  color: #fff;
+  border-bottom: none;
+}
+
+/* ---------- A. ヒーロー帯（ダークグリーン背景） ---------- */
+.v2-hero-band {
+  background: linear-gradient(180deg, #072b27 0%, #0b3a34 100%);
+  color: #fff;
+  padding: 10px 0 22px;
+}
+
+.v2-breadcrumb {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.v2-breadcrumb a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+.v2-breadcrumb a:hover { text-decoration: underline; }
+
+.v2-hero-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.v2-hero-strip {
+  background: rgba(0, 0, 0, 0.28);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.v2-hero-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.v2-hero-title-group h1, .v2-hero-title-group h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #fff;
+}
+
+.v2-hero-meta {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.86);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.v2-hero-body {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 16px;
+  padding: 16px;
+}
+
+.v2-hero-info-card {
+  background: #ffffff;
+  color: #111827;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.v2-hero-model-note {
+  margin-top: auto;
+  background: var(--sp-green-soft);
+  color: var(--sp-green-dark);
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.v2-hero-info-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--sp-green);
+  padding-bottom: 8px;
+}
+
+.v2-hero-info-head strong {
+  font-size: 0.95rem;
+  color: var(--sp-green-dark);
+}
+
+.v2-hero-stats-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.v2-stat-tile {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.v2-stat-tile .lbl {
+  display: block;
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.v2-stat-tile .val {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--sp-green);
+  margin: 3px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.v2-stat-tile .sub {
+  display: block;
+  font-size: 0.7rem;
+  color: #475569;
+}
+
+.v2-hero-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.v2-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.v2-quick-btn {
+  background: #132c2a;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  padding: 9px 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.v2-quick-btn:hover { background: var(--sp-green); }
+.v2-quick-btn.is-primary { background: var(--sp-green); border-color: var(--sp-green); }
+
+.v2-hero-picks-box {
+  background: #ffffff;
+  color: #111827;
+  border-radius: 8px;
+  padding: 10px 12px;
+  flex: 1;
+}
+
+.v2-hero-picks-head {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #374151;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.v2-hero-pick-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.v2-pick-mark {
+  font-weight: 900;
+  color: var(--sp-coral);
+  min-width: 30px;
+  white-space: nowrap;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.v2-pick-jockey {
+  font-size: 0.72rem;
+  color: #4b5563;
+  white-space: nowrap;
+}
+
+.v2-pop-pill {
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
+  background: #e5e7eb;
+  color: #374151;
+}
+.v2-pop-pill.is-p1 { background: #fce7f3; color: #be185d; }
+.v2-pop-pill.is-p2 { background: #fef3c7; color: #b45309; }
+.v2-pop-pill.is-p3 { background: #dbeafe; color: #1d4ed8; }
+
+.v2-pick-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  background: #1f2937;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.v2-pick-name {
+  font-weight: 700;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- B & C. 注目レース2列 & お知らせ ---------- */
+.v2-white-band {
+  background: #ffffff;
+  padding: 18px 0;
+}
+
+.v2-featured-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.v2-feat-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid var(--sp-border);
+  border-left: 4px solid var(--sp-green);
+  border-radius: 6px;
+  padding: 10px 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+.v2-feat-card:hover {
+  border-color: var(--sp-green);
+  box-shadow: 0 4px 12px rgba(22, 130, 101, 0.12);
+}
+
+.v2-feat-name {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.v2-feat-meta {
+  font-size: 0.76rem;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.v2-notices {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.v2-notice-row {
+  background: var(--sp-green-soft);
+  border-radius: 6px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+}
+
+.v2-notice-pill {
+  background: var(--sp-green);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.v2-notice-txt {
+  flex: 1;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.v2-notice-link {
+  background: none;
+  border: none;
+  color: var(--sp-green);
+  font-weight: 800;
+  font-size: 0.76rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ---------- D & E. セクション見出し & 横並び日付ピル ---------- */
+.v2-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.v2-section-head-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.v2-section-head h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: #111827;
+}
+
+.v2-cat-tabs .cat-tab {
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.78rem;
+}
+.v2-cat-tabs .cat-tab.active {
+  background: var(--sp-green);
+  border-color: var(--sp-green);
+  color: #fff;
+}
+
+.v2-section-head-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.v2-win5-outline-btn {
+  background: #fff;
+  color: #1d4ed8;
+  border: 2px solid #1d4ed8;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  font-style: italic;
+  cursor: pointer;
+}
+.v2-win5-outline-btn:hover { background: #eff6ff; }
+
+.v2-dark-pill-btn {
+  background: #1f2937;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.v2-date-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0 4px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.v2-date-nav {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #374151;
+  cursor: pointer;
+}
+.v2-date-nav:hover:not(:disabled) {
+  border-color: var(--sp-green);
+  color: var(--sp-green);
+}
+.v2-date-nav:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.v2-date-pills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.v2-date-pill {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 7px 16px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #1f2937;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.v2-date-pill .dow { margin-left: 4px; font-size: 0.76rem; }
+.v2-date-pill.is-sat .dow { color: var(--sp-sat); }
+.v2-date-pill.is-sun .dow { color: var(--sp-sun); }
+.v2-date-pill:hover { border-color: var(--sp-green); }
+.v2-date-pill.active {
+  background: var(--sp-green);
+  border-color: var(--sp-green);
+  color: #fff;
+}
+.v2-date-pill.active .dow { color: #fff; }
+
+.v2-sr-select {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* ---------- F, G, H. ライトグレー帯（絞り込み + 3カラム競馬場グリッド） ---------- */
+.v2-gray-band {
+  background: var(--sp-gray-band);
+  padding: 16px 0 28px;
+  border-top: 1px solid #d8dee4;
+  border-bottom: 1px solid #d8dee4;
+}
+
+.v2-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.v2-filter-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.v2-filter-btn {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #1f2937;
+  cursor: pointer;
+}
+.v2-filter-btn:hover { border-color: var(--sp-green); }
+.v2-filter-btn.active {
+  background: var(--sp-green);
+  border-color: var(--sp-green);
+  color: #fff;
+}
+
+.v2-filter-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.v2-bulk-bm {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.v2-bulk-label {
+  font-size: 0.72rem;
+  color: #6b7280;
+  font-weight: 700;
+  margin-right: 2px;
+}
+
+.v2-mini-btn {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #374151;
+  cursor: pointer;
+}
+.v2-mini-btn:hover { border-color: var(--sp-green); color: var(--sp-green); }
+
+.v2-sort-group {
+  display: inline-flex;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.v2-sort-btn {
+  background: transparent;
+  border: none;
+  padding: 6px 11px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #4b5563;
+  cursor: pointer;
+}
+.v2-sort-btn + .v2-sort-btn { border-left: 1px solid #e5e7eb; }
+.v2-sort-btn.active {
+  background: var(--sp-green);
+  color: #fff;
+}
+
+.v2-helper-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  font-size: 0.74rem;
+  color: #4b5563;
+}
+
+.v2-helper-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.v2-odds-time {
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.v2-mobile-track-tabs {
+  display: none;
+  gap: 6px;
+  overflow-x: auto;
+  margin-bottom: 12px;
+}
+
+/* 3カラム 競馬場グリッド */
+.v2-venue-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.v2-venue-grid.cols-1 { grid-template-columns: 1fr; }
+.v2-venue-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.v2-venue-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.v2-venue-head {
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--sp-green);
+  margin-bottom: 2px;
+}
+
+.v2-venue-head-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.v2-venue-title {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.v2-cat-pill {
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #fff;
+}
+.v2-cat-pill.is-jra { background: #168265; }
+.v2-cat-pill.is-nar { background: #d97706; }
+
+.v2-venue-sub {
+  font-size: 0.74rem;
+  color: #4b5563;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* レースカード */
+.v2-race-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.12s, border-color 0.12s;
+}
+
+.v2-race-card:hover {
+  border-color: var(--sp-green);
+  box-shadow: 0 4px 12px rgba(7, 43, 39, 0.12);
+  transform: translateY(-1px);
+}
+
+.v2-race-card.is-selected {
+  border: 2px solid var(--sp-green);
+  box-shadow: 0 0 0 3px rgba(22, 130, 101, 0.15);
+}
+
+.v2-race-card.is-hit {
+  border-left: 4px solid #16a34a;
+}
+
+.v2-bm-ribbon {
+  position: absolute;
+  top: 0;
+  left: 6px;
+  background: none;
+  border: none;
+  padding: 2px;
+  font-size: 0.86rem;
+  cursor: pointer;
+  opacity: 0.35;
+  z-index: 2;
+  transition: opacity 0.12s, transform 0.12s;
+}
+.v2-bm-ribbon:hover { opacity: 0.85; transform: scale(1.1); }
+.v2-bm-ribbon.is-on { opacity: 1; filter: drop-shadow(0 1px 2px rgba(234, 179, 8, 0.5)); }
+
+.v2-card-main {
+  display: flex;
+  gap: 10px;
+  padding: 12px 10px 8px 10px;
+}
+
+.v2-card-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 44px;
+  flex-shrink: 0;
+  padding-top: 6px;
+}
+
+.v2-rnum-box {
+  width: 40px;
+  height: 36px;
+  border-radius: 5px;
+  background: var(--sp-green);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+.v2-rnum-box.is-done {
+  background: #4b5563;
+}
+
+.v2-rtime {
+  font-size: 0.7rem;
+  color: #6b7280;
+  font-weight: 700;
+  margin-top: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.v2-card-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.v2-card-row1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.v2-rname {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.v2-tag-rank {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  color: #fff;
+  background: #6b7280;
+}
+.v2-tag-rank.is-s { background: #dc2626; }
+.v2-tag-rank.is-a { background: #ea580c; }
+.v2-tag-rank.is-b { background: #168265; }
+.v2-tag-rank.is-pre { background: #2563eb; }
+.v2-tag-rank.is-skip { background: #9ca3af; }
+
+.v2-card-row2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.75rem;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.v2-course-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+.v2-course-dot.is-turf { background: var(--sp-turf); }
+.v2-course-dot.is-dirt { background: var(--sp-dirt); }
+.v2-course-dot.is-jump { background: var(--sp-jump); }
+
+.v2-badge-win5 {
+  font-size: 0.68rem;
+  font-weight: 900;
+  font-style: italic;
+  color: #1d4ed8;
+  background: #dbeafe;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.v2-card-row3 {
+  font-size: 0.76rem;
+  color: #1f2937;
+  background: #f8fafc;
+  border-radius: 4px;
+  padding: 4px 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.v2-card-row3 .win-tag {
+  display: inline-block;
+  background: #f59e0b;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0 5px;
+  border-radius: 3px;
+  margin-right: 4px;
+}
+
+.v2-card-row3 .honmei-tag {
+  color: #b91c1c;
+  font-weight: 900;
+  margin-right: 3px;
+}
+
+.v2-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 10px;
+  background: #f9fafb;
+  border-top: 1px solid #edf2f7;
+  font-size: 0.7rem;
+}
+
+.v2-foot-pills {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.v2-foot-pill {
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  color: #374151;
+}
+.v2-foot-pill.is-ch { background: #fef3c7; color: #b45309; }
+.v2-foot-pill.is-hit { background: #dcfce7; color: #15803d; }
+.v2-foot-pill.is-ai-hit { background: #16a34a; color: #ffffff; }
+.v2-foot-pill.is-ai-miss { background: #f3f4f6; color: #6b7280; border: 1px solid #d1d5db; }
+.v2-foot-pill.is-ai-skip { background: #f3f4f6; color: #9ca3af; }
+.v2-foot-pill.is-watch-win { background: #0ea5e9; color: #ffffff; }
+.v2-foot-pill.is-watch-in { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+.v2-foot-pill.is-ch-hit { background: #f59e0b; color: #111827; }
+
+/* ドロワー内 全着順結果テーブル */
+.v2-full-finish-box {
+  margin-top: 14px;
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.v2-full-finish-head {
+  background: #072b27;
+  color: #ffffff;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+.v2-full-finish-head span {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.78);
+  font-weight: 600;
+}
+.v2-full-finish-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+}
+.v2-full-finish-table th,
+.v2-full-finish-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #edf2f7;
+  text-align: left;
+  white-space: nowrap;
+}
+.v2-full-finish-table th {
+  background: #f3f4f6;
+  color: #374151;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
+.v2-full-finish-table td.num,
+.v2-full-finish-table th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.v2-full-finish-table tr.is-top1 { background: #fef9c3; }
+.v2-full-finish-table tr.is-top2 { background: #eff6ff; }
+.v2-full-finish-table tr.is-top3 { background: #fff7ed; }
+.v2-rank-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 22px;
+  border-radius: 4px;
+  font-weight: 900;
+  font-size: 0.76rem;
+  background: #f3f4f6;
+  color: #374151;
+}
+.v2-rank-badge.r1 { background: #eab308; color: #111827; }
+.v2-rank-badge.r2 { background: #3b82f6; color: #ffffff; }
+.v2-rank-badge.r3 { background: #f97316; color: #ffffff; }
+.v2-foot-pill.is-ch-miss { background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; }
+.v2-foot-pill.is-main { background: #dbeafe; color: #1d4ed8; }
+
+.v2-foot-arrow {
+  color: #9ca3af;
+  font-weight: 800;
+}
+
+.v2-legacy-hidden {
+  display: none !important;
+}
+
+/* ---------- 馬柱詳細帯 ---------- */
+.v2-detail-band {
+  background: #f8fafc;
+  padding: 20px 0 28px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.v2-detail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.v2-detail-head h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: var(--sp-green-dark);
+}
+
+/* ---------- I & J. プロモバナー & アイコン凡例 ---------- */
+.v2-promo-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.v2-promo-card {
+  border: none;
+  border-radius: 10px;
+  padding: 16px;
+  text-align: left;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: transform 0.14s, opacity 0.14s;
+}
+.v2-promo-card:hover { transform: translateY(-2px); opacity: 0.95; }
+.v2-promo-card.is-green { background: linear-gradient(135deg, #072b27, #168265); }
+.v2-promo-card.is-teal { background: linear-gradient(135deg, #0f172a, #0e7490); }
+.v2-promo-card.is-coral { background: linear-gradient(135deg, #9f1239, #e85d75); }
+.v2-promo-eyebrow { font-size: 0.66rem; font-weight: 800; opacity: 0.82; letter-spacing: 0.06em; }
+.v2-promo-card strong { font-size: 1.02rem; font-weight: 900; }
+.v2-promo-card span:last-child { font-size: 0.76rem; opacity: 0.9; }
+
+.v2-legend-box {
+  border: 1px solid #d8dee4;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.v2-legend-toggle {
+  width: 100%;
+  background: #f3f4f6;
+  border: none;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.86rem;
+  color: #111827;
+  cursor: pointer;
+}
+
+.v2-legend-body {
+  padding: 12px 16px;
+  background: #fff;
+}
+.v2-legend-body.is-closed { display: none; }
+
+.v2-legend-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+.v2-legend-table th,
+.v2-legend-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #edf2f7;
+  text-align: left;
+}
+.v2-legend-table th {
+  width: 160px;
+  color: #4b5563;
+  font-weight: 800;
+}
+
+/* ---------- ダーク4カラムフッター ---------- */
+.v2-footer {
+  background: var(--sp-navy);
+  color: rgba(255, 255, 255, 0.82);
+  padding: 36px 0 24px;
+  font-size: 0.8rem;
+}
+
+.v2-footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  color: #fff;
+  font-size: 1.05rem;
+}
+.v2-footer-logo img { border-radius: 8px; }
+
+.v2-footer-cols {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.v2-footer-cols h4 {
+  margin: 0 0 10px;
+  font-size: 0.84rem;
+  color: #fff;
+  font-weight: 800;
+}
+
+.v2-footer-cols ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.v2-footer-cols a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+}
+.v2-footer-cols a:hover { color: #fff; text-decoration: underline; }
+
+.v2-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* ---------- レスポンシブ（スマホは場タブ切替＋1カラムで本家より使いやすく） ---------- */
+@media (max-width: 960px) {
+  .v2-hero-body { grid-template-columns: 1fr; }
+  .v2-venue-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .v2-promo-row { grid-template-columns: 1fr; }
+  .v2-footer-cols { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .v2-featured-strip { grid-template-columns: 1fr; }
+  .v2-mobile-track-tabs { display: flex; }
+  .v2-venue-grid { grid-template-columns: 1fr; }
+  .v2-venue-col.is-mobile-hidden { display: none; }
+  .v2-brand-text span, .v2-preview-tag { display: none; }
+  .v2-hero-stats-3 { grid-template-columns: 1fr; }
+  .v2-bottom-nav { display: grid; }
+  .v2-body { padding-bottom: 64px; }
+  .v2-drawer { width: 100vw; }
+}
+
+/* ==========================================================================
+   1. 発走カウントダウン × 次の注目レースバー
+   ========================================================================== */
+.v2-next-bar {
+  background: linear-gradient(90deg, #061e1b 0%, #0f3d35 60%, #144d42 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.v2-next-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  font-size: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.v2-next-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.v2-next-badge {
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 900;
+  padding: 2px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.v2-next-badge.is-done { background: #168265; }
+
+.v2-next-timer {
+  font-weight: 900;
+  color: #fde047;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.v2-next-info {
+  font-weight: 700;
+  color: #f3f4f6;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.v2-next-open-btn {
+  background: #f59e0b;
+  color: #111827;
+  border: none;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.76rem;
+  font-weight: 900;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.v2-next-open-btn:hover { background: #fbbf24; }
+
+/* ==========================================================================
+   2. ヒーローのスリム化 & 見送り薄暗 / 勝負レース強調
+   ========================================================================== */
+.v2-hero-slim {
+  padding: 8px 0 12px;
+}
+.v2-hero-slim .v2-breadcrumb {
+  margin-bottom: 6px;
+}
+.v2-hero-slim .v2-hero-strip {
+  padding: 7px 14px;
+}
+.v2-hero-slim .v2-hero-title-group h1, .v2-hero-title-group h2 {
+  font-size: 1.02rem;
+}
+.v2-hero-slim .v2-hero-body {
+  padding: 10px 14px;
+  gap: 12px;
+}
+.v2-hero-slim .v2-hero-info-card {
+  padding: 10px 12px;
+  gap: 8px;
+}
+.v2-hero-slim .v2-stat-tile {
+  padding: 6px 8px;
+}
+.v2-hero-slim .v2-stat-tile .val {
+  font-size: 1.08rem;
+  margin: 1px 0;
+}
+.v2-hero-slim .v2-quick-btn {
+  padding: 6px 4px;
+  font-size: 0.72rem;
+}
+.v2-hero-slim .v2-hero-picks-box {
+  padding: 7px 10px;
+}
+.v2-hero-slim .v2-hero-pick-row {
+  padding: 2px 0;
+  font-size: 0.76rem;
+}
+
+.v2-white-band {
+  padding: 12px 0;
+}
+.v2-featured-strip {
+  margin-bottom: 10px;
+}
+.v2-notices {
+  margin-bottom: 12px;
+}
+
+/* 見送り薄暗 & 勝負強調 */
+.v2-race-card.is-skip {
+  opacity: 0.56;
+  background: #f9fafb;
+}
+.v2-race-card.is-skip:hover,
+.v2-race-card.is-skip.is-selected {
+  opacity: 1;
+  background: #ffffff;
+}
+.v2-race-card.is-hot {
+  border-left: 4px solid #ea580c;
+}
+.v2-race-card.is-hot-s {
+  border-left: 4px solid #dc2626;
+}
+
+/* ==========================================================================
+   LOTO5 5レース一括囲み枠 & WIN5 対象カード強調
+   ========================================================================== */
+.v2-loto5-box {
+  background: linear-gradient(180deg, #eff6ff 0%, #dbeafe 100%);
+  border: 2.5px solid #2563eb;
+  border-radius: 10px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.14);
+}
+
+.v2-loto5-box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 4px 4px;
+  border-bottom: 1px dashed rgba(37, 99, 235, 0.35);
+}
+
+.v2-loto5-box-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  color: #1e3a8a;
+}
+
+.v2-loto5-pill {
+  background: #2563eb;
+  color: #fff;
+  font-size: 0.66rem;
+  font-weight: 900;
+  font-style: italic;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.v2-loto5-jump {
+  background: #1d4ed8;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.v2-loto5-jump:hover { background: #1e40af; }
+
+.v2-race-card.is-win5 {
+  border: 2px solid #2563eb;
+  background: linear-gradient(180deg, #ffffff 0%, #f0f7ff 100%);
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.12);
+}
+
+/* ==========================================================================
+   3. 右スライド AI馬柱ドロワー
+   ========================================================================== */
+.v2-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 20, 24, 0.52);
+  backdrop-filter: blur(2px);
+  z-index: 300;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.v2-drawer-overlay.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.v2-drawer {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  height: min(92vh, 960px);
+  width: min(1200px, 94vw);
+  background: #f8fafc;
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 310;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.36);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -48%) scale(0.98);
+  transition: opacity 0.18s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), width 0.2s ease, height 0.2s ease;
+}
+.v2-drawer.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
+}
+.v2-drawer.is-wide {
+  width: 98vw;
+  height: 96vh;
+  border-radius: 8px;
+}
+@media (max-width: 720px) {
+  .v2-drawer {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100dvh;
+    border-radius: 0;
+    transform: translateY(16px);
+  }
+  .v2-drawer.is-open {
+    transform: translateY(0);
+  }
+}
+
+.v2-drawer-rbar {
+  background: #ffffff;
+  border-bottom: 1px solid #d8dee4;
+  padding: 7px 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.v2-dr-rbtn {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  padding: 4px 10px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #1f2937;
+  cursor: pointer;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.v2-dr-rbtn:hover { border-color: var(--sp-green); color: var(--sp-green); }
+.v2-dr-rbtn.active {
+  background: var(--sp-green);
+  border-color: var(--sp-green);
+  color: #fff;
+}
+.v2-dr-rbtn.is-hit::after {
+  content: '●';
+  color: #16a34a;
+  font-size: 0.55rem;
+  margin-left: 3px;
+  vertical-align: top;
+}
+.v2-dr-rbtn.active.is-hit::after {
+  color: #fde047;
+}
+
+.v2-drawer-head {
+  background: var(--sp-green-dark);
+  color: #fff;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.v2-drawer-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.v2-drawer-title strong {
+  font-size: 0.98rem;
+  font-weight: 900;
+}
+.v2-drawer-title span {
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.v2-drawer-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.v2-drawer-nav-btn {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.v2-drawer-nav-btn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.24); }
+.v2-drawer-nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+.v2-drawer-close {
+  background: var(--sp-coral);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.v2-drawer-close:hover { background: #d6455f; }
+
+.v2-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 16px 32px;
+}
+
+/* ==========================================================================
+   4. スマホ下部固定ボトムナビ
+   ========================================================================== */
+.v2-bottom-nav {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 58px;
+  background: #ffffff;
+  border-top: 1px solid #d8dee4;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.08);
+  grid-template-columns: repeat(5, 1fr);
+  z-index: 200;
+}
+
+.v2-bn-item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 0.66rem;
+  font-weight: 800;
+  color: #6b7280;
+  cursor: pointer;
+}
+.v2-bn-ico {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+.v2-bn-item.active {
+  color: var(--sp-green);
+}
+
+/* ==========================================================================
+   5. 結果一覧 ＆ トラックバイアス分析ページ
+   ========================================================================== */
+.v2-bias-sub-note {
+  font-size: 0.78rem;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.v2-bias-surface-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.v2-bias-track-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #edf2f7;
+}
+
+.v2-bias-track-btn {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #1f2937;
+  cursor: pointer;
+}
+.v2-bias-track-btn:hover { border-color: var(--sp-green); }
+.v2-bias-track-btn.active {
+  background: var(--sp-green-dark);
+  border-color: var(--sp-green-dark);
+  color: #fff;
+}
+
+.v2-trend-btn {
+  background: #1f2937;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 3px 9px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.v2-trend-btn:hover { background: var(--sp-green); }
+
+.v2-bias-verdict {
+  background: linear-gradient(135deg, #072b27 0%, #0f443b 100%);
+  color: #fff;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.v2-bias-verdict-title {
+  font-size: 0.96rem;
+  font-weight: 900;
+}
+
+.v2-bias-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.v2-bias-pill {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.v2-bias-pill.is-strong {
+  background: #f59e0b;
+  color: #111827;
+  border-color: #f59e0b;
+}
+
+.v2-bias-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.v2-bias-card {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.v2-bias-card h3 {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 900;
+  color: var(--sp-green-dark);
+  border-bottom: 2px solid var(--sp-green);
+  padding-bottom: 6px;
+}
+
+.v2-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.76rem;
+}
+
+.v2-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.v2-bar-track {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.v2-bar-fill {
+  height: 100%;
+  background: var(--sp-green);
+  border-radius: 999px;
+}
+.v2-bar-fill.is-inner { background: #2563eb; }
+.v2-bar-fill.is-mid { background: #16a34a; }
+.v2-bar-fill.is-outer { background: #ea580c; }
+.v2-bar-fill.is-pace { background: #dc2626; }
+.v2-bar-fill.is-close { background: #0284c7; }
+
+.v2-waku-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.v2-waku-mini {
+  text-align: center;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 4px 2px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+/* JRA/NAR 標準枠色（1〜8枠） */
+.waku-1 { background: #ffffff; color: #111827; border: 1px solid #cbd5e1; }
+.waku-2 { background: #1f2937; color: #ffffff; }
+.waku-3 { background: #dc2626; color: #ffffff; }
+.waku-4 { background: #2563eb; color: #ffffff; }
+.waku-5 { background: #eab308; color: #111827; }
+.waku-6 { background: #16a34a; color: #ffffff; }
+.waku-7 { background: #f97316; color: #ffffff; }
+.waku-8 { background: #ec4899; color: #ffffff; }
+
+.v2-jockey-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  padding: 4px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.v2-jockey-row:last-child { border-bottom: none; }
+.v2-jockey-name { font-weight: 800; color: #111827; }
+.v2-jockey-stat { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--sp-green); }
+
+/* 結果一覧テーブル */
+.v2-results-card {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.v2-results-card-head {
+  padding: 10px 14px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.v2-results-card-head strong { font-size: 0.9rem; color: var(--sp-green-dark); }
+.v2-results-card-head span { font-size: 0.74rem; color: #64748b; }
+
+.v2-results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.72rem;
+  table-layout: auto;
+}
+.v2-results-table th,
+.v2-results-table td {
+  padding: 6px 6px;
+  border-bottom: 1px solid #edf2f7;
+  text-align: left;
+  white-space: nowrap;
+}
+.v2-results-table th {
+  background: #f3f4f6;
+  color: #374151;
+  font-weight: 800;
+  font-size: 0.69rem;
+}
+.v2-results-table td.num,
+.v2-results-table th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.v2-results-table tbody tr {
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.v2-results-table tbody tr:hover {
+  background: var(--sp-green-soft);
+}
+
+.v2-res-horse {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.v2-waku-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 20px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+.v2-res-rname {
+  max-width: 118px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .v2-bias-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .v2-bias-grid { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   6. 最終仕上げ：検索枠・競馬場1行バイアス・コピー＆投票帯・全タブ深緑統一
+   ========================================================================== */
+.v2-search-wrap input {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  width: 200px;
+  background: #ffffff;
+  color: #111827;
+}
+.v2-search-wrap input:focus {
+  outline: none;
+  border-color: var(--sp-green);
+  box-shadow: 0 0 0 2px rgba(22, 130, 101, 0.16);
+}
+
+.v2-venue-bias-strip {
+  margin-top: 6px;
+  background: #eaf6f2;
+  border: 1px solid #b7e1d3;
+  border-radius: 5px;
+  padding: 4px 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #072b27;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.v2-venue-bias-strip span.muted {
+  color: #64748b;
+  font-weight: 600;
+}
+
+.v2-drawer-tools {
+  background: #f1f5f9;
+  border-bottom: 1px solid #d8dee4;
+  padding: 7px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.v2-copy-btn {
+  background: var(--sp-green);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.v2-copy-btn:hover { background: var(--sp-green-hover); }
+.v2-copy-btn.is-done { background: #0284c7; }
+
+.v2-vote-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #4b5563;
+}
+
+.v2-vote-pill {
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+.v2-vote-pill.is-rakuten { background: #bf0000; }
+.v2-vote-pill.is-op { background: #ea580c; }
+.v2-vote-pill.is-jra { background: #168265; }
+.v2-vote-pill:hover { opacity: 0.88; }
+
+.v2-ai-period-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.v2-ai-week-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.v2-ai-week-kpis.is-hidden { display: none; }
+
+@media (max-width: 820px) {
+  .v2-ai-week-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* 全タブの深緑テーマ統一 */
+.v2-body .portal-side-dark {
+  background: linear-gradient(155deg, #072b27 0%, #0f443b 100%);
+}
+.v2-body .portal-side-cta,
+.v2-body .five-tab.active,
+.v2-body .five-budget-btn.active,
+.v2-body .mode-btn.active,
+.v2-body .radar-subtab.active {
+  background: var(--sp-green);
+  border-color: var(--sp-green);
+  color: #ffffff;
+}
+.v2-body .portal-box-head h2,
+.v2-body .section-header h2 {
+  color: var(--sp-green-dark);
+}
+.v2-body .section-eyebrow {
+  color: var(--sp-green);
+}
+.v2-body .ai-model-banner {
+  border-left: 4px solid var(--sp-green);
+}
+.v2-body .ai-model-pill {
+  background: var(--sp-green-soft);
+  color: var(--sp-green-dark);
+}
+
+/* ==========================================================================
+   7. 厳選勝負ボード ＋ MY注目馬 ＋ MY収支メモ
+   ========================================================================== */
+.v2-pick-board {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.v2-pick-card {
+  background: linear-gradient(160deg, #072b27 0%, #0e433a 100%);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: transform 0.14s, box-shadow 0.14s;
+}
+.v2-pick-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(7, 43, 39, 0.22);
+}
+
+.v2-pick-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.v2-pick-card-rname {
+  font-size: 0.86rem;
+  font-weight: 900;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.v2-pick-card-honmei {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 5px;
+  padding: 5px 8px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #fde047;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.v2-my-two-col {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.v2-my-card {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.v2-my-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 2px solid var(--sp-green);
+  padding-bottom: 8px;
+}
+.v2-my-card-head h3 {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 900;
+  color: var(--sp-green-dark);
+}
+
+.v2-my-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.v2-my-form {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 0.8fr 1fr auto;
+  gap: 6px;
+}
+.v2-my-form.is-horse {
+  grid-template-columns: 1fr 1.2fr auto;
+}
+.v2-my-form input {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 0.78rem;
+  min-width: 0;
+}
+
+.v2-my-horse-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.v2-my-horse-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+}
+.v2-my-horse-row.is-running {
+  background: #fefce8;
+  border-color: #facc15;
+}
+
+.v2-foot-pill.is-myhorse {
+  background: #facc15;
+  color: #111827;
+}
+
+@media (max-width: 1080px) {
+  .v2-pick-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .v2-my-two-col { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .v2-pick-board { grid-template-columns: 1fr; }
+  .v2-my-form, .v2-my-form.is-horse { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   8. Museレビュー反映：CTA階層化・BMボタン化・1場グリッド・初期note帯・スマホ最適化
+   ========================================================================== */
+.v2-cta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.v2-cta-primary {
+  width: 100%;
+  background: #f59e0b;
+  color: #111827;
+  border: none;
+  border-radius: 7px;
+  padding: 9px 12px;
+  font-size: 0.86rem;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.28);
+  transition: background 0.15s, transform 0.12s;
+}
+.v2-cta-primary:hover { background: #fbbf24; transform: translateY(-1px); }
+
+.v2-cta-sub-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.v2-cta-sub {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 5px;
+  padding: 5px 2px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.v2-cta-sub:hover { background: var(--sp-green); border-color: var(--sp-green); color: #fff; }
+
+/* ブックマークボタン（視認性向上） */
+.v2-bm-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.66rem;
+  font-weight: 800;
+  color: #4b5563;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.12s;
+}
+.v2-bm-btn:hover { border-color: #eab308; color: #a16207; }
+.v2-bm-btn.is-on {
+  background: #fef08a;
+  border-color: #eab308;
+  color: #854d0e;
+}
+
+/* 絞り込み後1場のみ表示時に3列横並びで余白を解消 */
+.v2-venue-cards-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v2-venue-col.is-single-venue .v2-venue-cards-wrap {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* 初期表示（レース一覧下部）のnoteピックアップ帯 */
+.v2-note-strip-box {
+  background: #f8fafc;
+  border: 1px solid #d8dee4;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+.v2-note-strip-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.88rem;
+}
+.v2-note-strip-head strong { color: var(--sp-green-dark); }
+.v2-note-strip-head a { color: var(--sp-green); font-weight: 800; font-size: 0.78rem; text-decoration: none; }
+.v2-note-strip-head a:hover { text-decoration: underline; }
+.v2-note-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.v2-note-mini-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: #111827;
+  transition: border-color 0.14s, box-shadow 0.14s;
+}
+.v2-note-mini-card:hover {
+  border-color: var(--sp-green);
+  box-shadow: 0 3px 10px rgba(22, 130, 101, 0.1);
+}
+.v2-note-mini-title {
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.v2-note-mini-meta {
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+/* 厳選ボードの発走済み別枠 */
+.v2-pick-done-wrap {
+  margin-top: 12px;
+}
+.v2-pick-done-head {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #4b5563;
+  margin-bottom: 6px;
+}
+.v2-pick-done-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.v2-pick-card.is-done-card {
+  background: #f3f4f6;
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+}
+.v2-pick-card.is-done-card .v2-pick-card-honmei {
+  background: #ffffff;
+  color: #072b27;
+  border: 1px solid #e5e7eb;
+}
+
+@media (max-width: 960px) {
+  .v2-venue-col.is-single-venue .v2-venue-cards-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .v2-note-strip-grid { grid-template-columns: 1fr; }
+  .v2-pick-done-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .v2-venue-col.is-single-venue .v2-venue-cards-wrap { grid-template-columns: 1fr; }
+  .v2-cta-sub-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .v2-pick-done-grid { grid-template-columns: 1fr; }
+  .v2-search-wrap input { width: 100%; }
+  .v2-filter-right { width: 100%; }
+  .v2-header-actions .v2-updated-pill,
+  .v2-header-actions .v2-btn-amber { display: none; }
+  .v2-bottom-nav { display: grid; }
+  .v2-body { padding-bottom: 64px; }
+}
+
+/* ==========================================================================
+   9. 結果一覧の横スクロール示唆（PC/タブレット）＋ スマホ完全カード化（見切れゼロ）
+   ========================================================================== */
+.v2-scroll-hint {
+  display: none;
+  background: #eaf6f2;
+  color: #072b27;
+  border: 1px solid #b7e1d3;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.v2-results-table-wrap {
+  position: relative;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.v2-results-table-wrap::-webkit-scrollbar {
+  height: 8px;
+}
+.v2-results-table-wrap::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 999px;
+}
+.v2-results-table-wrap::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.v2-results-mobile-list {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: #f3f4f6;
+}
+
+.v2-res-mcard {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+.v2-res-mcard:hover {
+  border-color: var(--sp-green);
+}
+.v2-res-mcard-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.v2-res-mcard-title {
+  font-size: 0.84rem;
+  font-weight: 900;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.v2-res-mcard-podium {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #f8fafc;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 0.76rem;
+}
+.v2-res-mcard-prow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.v2-res-mcard-pay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  color: #374151;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.v2-res-mcard-badges {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1180px) {
+  .v2-scroll-hint { display: inline-flex; }
+}
+@media (max-width: 768px) {
+  .v2-results-table-wrap { display: none; }
+  .v2-scroll-hint { display: none; }
+  .v2-results-mobile-list { display: flex; }
+}
+
+/* ==========================================================================
+   10. 優先度A（A-1〜A-5）＋ スマホ詳細パネル最適化
+   ========================================================================== */
+/* A-1. 初見向けの一言説明バー */
+.v2-promise-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin-bottom: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #ecfdf5;
+}
+.v2-guide-link {
+  color: #fde047;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.v2-guide-link:hover { text-decoration: underline; }
+
+/* A-2. コンテンツ後のSNS/note導線バンド */
+.v2-context-cta {
+  background: #f8fafc;
+  border: 1px solid #d8dee4;
+  border-left: 4px solid var(--sp-green);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--sp-green-dark);
+}
+.v2-context-cta-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.v2-ctx-btn {
+  text-decoration: none;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #ffffff;
+  white-space: nowrap;
+}
+.v2-ctx-btn.is-note { background: #168265; }
+.v2-ctx-btn.is-ig { background: #d946ef; }
+.v2-ctx-btn.is-x { background: #111827; }
+.v2-ctx-btn:hover { opacity: 0.88; }
+
+/* A-4. スマホ結果カード：全文2行表示＆騎手名表示（横スクロール不要維持） */
+.v2-res-mcard-rname {
+  font-size: 0.76rem;
+  color: #374151;
+  font-weight: 800;
+  line-height: 1.35;
+  white-space: normal;
+  word-break: break-word;
+}
+.v2-res-mcard-prow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.v2-res-mcard-horse {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.v2-res-mcard-jk {
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* A-5. 見送り理由タグ */
+.v2-foot-pill.is-skip-reason {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+.v2-foot-pill.is-muse {
+  background: #ede9fe;
+  color: #6d28d9;
+  border: 1px solid #ddd6fe;
+}
+
+/* Muse 展開・見解コメントボックス（ドロワー上部） */
+.v2-muse-comment-box {
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%);
+  border: 1px solid #c4b5fd;
+  border-left: 4px solid #7c3aed;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  color: #1f2937;
+}
+.v2-muse-comment-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #5b21b6;
+}
+.v2-muse-comment-title {
+  font-size: 0.86rem;
+  font-weight: 900;
+  color: #111827;
+  margin-bottom: 4px;
+}
+.v2-muse-comment-risk {
+  margin-top: 5px;
+  font-size: 0.74rem;
+  color: #b45309;
+  font-weight: 700;
+}
+
+/* Muse 特集コラム帯 */
+.v2-muse-col-box {
+  margin-bottom: 16px;
+}
+
+/* レースカード名の自然な2行表示（括弧欠け防止） */
+.v2-rname {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.28;
+}
+
+/* スマホ幅でのレース詳細ドロワー最適化 */
+@media (max-width: 720px) {
+  .v2-drawer-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+  .v2-drawer-title strong {
+    font-size: 0.88rem;
+    line-height: 1.3;
+    word-break: break-word;
+  }
+  .v2-drawer-actions {
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .v2-drawer-rbar {
+    padding: 6px 12px 6px 12px;
+    scroll-padding-right: 16px;
+  }
+  .v2-drawer-rbar::after {
+    content: '';
+    flex: 0 0 12px;
+  }
+  .v2-drawer-body {
+    padding: 10px 10px 76px;
+  }
+  .v2-drawer-body .table-scroll,
+  .v2-drawer-body .sp-table-wrap,
+  .v2-drawer-body .board-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* ==========================================================================
+   11. ファーストビュー圧縮・スマホ最適化・重複導線の整理
+   ========================================================================== */
+@media (max-width: 720px) {
+  /* ヘッダーを1行コンパクトに（ロゴ2行折り返し＆ボタン縦積みを解消） */
+  .v2-header-top-inner {
+    padding: 6px 10px;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+  .v2-brand {
+    gap: 7px;
+    min-width: 0;
+  }
+  .v2-brand-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .v2-brand-text strong, .v2-brand-title {
+    font-size: 0.94rem;
+    white-space: nowrap;
+    line-height: 1.15;
+  }
+  .v2-brand-text span {
+    display: none;
+  }
+  .v2-header-actions {
+    gap: 5px;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
+  .v2-header-actions .v2-btn-dark {
+    padding: 4px 7px;
+    font-size: 0.68rem;
+    white-space: nowrap;
+  }
+  .v2-header-actions .v2-btn-cta {
+    padding: 5px 9px;
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  /* スマホは下部ボトムナビがあるため、上部ナビは横1行スリム表示に圧縮 */
+  .v2-nav-bar {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .v2-nav-inner {
+    gap: 4px;
+    padding: 4px 8px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .v2-nav-inner::-webkit-scrollbar {
+    display: none;
+  }
+  .v2-nav-tab {
+    padding: 5px 9px;
+    font-size: 0.72rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* ファーストビュー縦圧縮：KPIを3列横並び＆余白圧縮 */
+  .v2-hero-band.v2-hero-slim {
+    padding: 8px 0 10px;
+  }
+  .v2-breadcrumb {
+    display: none;
+  }
+  .v2-promise-bar {
+    padding: 5px 10px;
+    font-size: 0.71rem;
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+  .v2-hero-strip {
+    padding: 8px 10px;
+    gap: 4px;
+  }
+  .v2-hero-title-group h1, .v2-hero-title-group h2 {
+    font-size: 0.96rem;
+    line-height: 1.25;
+  }
+  .v2-hero-body {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .v2-hero-info-card {
+    padding: 8px 9px;
+  }
+  .v2-hero-info-head {
+    margin-bottom: 6px;
+  }
+  .v2-hero-info-head strong {
+    font-size: 0.78rem;
+  }
+  .v2-hero-stats-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .v2-stat-tile {
+    padding: 6px 5px;
+  }
+  .v2-stat-tile .lbl {
+    font-size: 0.62rem;
+    line-height: 1.2;
+  }
+  .v2-stat-tile .val {
+    font-size: 0.95rem;
+    margin: 2px 0;
+  }
+  .v2-stat-tile .sub {
+    font-size: 0.58rem;
+    line-height: 1.2;
+  }
+  .v2-hero-model-note {
+    font-size: 0.64rem;
+    margin-top: 6px;
+    padding-top: 5px;
+  }
+  /* スマホでは下部ボトムナビと重複するサブCTA・注目2枠・右重複ボタンをスッキリ整理 */
+  .v2-cta-sub-row {
+    display: none;
+  }
+  .v2-hero-picks-box {
+    display: none;
+  }
+  .v2-featured-strip {
+    display: none;
+  }
+  .v2-notices {
+    margin: 6px 0 8px;
+    gap: 4px;
+  }
+  .v2-notice-row {
+    padding: 5px 8px;
+    font-size: 0.71rem;
+  }
+  .v2-section-head {
+    margin: 6px 0;
+    gap: 6px;
+  }
+  .v2-section-head-right {
+    display: none;
+  }
+
+  /* 日付ピルを3段折り返し → 横1行スクロールに統一 */
+  .v2-date-bar {
+    flex-wrap: nowrap;
+    gap: 5px;
+    padding: 4px 0 6px;
+  }
+  .v2-date-nav {
+    padding: 5px 8px;
+    font-size: 0.72rem;
+    flex-shrink: 0;
+  }
+  .v2-date-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start;
+    gap: 5px;
+    scrollbar-width: none;
+  }
+  .v2-date-pills::-webkit-scrollbar {
+    display: none;
+  }
+  .v2-date-pill {
+    flex-shrink: 0;
+    padding: 5px 10px;
+    font-size: 0.74rem;
+  }
+
+  /* スマホドロワーではPC用「ワイド表示」ボタンを非表示 */
+  #v2DrawerExpand {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   12. 2026-12-16 視認性・階層・文字サイズ改善（Muse実測比較対応）
+   ========================================================================== */
+/* 1) ファーストビュー1カード集約（NEXT RACE・印・代表成績1つ・買い目1クリック主CTA） */
+.v2-hero-timer {
+  display: inline-flex;
+  align-items: center;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.8125rem;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.v2-hero-body.v2-hero-unified {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+.v2-hero-picks-col {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #d5dce2;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.v2-hero-picks-col .v2-hero-picks-head {
+  color: #072b27;
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+.v2-hero-picks-col .v2-hero-pick-row {
+  color: #111827;
+  font-size: 0.875rem;
+}
+.v2-hero-picks-col .v2-pick-name {
+  color: #111827;
+  font-weight: 800;
+}
+.v2-hero-picks-col .v2-pick-num {
+  background: #072b27;
+  color: #ffffff;
+  font-weight: 800;
+}
+.v2-hero-picks-col .v2-pick-jockey {
+  color: #475569;
+}
+.v2-hero-picks-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 12px;
+}
+.v2-hero-kpi-single {
+  background: #f8fafc;
+  border: 1px solid #d5dce2;
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+.v2-kpi-single-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.v2-kpi-single-lbl {
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #072b27;
+}
+.v2-kpi-more-link {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #0f766e;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.v2-kpi-more-link:hover {
+  text-decoration: underline;
+}
+.v2-kpi-single-main {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.v2-kpi-single-val {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #072b27;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+.v2-kpi-single-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.8125rem;
+  color: #374151;
+}
+.v2-kpi-single-meta strong {
+  color: #111827;
+  font-weight: 800;
+}
+
+/* 2) 補助文字・注記・フィルターの最小サイズを13〜14pxに底上げ＆グレーを一段濃く */
+.v2-promise-bar {
+  font-size: 0.875rem;
+}
+.v2-guide-link {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+.v2-hero-model-note {
+  font-size: 0.8125rem;
+  color: #374151;
+}
+.v2-helper-notes,
+.v2-odds-time {
+  font-size: 0.8125rem;
+  color: #374151;
+  font-weight: 600;
+}
+.v2-filter-btn,
+.v2-filter-toggle-btn {
+  font-size: 0.875rem;
+  padding: 6px 13px;
+}
+.v2-filter-toggle-btn {
+  background: #ffffff;
+  color: #1f2937;
+  border: 1px solid #94a3b8;
+  border-radius: 999px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.v2-filter-toggle-btn:hover {
+  background: #f1f5f9;
+}
+.v2-filter-toggle-btn[aria-expanded="true"] {
+  background: #072b27;
+  color: #ffffff;
+  border-color: #072b27;
+}
+.v2-filter-right-compact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.v2-adv-filter-panel {
+  margin-top: 8px;
+  padding: 10px 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v2-adv-filter-panel[hidden] {
+  display: none;
+}
+.v2-adv-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.v2-adv-label {
+  font-size: 0.8125rem;
+  font-weight: 800;
+  color: #374151;
+}
+.v2-rtime,
+.v2-card-row2,
+.v2-card-row3,
+.v2-venue-bias-strip,
+.v2-bm-btn {
+  font-size: 0.8125rem;
+  color: #374151;
+}
+.v2-foot-pill {
+  font-size: 0.78rem;
+}
+
+/* 3) 下部へ移動した副ボタン5個（その他の機能） */
+.v2-sub-tools-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+}
+.v2-sub-tools-title {
+  font-size: 0.875rem;
+  font-weight: 900;
+  color: #072b27;
+}
+.v2-sub-tools-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.v2-sub-tool-btn {
+  background: #ffffff;
+  color: #072b27;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.v2-sub-tool-btn:hover {
+  background: #072b27;
+  color: #ffffff;
+  border-color: #072b27;
+}
+
+/* 4) スマホボトムナビ（絵文字なし・見やすいテキスト） */
+.v2-bn-label {
+  font-size: 0.8125rem;
+  font-weight: 800;
+}
+
+/* 5) サイト内 30秒ガイドモーダル */
+.v2-guide-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2200;
+  background: rgba(15, 23, 42, 0.62);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.v2-guide-overlay[hidden] {
+  display: none;
+}
+.v2-guide-modal {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+.v2-guide-head {
+  background: #072b27;
+  color: #ffffff;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.v2-guide-head strong {
+  font-size: 1rem;
+}
+.v2-guide-close {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.v2-guide-body {
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.v2-guide-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.v2-guide-num {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #0f766e;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: 900;
+}
+.v2-guide-step strong {
+  display: block;
+  font-size: 0.9375rem;
+  color: #111827;
+  margin-bottom: 3px;
+}
+.v2-guide-step p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #374151;
+  line-height: 1.55;
+}
+.v2-guide-foot {
+  padding: 12px 18px 16px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.v2-guide-note-link {
+  color: #0f766e;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.v2-guide-note-link:hover {
+  text-decoration: underline;
+}
+.v2-guide-ok-btn {
+  background: #072b27;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 0.875rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .v2-hero-body.v2-hero-unified {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+@media (max-width: 720px) {
+  .v2-hero-picks-list {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .v2-kpi-single-val {
+    font-size: 1.5rem;
+  }
+  .v2-filter-right-compact {
+    width: 100%;
+  }
+  .v2-filter-right-compact .v2-search-wrap {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   13. 追送不具合3点＆残件5点の仕上げ（文字色・馬名全文・3カラム安定・13〜14px底上げ）
+   ========================================================================== */
+/* 不具合2: ドロワー内印カード・買い目カードの馬名省略を解消し全文折り返し表示 */
+.pick-card-top {
+  flex-wrap: wrap;
+}
+.pick-card-name,
+.bet-ticket-sub,
+.bt-sub,
+.bt-horses,
+.bt-hnames,
+.v2-pick-card-honmei {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: unset !important;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+/* 不具合3: デスクトップ幅で初回描画時に1カラム化しないよう明示保証 */
+@media (min-width: 961px) {
+  .v2-venue-grid:not(.cols-1):not(.cols-2) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .v2-venue-col.is-mobile-hidden {
+    display: flex !important;
+  }
+}
+@media (min-width: 721px) and (max-width: 960px) {
+  .v2-venue-col.is-mobile-hidden {
+    display: flex !important;
+  }
+}
+
+/* 残件5: 補助文字（ヘッダー副題・馬場/開催表示・カード内馬名行・注記）を13〜14px＆濃色へ底上げ */
+.v2-brand-text span {
+  font-size: 0.8125rem;
+  color: #374151;
+  font-weight: 600;
+}
+.v2-venue-sub {
+  font-size: 0.8125rem;
+  color: #374151;
+  font-weight: 600;
+}
+.v2-card-row3 {
+  font-size: 0.875rem;
+  color: #111827;
+  font-weight: 700;
+}
+.v2-card-row3 .v2-honmei-line,
+.v2-card-row3 .v2-wait-line {
+  font-size: 0.875rem;
+  color: #111827;
+}
+.v2-card-row3 .honmei-tag {
+  color: #b91c1c;
+}
+.v2-card-row2 {
+  font-size: 0.8125rem;
+  color: #374151;
+}
+.v2-venue-bias-strip,
+.v2-venue-bias-strip .muted {
+  font-size: 0.8125rem;
+  color: #374151;
+}
+.v2-helper-notes span {
+  font-size: 0.8125rem;
+  color: #374151;
+}
+.v2-note-mini-meta {
+  font-size: 0.8125rem;
+  color: #475569;
+}
+.ps-kpi {
+  gap: 14px;
+}
+.ps-kpi span {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.v2-feat-name {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: unset !important;
+  word-break: break-word;
+}
+
+/* ==========================================================================
+   14. レース専用ページ（race.html / r/<race_id>.html）＆ドロワー遷移ボタン
+   ========================================================================== */
+.v2-open-rp-link {
+  text-decoration: none;
+  background: #eaf6f2;
+  color: #072b27;
+  border-color: #0f766e;
+  font-weight: 800;
+}
+.v2-open-rp-link:hover {
+  background: #072b27;
+  color: #ffffff;
+}
+.rp-body {
+  background: #f3f5f7;
+}
+.rp-main {
+  padding-top: 16px;
+  padding-bottom: 24px;
+}
+.rp-breadcrumb {
+  font-size: 0.8125rem;
+  color: #475569;
+  margin-bottom: 10px;
+}
+.rp-breadcrumb a {
+  color: #0f766e;
+  text-decoration: none;
+  font-weight: 700;
+}
+.rp-breadcrumb a:hover {
+  text-decoration: underline;
+}
+.rp-rbar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.rp-hero-card {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-top: 4px solid #072b27;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+.rp-hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rp-title {
+  margin: 6px 0 4px;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: #111827;
+  line-height: 1.3;
+}
+.rp-meta {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #374151;
+  font-weight: 600;
+}
+.rp-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.rp-result-bar {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.rp-result-bar.is-wait { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
+.rp-result-bar.is-hit { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+.rp-result-bar.is-miss { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+.rp-result-bar.is-skip { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+.rp-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 12px;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 8px;
+}
+.rp-tab {
+  background: #ffffff;
+  color: #374151;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.rp-tab.active {
+  background: #072b27;
+  color: #ffffff;
+  border-color: #072b27;
+}
+.rp-section {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+.rp-section h3 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 900;
+  color: #072b27;
+}
+.rp-back-row {
+  margin-top: 16px;
+}
+
+/* ==========================================================================
+   15. 新チャレンジ3本立て（プラス・1万円・5,000円）＆ AI専門家3人体制 UI
+   ========================================================================== */
+.v2-challenge-strip {
+  margin-top: 10px;
+}
+.v2-cs-inner {
+  background: rgba(255, 255, 255, 0.96);
+  color: #111827;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #f59e0b;
+  border-radius: 8px;
+  padding: 9px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.8125rem;
+}
+.v2-cs-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.v2-cs-pill {
+  background: #072b27;
+  color: #ffffff;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.v2-cs-item {
+  color: #1f2937;
+}
+.v2-cs-item.is-g1 strong { color: #b91c1c; }
+.v2-cs-item.is-g23 strong { color: #0f766e; }
+.v2-cs-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.v2-cs-note {
+  font-size: 0.75rem;
+  color: #475569;
+}
+.v2-cs-btn {
+  background: #072b27;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.v2-cs-btn:hover { opacity: 0.9; }
+
+/* AI専門家4人カード（ドロワー・レース専用ページ共通） */
+.v2-experts-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+.v2-experts-box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #072b27;
+}
+.v2-agree-badge {
+  display: inline-flex;
+  align-items: center;
+  background: #b91c1c;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 900;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.v2-exp-sub-note {
+  font-size: 0.78rem;
+  color: #475569;
+  font-weight: 700;
+}
+.v2-experts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.v2-exp-card {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-top: 3px solid #072b27;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.v2-exp-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.v2-exp-ico {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.v2-exp-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #d4af37;
+  background: #0b1220;
+  flex-shrink: 0;
+}
+.v2-exp-avatar-sm {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #d4af37;
+  background: #0b1220;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.v2-exp-pk.is-honmei {
+  font-weight: 800;
+  color: #111827;
+}
+.v2-exp-ico-sm {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 6px;
+}
+.v2-exp-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.v2-exp-meta strong {
+  font-size: 0.875rem;
+  color: #111827;
+}
+.v2-exp-meta span {
+  font-size: 0.75rem;
+  color: #475569;
+}
+.v2-exp-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  font-size: 0.8125rem;
+  color: #1f2937;
+}
+.v2-exp-pk b {
+  color: #b91c1c;
+  margin-right: 2px;
+}
+.v2-foot-pill.is-agree {
+  background: #b91c1c;
+  color: #ffffff;
+  font-weight: 900;
+}
+.v2-foot-pill.is-exp-mini {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+.v2-exp-short {
+  display: none;
+}
+@media (max-width: 720px) {
+  .v2-exp-full { display: none; }
+  .v2-exp-short { display: inline; }
+}
+
+/* WIN5 / LOTO5 × AI専門家4人連携バー */
+.five-expert-bar {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.five-expert-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.five-expert-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8fafc;
+  color: #1f2937;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 5px 12px 5px 6px;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.five-expert-btn small {
+  font-size: 0.72rem;
+  color: #475569;
+  font-weight: 700;
+}
+.five-expert-btn:hover {
+  border-color: #072b27;
+}
+.five-expert-btn.active {
+  background: #072b27;
+  color: #ffffff;
+  border-color: #072b27;
+}
+.five-expert-btn.active small {
+  color: #fde047;
+}
+.v2-exp-avatar-xs {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #d4af37;
+  background: #0b1220;
+}
+.fg-leg-exp {
+  margin-top: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #334155;
+  background: #f1f5f9;
+  border-radius: 4px;
+  padding: 2px 6px;
+  text-align: center;
+}
+.fg-leg-exp.is-agree {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-weight: 900;
+}
+
+/* 新チャレンジ3本立てボード */
+.v2-nc-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.v2-nc-header h2 {
+  margin: 4px 0 0;
+  font-size: 1.3rem;
+  color: #072b27;
+}
+.v2-nc-disclaimer {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #475569;
+  font-weight: 600;
+}
+.v2-nc-card {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-top: 4px solid #072b27;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+.v2-nc-card.is-plus { border-top-color: #1d4ed8; }
+.v2-nc-card.is-10k { border-top-color: #b91c1c; }
+.v2-nc-card.is-5k { border-top-color: #0f766e; }
+.v2-nc-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.v2-nc-card h3 {
+  margin: 6px 0 4px;
+  font-size: 1.05rem;
+  color: #111827;
+}
+.v2-nc-rule {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #374151;
+  line-height: 1.5;
+}
+.v2-nc-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+  color: #ffffff;
+}
+.v2-nc-tag.is-plus { background: #1d4ed8; }
+.v2-nc-tag.is-10k { background: #b91c1c; }
+.v2-nc-tag.is-5k { background: #0f766e; }
+.v2-nc-kpi-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8125rem;
+  min-width: 260px;
+}
+.v2-nc-kpi-box > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.v2-nc-kpi-box span { color: #475569; }
+.v2-nc-kpi-box strong { color: #111827; }
+.v2-nc-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.v2-nc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v2-nc-race-row {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  cursor: pointer;
+}
+.v2-nc-race-row:hover {
+  border-color: #072b27;
+  background: #f1f5f9;
+}
+.v2-nc-race-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.v2-nc-race-main strong {
+  font-size: 0.9rem;
+  color: #111827;
+}
+.v2-nc-sub {
+  font-size: 0.8125rem;
+  color: #374151;
+}
+.v2-nc-tickets {
+  font-size: 0.8125rem;
+  color: #072b27;
+  font-weight: 700;
+}
+.v2-nc-race-res {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+.v2-nc-badge {
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #334155;
+}
+.v2-nc-badge.is-plus_cleared,
+.v2-nc-badge.is-cleared,
+.v2-nc-badge.is-hit {
+  background: #dcfce7;
+  color: #166534;
+}
+.v2-nc-badge.is-upcoming {
+  background: #dbeafe;
+  color: #1e40af;
+}
+.v2-nc-badge.is-miss,
+.v2-nc-badge.is-loss_ended {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.v2-nc-yen {
+  font-size: 0.8125rem;
+  color: #374151;
+  font-weight: 700;
+}
+.v2-nc-empty {
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  color: #475569;
+}
+.v2-old-challenge-archive {
+  margin-top: 20px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+.v2-old-challenge-archive summary {
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #374151;
+}
+
+/* AI実績タブ：専門家別成績比較テーブル */
+.v2-exp-perf-card {
+  background: #ffffff;
+  border: 1px solid #d5dce2;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+}
+.v2-exp-perf-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.v2-exp-perf-head h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  color: #072b27;
+}
+.v2-exp-perf-head p {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #475569;
+}
+.v2-exp-agree-kpi {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.8125rem;
+}
+.v2-exp-agree-kpi span { color: #991b1b; font-weight: 700; }
+.v2-exp-agree-kpi strong { color: #7f1d1d; }
+
+@media (max-width: 820px) {
+  .v2-experts-grid,
+  .v2-nc-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* === SPAIA風 レース専用ページ（3段ナビ＋概要ヘッダー＋荒れ/ペース予想＋コース図＋4タブ） === */
+.rp-spaia-nav {
+  margin: 10px 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.rp-date-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  justify-content: center;
+}
+.rp-date-tab {
+  padding: 5px 14px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #334155;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background 0.15s, color 0.15s;
+}
+.rp-date-tab:hover {
+  background: #e2e8f0;
+}
+.rp-date-tab.active {
+  background: #0d7a4f;
+  color: #ffffff;
+  border-color: #0d7a4f;
+}
+.rp-track-bar {
+  display: flex;
+  background: #17353d;
+}
+.rp-track-tab {
+  flex: 1;
+  text-align: center;
+  padding: 10px 8px;
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  transition: background 0.15s;
+}
+.rp-track-tab:last-child { border-right: none; }
+.rp-track-tab:hover { background: rgba(255, 255, 255, 0.1); }
+.rp-track-tab.active {
+  background: #ffffff;
+  color: #0f172a;
+}
+.rp-num-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(54px, 1fr));
+  background: #1e3f47;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.rp-num-tab {
+  text-align: center;
+  padding: 8px 4px;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.15s;
+}
+.rp-num-tab:last-child { border-right: none; }
+.rp-num-tab:hover { background: rgba(255, 255, 255, 0.12); }
+.rp-num-tab.active {
+  background: #ffffff;
+  color: #0d7a4f;
+  box-shadow: inset 0 3px 0 #0d7a4f;
+}
+
+.rp-spaia-hero {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+.rp-spaia-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px;
+  align-items: start;
+}
+.rp-race-head-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.rp-rnum-badge {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #ffffff;
+  background: #0d7a4f;
+  letter-spacing: -0.02em;
+}
+.rp-rnum-badge.is-nar { background: #1e40af; }
+.rp-race-title-wrap { min-width: 0; flex: 1; }
+.rp-title-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.rp-spaia-hero .rp-title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.3;
+}
+.rp-cond-line {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: #334155;
+}
+.rp-post-time {
+  font-weight: 800;
+  color: #0f172a;
+}
+.rp-surf-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 900;
+  color: #ffffff;
+}
+.rp-surf-pill.is-turf { background: #16a34a; }
+.rp-surf-pill.is-dirt { background: #b45309; }
+.rp-cond-sub { color: #475569; font-weight: 700; }
+.rp-cond-sep { color: #cbd5e1; }
+
+.rp-memo-bar {
+  margin-top: 14px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.rp-tag-group, .rp-memo-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.rp-memo-input-wrap { flex: 1; min-width: 200px; }
+.rp-memo-lbl {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #475569;
+  white-space: nowrap;
+}
+.rp-tag-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.rp-tag-btn:hover { border-color: #0d7a4f; color: #0d7a4f; }
+.rp-tag-btn.active {
+  background: #0d7a4f;
+  border-color: #0d7a4f;
+  color: #ffffff;
+}
+.rp-memo-input {
+  flex: 1;
+  min-width: 140px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.8125rem;
+  color: #0f172a;
+  background: #ffffff;
+}
+.rp-memo-input:focus {
+  outline: none;
+  border-color: #0d7a4f;
+  box-shadow: 0 0 0 2px rgba(13, 122, 79, 0.12);
+}
+
+.rp-spaia-right {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.rp-right-top {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 176px;
+}
+.rp-trend-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.rp-dark-btn {
+  background: #0f172a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 8px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+.rp-dark-btn:hover, .rp-dark-btn.active {
+  background: #0d7a4f;
+}
+.rp-mini-preds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.rp-mini-pred-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 7px 8px;
+  text-align: center;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.rp-mini-pred-lbl {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #475569;
+}
+.rp-mini-pred-card strong {
+  font-size: 0.9375rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+.rp-mini-pred-card small {
+  font-size: 0.6875rem;
+  color: #64748b;
+  font-weight: 700;
+}
+.rp-mini-pred-card.is-calm { border-top: 3px solid #16a34a; }
+.rp-mini-pred-card.is-calm strong { color: #15803d; }
+.rp-mini-pred-card.is-mid { border-top: 3px solid #d97706; }
+.rp-mini-pred-card.is-mid strong { color: #b45309; }
+.rp-mini-pred-card.is-wild { border-top: 3px solid #dc2626; }
+.rp-mini-pred-card.is-wild strong { color: #b91c1c; }
+
+.rp-course-diagram {
+  flex-shrink: 0;
+}
+.rp-trend-panel {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #f1f5f9;
+  border-left: 4px solid #0d7a4f;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #1e293b;
+}
+.rp-trend-chips {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.rp-trend-chip {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.78rem;
+  color: #334155;
+}
+.rp-hero-foot {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.rp-hero-foot .rp-result-bar {
+  margin: 0;
+  flex: 1;
+  min-width: 240px;
+}
+
+.rp-spaia-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.rp-spaia-tabs .rp-tab {
+  flex: 1;
+  min-width: 130px;
+  border: none;
+  border-radius: 0;
+  border-right: 1px solid #e2e8f0;
+  background: transparent;
+  padding: 11px 12px;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #334155;
+}
+.rp-spaia-tabs .rp-tab:last-child { border-right: none; }
+.rp-spaia-tabs .rp-tab.active {
+  background: #0d7a4f;
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .rp-spaia-grid {
+    grid-template-columns: 1fr;
+  }
+  .rp-spaia-right {
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .rp-right-top { flex: 1; min-width: 200px; }
+}
+@media (max-width: 560px) {
+  .rp-spaia-hero { padding: 12px; }
+  .rp-rnum-badge { width: 46px; height: 46px; font-size: 1.05rem; }
+  .rp-spaia-hero .rp-title { font-size: 1.15rem; }
+  .rp-course-diagram { width: 100%; display: flex; justify-content: center; }
+  .rp-spaia-tabs .rp-tab { min-width: 48%; border-bottom: 1px solid #e2e8f0; }
+}
+
+
+/* === SPAIA風 AI予想マトリクス表（縦書き複数AI印＋印合計＋穴馬バッジ＋脚質メーター） === */
+.aim-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+.aim-toolbar-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+}
+.aim-toolbar-info strong {
+  font-size: 0.9rem;
+  color: #0f172a;
+}
+.aim-toolbar-info span {
+  font-size: 0.78rem;
+  color: #475569;
+}
+.aim-quick-sorts {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.aim-qbtn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.aim-qbtn.active, .aim-qbtn:hover {
+  background: #0d7a4f;
+  border-color: #0d7a4f;
+  color: #ffffff;
+}
+
+.aim-scroll {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+}
+.aim-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  min-width: 820px;
+}
+.aim-table th, .aim-table td {
+  border: 1px solid #e2e8f0;
+  padding: 6px 5px;
+  text-align: center;
+  vertical-align: middle;
+}
+.aim-group-row th {
+  background: #f1f5f9;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #334155;
+  padding: 5px 6px;
+}
+.aim-group-row .aim-grp-title.is-ai {
+  background: #0f172a;
+  color: #ffffff;
+}
+.aim-head-row th {
+  background: #f8fafc;
+  color: #1e293b;
+  font-weight: 800;
+  font-size: 0.75rem;
+  line-height: 1.25;
+  user-select: none;
+}
+.aim-sort {
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.aim-sort:hover {
+  background: #e2e8f0;
+}
+.aim-sarr {
+  display: block;
+  font-style: normal;
+  font-size: 0.68rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+.aim-th-v {
+  width: 38px;
+}
+.aim-th-v span {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 0.05em;
+  display: inline-block;
+}
+.aim-th-horse {
+  text-align: left !important;
+  padding-left: 10px !important;
+  min-width: 178px;
+}
+.aim-th-horse small {
+  font-weight: 600;
+  color: #64748b;
+}
+.aim-th-num {
+  width: 64px;
+}
+.aim-th-cnt {
+  width: 34px;
+  background: #fffbeb !important;
+}
+.aim-th-cnt span {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  display: inline-block;
+  font-size: 0.72rem;
+}
+.aim-th-cnt b {
+  display: block;
+  font-size: 0.88rem;
+  color: #0f172a;
+  margin-top: 2px;
+}
+.aim-th-ai {
+  width: 36px;
+  border-top: 4px solid var(--ai-bar, #0f172a) !important;
+  vertical-align: bottom !important;
+  padding: 6px 2px 4px !important;
+}
+.aim-vtxt {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 0.04em;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #0f172a;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.aim-table tbody tr:nth-child(even) {
+  background: #fafbfc;
+}
+.aim-table tbody tr.is-hot-row {
+  background: #fffbeb;
+}
+.aim-table tbody tr:hover {
+  background: #f0fdf4;
+}
+
+/* 枠色ベタ塗りセル（JRA公式8色準拠） */
+.aim-td-num {
+  font-weight: 900;
+  font-size: 0.92rem;
+  width: 34px;
+}
+.waku-bg-1 { background: #ffffff !important; color: #111827; }
+.waku-bg-2 { background: #1e293b !important; color: #ffffff; }
+.waku-bg-3 { background: #dc2626 !important; color: #ffffff; }
+.waku-bg-4 { background: #2563eb !important; color: #ffffff; }
+.waku-bg-5 { background: #eab308 !important; color: #111827; }
+.waku-bg-6 { background: #16a34a !important; color: #ffffff; }
+.waku-bg-7 { background: #f97316 !important; color: #ffffff; }
+.waku-bg-8 { background: #ec4899 !important; color: #ffffff; }
+
+.aim-my-btn {
+  width: 30px;
+  height: 28px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+.aim-my-btn.has-mk {
+  border-color: #0d7a4f;
+  background: #ecfdf5;
+  color: #b91c1c;
+}
+
+.aim-td-horse {
+  text-align: left !important;
+  padding: 6px 8px !important;
+}
+.aim-horse-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+.aim-hname {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+.aim-sex {
+  font-size: 0.72rem;
+  color: #475569;
+  font-weight: 700;
+}
+.aim-horse-sub {
+  margin-top: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.aim-jk {
+  font-size: 0.74rem;
+  color: #475569;
+  white-space: nowrap;
+}
+.aim-style-meter {
+  display: inline-flex;
+  border: 1px solid #cbd5e1;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.aim-st-cell {
+  width: 14px;
+  height: 14px;
+  line-height: 13px;
+  font-size: 9px;
+  text-align: center;
+  color: #cbd5e1;
+  border-right: 1px solid #e2e8f0;
+}
+.aim-st-cell:last-child { border-right: none; }
+.aim-st-cell.on {
+  color: #1e293b;
+  background: #e2e8f0;
+  font-weight: 900;
+}
+
+.aim-td-odds {
+  line-height: 1.25;
+}
+.aim-odds-val {
+  font-weight: 900;
+  font-size: 0.86rem;
+  color: #1e293b;
+}
+.aim-odds-val.is-red {
+  color: #dc2626;
+}
+.aim-pop-tag {
+  display: inline-block;
+  margin-top: 2px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #475569;
+  background: #f1f5f9;
+}
+.aim-pop-tag.is-p1 { background: #fee2e2; color: #b91c1c; }
+.aim-pop-tag.is-p2 { background: #fef3c7; color: #b45309; }
+.aim-pop-tag.is-p3 { background: #dbeafe; color: #1d4ed8; }
+
+.aim-ana-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+  background: #dc2626;
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 0.8rem;
+  box-shadow: 0 1px 3px rgba(220, 38, 38, 0.35);
+}
+.aim-td-ai {
+  font-size: 0.88rem;
+  color: #0f172a;
+}
+.aim-td-cnt {
+  font-weight: 800;
+  color: #334155;
+  background: rgba(255, 251, 235, 0.45);
+}
+.aim-td-cnt.has-hon {
+  color: #b91c1c;
+  font-weight: 900;
+}
+.aim-td-mk {
+  padding: 4px 2px !important;
+}
+.aim-mk {
+  display: inline-block;
+  font-size: 1.02rem;
+  font-weight: 900;
+  line-height: 1;
+}
+.aim-mk.m-hon { color: #111827; font-size: 1.12rem; }
+.aim-mk.m-tai { color: #111827; }
+.aim-mk.m-tan { color: #111827; }
+.aim-mk.m-ren { color: #334155; }
+.aim-mk.m-hoshi { color: #d97706; }
+
+
+/* ==========================================================================
+   2026-12-18 HP改修 Phase 1/2（Muse）
+   - ブランドh1化、ローディング表示、注目3Rストリップ、EV/見送りバッジ、
+     モバイル下部ナビ6項目化、注目ストリップのモバイル表示
+   ========================================================================== */
+.v2-brand-title { margin: 0; }
+.v2-loading-box {
+  padding: 22px 18px;
+  color: #334155;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.v2-featured-head {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.v2-featured-head strong { font-size: 0.95rem; color: #111827; }
+.v2-featured-head span { font-size: 0.74rem; color: #64748b; font-weight: 700; }
+.v2-feat-card { flex-direction: column; align-items: stretch; justify-content: flex-start; }
+.v2-feat-honmei { font-size: 0.82rem; font-weight: 800; color: #072b27; }
+.v2-feat-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.v2-feat-badge {
+  display: inline-flex; align-items: center;
+  font-size: 0.68rem; font-weight: 800;
+  border-radius: 999px; padding: 2px 8px;
+  background: #eaf6f2; color: #065f46; border: 1px solid #a7d7c5;
+}
+.v2-feat-badge.is-skip { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
+.v2-feat-badge.is-pre { background: #fffbeb; color: #92400e; border-color: #fcd34d; }
+.v2-bottom-nav { grid-template-columns: repeat(6, 1fr); }
+@media (max-width: 720px) {
+  .v2-featured-strip { display: grid; grid-template-columns: 1fr; }
+  .v2-bn-item { font-size: 0.62rem; }
+}
+@media (min-width: 721px) {
+  .v2-featured-strip { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* 2026-12-19 トップ整理 */
+.v2-expert-icons{display:flex;gap:4px;align-items:center;margin-left:auto}
+.v2-expert-icons img{border-radius:50%;object-fit:cover}
+.v2-hero-band .v2-featured-strip{margin-top:12px}
+.v2-more-details{margin-top:16px;border:1px solid #e5e7eb;border-radius:12px;padding:12px 16px;background:#fff}
+.v2-more-details>summary{cursor:pointer;font-weight:700;padding:4px 0}
+.v2-race-card{cursor:pointer}
+@media(max-width:720px){.v2-expert-icons{display:none}}
+
+/* 2026-12-25 壊れて見える箇所の最小修正（Muse）
+   1) スマホでレース一覧カードが左半分幅になる問題:
+      .v2-venue-grid.cols-2（詳細度が高い）がスマホ用1カラム指定に勝ってしまうため、
+      スマホ幅では cols-1 / cols-2 とも1カラムに固定する。
+   2) 「本日の注目3R」見出しが濃緑ヒーロー帯の上で黒文字になり読めない問題:
+      見出しを金、補足を白系にしてコントラストを確保する。 */
+.v2-featured-head strong { color: #f2d57e; }
+.v2-featured-head span { color: rgba(255, 255, 255, 0.85); }
+@media (max-width: 720px) {
+  .v2-venue-grid.cols-1,
+  .v2-venue-grid.cols-2 { grid-template-columns: 1fr; }
+  .v2-venue-col.is-single-venue .v2-venue-cards-wrap { grid-template-columns: 1fr; }
+}

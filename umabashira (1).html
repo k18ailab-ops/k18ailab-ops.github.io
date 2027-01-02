@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="index, follow" />
+<title>AI馬柱｜競馬AIラボ（K18）無料馬柱・AI評価・オッズ</title>
+<meta name="description" content="競馬AIラボ（K18）のAI馬柱専用ページ。全レースの出走馬・AI印・勝率・複勝率・EV・オッズ・近走を無料で公開。見送り（ケン）理由も正直に表示します。" />
+<link rel="canonical" href="https://k18ailab-ops.github.io/umabashira.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="競馬AIラボ（K18AIラボ / K18AILab）" />
+<meta property="og:title" content="AI馬柱｜競馬AIラボ（K18）" />
+<meta property="og:description" content="全レースのAI馬柱を無料公開。AI印・勝率・EV・オッズ・近走が見られます。" />
+<meta property="og:url" content="https://k18ailab-ops.github.io/umabashira.html" />
+<meta property="og:image" content="https://k18ailab-ops.github.io/k18_icon.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@K18AILab" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<style>
+:root{--bg:#0d1117;--panel:#161c26;--panel2:#1c2432;--line:#2a3446;--text:#e8edf5;--muted:#9aa7ba;--gold:#d4af37;--gold2:#f2d57e;--accent:#3b82f6;--good:#34d399;--bad:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.55}
+a{color:var(--gold2)}
+header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#141a26,#0d1117)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 14px}
+.brand{display:flex;align-items:center;gap:12px;padding:14px 0}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand strong{font-size:20px}.brand small{display:block;color:var(--muted);font-size:12px}
+.badge{background:var(--gold);color:#111;border-radius:6px;padding:1px 7px;font-size:12px;vertical-align:2px}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 14px}
+nav a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--text);font-size:14px;background:var(--panel)}
+nav a.cur{border-color:var(--gold);color:var(--gold2)}
+main{padding:20px 0 40px}
+h1{font-size:26px;margin:4px 0 4px}h1 .gold{color:var(--gold2)}
+.lead{color:var(--muted);margin:0 0 16px;font-size:14px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+select,input[type=search]{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px;max-width:100%}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:13px}
+.chip.on{border-color:var(--gold);color:var(--gold2)}
+.race-head{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:16px 0 12px}
+.race-head h2{margin:0 0 4px;font-size:21px}
+.race-meta{color:var(--muted);font-size:13px}
+.plan{margin-top:10px;background:var(--panel2);border-left:3px solid var(--gold);border-radius:8px;padding:10px 12px;font-size:14px}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:920px;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{background:var(--panel2);color:var(--muted);font-size:12px;position:sticky;top:0}
+td.l,th.l{text-align:left}
+tr:last-child td{border-bottom:none}
+.waku{display:inline-block;min-width:22px;text-align:center;border-radius:5px;padding:1px 0;font-weight:700;color:#111}
+.w1{background:#fff}.w2{background:#222;color:#fff}.w3{background:#e33;color:#fff}.w4{background:#36c;color:#fff}.w5{background:#fc3}.w6{background:#2a2;color:#fff}.w7{background:#f80;color:#fff}.w8{background:#f9c}
+.mark{font-size:17px;color:var(--gold2);font-weight:700}
+.horse{font-weight:700}
+.sub{color:var(--muted);font-size:12px}
+.ev-good{color:var(--good);font-weight:700}
+.pasts{color:var(--muted);font-size:12px}
+.note{color:var(--muted);font-size:13px;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:13px}
+.loading{padding:40px;text-align:center;color:var(--muted)}
+.experts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.expert{display:flex;align-items:center;gap:9px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:7px 12px 7px 7px}
+.expert img{width:44px;height:44px;border-radius:9px;object-fit:cover}
+.expert b{font-size:13px;display:block;line-height:1.25}
+.expert span{font-size:11px;color:var(--muted)}
+@media(max-width:640px){h1{font-size:22px}.brand strong{font-size:17px}select{width:100%}.expert{flex:1 1 42%}.expert img{width:38px;height:38px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img src="./k18_icon.png" alt="K18 競馬AIラボ" width="40" height="40" />
+      <div><strong>競馬AIラボ <span class="badge">K18</span></strong><small>無料AI競馬予想・正直検証</small></div>
+    </div>
+    <nav>
+      <a href="./index.html">トップ</a>
+      <a href="./umabashira.html" class="cur">AI馬柱</a>
+      <a href="./index.html#races">レース一覧</a>
+      <a href="https://note.com/k18ailab" target="_blank" rel="noopener noreferrer">note</a>
+      <a href="https://x.com/K18AILab" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.instagram.com/k18ailab" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>AI<span class="gold">馬柱</span></h1>
+  <p class="lead">全レースの出走馬・AI印・勝率・複勝率・EV・オッズ・近走を無料公開。参戦も見送り（ケン）も、その理由まで正直に表示します。</p>
+  <div class="experts" aria-label="競馬AIラボの専門家キャラクター">
+    <div class="expert"><img src="./expert_core.webp" alt="CORE" width="44" height="44" loading="lazy" /><div><b>CORE</b><span>全体予測・軸馬</span></div></div>
+    <div class="expert"><img src="./expert_shield.webp" alt="SHIELD" width="44" height="44" loading="lazy" /><div><b>SHIELD</b><span>堅実・安定性</span></div></div>
+    <div class="expert"><img src="./expert_sniper.webp" alt="SNIPER" width="44" height="44" loading="lazy" /><div><b>SNIPER</b><span>穴馬・高EV狙い</span></div></div>
+    <div class="expert"><img src="./expert_terra.webp" alt="TERRA" width="44" height="44" loading="lazy" /><div><b>TERRA</b><span>馬場・枠・展開</span></div></div>
+    <div class="expert"><img src="./nakanohito.webp" alt="中の人" width="44" height="44" loading="lazy" /><div><b>中の人</b><span>運営者・人間の本命</span></div></div>
+  </div>
+  <div class="controls">
+    <select id="raceSelect" aria-label="レース選択"></select>
+    <input type="search" id="q" placeholder="馬名・騎手で検索" aria-label="馬名・騎手で検索" />
+  </div>
+  <div class="chips" id="trackChips"></div>
+  <div id="content"><div class="loading">馬柱データを読み込み中…</div></div>
+  <p class="note">※ AI評価・オッズは更新時点のものです。最終判定は発走15分前のEV判定をご確認ください。的中を保証するものではありません。</p>
+</main>
+<footer><div class="wrap">© 2026 競馬AIラボ (K18) — 全レースのAI評価・買い目・結果を無料で正直公開　|　<a href="./index.html">トップへ戻る</a></div></footer>
+<script>window.K18_ASSET_BASE="./";</script>
+<script src="./data.js"></script>
+<script>
+(function(){
+  var data=window.K18_DATA||{};
+  var races=(data.races||[]).filter(function(r){return r&&r.runners&&r.runners.length;});
+  var sel=document.getElementById('raceSelect'), chips=document.getElementById('trackChips'),
+      content=document.getElementById('content'), q=document.getElementById('q');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function pct(v){return (v==null||isNaN(v))?'—':(v*100).toFixed(1)+'%';}
+  function num(v,d){return (v==null||isNaN(v))?'—':Number(v).toFixed(d==null?2:d);}
+  if(!races.length){content.innerHTML='<div class="loading">現在表示できる馬柱データがありません。トップページをご確認ください。</div>';return;}
+  races.sort(function(a,b){return String(a.track).localeCompare(String(b.track),'ja')||(a.race_num_int||0)-(b.race_num_int||0);});
+  var tracks=[];races.forEach(function(r){if(tracks.indexOf(r.track)<0)tracks.push(r.track);});
+  var curTrack='all';
+  function renderChips(){
+    chips.innerHTML='<button type="button" class="chip'+(curTrack==='all'?' on':'')+'" data-t="all">すべて</button>'+
+      tracks.map(function(t){return '<button type="button" class="chip'+(curTrack===t?' on':'')+'" data-t="'+esc(t)+'">'+esc(t)+'</button>';}).join('');
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'),function(b){
+      b.onclick=function(){curTrack=b.getAttribute('data-t');renderChips();renderOptions();};
+    });
+  }
+  function visibleRaces(){return curTrack==='all'?races:races.filter(function(r){return r.track===curTrack;});}
+  function renderOptions(keepId){
+    var list=visibleRaces();
+    sel.innerHTML=list.map(function(r){
+      return '<option value="'+esc(r.race_id)+'">'+esc(r.date||'')+' '+esc(r.track)+' '+esc(r.race_num)+' '+esc(r.race_name||'')+(r.post_time?'（'+esc(r.post_time)+'発走）':'')+'</option>';
+    }).join('');
+    if(keepId&&list.some(function(r){return r.race_id===keepId;}))sel.value=keepId;
+    render();
+  }
+  function pastsText(rn){
+    if(!rn.pasts||!rn.pasts.length)return '—';
+    return rn.pasts.slice(0,4).map(function(p){return esc(p.rank||'-');}).join('-');
+  }
+  function render(){
+    var r=races.filter(function(x){return x.race_id===sel.value;})[0]||visibleRaces()[0];
+    if(!r){content.innerHTML='<div class="loading">レースが見つかりません。</div>';return;}
+    if(sel.value!==r.race_id)sel.value=r.race_id;
+    try{history.replaceState(null,'','?race='+encodeURIComponent(r.race_id));}catch(e){}
+    var query=(q.value||'').trim();
+    var runners=r.runners.filter(function(rn){return !query||String(rn.name||'').indexOf(query)>=0||String(rn.jockey||'').indexOf(query)>=0;});
+    var rows=runners.map(function(rn){
+      var ev=rn.ev_win;
+      return '<tr>'+
+        '<td><span class="waku w'+esc(rn.waku||'')+'">'+esc(rn.waku||'-')+'</span></td>'+
+        '<td>'+esc(rn.num||'-')+'</td>'+
+        '<td class="mark">'+esc(rn.mark||'')+'</td>'+
+        '<td class="l"><span class="horse">'+esc(rn.name||'')+'</span><div class="sub">'+esc(rn.sex_age||'')+(rn.kinryo?'・'+esc(rn.kinryo)+'kg':'')+'</div></td>'+
+        '<td class="l">'+esc(rn.jockey||'-')+'</td>'+
+        '<td>'+esc(rn.horse_weight||'-')+'</td>'+
+        '<td>'+(rn.odds==null?'—':num(rn.odds,1))+'</td>'+
+        '<td>'+(rn.pop_rank||rn.pop||'—')+'</td>'+
+        '<td>'+(rn.ai_rank||'—')+'</td>'+
+        '<td>'+pct(rn.pred_win_prob)+'</td>'+
+        '<td>'+pct(rn.pred_top3_prob)+'</td>'+
+        '<td class="'+(ev!=null&&ev>=1?'ev-good':'')+'">'+num(ev,2)+'</td>'+
+        '<td class="pasts">'+pastsText(rn)+'</td>'+
+      '</tr>';
+    }).join('');
+    content.innerHTML=
+      '<section class="race-head"><h2>'+esc(r.track)+' '+esc(r.race_num)+' '+esc(r.race_name||'')+'</h2>'+
+      '<div class="race-meta">'+esc(r.date||'')+(r.course?'　'+esc(r.course):'')+(data.generated_at?'　|　更新: '+esc(data.generated_at):'')+'</div>'+
+      (r.bet_plan?'<div class="plan">'+esc(r.bet_plan)+'</div>':'')+
+      '<div class="race-meta" style="margin-top:8px"><a href="./race.html?id='+encodeURIComponent(r.race_id)+'">このレースの詳細・買い目・結果を見る →</a></div></section>'+
+      '<div class="tablebox"><table><thead><tr>'+
+      '<th>枠</th><th>馬番</th><th>AI印</th><th class="l">馬名</th><th class="l">騎手</th><th>馬体重</th><th>単勝</th><th>人気</th><th>AI順位</th><th>AI勝率</th><th>AI複勝率</th><th>EV</th><th>近走</th>'+
+      '</tr></thead><tbody>'+(rows||'<tr><td colspan="13" class="l">該当する馬がいません。</td></tr>')+'</tbody></table></div>';
+  }
+  sel.onchange=render;q.oninput=render;
+  var params=new URLSearchParams(location.search);
+  var want=params.get('race')||params.get('race_id');
+  renderChips();
+  var initial=races.filter(function(r){return r.race_id===want;})[0]
+    ||races.filter(function(r){return r.upcoming;})[0]
+    ||races.filter(function(r){return r.is_main;})[0]
+    ||races[0];
+  renderOptions(initial&&initial.race_id);
+})();
+</script>
+</body>
+</html>
